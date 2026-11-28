@@ -1,0 +1,9 @@
+COMPLETE 0 0 nodes 38485 low 28 matches 0
+COMPLETE 1 0 nodes 41628 low 28 matches 0
+COMPLETE 0 6 nodes 382727 low 28 matches 140
+COMPLETE 1 6 nodes 359186 low 28 matches 140
+COMPLETE 0 8 nodes 10403977 low 1652 matches 812
+COMPLETE 1 8 nodes 9655810 low 1652 matches 812
+COMPLETE 0 10 nodes 92441924 low 31094 matches 2324
+COMPLETE 1 10 nodes 85479634 low 31094 matches 2324
+COMPLETE 0 12 nodes 447392327 low 329882 matches 3136
