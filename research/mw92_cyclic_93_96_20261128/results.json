@@ -1,0 +1,251 @@
+{
+  "source_parent_gram_git_blob": "56e2a6f803556a84009b517956960080710610e9",
+  "source_parent_sections_git_blob": "dcae2bb66dfd4feac2566bc3391ccbd8b6eca1ca",
+  "verified_93_checker_SHA256": "b219009f4b93592ef195100beb7f147e5063d37b22ee52a2bec3974381eb6294",
+  "minimum_squared": 16,
+  "parent_covolume": "506623120463",
+  "opening_table_git_blob": "17f418d2ba9d6dcc51a07ff8835c038c20791379",
+  "literal_phase": {
+    "numerator": [
+      "-3892",
+      "-13952",
+      "2168",
+      "6230",
+      "12918",
+      "840",
+      "-4670",
+      "18292",
+      "8054",
+      "-100",
+      "-3072",
+      "5526",
+      "16276",
+      "-13190",
+      "2048",
+      "-4996",
+      "1576",
+      "8178",
+      "-738",
+      "5096",
+      "-3126",
+      "-7072",
+      "-8154",
+      "7172",
+      "-1480",
+      "272",
+      "-3022",
+      "7582",
+      "8792",
+      "-8228",
+      "-318",
+      "-4894",
+      "6786",
+      "518",
+      "-3448",
+      "-6668",
+      "2174",
+      "-3184",
+      "3266",
+      "-650",
+      "-1226",
+      "-1448",
+      "5688",
+      "-780",
+      "792",
+      "6948",
+      "4562",
+      "4728",
+      "-1756",
+      "-1442",
+      "3032",
+      "-3204",
+      "198",
+      "-2358",
+      "-1734",
+      "906",
+      "1858",
+      "1020",
+      "-1728",
+      "-684",
+      "240",
+      "1442",
+      "-1452",
+      "-1212",
+      "430",
+      "496",
+      "-1512",
+      "120",
+      "-1798",
+      "-262",
+      "-84",
+      "-634",
+      "1014",
+      "-12",
+      "-86",
+      "-522",
+      "-552",
+      "-812",
+      "1018",
+      "1334",
+      "-850",
+      "96",
+      "-150",
+      "1168",
+      "-614",
+      "456",
+      "450",
+      "392",
+      "578",
+      "-530",
+      "254",
+      "-420"
+    ],
+    "denominator": 47,
+    "norm_squared": 320,
+    "cubic_torsion_label": [
+      0,
+      1
+    ]
+  },
+  "codeGlueAndAll46PhaseMultiples": "PASS",
+  "rows": [
+    {
+      "dimension": 93,
+      "verticalGram": [
+        [
+          4
+        ]
+      ],
+      "verticalGramDeterminant": "4",
+      "phaseBasisCovector": [
+        1
+      ],
+      "horizontalPhase": "r/47 from verify93.cjs",
+      "checkedSignsByOrdinaryNorm": [
+        1
+      ],
+      "ratioSquared": [
+        "249950737",
+        "200000000"
+      ],
+      "percentageGainFloor": "11.79238279",
+      "occupiedDensityFloor": "3404709564726712e-35"
+    },
+    {
+      "dimension": 94,
+      "verticalGram": [
+        [
+          4,
+          -2
+        ],
+        [
+          -2,
+          4
+        ]
+      ],
+      "verticalGramDeterminant": "12",
+      "phaseBasisCovector": [
+        -1,
+        -4
+      ],
+      "horizontalPhase": "r/47 from verify93.cjs",
+      "checkedSignsByOrdinaryNorm": [
+        3,
+        0,
+        3
+      ],
+      "ratioSquared": [
+        "530446",
+        "337500"
+      ],
+      "percentageGainFloor": "25.36713492",
+      "occupiedDensityFloor": "10137256366355731e-36"
+    },
+    {
+      "dimension": 95,
+      "verticalGram": [
+        [
+          4,
+          -2,
+          -2
+        ],
+        [
+          -2,
+          4,
+          0
+        ],
+        [
+          -2,
+          0,
+          4
+        ]
+      ],
+      "verticalGramDeterminant": "32",
+      "phaseBasisCovector": [
+        -1,
+        -4,
+        8
+      ],
+      "horizontalPhase": "r/47 from verify93.cjs",
+      "checkedSignsByOrdinaryNorm": [
+        6,
+        3,
+        12
+      ],
+      "ratioSquared": [
+        "24961975073",
+        "11250000000"
+      ],
+      "percentageGainFloor": "48.95778693",
+      "occupiedDensityFloor": "31845739020018753e-37"
+    },
+    {
+      "dimension": 96,
+      "verticalGram": [
+        [
+          4,
+          -2,
+          0,
+          0
+        ],
+        [
+          -2,
+          4,
+          -2,
+          -2
+        ],
+        [
+          0,
+          -2,
+          4,
+          0
+        ],
+        [
+          0,
+          -2,
+          0,
+          4
+        ]
+      ],
+      "verticalGramDeterminant": "64",
+      "phaseBasisCovector": [
+        -1,
+        -4,
+        -6,
+        18
+      ],
+      "horizontalPhase": "r/47 from verify93.cjs",
+      "checkedSignsByOrdinaryNorm": [
+        12,
+        12,
+        48
+      ],
+      "ratioSquared": [
+        "300153807922100058481",
+        "92160000000000000000"
+      ],
+      "percentageGainFloor": "80.46820373",
+      "occupiedDensityFloor": "114918432202345648e-38"
+    }
+  ]
+}
