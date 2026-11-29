@@ -58,6 +58,9 @@ def build_table():
     add(11, center_squared, "Witt-derived phase-slip packing",
         "research/witt11_phase_slip_20261127/PHASE_SLIP_11D.md", "6.6238027009816747e-2")
 
+    add(11, Fraction(577, 16384)**2, "Cohn’s alternating Witt slabs (2026)",
+        "https://cohn.mit.edu/sphere-packing/#9", "6.63530235844709e-2")
+
     # Exact center density 25/(384*sqrt(3)) from the verified 14D stack.
     add(14, Fraction(25**2, 3*384**2), "Triangular Hamming–Witt stack",
         "constructions/dim14/README.md", "2.25251000858823e-2")
@@ -142,6 +145,15 @@ def build_table():
     for row in data(f"{package}/RESULTS.json")["rows"]:
         add(row["dimension"], row["center_density_squared"], row["method"], f"{package}/README.md")
 
+    package = "research/mw56_depth8_split_20261128"
+    for n, tail_det, floor in [
+        (57, 2, "1.97918629280145573e-11"),
+        (58, 3, "8.3736560941400751e-12"),
+        (59, 4, "3.7259716151374984e-12"),
+    ]:
+        add(n, Fraction(5, 2)**n / 29**8 / tail_det,
+            "Depth-8 MW56 extension", f"{package}/README.md", floor)
+
     for n, package, item, label in [
         (78, "packing78_verified", "packing78_independent_20261117/result.json", "Three-fiber MW80 projection"),
         (81, "packing81_verified", "l80_case101_independent_20261117/extension_result.json", "Bachoc–Nebe deep half-coset lattice"),
@@ -166,6 +178,12 @@ def build_table():
         assert row["dimension"] in (86, 87)
         add(row["dimension"], row["center_density_squared"],
             "MW92 projected-simplex packing", f"{package}/README.md", row["occupied_density_floor"])
+
+    package = "research/mw92_87d_six_bank_20261129"
+    row = data(f"{package}/witness.json")
+    assert row["dimension"] == 87 and len(row["labels"]) == 6
+    center_squared = 36 * (Fraction(row["min_squared"]) / 4)**87 / int(row["period_gram_det"])
+    add(87, center_squared, "MW92 six-translate projection", f"{package}/README.md", row["occupied_floor"])
 
     package = "research/l80_a2_section_20261122"
     row = data(f"{package}/results.json")
@@ -261,7 +279,9 @@ def build_table():
         density = (exact_floor or display_floor(occupied_squared)).lower()
         if n == 1:
             density = "1"
-        if n == 14 and title == "Triangular Hamming–Witt stack":
+        if n == 11 and title == "Cohn’s alternating Witt slabs (2026)":
+            lines.append(f"| 11 | {density} | [{title}]({source}), exact center density `577/16384`; adapts our [earlier phase-slip packing](research/witt11_phase_slip_20261127/PHASE_SLIP_11D.md) |")
+        elif n == 14 and title == "Triangular Hamming–Witt stack":
             lines.append(f"| 14 | ≥{density} | [Triangular Hamming–Witt stack](constructions/dim14/) · [pinned comparator Λ14 — Leech (1964)](https://doi.org/10.4153/CJM-1964-065-1) |")
         elif n == 30 and title == "Cohn’s literature table":
             lines.append(f"| 30 | {density} | [Vardy’s T30 (1999)](https://doi.org/10.1090/S0002-9947-99-02169-8); matched by the [quaternary-code lattice](research/quaternary_29_30_20261122/) |")
