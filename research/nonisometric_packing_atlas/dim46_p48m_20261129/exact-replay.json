@@ -1,0 +1,43 @@
+{
+  "normalGram": [
+    [
+      "6",
+      "-3"
+    ],
+    [
+      "-3",
+      "6"
+    ]
+  ],
+  "normalDet": "27",
+  "periodDet": "27",
+  "norm6LiftLabels": [
+    [
+      "1",
+      "0",
+      "6"
+    ],
+    [
+      "0",
+      "1",
+      "6"
+    ],
+    [
+      "-1",
+      "1",
+      "6"
+    ]
+  ],
+  "squaredSeparation": "52/9",
+  "centerDensity": "13^23/3^(93/2)",
+  "moments": [
+    "52416000",
+    "39312000",
+    "84913920",
+    "293932800"
+  ],
+  "partnersAtMinus3": "36848",
+  "orientedPairs": "1931424768000",
+  "primitiveNormals": "160952064000",
+  "orbitLowerBound": "268253440"
+}
