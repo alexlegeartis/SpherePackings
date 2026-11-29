@@ -75,6 +75,15 @@ For Euclidean dimension n = c_total and first scaling gap Delta1, the displayed 
 
 - **54D:** certified density **<4.8695034e-8**, versus numerical benchmark ≈5.1522853741015e-8 (N=484), a **5.4884765414%** decrease from that numerical value. [Complete proof and independent replay](verifications/general54_pc29_geomfix_20261117/). The benchmark is numerical, not a certified prior upper bound.
 
+## 55D and 56D: certified unrestricted bounds
+
+| Dimension | Strict certificate | Comparison |
+|---:|---:|---|
+| 55 | <3.63329064e-8 | 1.53% above the raw 2020 numerical benchmark ≈3.57847516992e-8; a certified gap fill, not an improvement on that benchmark |
+| 56 | <2.36711274e-8 | 4.70% below the 2.48393710e-8 published comparison in [Cohn's MIT table](https://hdl.handle.net/1721.1/153311); its supplementary coefficient file has not been independently replayed here |
+
+[Exact proof and two arithmetic replays](verifications/general55_56_recenter_20261129/). Both statements apply to arbitrary packings. Restriction of the 57D Fourier witness and recovery of the constant angular mode reduce the kernel's origin allowance without reoptimizing the spatial signs. These entries are not exhaustive worldwide priority claims.
+
 ## 57D and 58D: certified bounds with numerical literature comparisons
 
 | Dimension | Certified repository upper bound | Numerical LP benchmark (2020) | Below numerical benchmark |
