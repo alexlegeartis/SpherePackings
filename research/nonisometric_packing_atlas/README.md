@@ -4,6 +4,6 @@ This list preserves exact geometrically distinct constructions, even when the re
 
 | Dimension | Entry | Result |
 | --- | --- | --- |
-| 47 | [P48m norm-eight antipode family](dim47_p48m_20261129/README.md) | At the Chen–Hu–Li–Wang–Wu density: a literal construction not isometric to their P48p packing; at least 32,506,110 pairwise non-isometric constructions inside the P48m family. |
+| 47 | [P48m norm-eight antipode family](dim47_p48m_20261129/README.md) | At the Chen–Hu–Li–Wang–Wu density: a literal construction not isometric to their P48p packing; [exactly 32,508,608](dim47_p48m_20261129/BURNSIDE.md) pairwise non-isometric constructions inside the P48m family. |
 
 Add a named entry with an exact generator or certified period-and-motif representation, minimum separation and density, a proof of non-equivalence to the appropriate earlier examples, and the original discovery date and source or commit. A repeated embedding, unverified numerical candidate, or alternative coordinates for a known packing is not a new class. Use [CITATION.cff](../../CITATION.cff) and the specific first proof commit when citing the work.

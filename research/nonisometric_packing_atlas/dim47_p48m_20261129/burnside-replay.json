@@ -1,0 +1,90 @@
+{
+  "gramSha256": "ba2c5b03052669f765c8004147397904f327405d1fb5365f73473d5721cd2d44",
+  "generatorSha256": "36d03b3a6afb8a8362e0d6952cb734c79f20f395056d52663fce96df9ff99e53",
+  "groupOrder": 1200,
+  "conjugacyClasses": 42,
+  "fixedRankZeroSize": 1029,
+  "wholeNorm8Shell": "39007332000",
+  "positive": [
+    {
+      "representativeBfsIndex": 1,
+      "order": 2,
+      "rank": 24,
+      "classSize": 30,
+      "fixedGramDet": "16777216",
+      "saturationSteps": {},
+      "kind": "oriented",
+      "fixed6": 4096,
+      "fixed8": 98256,
+      "enumNodes": 14789405
+    },
+    {
+      "representativeBfsIndex": 6,
+      "order": 5,
+      "rank": 16,
+      "classSize": 4,
+      "fixedGramDet": "390625",
+      "saturationSteps": {
+        "5": 8
+      },
+      "kind": "oriented",
+      "fixed6": 2400,
+      "fixed8": 10800,
+      "enumNodes": 142101
+    },
+    {
+      "representativeBfsIndex": 7,
+      "order": 10,
+      "rank": 8,
+      "classSize": 60,
+      "fixedGramDet": "160000",
+      "saturationSteps": {
+        "5": 4
+      },
+      "kind": "oriented",
+      "fixed6": 16,
+      "fixed8": 56,
+      "enumNodes": 273
+    },
+    {
+      "representativeBfsIndex": 9,
+      "order": 10,
+      "rank": 8,
+      "classSize": 60,
+      "fixedGramDet": "160000",
+      "saturationSteps": {
+        "5": 4
+      },
+      "kind": "oriented",
+      "fixed6": 16,
+      "fixed8": 56,
+      "enumNodes": 277
+    },
+    {
+      "representativeBfsIndex": 25,
+      "order": 5,
+      "rank": 8,
+      "classSize": 8,
+      "fixedGramDet": "390625",
+      "saturationSteps": {},
+      "kind": "oriented",
+      "fixed6": 0,
+      "fixed8": 0,
+      "enumNodes": 209
+    },
+    {
+      "representativeBfsIndex": 340,
+      "order": 5,
+      "rank": 8,
+      "classSize": 8,
+      "fixedGramDet": "390625",
+      "saturationSteps": {},
+      "kind": "oriented",
+      "fixed6": 0,
+      "fixed8": 0,
+      "enumNodes": 213
+    }
+  ],
+  "numerator": "39010329600",
+  "orbitCount": "32508608"
+}

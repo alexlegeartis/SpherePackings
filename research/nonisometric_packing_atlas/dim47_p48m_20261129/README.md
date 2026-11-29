@@ -36,6 +36,10 @@ If f(z)=A z+b is an isometry S(P,w)→S(P',w'), then A maps the full period latt
 
 The known four parents P48p, P48q, P48n and P48m are pairwise non-isometric. In particular P48m is different from the sole parent in the stated CHLWW 47D result. Nebe's later presentation explicitly reports full |Aut(P48m)|=1200 (her discovery paper initially identifies the appropriate normalizer; use the later source and the catalogue for the full order). Every oriented norm-eight orbit has at most 1200 vectors, so the 39,007,332,000 vectors give at least 32,506,110 orbits; −I belongs to the group so oriented-vector orbits and norm-eight-line orbits correspond. This is only a lower bound, not a claim about the exact number of orbits or classification of packings outside this family.
 
+## Exact orbit count (independent addendum)
+
+The lower bound from the group order can be sharpened: **exactly 32,508,608** isometry classes arise from norm-eight normals of P48m in this specified family. See the [Burnside proof](BURNSIDE.md), [standalone replay](burnside_p48m_47d.cjs), and [exact conjugacy and fixed-lattice counts](burnside-replay.json). This does not change the density and does not classify packings outside this family.
+
 ## Discovery and verification record
 
 - First recorded in the Kravatskiy research project on 29 November 2026 UTC: the intrinsic two-coset reconstruction of the pointed parent, the inequivalence certificate against the P48p reference, and the bound on the number of classes. The adjacent exact replay pins the realization. Cite this evidence by its immutable commit using the repository's [citation guidance](../../../CITATION.cff). This is provenance within this project, not a claim of the first observation anywhere.
