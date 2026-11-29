@@ -4,7 +4,7 @@ This list preserves exact geometrically distinct constructions, even when the re
 
 | Dimension | Entry | Result |
 | --- | --- | --- |
-| 15 | [Binary simplex parity selectors](dim15_simplex_parity_20261129/README.md) | At the established density: exactly eight distinct packings in the specified family, seven nonlattice. |
+| 15 | [Binary simplex parity selectors](dim15_simplex_parity_20261129/README.md) | At the established density: eight classes in the simplex family; [at least twelve including four nonlinear Hadamard codes](dim15_simplex_parity_20261129/HADAMARD.md). |
 | 46, 47 | [Bare sections of P48m](dim46_47_bare_sections_20261129/README.md) | At the lattice-only benchmarks: intrinsic reconstruction of the pointed parent, exactly 43,792 classes in 47D and at least 268,253,440 in 46D. |
 | 46 | [P48m equilateral antipode simplex](dim46_p48m_20261129/README.md) | At the Conway–Sloane T46 density: unlabeled simplex reconstruction and at least 268,253,440 pairwise non-isometric constructions inside the P48m family. |
 | 47 | [P48m norm-eight antipode family](dim47_p48m_20261129/README.md) | At the Chen–Hu–Li–Wang–Wu density: a literal construction not isometric to their P48p packing; [exactly 32,508,608](dim47_p48m_20261129/BURNSIDE.md) pairwise non-isometric constructions inside the P48m family. |

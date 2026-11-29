@@ -40,3 +40,5 @@ The exhaustive replay canonicalizes all 65,536 truth masks modulo the 32 possibl
 Provenance: the first commit adding this entry (2026-11-29) records the project’s exact eight-way classification and witness coordinates. Cite the [project record](../../../CITATION.cff) and the classical references separately.
 
 Sources: [Leech–Sloane, Sphere Packings and Error-Correcting Codes, 1971, §§3.4 & 4.5](https://neilsloane.com/doc/Me14.pdf#page=10); [Nebe–Sloane Λ15 catalogue](https://www.math.rwth-aachen.de/~Gabriele.Nebe/LATTICES/LAMBDA15.html) for determinant 512, min 4 and kissing 2340. The old general methods and qualitative existence claims are acknowledged; this exact eight-way catalogue is restricted to the stated simplex parity-selector model.
+
+**Extension.** The [real-torus Hadamard reduction](HADAMARD.md) proves at least four further nonlattice classes outside the simplex family at exactly this density.
