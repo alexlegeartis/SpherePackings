@@ -20,3 +20,5 @@ As in the simplex proof, the shortest dual vectors determine the coordinate line
 
 
 Run `node verify_hadamard15.cjs` for the normalized literal codewords, exact pair distances, affine span and translation kernels, and exact representative coordinates to divide by √2. This addendum dates to 2026-11-29; its first commit identifies the project result. Earlier constructions and switching are credited above and in the [simplex entry](README.md).
+
+The [full classification](FULL_CLASSIFICATION.md) now counts all 57 classes in this radius-one torus model, including these four witnesses.
