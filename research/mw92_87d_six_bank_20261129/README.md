@@ -28,3 +28,5 @@ python verify_parent.py
 node verify.cjs mw92_gram.json
 ```
 The first command (with NumPy) checks the pinned parent certificate's SHA-256 and the literal Gram; the second uses only Node standard libraries and exact integer arithmetic. No search or floating-point decisions are part of the proof.
+
+An [independent exact Python replay](verify.py) uses [standalone literal witness data](witness.json) and reconstructs a full integer kernel basis and right inverse from the unit minor. It computes the period determinant directly from the resulting 87×87 Gram, independently of the coarea identity. Run `python verify.py` (NumPy and SymPy).
