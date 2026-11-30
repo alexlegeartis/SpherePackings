@@ -265,7 +265,7 @@ optimality or exhaustive historical priority.
 <!-- lattice-upper-20261116:start -->
 ## Lattice-only upper bounds
 
-The current register gives certified upper bounds in **9–48D** and compares them with Zubrilina’s **13–48D** repository and our prior registry. The latest high-dimensional bounds jointly optimize the Fourier test and the interactions of short vectors in each lattice plane. In 13D a determinant-denominator bound gives a strict improvement of about 8.03 × 10⁻⁶³⁶% over the exact Mordell value. In 25D, 31D and 32D the Fourier test also bounds how many short vectors can occupy selected squared-length intervals. [Short-vector count certificates](verifications/lattice/poisson_anchor_windows_20261122/) · [Joint certificate and replay](verifications/lattice/joint_fourier_plane_20261122/) · [13D proof](verifications/lattice/perfect_determinant_13/) · [Full comparison](LATTICE_RESULTS.md#current-lattice-upper-bounds-in-dimensions-948) · [Machine-readable bounds](LATTICE_UPPER_BOUNDS_9_48.json)
+The current register gives certified upper bounds in **9–48D** and compares them with Zubrilina’s **13–48D** repository and our prior registry. The latest high-dimensional bounds jointly optimize the Fourier test and the interactions of short vectors in each lattice plane. The [48D signed weighted-plane follow-up](verifications/lattice/signed_plane_schur_48_20261130/) improves the preceding 48D lattice certificate by 0.009214%. In 13D a determinant-denominator bound gives a strict improvement of about 8.03 × 10⁻⁶³⁶% over the exact Mordell value. In 25D, 31D and 32D the Fourier test also bounds how many short vectors can occupy selected squared-length intervals. [Short-vector count certificates](verifications/lattice/poisson_anchor_windows_20261122/) · [Joint certificate and replay](verifications/lattice/joint_fourier_plane_20261122/) · [13D proof](verifications/lattice/perfect_determinant_13/) · [Full comparison](LATTICE_RESULTS.md#current-lattice-upper-bounds-in-dimensions-948) · [Machine-readable bounds](LATTICE_UPPER_BOUNDS_9_48.json)
 
 | Dimension | Current lattice density upper | Below Zubrilina’s 13–48D bound |
 |---:|---:|---:|
@@ -282,7 +282,7 @@ The current register gives certified upper bounds in **9–48D** and compares th
 | 38 | **0.00001229554573503757040** | 0.383695% |
 | 39 | **0.00000845291367154137428** | 0.282223% |
 | 42 | **0.00000346603735498588186** | 0.18193% |
-| 48 | **0.00000034510710122965769** | 0.057497% |
+| 48 | **0.00000034507530298811410697** | 0.066706% |
 
 The exact comparison gives **35 smaller upper bounds** and **one tie**, the exact 24D optimum, across the 36 benchmark dimensions. The largest reduction is **0.383695% in 38D**. [Pinned benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) · [Historical project registry](LATTICE_RESULTS.md#historical-project-registry)
 <!-- lattice-upper-20261116:end -->

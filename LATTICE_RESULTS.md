@@ -47,7 +47,7 @@ The prior project column uses the registry before the 22 November follow-ups. A 
 | 45 | 0.0000011728551765000000000 | 0.0000011727226221949307364 | **0.0000011727225939886516584** | 0.000002% | 0.011304% | [Reciprocal and angular follow-up](verifications/lattice/dual_mass_angular_energy_38_48_20261122/) |
 | 46 | 0.00000077215962280000000000 | 0.00000077176742457565234158 | **0.00000077176741198685131143** | 0.000002% | 0.050794% | [Reciprocal and angular follow-up](verifications/lattice/dual_mass_angular_energy_38_48_20261122/) |
 | 47 | 0.00000051300335340000000000 | 0.00000051272563331981911329 | **0.00000051272562808697011342** | 0.000001% | 0.054137% | [Reciprocal and angular follow-up](verifications/lattice/dual_mass_angular_energy_38_48_20261122/) |
-| 48 | 0.00000034559190288000000000 | 0.00000034530564242393277929 | **0.00000034510710122965769** | 0.057497% | 0.140282% | [Joint Fourier and plane certificate](verifications/lattice/joint_fourier_plane_20261122/) |
+| 48 | 0.00000034559190288000000000 | 0.00000034530564242393277929 | **0.00000034507530298811410697** | 0.066706% | 0.149483% | [Signed weighted-plane Schur and radial moments](verifications/lattice/signed_plane_schur_48_20261130/) |
 
 In 13D the two densities agree at the displayed precision. Its reduction compares the certified rational upper with the exact Mordell expression. [13D proof and replay](verifications/lattice/perfect_determinant_13/)
 

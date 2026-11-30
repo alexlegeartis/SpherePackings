@@ -21,8 +21,8 @@
       "proof": "https://arxiv.org/abs/2508.20719",
       "benchmark_upper_rational": null,
       "previous_project_upper": null,
-      "reduction_vs_benchmark_percent": "\u2014",
-      "reduction_vs_previous_project_percent": "\u2014"
+      "reduction_vs_benchmark_percent": "—",
+      "reduction_vs_previous_project_percent": "—"
     },
     {
       "dimension": 10,
@@ -33,8 +33,8 @@
       "proof": "https://eprint.iacr.org/2026/2825",
       "benchmark_upper_rational": null,
       "previous_project_upper": null,
-      "reduction_vs_benchmark_percent": "\u2014",
-      "reduction_vs_previous_project_percent": "\u2014"
+      "reduction_vs_benchmark_percent": "—",
+      "reduction_vs_previous_project_percent": "—"
     },
     {
       "dimension": 11,
@@ -45,8 +45,8 @@
       "proof": "https://eprint.iacr.org/2026/2825",
       "benchmark_upper_rational": null,
       "previous_project_upper": null,
-      "reduction_vs_benchmark_percent": "\u2014",
-      "reduction_vs_previous_project_percent": "\u2014"
+      "reduction_vs_benchmark_percent": "—",
+      "reduction_vs_previous_project_percent": "—"
     },
     {
       "dimension": 12,
@@ -57,8 +57,8 @@
       "proof": "https://eprint.iacr.org/2026/2825",
       "benchmark_upper_rational": null,
       "previous_project_upper": null,
-      "reduction_vs_benchmark_percent": "\u2014",
-      "reduction_vs_previous_project_percent": "\u2014"
+      "reduction_vs_benchmark_percent": "—",
+      "reduction_vs_previous_project_percent": "—"
     },
     {
       "dimension": 13,
@@ -69,8 +69,8 @@
       "proof": "verifications/lattice/perfect_determinant_13/",
       "benchmark_upper_rational": "7753232748136866396702440996321739794990526232254982194563634617413702690379129183643330480636258192098112417096792902936678013165133423659452556112714135060617872866831306909041345166006683450286472885471373974585269009879445850031445816558903539167462713911950947379638259623521600921679454369351446773192169144855991353929820443486457915531413831739501080174317918950933039419661744287930963522090597035021031835570945339539305041986350831966377717448838155213809252295693164572329913884836712493943879614533206524626924227561641300196456989311331860581735657299124969899597613772393634826912490769336511156332982232026984178716115769284222502670139650382089/184497489401772529385612327842172717039008268166646221893471402059821287234759868672175917131173661172843563441437060059660158104845032398976807920666283692562120150139178769612799511748636278282415866878160176201872937423527853931074825229289817028865471580173776186278979555862451026349435370470386779578868176354099221238174997807148290368091204552361327921521465467763204555046027307456204118567337113234081310864304329682188410055227959601689731512418582605896572426052789584762208778001498785021309361810928365592763602942101060634062780064931573442859418747069821583778704245321901579684737223187694080815326248608739251692560476233210156302437210837221376",
       "previous_project_upper": null,
-      "reduction_vs_benchmark_percent": "8.0307e\u2212636%",
-      "reduction_vs_previous_project_percent": "\u2014",
+      "reduction_vs_benchmark_percent": "8.0307e−636%",
+      "reduction_vs_previous_project_percent": "—",
       "benchmark_upper_expression": "V_13/(729/4)^(13/22)",
       "benchmark_published_decimal": "0.042023513562578"
     },
@@ -107,7 +107,7 @@
       "proof": "verifications/lattice/universal_refinements_20261122/#replay",
       "benchmark_upper_rational": "75107213411597376064562155125497778319881867695845087664195846836675190855154047387690906327301464213168904398684782726670246837230442060845147323065034646429705581287445904898270060531960242126426984546622541983577760407494570898850654989174655163/4358733036389683872551124128862066455276633303726259213300918421150693508632449959548125844472372985464147110707288147335245185725996067777473830169640286056109654257003839008940430687554917017452910866747690582016000000000000000000000000000000000000",
       "previous_project_upper": "4663779357/250000000000",
-      "reduction_vs_benchmark_percent": "2.89e\u221210%",
+      "reduction_vs_benchmark_percent": "2.89e−10%",
       "reduction_vs_previous_project_percent": "7.631606%"
     },
     {
@@ -119,7 +119,7 @@
       "proof": "verifications/lattice/superlattice_saturation_20261122/",
       "benchmark_upper_rational": "2725247678620912140311/200000000000000000000000",
       "previous_project_upper": "1729052173/125000000000",
-      "reduction_vs_benchmark_percent": "5.7491e\u22128%",
+      "reduction_vs_benchmark_percent": "5.7491e−8%",
       "reduction_vs_previous_project_percent": "1.490549%"
     },
     {
@@ -143,7 +143,7 @@
       "proof": "verifications/lattice/universal_refinements_20261122/#replay",
       "benchmark_upper_rational": "76312827957449064955623/10000000000000000000000000",
       "previous_project_upper": "7808430327/1000000000000",
-      "reduction_vs_benchmark_percent": "8.3193e\u221212%",
+      "reduction_vs_benchmark_percent": "8.3193e−12%",
       "reduction_vs_previous_project_percent": "2.26867%"
     },
     {
@@ -155,7 +155,7 @@
       "proof": "verifications/lattice/superlattice_saturation_20261122/",
       "benchmark_upper_rational": "181652332700022964217/31250000000000000000000",
       "previous_project_upper": "1488657679/250000000000",
-      "reduction_vs_benchmark_percent": "1.0512e\u22127%",
+      "reduction_vs_benchmark_percent": "1.0512e−7%",
       "reduction_vs_previous_project_percent": "2.380602%"
     },
     {
@@ -167,7 +167,7 @@
       "proof": "verifications/lattice/superlattice_saturation_20261122/",
       "benchmark_upper_rational": "4409193414859492185613/1000000000000000000000000",
       "previous_project_upper": "182318367/40000000000",
-      "reduction_vs_benchmark_percent": "5.781e\u22128%",
+      "reduction_vs_benchmark_percent": "5.781e−8%",
       "reduction_vs_previous_project_percent": "3.263868%"
     },
     {
@@ -179,7 +179,7 @@
       "proof": "verifications/lattice/superlattice_saturation_20261122/",
       "benchmark_upper_rational": "3330067294110580827843/1000000000000000000000000",
       "previous_project_upper": "1741466167/500000000000",
-      "reduction_vs_benchmark_percent": "3.867e\u22128%",
+      "reduction_vs_benchmark_percent": "3.867e−8%",
       "reduction_vs_previous_project_percent": "4.388975%"
     },
     {
@@ -191,7 +191,7 @@
       "proof": "verifications/lattice/universal_refinements_20261122/#replay",
       "benchmark_upper_rational": "22968774562790877353124593519630912902436267/9090909090916991603246905395844000000000000000",
       "previous_project_upper": "2608401581/1000000000000",
-      "reduction_vs_benchmark_percent": "1.9131e\u221212%",
+      "reduction_vs_benchmark_percent": "1.9131e−12%",
       "reduction_vs_previous_project_percent": "3.137415%"
     },
     {
@@ -204,7 +204,7 @@
       "benchmark_upper_rational": "9647871547019615239516727818429788201/5000000000000000000000000000000000000000",
       "previous_project_upper": null,
       "reduction_vs_benchmark_percent": "0%",
-      "reduction_vs_previous_project_percent": "\u2014"
+      "reduction_vs_previous_project_percent": "—"
     },
     {
       "dimension": 25,
@@ -395,7 +395,7 @@
       "proof": "verifications/lattice/dual_mass_angular_energy_38_48_20261122/",
       "benchmark_upper_rational": "59759954762954402418298332555135227749626290109161/10000000000000000000000000000000000000000000000000000000",
       "previous_project_upper": "14944339843/2500000000000000",
-      "reduction_vs_benchmark_percent": "2.5152e\u22128%",
+      "reduction_vs_benchmark_percent": "2.5152e−8%",
       "reduction_vs_previous_project_percent": "0.029116%"
     },
     {
@@ -407,7 +407,7 @@
       "proof": "verifications/lattice/dual_mass_angular_energy_38_48_20261122/",
       "benchmark_upper_rational": "43915395007280125409759224691073144358210723349217/10000000000000000000000000000000000000000000000000000000",
       "previous_project_upper": "10981878579/2500000000000000",
-      "reduction_vs_benchmark_percent": "9.8047e\u22128%",
+      "reduction_vs_benchmark_percent": "9.8047e−8%",
       "reduction_vs_previous_project_percent": "0.027589%"
     },
     {
@@ -431,7 +431,7 @@
       "proof": "verifications/lattice/dual_mass_angular_energy_38_48_20261122/",
       "benchmark_upper_rational": "50719762187950081/20000000000000000000000",
       "previous_project_upper": "25363822051/10000000000000000",
-      "reduction_vs_benchmark_percent": "9.7107e\u22128%",
+      "reduction_vs_benchmark_percent": "9.7107e−8%",
       "reduction_vs_previous_project_percent": "0.015538%"
     },
     {
@@ -443,7 +443,7 @@
       "proof": "verifications/lattice/dual_mass_angular_energy_38_48_20261122/",
       "benchmark_upper_rational": "17667499405165533284253891472504490468268994546271/10000000000000000000000000000000000000000000000000000000",
       "previous_project_upper": "17676809433/10000000000000000",
-      "reduction_vs_benchmark_percent": "2e\u221213%",
+      "reduction_vs_benchmark_percent": "2e−13%",
       "reduction_vs_previous_project_percent": "0.052668%"
     },
     {
@@ -484,15 +484,17 @@
     },
     {
       "dimension": 48,
-      "density_upper": "0.00000034510710122965769",
-      "proof_upper_rational": "34510710122965769/100000000000000000000000",
+      "density_upper": "0.00000034507530298811410697",
+      "proof_upper_rational": "34507530298811410697/100000000000000000000000000",
       "exact_value": null,
-      "proof_label": "Joint Fourier and plane certificate",
-      "proof": "verifications/lattice/joint_fourier_plane_20261122/",
+      "proof_label": "Signed weighted-plane Schur and radial moments",
+      "proof": "verifications/lattice/signed_plane_schur_48_20261130/",
       "benchmark_upper_rational": "269770033143760319347039232282149976717539612884283261057646552534420696329539/781250000000181970763163104337968750000000000000000000000000000000000000000000000000",
       "previous_project_upper": "2159949393/6250000000000000",
-      "reduction_vs_benchmark_percent": "0.057497%",
-      "reduction_vs_previous_project_percent": "0.140282%"
+      "reduction_vs_benchmark_percent": "0.066706%",
+      "reduction_vs_previous_project_percent": "0.149483%",
+      "immediate_preceding_upper_rational": "34510710122965769/100000000000000000000000",
+      "reduction_vs_immediate_preceding_percent": "0.009214%"
     }
   ]
 }
