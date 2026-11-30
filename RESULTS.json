@@ -1,14 +1,14 @@
 [
   {
     "dimension": 4,
-    "strict_density_upper_bound": "0.629520189662",
-    "package": "verifications/dim4/refinement_energy20261115",
+    "strict_density_upper_bound": "0.629520189660",
+    "package": "verifications/dim4/hybrid_volume_energy20261130",
     "known_lower_density": "0.61685027506808491368",
     "previous_upper_density": "0.629521681653",
     "upper_decrease_percent": "0.000237",
     "gap_decrease_percent": "0.011774",
     "old_gap": "0.012671406584915086323",
-    "new_gap": "0.012669914593915086323",
+    "new_gap": "0.012669914591915086323",
     "previous_upper_status": "Pinned Felpix-Studios global certificate; complete full-mode replay including all 112 cyclic branches",
     "previous_upper_source": "https://github.com/Felpix-Studios/sphere-packing/tree/bb97550ba47ad92bacfee567843888be16895a23/preprints/D4",
     "previous_upper_reviewed": "2026-11-15",
@@ -22,12 +22,12 @@
       "0.633428734445"
     ],
     "source_package": "verifications/dim4/refinement_energy20261115/vendor/D4",
-    "method": "Degree-16 far-pair energy polynomial with five unused angular Gram Schur credits; unchanged pinned Felpix base certificate",
+    "method": "Periodic mean of true Voronoi-cell volume and unused angular energy; unchanged Felpix scalar/cyclic certificate",
     "previous_repository_package": "verifications/origin_slack",
     "previous_repository_upper_density": "0.633428734445",
     "source_repository": "https://github.com/Felpix-Studios/sphere-packing",
     "source_commit": "bb97550ba47ad92bacfee567843888be16895a23",
-    "full_certificate_replay": true,
+    "full_certificate_replay": false,
     "external_neighbor_counts_required": false,
     "historical_reported_upper_density": "0.63610277",
     "historical_reported_upper_source": "https://arxiv.org/html/2512.04829v2#S3.T1",
@@ -35,7 +35,13 @@
     "previous_upper_source_label": "Felpix-Studios, pinned bb97550",
     "previous_upper_source_title": "An improved upper bound for sphere packing density in four dimensions",
     "previous_upper_source_locator": "preprints/D4 at commit bb97550ba47ad92bacfee567843888be16895a23",
-    "previous_upper_source_kind": "pinned_repository_certificate"
+    "previous_upper_source_kind": "pinned_repository_certificate",
+    "exact_density_upper_bound": "388479437928723828540769463357498070422546318597310072334819184374284910504395259553002423095561906851770420442584027459368969914454433568322008162770354945419852622426296558280299193941785895929094549554988992112174878759366711452937634713586667751277872840130521955446291558928709242650807492646708704922937050931037360304123720525304896002338950446563647119774368168355543467695584815169554805026152951476759781137790640953788573439419132590804611343316108736871272286979219183322130319292496110537462138589918862144045415948774842044397758634975638327868982328099307328558673716367107221978763001510953333154528704113640764955920677191060646654206848608098753954883860431234996114164404288078352097962758869143906367978759559395999649719763039171963277484669405880616825750590864511289113944339465614253307955636839786823/617104017169908646894662153704509501838084139744839968198926733362307032378632925506967573445961551834421805542713667146246112455420816854523401592977829972301978718709563193576370927734961008065806020331423659885223320667151479098083181762278365818384280617369596327353131031966980479300714653240762155139922195037153869855578297712066853469035040435721665210412228057263434276277726766455219999910573275023287290364562931795498215022804015938628371474485824562020725652256494232599249977232553242172065751990506118778830244979554476958597911432252334620735105870407883629894690993070508764308377198147183080729035263579278293139426518881514956152465081104193716584266904593002174557071920338964556601842134353065280051517061150000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "immediate_preceding_package": "verifications/dim4/refinement_energy20261115",
+    "immediate_preceding_strict_upper": "0.629520189662",
+    "delta_vs_immediate_exact_upper": "741/490000000000000",
+    "external_geometric_prerequisite": "https://doi.org/10.20944/preprints202606.0856.v12",
+    "delta_arithmetic_independently_replayed": true
   },
   {
     "dimension": 5,
@@ -339,7 +345,7 @@
       "b_exact": "17"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -381,7 +387,7 @@
       "b_exact": "16"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -421,7 +427,7 @@
       "b_exact": "17"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source": "https://arxiv.org/abs/2006.02560v2",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
@@ -462,7 +468,7 @@
       "b_exact": "18"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source": "https://arxiv.org/abs/2006.02560v2",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
@@ -500,7 +506,7 @@
       "b_exact": "19"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source": "https://arxiv.org/abs/2006.02560v2",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
@@ -542,7 +548,7 @@
       "b_exact": "20"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -583,7 +589,7 @@
       "b_exact": "21"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -623,7 +629,7 @@
       "q_exact": "1"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -661,7 +667,7 @@
       "q_exact": "1"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -699,7 +705,7 @@
       "q_exact": "1"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -737,7 +743,7 @@
       "q_exact": "1"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -775,7 +781,7 @@
       "q_exact": "1"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -813,7 +819,7 @@
       "q_exact": "1"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -851,7 +857,7 @@
       "q_exact": "1"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -889,7 +895,7 @@
       "q_exact": "1"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -927,7 +933,7 @@
       "q_exact": "1"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -965,7 +971,7 @@
       "q_exact": "1"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -1003,7 +1009,7 @@
       "q_exact": "1"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -1044,7 +1050,7 @@
       "q_exact": "1"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -1082,7 +1088,7 @@
       "q_exact": "1"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -1119,7 +1125,7 @@
       "q_exact": "1"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -1156,7 +1162,7 @@
       "q_exact": "1"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -1193,7 +1199,7 @@
       "q_exact": "1"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -1230,7 +1236,7 @@
       "q_exact": "1"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -1267,7 +1273,7 @@
       "q_exact": "1"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -1304,7 +1310,7 @@
       "q_exact": "1"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -1339,7 +1345,7 @@
       "q_exact": "1"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -1378,7 +1384,7 @@
       "q_exact": "1"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source": "https://arxiv.org/abs/2006.02560v2",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
@@ -1431,7 +1437,7 @@
       "q_exact": "1"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -1478,7 +1484,7 @@
       "q_exact": "1"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",
     "previous_upper_source_locator": "arXiv:2006.02560v2; numerical comparator retained from the pinned Cohn table",
@@ -1509,7 +1515,7 @@
       "b_exact": "216"
     },
     "external_neighbor_counts_required": false,
-    "previous_upper_method": "Cohn\u2013Elkies LP / modular bootstrap",
+    "previous_upper_method": "Cohn–Elkies LP / modular bootstrap",
     "previous_upper_source": "https://arxiv.org/abs/2006.02560v2",
     "previous_upper_source_label": "Afkhami-Jeddi et al. (2020)",
     "previous_upper_source_title": "High-dimensional sphere packing and the modular bootstrap",

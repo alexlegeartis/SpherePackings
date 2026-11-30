@@ -29,7 +29,9 @@ values and complete replay scope are in [the campaign report](research/larger_de
 The 4D bound and its pinned Felpix comparator are unchanged. No exhaustive
 worldwide-priority assertion follows from these comparisons.
 
-**4D, 15 November 2026:** the current strict upper **0.629520189662**
+**4D, 30 November 2026:** the [joint Voronoi volume and residual angular energy proof](verifications/dim4/hybrid_volume_energy20261130/) gives the strict upper **0.629520189660** for arbitrary packings. Its exact improvement over the preceding project bound is 741/490000000000000; this does not close the gap to the $D_4$ lower bound. The key external input is the volume floors in [Bhattacharjee et al., v12](https://doi.org/10.20944/preprints202606.0856.v12), used together with the pinned Felpix-based local energy. The delta arithmetic is independently checked; this package does not rerun the external volume case tree.
+
+**4D, 15 November 2026:** the then-current strict upper **0.629520189662**
 improves [Felpix-Studios/sphere-packing](https://github.com/Felpix-Studios/sphere-packing/tree/bb97550ba47ad92bacfee567843888be16895a23/preprints/D4)
 commit `bb97550ba47ad92bacfee567843888be16895a23`, whose strict bound is
 **0.629521681653**. Its complete non-Lean proof is vendored unchanged under
