@@ -1,0 +1,7 @@
+# Joint radial and origin refit in dimension 44
+
+This certificate proves `density < 0.000001766747711062686` for **every full-rank lattice** in dimension 44. It does not bound arbitrary packings. The reduction from Nina Zubrilina's pinned certified lattice bound is 0.00012619%.
+
+The parent is Zubrilina's rank-two plane certificate. Download the [immutable source archive](https://raw.githubusercontent.com/AstroNinja389/sphere-packings/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/n25-48-proofs-r9.zip). Its plane kernels and off-diagonal signs are unchanged except for multiplication by a positive rational. The refit jointly varies the scalar radial polynomial, the origin vector, and that positive scaling factor. The refit checks the origin Schur allowance and the complete compact diagonal including both endpoints. No sampled inequality is used in verification.
+
+Install `python-flint==0.9.0` and run `python replay.py /path/to/n25-48-proofs-r9.zip` from this directory. The script authenticates the parent archive and rank-44 inputs, checks the exact Fourier transform using the normalized Laguerre recurrence, isolates all polynomial roots for the ray signs, and checks the compact interval by rigorous interval Taylor/Bernstein bounds. It also recomputes the exact density and compares it with the parent's rational bound. To recheck the inherited plane signs as well, unzip the archive and run its own `verify.py 44` on the unmodified files. Both commands were replayed successfully.

@@ -436,15 +436,15 @@
     },
     {
       "dimension": 44,
-      "density_upper": "0.0000017667499405165497950",
-      "proof_upper_rational": "176674999351898063208560249890132066932464313427614057453918965693516406537/100000002999996186311658470000000000000000000000000000000000000000000000000000000",
+      "density_upper": "0.000001766747711062686",
+      "proof_upper_rational": "4306183601912714469143585761171370497788186007534885411248242055774640250781221392702552279733417604091727358157/2437350604700982862420310623481425472948200847661108395967692795466957297781210917024826740837956406799614439587840000",
       "exact_value": null,
-      "proof_label": "Reciprocal and angular follow-up",
-      "proof": "verifications/lattice/dual_mass_angular_energy_38_48_20261122/",
+      "proof_label": "Joint radial and origin refit",
+      "proof": "verifications/lattice/dim44_joint_origin_refit_20261201/",
       "benchmark_upper_rational": "17667499405165533284253891472504490468268994546271/10000000000000000000000000000000000000000000000000000000",
       "previous_project_upper": "17676809433/10000000000000000",
-      "reduction_vs_benchmark_percent": "2e−13%",
-      "reduction_vs_previous_project_percent": "0.052668%"
+      "reduction_vs_benchmark_percent": "0.00012619%",
+      "reduction_vs_previous_project_percent": "0.052794%"
     },
     {
       "dimension": 45,
