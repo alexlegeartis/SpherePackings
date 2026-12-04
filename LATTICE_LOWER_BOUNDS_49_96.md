@@ -33,7 +33,7 @@ Years in derived rows date the cited inputs, not publication of the derived boun
 | 63 | 1.58722134875e+7 · [Elkies E63, reported by Vardy (1999), §4](https://doi.org/10.1090/S0002-9947-99-02169-8) (reported floor) | 2.37265664060e+7 · [MW64 norm-2 dual section](research/mw64_jet_parity_20261204/DUAL_NORM2.md) | +48.45% | 2.34183083200e-12 |
 | 64 | 4.30467210000e+7 · [Nebe Ne64](https://www.math.rwth-aachen.de/~Gabriele.Nebe/LATTICES/CQ64b.html) | 6.71088640000e+7 · [MW64 jet-parity lattice](research/mw64_jet_parity_20261204/README.md) | +55.89% | 2.06730267406e-12 |
 | 65 | 3.35544320000e+7 · [Classical Gamma72/Leech-block section](research/novel_routes_20261113/audits/verify_gamma72_leech_sections.py) (derived; 2010/2012 sources) | 6.71088640000e+7 · [MW64 lattice extension](research/mw64_jet_parity_20261204/LAYERS_65_66.md#65d) | +100.00% | 6.40275707542e-13 |
-| 66 | 7.74906413908e+7 · [Γ72 Leech-block section](research/novel_routes_20261113/audits/verify_gamma72_leech_sections.py) (derived; 2010/2012 sources) | — | — | 2.27252865205e-13 |
+| 66 | 7.74906413908e+7 · [Γ72 Leech-block section](research/novel_routes_20261113/audits/verify_gamma72_leech_sections.py) (derived; 2010/2012 sources) | 8.07881154925e+7 · [MW64 fine-tag tilted lattice](research/mw64_jet_parity_20261204/TILT_66.md) | +4.25% | 2.36923199895e-13 |
 | 67 | 1.89812531248e+8 · [Γ72 Leech-block section](research/novel_routes_20261113/audits/verify_gamma72_leech_sections.py) (derived; 2010/2012 sources) | — | — | 1.69831045776e-13 |
 | 68 | 5.36870912000e+8 · [Γ72 Leech-block section](research/novel_routes_20261113/audits/verify_gamma72_leech_sections.py) (derived; 2010/2012 sources) | — | — | 1.45479212622e-13 |
 | 69 | 1.51850024998e+9 · [Γ72 Leech-block section](research/novel_routes_20261113/audits/verify_gamma72_leech_sections.py) (derived; 2010/2012 sources) | — | — | 1.23719412350e-13 |
@@ -72,6 +72,6 @@ Years in derived rows date the cited inputs, not publication of the derived boun
 - The 79D and 86–91D periodic packings and the nine-translate 96D packing are not counted as lattices. In 86–91D the listed bare kernels form single lattices and retain the parent minimum lower bound.
 - This catalog makes no lattice-optimality claim. Printed and derived comparisons, exact squared values, and the proof paths are in [catalog.json](research/lattice_lower_49_96_20261122/catalog.json).
 
-Verified improvements over the named non-disputed prior bounds: **36 dimensions**.
+Verified improvements over the named non-disputed prior bounds: **37 dimensions**.
 
 Run the Python script in [the proof directory](research/lattice_lower_49_96_20261122/verify_catalog.py) to check the table, or add --write to rebuild it.

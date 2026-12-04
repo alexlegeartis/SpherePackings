@@ -352,6 +352,14 @@
           2010,
           2012
         ]
+      },
+      "repository": {
+        "kind": "explicit lattice",
+        "description": "MW64 fine-tag tilted lattice",
+        "link": "research/mw64_jet_parity_20261204/TILT_66.md",
+        "center_density_squared": "43252570821266243584/6627",
+        "minimum_squared": "16",
+        "gram_determinant": "2002887851646536885194457088/2401"
       }
     },
     {
@@ -946,6 +954,7 @@
     63,
     64,
     65,
+    66,
     73,
     74,
     75,
