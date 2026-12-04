@@ -163,3 +163,32 @@ check(2n**51n>7n*2n**48n,"63D density strictly exceeds conservative 2^24 compari
 const sectionResult={det62:String(det62),det63:String(det63),min62:16,min63:16,rows,deltaSquared62:"2^52/147",deltaSquared63:"2^51/7",pass:true};
 if(typeof module!=="undefined")module.exports.sectionResult=sectionResult;
 if(typeof console!=="undefined")console.log(JSON.stringify(sectionResult));
+
+// Appendix: an exact 61D section; compare lattice and unrestricted separately.
+const v3=[[589,700,625,450,904,4,1004,72,774,973,542,999,203,0,836],[720,577,355,459,193,770,559,436,21,824,694,148,137,563,535,287,609,658,301,730,1016,244]], f3=[157,1], f0=[0,1], one=[1];
+const cube=f=>P.mp(P.sp(f),f);
+function hDiffGeneral(A,B,fA,fB){
+ const S=P.mp(fA,fB),U=P.add(P.mp(A[0],P.sp(fB)),P.mp(B[0],P.sp(fA)));
+ const V=P.add(P.add(P.mp(A[1],cube(fB)),P.mp(B[1],cube(fA))),cube(S));
+ check(U.length>0,"two distinct x coordinates");
+ const n=P.add(P.sp(V),cube(U)),d=P.sp(P.mp(U,S)),g=P.gcd(n,d);
+ return Math.max(n.length,d.length)-g.length;
+}
+const x3=v3[0],y3=v3[1];
+ check(x3.length===15 && y3.length===22 && x3[13]===0,"literal degrees");
+ check(P.div(x3,f3)[1].length===1,"one actual double pole");
+ check(P.add(P.add(P.sp(y3),P.mp(y3,cube(f3))),P.add(cube(x3),P.mp(P.mono(33),P.sp(cube(f3))))).length===0,"third rational point");
+ // 1/(t+157)^2 changes x10, but does not change the coefficient x12.
+ const a3=F.rt[x3[14]], b3=F.rt[x3[12]^F.mul(F.sq[157],x3[14])];
+ check((F.mul(F.pow(b3,4),F.pow(a3,-8))^F.mul(155,F.pow(a3,-1)))===0,"v3 in ker F");
+ check(hDiffGeneral(v,v3,f0,f3)===24 && hDiffGeneral(w,v3,f0,f3)===18,"third exact Gram row");
+const R3=[0,6,15].map(i=>[v,w,v3].map((q,j)=>(26-hDiffGeneral(q,[pts[i].x,pts[i].y],j===2?f3:f0,one))/2));
+check(R3.flat().join(",")==="2,-3,0,-1,2,-1,0,0,-1","unimodular normal saturation");
+check(hDiffGeneral(v3,[ex,ey],f3,one)===30,"same min-16 section witness");
+const det61=189n*2n**73n;
+check(2n**44n>378n**5n,"61D lattice score above 2^20.6, exceeds Vardy prefix 20.54");
+const c61="17415801853485004855336762442939898744688594522840665673209227303681849503950820521480637959932273263427871/4171849679533027504677776769862406473833407270227837441302815640277772901915313574263597826048".split("/").map(BigInt);
+check(2n**50n*c61[1]<378n*c61[0],"61D unrestricted comparison still stronger");
+const result61={min61:16,det61:String(det61),normalRows:R3,deltaSquared61:"2^50/378",latticeImproved:true,unrestrictedImproved:false,pass:true};
+if(typeof module!=="undefined")module.exports.result61=result61;
+if(typeof console!=="undefined")console.log(JSON.stringify(result61));
