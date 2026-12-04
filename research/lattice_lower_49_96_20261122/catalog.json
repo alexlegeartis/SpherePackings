@@ -162,11 +162,11 @@
       },
       "repository": {
         "kind": "explicit lattice",
-        "description": "MW56 depth-7 half-coset lift",
-        "link": "research/packing_binary57_58_20261117/README.md",
-        "center_density_squared": "6938893903907228377647697925567626953125/216279317664440338614086270976",
+        "description": "Depth-8 MW56 cyclic-phase line lattice",
+        "link": "research/mw56_depth8_split_20261128/README.md",
+        "center_density_squared": "6938893903907228377647697925567626953125/144186211776293559076057513984",
         "minimum_squared": "10",
-        "gram_determinant": "1500739238883"
+        "gram_determinant": "1000492825922"
       }
     },
     {
@@ -183,11 +183,11 @@
       },
       "repository": {
         "kind": "explicit lattice",
-        "description": "MW56 depth-7 complex-multiplication lift",
-        "link": "research/packing_binary57_58_20261117/README.md",
-        "center_density_squared": "34694469519536141888238489627838134765625/973256929489981523763388219392",
-        "minimum_squared": "10",
-        "gram_determinant": "13506653149947/4"
+        "description": "MW64 coupled norm-2 dual section",
+        "link": "research/mw64_jet_parity_20261204/DUAL_NORM2_COUPLED.md",
+        "center_density_squared": "17592186044416/147",
+        "minimum_squared": "16",
+        "gram_determinant": "694187872981837846413312"
       }
     },
     {
@@ -203,12 +203,12 @@
         ]
       },
       "repository": {
-        "kind": "audited lattice section",
-        "description": "Explicit bare section of Ne64",
-        "link": "research/lattice_lower_49_96_20261122/SOURCE_NOTES.md#5963d-bare-ne64-sections",
-        "minimum_squared": "12",
-        "gram_determinant": "296483230216294560",
-        "center_density_squared": "14130386091738734504764811067/296483230216294560"
+        "kind": "explicit lattice",
+        "description": "MW64 coupled norm-2 dual section",
+        "link": "research/mw64_jet_parity_20261204/DUAL_NORM2_COUPLED.md",
+        "center_density_squared": "4398046511104/7",
+        "minimum_squared": "16",
+        "gram_determinant": "528905046081400263933952"
       }
     },
     {
@@ -225,17 +225,12 @@
         "center_density_squared_upper": "294606846101"
       },
       "repository": {
-        "kind": "derived lattice",
-        "description": "Γ72 section normal to √2 K12",
-        "link": "research/lattice_lower_49_96_20261122/SOURCE_NOTES.md#60d-coxetertodd-section",
-        "center_density_squared": "281474976710656/729",
-        "minimum_squared": "8",
-        "gram_determinant": "2985984",
-        "source_years": [
-          1953,
-          2010,
-          2012
-        ]
+        "kind": "explicit lattice",
+        "description": "MW64 norm-2 dual section",
+        "link": "research/mw64_jet_parity_20261204/DUAL_NORM2.md",
+        "center_density_squared": "4398046511104",
+        "minimum_squared": "16",
+        "gram_determinant": "302231454903657293676544"
       }
     },
     {
@@ -252,12 +247,12 @@
         "center_density_squared_upper": "2356854768801"
       },
       "repository": {
-        "kind": "audited lattice section",
-        "description": "Explicit bare section of Ne64",
-        "link": "research/lattice_lower_49_96_20261122/SOURCE_NOTES.md#5963d-bare-ne64-sections",
-        "minimum_squared": "12",
-        "gram_determinant": "59296646043258912",
-        "center_density_squared": "127173474825648610542883299603/59296646043258912"
+        "kind": "explicit lattice",
+        "description": "MW64 norm-2 dual section",
+        "link": "research/mw64_jet_parity_20261204/DUAL_NORM2.md",
+        "center_density_squared": "17592186044416",
+        "minimum_squared": "16",
+        "gram_determinant": "302231454903657293676544"
       }
     },
     {
@@ -274,12 +269,12 @@
         "center_density_squared_upper": "21360342300456"
       },
       "repository": {
-        "kind": "audited lattice section",
-        "description": "Explicit bare section of Ne64",
-        "link": "research/lattice_lower_49_96_20261122/SOURCE_NOTES.md#5963d-bare-ne64-sections",
-        "minimum_squared": "12",
-        "gram_determinant": "22236242266222092",
-        "center_density_squared": "381520424476945831628649898809/22236242266222092"
+        "kind": "explicit lattice",
+        "description": "MW64 norm-2 dual section",
+        "link": "research/mw64_jet_parity_20261204/DUAL_NORM2.md",
+        "center_density_squared": "281474976710656/3",
+        "minimum_squared": "16",
+        "gram_determinant": "226673591177742970257408"
       }
     },
     {
@@ -296,12 +291,12 @@
         "center_density_squared_upper": "255443933107373"
       },
       "repository": {
-        "kind": "audited lattice section",
-        "description": "Explicit bare section of Ne64",
-        "link": "research/lattice_lower_49_96_20261122/SOURCE_NOTES.md#5963d-bare-ne64-sections",
-        "center_density_squared": "617673396283947/4",
-        "minimum_squared": "12",
-        "gram_determinant": "7412080755407364"
+        "kind": "explicit lattice",
+        "description": "MW64 norm-2 dual section",
+        "link": "research/mw64_jet_parity_20261204/DUAL_NORM2.md",
+        "center_density_squared": "562949953421312",
+        "minimum_squared": "16",
+        "gram_determinant": "151115727451828646838272"
       }
     },
     {
@@ -313,6 +308,14 @@
         "center_density_squared": "1853020188851841",
         "minimum_squared": "12",
         "gram_determinant": "1853020188851841"
+      },
+      "repository": {
+        "kind": "explicit lattice",
+        "description": "MW64 jet-parity lattice",
+        "link": "research/mw64_jet_parity_20261204/README.md",
+        "center_density_squared": "4503599627370496",
+        "minimum_squared": "16",
+        "gram_determinant": "75557863725914323419136"
       }
     },
     {
@@ -329,11 +332,11 @@
       },
       "repository": {
         "kind": "explicit lattice",
-        "description": "Ne64 deep order-three lift",
-        "link": "research/novel_routes_20261113/higher_parent/ne65_verified.json",
-        "center_density_squared": "16677181699666569/10",
-        "minimum_squared": "12",
-        "gram_determinant": "6176733962839470"
+        "description": "MW64 lattice extension",
+        "link": "research/mw64_jet_parity_20261204/LAYERS_65_66.md#65d",
+        "center_density_squared": "4503599627370496",
+        "minimum_squared": "16",
+        "gram_determinant": "302231454903657293676544"
       }
     },
     {
@@ -858,10 +861,12 @@
         ]
       },
       "repository": {
-        "kind": "lattice existence",
-        "description": "MW92 degree-13 covering refinement",
-        "link": "research/mw92_cfr_taylor13_20261123/README.md",
-        "center_density_squared": "4903985730770844346746710486880989387579965190987526963200000000/64154102361176289274006210979953"
+        "kind": "explicit lattice",
+        "description": "Explicit MW92 cyclic-phase lattice",
+        "link": "research/mw92_cyclic_93_96_20261128/README.md",
+        "center_density_squared": "24519928653854221733733552434404946937899825954937634816/256666986187667409334369",
+        "minimum_squared": "16",
+        "gram_determinant": "1026667944750669637337476"
       }
     },
     {
@@ -877,10 +882,12 @@
         ]
       },
       "repository": {
-        "kind": "lattice existence",
-        "description": "MW92 paired-cover shear",
-        "link": "research/mw92_paired_cover_9495_20261126/README.md",
-        "center_density_squared": "17654348630775039648288157752771561795287874687555097067520000000/218258222643155900411345646337957"
+        "kind": "explicit lattice",
+        "description": "Explicit MW92 cyclic-phase lattice",
+        "link": "research/mw92_cyclic_93_96_20261128/README.md",
+        "center_density_squared": "98079714615416886934934209737619787751599303819750539264/770000958563002228003107",
+        "minimum_squared": "16",
+        "gram_determinant": "3080003834252008912012428"
       }
     },
     {
@@ -896,10 +903,12 @@
         ]
       },
       "repository": {
-        "kind": "lattice existence",
-        "description": "MW92 paired-cover shear",
-        "link": "research/mw92_paired_cover_9495_20261126/README.md",
-        "center_density_squared": "14123478904620031718630526202217249436230299750044077654016000000000000000/165474067041778738839546012018582545120509"
+        "kind": "explicit lattice",
+        "description": "Explicit MW92 cyclic-phase lattice",
+        "link": "research/mw92_cyclic_93_96_20261128/README.md",
+        "center_density_squared": "49039857307708443467467104868809893875799651909875269632/256666986187667409334369",
+        "minimum_squared": "16",
+        "gram_determinant": "8213343558005357098699808"
       }
     },
     {
@@ -912,11 +921,11 @@
       },
       "repository": {
         "kind": "explicit lattice",
-        "description": "MW92 cusp reduction glued to D4",
-        "link": "research/mw92_cusp_d4_20261122/README.md",
-        "center_density_squared": "40483766022843281411184472189571654752207506882090305742200116101065766026718820758174775041/396918204317758862666652901858757046430456255926485873852416",
-        "minimum_squared": 18,
-        "gram_determinant": "5009812063308892366592572225156"
+        "description": "Explicit MW92 cyclic-phase lattice",
+        "link": "research/mw92_cyclic_93_96_20261128/README.md",
+        "center_density_squared": "98079714615416886934934209737619787751599303819750539264/256666986187667409334369",
+        "minimum_squared": "16",
+        "gram_determinant": "16426687116010714197399616"
       }
     }
   ],
@@ -930,7 +939,12 @@
     53,
     57,
     58,
+    59,
     60,
+    61,
+    62,
+    63,
+    64,
     65,
     73,
     74,
