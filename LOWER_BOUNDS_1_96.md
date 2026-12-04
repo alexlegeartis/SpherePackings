@@ -69,12 +69,12 @@ challenge value is discussed in that proof.
 | 55 | 7.54599036285564e-11 | [Three unevenly spaced Leterrier54 layers](research/uneven_layers55_20261122/README.md) |
 | 56 | 5.35530073542807e-11 | [Shioda MW56](https://web.archive.org/web/20200209144320id_/http://www2.iag.uni-hannover.de/%7Eschuett/BookMWL17.pdf) |
 | 57 | 1.97918629280145573e-11 | [Depth-8 MW56 extension](research/mw56_depth8_split_20261128/README.md) |
-| 58 | 8.3736560941400751e-12 | [Depth-8 MW56 extension](research/mw56_depth8_split_20261128/README.md) |
-| 59 | 3.7259716151374984e-12 | [Depth-8 MW56 extension](research/mw56_depth8_split_20261128/README.md) |
-| 60 | 2.84853718605e-12 | [MW64 jet-parity antipode packing](research/mw64_jet_parity_20261204/ANTIPODE.md#exact-independent-phase-designs) |
-| 61 | 2.36547836709e-12 | [MW64 jet-parity antipode packing](research/mw64_jet_parity_20261204/ANTIPODE.md#exact-independent-phase-designs) |
-| 62 | 2.46852946447e-12 | [MW64 jet-parity antipode packing](research/mw64_jet_parity_20261204/ANTIPODE.md#exact-independent-phase-designs) |
-| 63 | 2.00709698807e-12 | [MW64 jet-parity antipode packing](research/mw64_jet_parity_20261204/ANTIPODE.md#exact-independent-phase-designs) |
+| 58 | 8.94987105300e-12 | [MW64 norm-2 dual section](research/mw64_jet_parity_20261204/DUAL_NORM2.md) |
+| 59 | 7.12387333503e-12 | [MW64 norm-2 dual section](research/mw64_jet_parity_20261204/DUAL_NORM2.md) |
+| 60 | 6.49330817037e-12 | [MW64 norm-2 dual section](research/mw64_jet_parity_20261204/DUAL_NORM2.md) |
+| 61 | 4.15088987460e-12 | [MW64 norm-2 dual section](research/mw64_jet_parity_20261204/DUAL_NORM2.md) |
+| 62 | 3.03936986611e-12 | [MW64 norm-2 dual section](research/mw64_jet_parity_20261204/DUAL_NORM2.md) |
+| 63 | 2.34183083200e-12 | [MW64 norm-2 dual section](research/mw64_jet_parity_20261204/DUAL_NORM2.md) |
 | 64 | 2.06730267406e-12 | [MW64 jet-parity lattice](research/mw64_jet_parity_20261204/) |
 | 65 | 3.89626482463401e-13 | [Explicit Ne65, certified depth 26/3](research/novel_routes_20261113/higher_parent/ne65_verified.json) |
 | 66 | 2.59301812299247e-13 | [Gamma72 simplex–triangle packing, 15 translates](constructions/dim66_k4_a2/) |
