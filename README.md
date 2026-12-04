@@ -17,6 +17,8 @@ Reproducible certificates for unrestricted sphere packings, lattice-only upper b
 
 [All occupied-density lower bounds in dimensions 1–96](LOWER_BOUNDS_1_96.md).
 
+**4 December, coupled dual bank:** [A smaller normal Gram](research/mw64_jet_parity_20261204/DUAL_NORM2_COUPLED.md) improves both 58D lower bounds by a further **14.29%** and both 59D lower bounds by a further **6.90%**. The same literal shortest vector certifies squared minimum 16 in both the orthogonal and coupled section families.
+
 **4 December, norm-2 dual bank:** [Six new lattice sections of MW64](research/mw64_jet_parity_20261204/DUAL_NORM2.md) improve both the lattice and unrestricted lower bounds throughout **58–63D**, superseding the earlier antipode estimates where they overlap. Against the previous unrestricted rows the largest gains are **+127.95% in 60D, +91.20% in 59D, and +75.48% in 61D**. The squared minimum is at least 16 for every section; the exact arithmetic verifies the normal Gram and projection surjectivity.
 
 **4 December, follow-up:** [Nonlattice periodic packings from the MW64 section lattice](research/mw64_jet_parity_20261204/ANTIPODE.md) further improve the unrestricted bounds in **60D, 61D, 62D, and 63D** by **18.92%, 16.99%, 42.13%, and 13.38%**, respectively, against the preceding checked rows. Bare sections improve the lattice-only bounds in **60D and 61D** by **10.20% and 4.98%**. The previously certified 64D lattice record is unchanged.

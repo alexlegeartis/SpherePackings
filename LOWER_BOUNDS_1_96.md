@@ -69,8 +69,8 @@ challenge value is discussed in that proof.
 | 55 | 7.54599036285564e-11 | [Three unevenly spaced Leterrier54 layers](research/uneven_layers55_20261122/README.md) |
 | 56 | 5.35530073542807e-11 | [Shioda MW56](https://web.archive.org/web/20200209144320id_/http://www2.iag.uni-hannover.de/%7Eschuett/BookMWL17.pdf) |
 | 57 | 1.97918629280145573e-11 | [Depth-8 MW56 extension](research/mw56_depth8_split_20261128/README.md) |
-| 58 | 8.94987105300e-12 | [MW64 norm-2 dual section](research/mw64_jet_parity_20261204/DUAL_NORM2.md) |
-| 59 | 7.12387333503e-12 | [MW64 norm-2 dual section](research/mw64_jet_parity_20261204/DUAL_NORM2.md) |
+| 58 | 1.02284240605e-11 | [MW64 coupled norm-2 dual section](research/mw64_jet_parity_20261204/DUAL_NORM2_COUPLED.md) |
+| 59 | 7.61574093899e-12 | [MW64 coupled norm-2 dual section](research/mw64_jet_parity_20261204/DUAL_NORM2_COUPLED.md) |
 | 60 | 6.49330817037e-12 | [MW64 norm-2 dual section](research/mw64_jet_parity_20261204/DUAL_NORM2.md) |
 | 61 | 4.15088987460e-12 | [MW64 norm-2 dual section](research/mw64_jet_parity_20261204/DUAL_NORM2.md) |
 | 62 | 3.03936986611e-12 | [MW64 norm-2 dual section](research/mw64_jet_parity_20261204/DUAL_NORM2.md) |

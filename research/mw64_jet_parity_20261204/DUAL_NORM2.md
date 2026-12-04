@@ -37,3 +37,5 @@ This is (D₄ ⊕ A₂) up to signs of generators, with prefix determinants (2,3
 The comparator is commit 48a038ae20b2e17afe29c036c9827ea4e5c24c30. 60–63D's unrestricted comparators are the four immediately preceding exact MW64 antipode bounds, present verbatim in the companion; the current lattice rows in those dimensions are separately smaller. 58/59D's same-scope lattice and unrestricted benchmarks are the exact Shioda MW56 cyclic-phase constructions of normal determinants 3/4 in `research/mw56_depth8_split_20261128/README.md`, primary construction blob 9d503ab938703d93be50df1e129959f38a2de392, exact squared centre densities ((5/2)^{58}/(3·29^8)), ((5/2)^{59}/(4·29^8)), respectively. All improvements are checked by exact rational squared cross-products in the companion. This bank has no claimed 57D improvement.
 
 Replay `verify_dual_norm2.cjs` in Node (no external package, no files). The exact signed witness starts after the previous D4-antipode checks.
+
+The [coupled-bank follow-up](DUAL_NORM2_COUPLED.md) increases the 58D/59D bounds again and certifies that a common literal shortest vector attains squared minimum 16 in every orthogonal section above.
