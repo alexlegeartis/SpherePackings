@@ -220,6 +220,8 @@ These certificates use the existing [Cohn–de Laat–Salmon continuum framework
 <!-- lattice-lower-1-96:start -->
 ## Lattice-only lower bounds in 1D–96D
 
+**4 December, 65D lattice:** a [primitive section of the 66D fine-tag tilt](research/mw64_jet_parity_20261204/SECTION_65.md) improves the preceding lattice density by **2.105494%**. The unrestricted 65D packing is unchanged.
+
 Verified improvements over the named prior lattice comparisons. Densities are
 occupied-volume fractions. Periodic packings that are not lattices are excluded.
 [Full 1D–48D catalog](LATTICE_LOWER_BOUNDS_1_48.md) ·
@@ -249,7 +251,7 @@ occupied-volume fractions. Periodic packings that are not lattices are excluded.
 | 62 | [1.44018435505e-12, 1.45020162943e-12]<br>[Elkies E62, reported by Vardy (1999), §4](https://doi.org/10.1090/S0002-9947-99-02169-8) | **≥3.03936986611e-12**<br>[MW64 norm-2 dual section](research/mw64_jet_parity_20261204/DUAL_NORM2.md) | **+109.58%** |
 | 63 | [1.56659999939e-12, 1.57749656411e-12]<br>[Elkies E63, reported by Vardy (1999), §4](https://doi.org/10.1090/S0002-9947-99-02169-8) | **≥2.34183083200e-12**<br>[MW64 norm-2 dual section](research/mw64_jet_parity_20261204/DUAL_NORM2.md) | **+48.45%** |
 | 64 | ≈1.32606329668e-12<br>[Nebe Ne64](https://www.math.rwth-aachen.de/~Gabriele.Nebe/LATTICES/CQ64b.html) | **≥2.06730267406e-12**<br>[MW64 jet-parity lattice](research/mw64_jet_parity_20261204/README.md) | **+55.89%** |
-| 65 | ≈3.20137853771e-13<br>[Classical Gamma72/Leech-block section](research/novel_routes_20261113/audits/verify_gamma72_leech_sections.py) (derived; 2010/2012 sources) | **≥6.40275707542e-13**<br>[MW64 lattice extension](research/mw64_jet_parity_20261204/LAYERS_65_66.md#65d) | **+100.00%** |
+| 65 | ≈3.20137853771e-13<br>[Classical Gamma72/Leech-block section](research/novel_routes_20261113/audits/verify_gamma72_leech_sections.py) (derived; 2010/2012 sources) | **≥6.53756674459e-13**<br>[MW64 fine-tag tilted primitive section](research/mw64_jet_parity_20261204/SECTION_65.md) | **+104.21%** |
 | 66 | ≈2.27252865205e-13<br>[Γ72 Leech-block section](research/novel_routes_20261113/audits/verify_gamma72_leech_sections.py) (derived; 2010/2012 sources) | **≥2.36923199895e-13**<br>[MW64 fine-tag tilted lattice](research/mw64_jet_parity_20261204/TILT_66.md) | **+4.25%** |
 | 73 | ≈2.13231497472e-14<br>[Nebe Gamma72 x classical 1D lattice](https://arxiv.org/abs/1008.2862) (derived; 2010/2012 sources) | **≥4.26462994945e-14**<br>[Γ72 deep half-coset lift](research/gamma72_depth6_20261122/README.md) | **+100.00%** |
 | 74 | ≈3.57517773793e-15<br>[Nebe Gamma72 x classical 2D lattice](https://arxiv.org/abs/1008.2862) (derived; 2010/2012 sources) | **≥1.43007109517e-14**<br>[Γ72 deep half-coset lift](research/gamma72_depth6_20261122/README.md) | **+300.00%** |

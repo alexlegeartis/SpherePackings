@@ -332,11 +332,11 @@
       },
       "repository": {
         "kind": "explicit lattice",
-        "description": "MW64 lattice extension",
-        "link": "research/mw64_jet_parity_20261204/LAYERS_65_66.md#65d",
-        "center_density_squared": "4503599627370496",
+        "description": "MW64 fine-tag tilted primitive section",
+        "link": "research/mw64_jet_parity_20261204/SECTION_65.md",
+        "center_density_squared": "220676381741154304/47",
         "minimum_squared": "16",
-        "gram_determinant": "302231454903657293676544"
+        "gram_determinant": "14204878380471892802797568/49"
       }
     },
     {
