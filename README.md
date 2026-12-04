@@ -17,6 +17,8 @@ Reproducible certificates for unrestricted sphere packings, lattice-only upper b
 
 [All occupied-density lower bounds in dimensions 1–96](LOWER_BOUNDS_1_96.md).
 
+**4 December, follow-up:** [Nonlattice periodic packings from the MW64 section lattice](research/mw64_jet_parity_20261204/ANTIPODE.md) further improve the unrestricted bounds in **60D, 61D, 62D, and 63D** by **18.92%, 16.99%, 42.13%, and 13.38%**, respectively, against the preceding checked rows. Bare sections improve the lattice-only bounds in **60D and 61D** by **10.20% and 4.98%**. The previously certified 64D lattice record is unchanged.
+
 **4 December:** the [MW64 local-jet and parity construction](research/mw64_jet_parity_20261204/) raises both the lattice and unrestricted lower bounds in **62–64D**. In 64D, exact center density `2^26` improves the previous Ne64 benchmark by **55.90%**. The derived 62D and 63D lattice sections improve the prior unrestricted lower bounds by **6.67%** and **13.00%**, respectively. A third section improves the **61D lattice-only** lower bound by **13.20%** relative to the prior reported floor; the 61D unrestricted row is unchanged. All arithmetic has standalone exact replays.
 
 28 November: [four explicit 93–96D lattices](research/mw92_cyclic_93_96_20261128/README.md) from one MW92 order-47 phase improve the preceding unrestricted **and** lattice-only guarantees. The gains over the preceding unrestricted values are **+11.79%, +25.37%, +48.96%, and +80.47%** in 93D through 96D, respectively. The new 96D lattice also exceeds the preceding 96D lattice-only guarantee by **93.4546%**. [Exact certificate and Gram data](research/mw92_cyclic_93_96_20261128/).

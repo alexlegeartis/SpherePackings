@@ -71,10 +71,10 @@ challenge value is discussed in that proof.
 | 57 | 1.97918629280145573e-11 | [Depth-8 MW56 extension](research/mw56_depth8_split_20261128/README.md) |
 | 58 | 8.3736560941400751e-12 | [Depth-8 MW56 extension](research/mw56_depth8_split_20261128/README.md) |
 | 59 | 3.7259716151374984e-12 | [Depth-8 MW56 extension](research/mw56_depth8_split_20261128/README.md) |
-| 60 | 2.39525064168178e-12 | [Ne64 antipode, 5 translates](research/novel_routes_20261113/dual64/constructed.json) |
-| 61 | 2.02203523238191e-12 | [Ne64 antipode, 4 translates](research/novel_routes_20261113/dual64/constructed.json) |
-| 62 | 1.73678278063e-12 | [MW64 jet-parity section](research/mw64_jet_parity_20261204/#63d-and-62d-sections) |
-| 63 | 1.77025771259e-12 | [MW64 jet-parity section](research/mw64_jet_parity_20261204/#63d-and-62d-sections) |
+| 60 | 2.84853718605e-12 | [MW64 jet-parity antipode packing](research/mw64_jet_parity_20261204/ANTIPODE.md#exact-independent-phase-designs) |
+| 61 | 2.36547836709e-12 | [MW64 jet-parity antipode packing](research/mw64_jet_parity_20261204/ANTIPODE.md#exact-independent-phase-designs) |
+| 62 | 2.46852946447e-12 | [MW64 jet-parity antipode packing](research/mw64_jet_parity_20261204/ANTIPODE.md#exact-independent-phase-designs) |
+| 63 | 2.00709698807e-12 | [MW64 jet-parity antipode packing](research/mw64_jet_parity_20261204/ANTIPODE.md#exact-independent-phase-designs) |
 | 64 | 2.06730267406e-12 | [MW64 jet-parity lattice](research/mw64_jet_parity_20261204/) |
 | 65 | 3.89626482463401e-13 | [Explicit Ne65, certified depth 26/3](research/novel_routes_20261113/higher_parent/ne65_verified.json) |
 | 66 | 2.59301812299247e-13 | [Gamma72 simplex–triangle packing, 15 translates](constructions/dim66_k4_a2/) |
