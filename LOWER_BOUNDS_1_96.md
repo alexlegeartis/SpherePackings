@@ -73,9 +73,9 @@ challenge value is discussed in that proof.
 | 59 | 3.7259716151374984e-12 | [Depth-8 MW56 extension](research/mw56_depth8_split_20261128/README.md) |
 | 60 | 2.39525064168178e-12 | [Ne64 antipode, 5 translates](research/novel_routes_20261113/dual64/constructed.json) |
 | 61 | 2.02203523238191e-12 | [Ne64 antipode, 4 translates](research/novel_routes_20261113/dual64/constructed.json) |
-| 62 | 1.62819189421383e-12 | [Ne64 antipode, 3 translates](research/novel_routes_20261113/dual64/constructed.json) |
-| 63 | 1.56659999939401e-12 | [Elkies E63, Vardy1999 printed log2 prefix 23.92](https://doi.org/10.1090/S0002-9947-99-02169-8) |
-| 64 | 1.32606329668913e-12 | [Nebe Ne64](https://www.math.rwth-aachen.de/~Gabriele.Nebe/LATTICES/CQ64b.html) |
+| 62 | 1.73678278063e-12 | [MW64 jet-parity section](research/mw64_jet_parity_20261204/#63d-and-62d-sections) |
+| 63 | 1.77025771259e-12 | [MW64 jet-parity section](research/mw64_jet_parity_20261204/#63d-and-62d-sections) |
+| 64 | 2.06730267406e-12 | [MW64 jet-parity lattice](research/mw64_jet_parity_20261204/) |
 | 65 | 3.89626482463401e-13 | [Explicit Ne65, certified depth 26/3](research/novel_routes_20261113/higher_parent/ne65_verified.json) |
 | 66 | 2.59301812299247e-13 | [Gamma72 simplex–triangle packing, 15 translates](constructions/dim66_k4_a2/) |
 | 67 | 2.25740310941595e-13 | [Gamma72 product-normal packing, 12 translates](constructions/dim67/) |
