@@ -1,0 +1,47 @@
+{
+  "height14": {
+    "chartCounts": [
+      31744,
+      126852,
+      268,
+      208
+    ],
+    "poleZeroUnsigned": 6864,
+    "translatedNormalUpToSign": 64,
+    "absUnscaledPairingHistogram": {
+      "0": 87024,
+      "2": 265744,
+      "4": 57856,
+      "6": 26952,
+      "8": 1552,
+      "10": 168
+    },
+    "largestIntegralPairing": 2
+  },
+  "results": [
+    {
+      "dimension": 65,
+      "minimumSquared": 16,
+      "gramDeterminant": "264452523040700131966976",
+      "centerDensitySquared": "36028797018963968/7",
+      "occupiedDensityInterval": [
+        "6.84483523057015506354e-13",
+        "6.84483523057015506355e-13"
+      ],
+      "ratioToPreviousLattice": "sqrt(376/343)"
+    },
+    {
+      "dimension": 66,
+      "minimumSquared": 16,
+      "gramDeterminant": "694187872981837846413312",
+      "centerDensitySquared": "1152921504606846976/147",
+      "occupiedDensityInterval": [
+        "2.59717560235044043295e-13",
+        "2.59717560235044043296e-13"
+      ],
+      "ratioToPreviousLattice": "376/343"
+    }
+  ],
+  "unrestrictedChanged": false,
+  "pass": true
+}

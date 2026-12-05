@@ -332,11 +332,11 @@
       },
       "repository": {
         "kind": "explicit lattice",
-        "description": "MW64 fine-tag tilted primitive section",
-        "link": "research/mw64_jet_parity_20261204/SECTION_65.md",
-        "center_density_squared": "220676381741154304/47",
+        "description": "MW64 height-14 tilt section",
+        "link": "research/mw64_height14_tilt_20261205/README.md",
+        "center_density_squared": "36028797018963968/7",
         "minimum_squared": "16",
-        "gram_determinant": "14204878380471892802797568/49"
+        "gram_determinant": "264452523040700131966976"
       }
     },
     {
@@ -355,11 +355,11 @@
       },
       "repository": {
         "kind": "explicit lattice",
-        "description": "MW64 fine-tag tilted lattice",
-        "link": "research/mw64_jet_parity_20261204/TILT_66.md",
-        "center_density_squared": "43252570821266243584/6627",
+        "description": "MW64 height-14 tilt lattice",
+        "link": "research/mw64_height14_tilt_20261205/README.md",
+        "center_density_squared": "1152921504606846976/147",
         "minimum_squared": "16",
-        "gram_determinant": "2002887851646536885194457088/2401"
+        "gram_determinant": "694187872981837846413312"
       }
     },
     {
