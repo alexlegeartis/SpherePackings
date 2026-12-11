@@ -1,0 +1,41 @@
+9D uses the published average-degree bound 373 (de Laat et al., Table 2).
+ 9D  PASS  density < 0.190916108069910  triangles=5211  pairs=95
+10D  PASS  density < 0.143021592988076  triangles=5360  pairs=93
+11D  PASS  density < 0.105613776195562  triangles=5504  pairs=84
+12D  PASS  density < 0.0784925629073958  triangles=5624  pairs=78
+13D  PASS  density < 0.0593742705544596  triangles=5717  pairs=93
+14D  PASS  density < 0.0447140474158536  triangles=6012  pairs=93
+15D  PASS  density < 0.0335653558245324  triangles=6195  pairs=76
+16D  PASS  density < 0.0248878471037211  triangles=6594  pairs=85
+17D  PASS  density < 0.0179049393745855  triangles=6700  pairs=93
+18D  PASS  density < 0.0128257670241295  triangles=6854  pairs=93
+19D  PASS  density < 0.00911355296137446  triangles=7007  pairs=79
+20D  PASS  density < 0.00654215497544804  triangles=7145  pairs=98
+21D  PASS  density < 0.00478444951862646  triangles=7259  pairs=99
+22D  PASS  density < 0.00355511100789803  triangles=7373  pairs=77
+23D  PASS  density < 0.00257848464455465  triangles=7612  pairs=77
+25D  PASS  density < 0.00134958777139999  triangles=8141  pairs=92
+26D  PASS  density < 0.000949367890527997  triangles=8261  pairs=78
+27D  PASS  density < 0.000662358184409341  triangles=8462  pairs=81
+28D  PASS  density < 0.000461445411224693  triangles=8608  pairs=81
+29D  PASS  density < 0.000325497810416987  triangles=8734  pairs=82
+30D  PASS  density < 0.000234292449847463  triangles=8900  pairs=81
+31D  PASS  density < 0.000170022876913461  triangles=8995  pairs=95
+32D  PASS  density < 0.000121163313076409  triangles=9157  pairs=96
+33D  PASS  density < 0.0000882857443147647  triangles=9382  pairs=77
+34D  PASS  density < 0.0000628173094882608  triangles=9655  pairs=77
+35D  PASS  density < 0.0000435001934964583  triangles=9838  pairs=94
+36D  PASS  density < 0.0000301668840899418  triangles=10065  pairs=80
+37D  PASS  density < 0.0000206556272249825  triangles=10206  pairs=100
+38D  PASS  density < 0.0000142963815166758  triangles=10310  pairs=100
+39D  PASS  density < 0.0000100650622678509  triangles=10490  pairs=81
+40D  PASS  density < 0.00000721316614188342  triangles=10615  pairs=81
+41D  PASS  density < 0.00000506541822761746  triangles=10746  pairs=81
+42D  PASS  density < 0.00000357569256772577  triangles=10937  pairs=99
+43D  PASS  density < 0.00000258046931885615  triangles=11114  pairs=96
+44D  PASS  density < 0.00000181476527968031  triangles=11307  pairs=79
+45D  PASS  density < 0.00000125184668547461  triangles=11540  pairs=83
+46D  PASS  density < 8.60777912687993E-7  triangles=11795  pairs=80
+47D  PASS  density < 5.84600189998077E-7  triangles=11889  pairs=84
+48D  PASS  density < 4.01976281343870E-7  triangles=12051  pairs=87
+PASS  39 unrestricted density bounds

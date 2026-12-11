@@ -5,6 +5,14 @@ from pathlib import Path
 import json, math, sys
 R=Path(__file__).resolve().parent
 
+# The focused release is the source of the new certificates and comparators.
+compact_dir = 'research/compact_profiles_20261212'
+compact = {r['dimension']: r for r in json.loads((R/compact_dir/'results.json').read_text())}
+assert set(compact) == set(range(9,49)) - {24}
+kremer_commit = 'ce0972911c3149c4efeb72734eaef8a7f498ef2e'
+kremer_source = f'https://github.com/calistra-labs/calistra-math-proofs/blob/{kremer_commit}/sphere-packing-upper-bounds/replay_endpoints.tsv'
+prior_source = 'https://github.com/alexlegeartis/SpherePackings/blob/1cc7ad4f543d0efdd31a91181884f4fd85186869/RESULTS.json'
+
 def calculate(precision):
  with localcontext() as ctx:
   ctx.prec=precision
@@ -17,6 +25,12 @@ def calculate(precision):
    n=row['dimension']; L=lows[n]; U=D({9:'0.19099063',10:'0.14340271',16:'0.02492121',11:'0.10672201',12:'0.0797066',13:'0.06012103',14:'0.04501031',15:'0.03372585',37:'2.26586900106e-05',35:'4.55743843107e-05',33:'9.12356039023e-05',31:'0.0001817083813917',30:'0.0002559028743732',29:'0.0003598581852089',23:'0.0026842798864291',22:'0.0037259419689206',27:'0.0007082297958617',26:'0.0009910238892216',25:'0.0013841907222857',28:'0.0005052542161057',32:'0.0001288432887595',34:'6.45221967438e-05',36:'0.0000321530553313',38:'1.59506499105e-05',39:'1.12168687009e-05',40:'0.0000078801051697',41:'.0000055306464395',42:'.0000038780970907',43:'.0000027169074727',7:'.32111475',44:'.0000019017703144',6:'.4102905',45:'.0000013300905665',46:'.0000009295151556',47:'.0000006490757338',17:'.0184640903350649',18:'.0134853404450862',5:'.5122645',4:'.63610277',21:'.0051596603948176',19:'.0098179551395438',20:'.0071270536033763',48:'.0000004529067791'}[n]); N=D(row['strict_density_upper_bound'])
    # Dimension 4 now compares against the fully replayed, pinned Felpix proof.
    if n==4:U=D('0.629521681653')
+   if n in compact:
+    result=compact[n]
+    assert row['strict_density_upper_bound']==result['density_upper']
+    assert row['package']==compact_dir
+    U=D(result['baseline'])
+    assert N<D(row['previous_repository_strict_upper'])
    assert 0<L<N<U
    row.update(known_lower_density=format(L,'.20g'),previous_upper_density=str(U),upper_decrease_percent=format(100*(U-N)/U,'.6f'),gap_decrease_percent=format(100*(U-N)/(U-L),'.6f'),old_gap=format(U-L,'.20g'),new_gap=format(N-L,'.20g'))
    if n==6:
@@ -62,6 +76,20 @@ comparison_families = {
 }
 for row in rows:
  n=row['dimension']
+ if n in compact:
+  if n in (9,16):
+   row.update(previous_upper_source=prior_source,previous_upper_method='Cyclic kernel with count',
+              previous_upper_source_label='SpherePackings 1cc7ad4',
+              previous_upper_source_title='Previous unrestricted packing bounds',
+              previous_upper_source_locator=f'RESULTS.json, dimension {n}',
+              previous_upper_source_kind='pinned_repository_certificate')
+  else:
+   row.update(previous_upper_source=kremer_source,previous_upper_method='Three-point SDP',
+              previous_upper_source_label='C. Kremer (2026)',
+              previous_upper_source_title='Sphere packing density upper bounds',
+              previous_upper_source_locator=f'Calistra Labs {kremer_commit}, replay_endpoints.tsv, dimension {n}',
+              previous_upper_source_kind='pinned_repository_certificate')
+  continue
  family='felpix' if n==4 else 'three_point' if n<=16 else 'linear_programming'
  source=comparison_families[family]
  assert row.get('previous_upper_source',upper_source[n])==upper_source[n]
@@ -73,47 +101,23 @@ for row in rows:
             previous_upper_source_kind=source['kind'])
 # Central mathematical mechanisms, not just verification-package labels.
 # Shared labels deliberately identify the same method across dimensions.
-proof_ideas = {9:'Signed-hinge cyclic profile + average-neighbor count',10:'Log-hinge cyclic profile + root-cut radial repair',16:'Widened shell count + coupled log-hinge radial kernel',11:'Quartic radial damping + all-dilation cyclic reduction',12:'Quartic radial damping + all-dilation cyclic reduction',13:'Quartic radial damping + all-dilation cyclic reduction',14:'Quartic radial damping + all-dilation cyclic reduction',15:'Quartic radial damping + all-dilation cyclic reduction',37:"Dimension-specific angular kernel + Gaussian radial optimization",35:"Dimension-specific angular kernel + Gaussian radial optimization",33:"Dimension-specific angular kernel + Gaussian radial optimization",31:"Dimension-specific angular kernel + Gaussian radial optimization",30:"Dimension-specific angular kernel + Gaussian radial optimization",29:"Dimension-specific angular kernel + Gaussian radial optimization",23:"Dimension-specific angular kernel + Gaussian radial optimization",22:"Dimension-specific angular kernel + Gaussian radial optimization",27:"Dimension-specific angular kernel + Gaussian radial optimization",26:"Dimension-specific angular kernel + Gaussian radial optimization",
+proof_ideas = {
  4: 'Average Voronoi volume + residual angular energy',
  5: 'Spherical lens caps + long-edge PSD accounting',
  6: 'Neighbor-count cuts + Schur-saturated cyclic kernel',
  7: 'Neighbor-count cuts + Schur-saturated cyclic kernel',
- 17: 'Mixed-Gaussian tail repair + cyclic origin saturation',
- 18: 'Solid-harmonic cyclic kernel + Schur origin saturation',
- 19: 'Solid-harmonic cyclic kernel + Schur origin saturation',
- 20: 'Solid-harmonic cyclic kernel + Schur origin saturation',
- 21: 'Dimension-specific angular kernel + Gaussian radial optimization',
- 25: 'Dimension-specific angular kernel + Gaussian radial optimization',
- 28: 'Dimension-specific angular kernel + Gaussian radial optimization',
- 32: 'Dimension-specific angular kernel + Gaussian radial optimization',
- 34: 'Dimension-specific angular kernel + Gaussian radial optimization',
- 36: 'Dimension-specific angular kernel + Gaussian radial optimization',
- 38: 'Dimension-specific angular kernel + Gaussian radial optimization',
- 39: 'Dimension-specific angular kernel + Gaussian radial optimization',
- 40: 'Dimension-specific angular kernel + Gaussian radial optimization',
- 41: 'Dimension-specific angular kernel + Gaussian radial optimization',
- 42: 'Dimension-specific angular kernel + Gaussian radial optimization',
- 43: 'Dimension-specific angular kernel + Gaussian radial optimization',
- 44: 'Dimension-specific angular kernel + Gaussian radial optimization',
- 45: 'Extended pair coupling + degree47 radial correction',
- 46: 'Extended pair coupling + degree63 radial correction',
- 47: 'Extended pair coupling + degree47 radial correction',
- 48: 'Gaussian cyclic kernel + coupled radial optimization',
+ **{n: 'Compact cyclic profile + degree-121 Laguerre expansion' for n in compact},
+ 9: 'Compact cyclic profile + average shell count',
+ 16: 'Compact cyclic profile + spherical shell count',
 }
-for n in [22, 25, 32, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47]:proof_ideas[n]='Signed logarithmic profile + degree95 radial enrichment'
-for n in [26, 27, 28, 29, 30, 31, 33, 34]:proof_ideas[n]='Signed logarithmic profile + degree95 radial enrichment'
-for n in [23]:proof_ideas[n]='Signed logarithmic profile + degree95 radial enrichment'
-for n in [17,18,19,20,21,48]:proof_ideas[n]='Signed logarithmic profile + degree95 radial enrichment'
-for n in [45,48]:proof_ideas[n]='Reoptimized nonnegative Gegenbauer cyclic kernel + signed logarithmic profile + retained Fourier witness'
-for n in range(17,24):proof_ideas[n]='Broader Gaussian radial profile + degree95 Fourier enrichment'
 assert set(proof_ideas) == {row["dimension"] for row in rows}
 header='| Dimension | Known lower density L | Recorded upper U | Comparison method / source | Our upper N | Upper decrease | Additive gap decrease | Our method / proof |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n'
 def display_density(value):
  return '≈' + format(D(value), '.5g')
 def display_percent(value,dimension=None):
- return format(D(value), '.6f' if dimension==4 else '.2f') + '%'
+ return format(D(value), '.6f' if dimension==4 else '.4f' if dimension in compact else '.2f') + '%'
 def display_upper(row,field):
- if row['dimension']==4:
+ if row['dimension']==4 or row['dimension'] in compact:
   return ('<' if field=='strict_density_upper_bound' else '')+row[field]
  return display_density(row[field])
 assert display_density('0.006979502') == '≈0.0069795'
@@ -129,13 +133,17 @@ assert display_lower({'dimension': 36, 'known_lower_density': '7.33034778317e-7'
 assert display_lower({'dimension': 16, 'known_lower_density': '0.014708'}) == '≈0.014708'
 table=header+''.join(f"| {x['dimension']} | [{display_lower(x)}]({lower_sources[x['dimension']]}) | {display_upper(x,'previous_upper_density')} | [{x['previous_upper_method']} — {x['previous_upper_source_label']}]({x['previous_upper_source']}) | {display_upper(x,'strict_density_upper_bound')} | {display_percent(x['upper_decrease_percent'],x['dimension'])} | {display_percent(x['gap_decrease_percent'],x['dimension'])} | [{proof_ideas[x['dimension']]}]({x['package']}/) · [Sources & formulas](COMPARISONS.md) |\n" for x in rows)
 comparison_note='**Recorded upper U** is the historical comparison used for the percentages in that row. **Comparison method / source** names the method behind U and links to its paper or pinned certificate; **Our method / proof** describes the new bound N. A recorded comparison is not a claim about the latest worldwide record. [Full source titles, versions and comparison scope](COMPARISONS.md#table-comparison-methods-and-sources).'
-display_note='The 4D comparison uses the pinned Felpix-Studios certificate; the current 4D proof also uses the versioned external Voronoi-volume lemmas attributed in its package. Extra digits show the small strict improvement. The 16D strict bound is 0.024900975, compared with the paper’s displayed 0.02492121. The full widened-shell count certificate is included and independently replayed. No worldwide-priority claim is made. Other densities are shown approximately to five significant digits and percentages to two decimals. Rounded display values are not substitute rigorous bounds. Full values and certificate bounds remain in [RESULTS.json](RESULTS.json); percentages use those unshortened values. The 5D, 6D, 7D and 9–16D baselines are pinned paper-reported decimal values, not independently replayed here.'
+display_note="The 4D comparison uses the pinned Felpix-Studios certificate. The 5–7D comparisons use pinned paper values. The [compact profiles](research/compact_profiles_20261212/) compare 37 rows with Kremer’s replay endpoints and 9D and 16D with the preceding repository certificates. The 9D proof uses a published average degree bound. The 16D count is replayed locally. Percentages use the full [registered values](RESULTS.json)."
 text='# Density bounds and pinned comparisons\n\n'+comparison_note+'\n\n'+table+'\n'+display_note+' See [sources and conventions](COMPARISONS.md).\n'
 outputs={'RESULTS.json':json.dumps(rows,indent=2)+'\n','RESULTS.md':text}
-readme=(R/'README.md').read_text();a=readme.index('## Registered results');b=readme.index('These certificates use',a)
+readme=(R/'README.md').read_text()
+a=readme.index('| 9<br>',readme.index('## General upper bounds'))
+b=readme.index('\n\n',a)
 compact_header='| Dimension / lower L | Recorded upper U / source | Our upper N / method | Upper decrease | Gap decrease |\n|---|---|---|---:|---:|\n'
 compact_table=compact_header+''.join(f"| {x['dimension']}<br>**L:** [{display_lower(x)}]({lower_sources[x['dimension']]}) | {display_upper(x,'previous_upper_density')}<br>[{x['previous_upper_method']} — {x['previous_upper_source_label']}]({x['previous_upper_source']}) | {display_upper(x,'strict_density_upper_bound')}<br>[{proof_ideas[x['dimension']]}]({x['package']}/) · [Sources & formulas](COMPARISONS.md) | {display_percent(x['upper_decrease_percent'],x['dimension'])} | {display_percent(x['gap_decrease_percent'],x['dimension'])} |\n" for x in rows)
-outputs['README.md']=readme[:a]+'## Registered results\n\n'+comparison_note+'\n\n'+compact_table+'\n'+display_note+'\n\n'+readme[b:]
+# The hand-maintained 4–7D Voronoi updates predate the current registry.
+# Preserve those rows and the introductory text when regenerating 9–48D.
+outputs['README.md']=readme[:a]+compact_table[compact_table.index('| 9<br>'):].rstrip()+readme[b:]
 for name,content in outputs.items():
  if '--write' in sys.argv:(R/name).write_text(content)
  else:assert (R/name).read_text()==content,name+' needs regeneration: python comparison.py --write'
