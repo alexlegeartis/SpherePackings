@@ -331,6 +331,16 @@ def build_table():
         add(n, q, f"Barnes–Wall {name}, {3**k} translates", f"{path}/README.md",
             row["occupied_density_floor"])
 
+    sections = data(f"{path}/sections.json")
+    assert sections["status"] == "PASS"
+    sec, = sections["rows"]
+    assert sec["dimension"] == 55 and sec["minimum_squared"] == 16
+    assert int(sec["gram_determinant"]) == 2**76
+    q = Fraction(sec["center_density_squared"])
+    assert q == 2**34 > max(x[0] for x in candidates[55])
+    assert q > Fraction(5, 2)**55 / (2 * 3**24)
+    add(55, q, "Barnes–Wall section", f"{path}/SECTIONS.md", sec["occupied_density_floor"])
+
     assert set(candidates) == set(range(1, 97))
     pi_lower, _ = pi_interval()
     lines = [
@@ -340,9 +350,8 @@ def build_table():
         "1–48D and replaces its bounds where this repository has verified improvements.",
         "For 49–96D it uses the strongest checked constructions in the repository’s audit",
         "and later certificates. The source coverage reflects the 22 November 2026 review.",
-        "The bounds in 1–3D, 8D and 24D are exact optima. The 55D entry is the proved",
-        "lower bound documented by its linked construction. The printed Leterrier55",
-        "challenge value is discussed in that proof.", "",
+        "The bounds in 1–3D, 8D and 24D are exact optima. The 55D lattice exceeds",
+        "the disputed Leterrier figure by 12.23%. Its proof gives the exact comparison.", "",
         "| Dimension | Occupied density at least | Construction or source |",
         "|---:|---:|---|",
     ]

@@ -6,9 +6,8 @@ The table gives occupied-volume density floors. It uses Cohn’s literature tabl
 1–48D and replaces its bounds where this repository has verified improvements.
 For 49–96D it uses the strongest checked constructions in the repository’s audit
 and later certificates. The source coverage reflects the 22 November 2026 review.
-The bounds in 1–3D, 8D and 24D are exact optima. The 55D entry is the proved
-lower bound documented by its linked construction. The printed Leterrier55
-challenge value is discussed in that proof.
+The bounds in 1–3D, 8D and 24D are exact optima. The 55D lattice exceeds
+the disputed Leterrier figure by 12.23%. Its proof gives the exact comparison.
 
 | Dimension | Occupied density at least | Construction or source |
 |---:|---:|---|
@@ -66,7 +65,7 @@ challenge value is discussed in that proof.
 | 52 | 3.95931817049999e-10 | [Explicit P48n quaternionic lattice](research/p48n_hurwitz_20261122/README.md) |
 | 53 | 1.8072126981877757212707e-10 | [MW64 parity section](research/mw64_parity_20261212/README.md) |
 | 54 | 1.46699394710872e-10 | [Leterrier54, Corollary 1.4 (2022)](https://doi.org/10.1007/s40993-022-00321-0) |
-| 55 | 8.759164868074487743392e-11 | [MW64 parity section](research/mw64_parity_20261212/README.md) |
+| 55 | 1.0727742249847613551259e-10 | [Barnes–Wall section](research/bw64_layers_20261212/SECTIONS.md) |
 | 56 | 7.154767656643975223297e-11 | [MW64 parity section](research/mw64_parity_20261212/README.md) |
 | 57 | 3.344708982933937377261e-11 | [MW64 parity section](research/mw64_parity_20261212/README.md) |
 | 58 | 1.789974210601984405032e-11 | [MW64 parity section](research/mw64_parity_20261212/README.md) |

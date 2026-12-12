@@ -19,7 +19,7 @@ Reproducible certificates for unrestricted sphere packings, lattice-only upper b
 
 **12 December, lower bounds.** The [29D A3 lift](research/bacher26_layers_20261212/) raises the verified lattice center density from `1/sqrt(2)` to `sqrt(2/3)`. The 29D unrestricted packing remains denser.
 
-[MW64 parity sections](research/mw64_parity_20261212/) improve both bounds in **53D and 55–59D**. The gain is **8.75% in 53D** and reaches **75% in 58D**. The 55D result is compared with verified constructions and kept separate from the disputed thesis figure.
+[MW64 parity sections](research/mw64_parity_20261212/) improve both bounds in **53D and 55–59D**. The gain is **8.75% in 53D** and reaches **75% in 58D**. A [further 55D section](research/bw64_layers_20261212/SECTIONS.md) raises the center density to **131,072**, another **22.47%** and **12.23% above** the disputed thesis figure.
 
 [Barnes–Wall layers](research/bw64_layers_20261212/) raise the **66D unrestricted** bound by **15.47%** over the [square grid](research/mw64_parity_20261212/), and the **67D unrestricted** bound by **6.3954%** over the previous 12-translate packing.
 
@@ -123,6 +123,7 @@ The [literature review dated 16 November 2026](research/covering_and_deep_cosets
 | 51 | ≈1.798425511734e-10 (**derived**)<br>P48q × A3 — [Bos–Conway–Sloane (1982), §5](https://neilsloane.com/doc/Me103.pdf); [exact comparison](research/covering_and_deep_cosets_20261115/literature_comparisons.json) | **≥9.34489307985541e-10**<br>[Explicit P48n quaternionic lattice](research/p48n_hurwitz_20261122/) | **419.615242%** |
 | 52 | ≈1.094979637686e-10 (**derived**)<br>Two Blichfeldt sections of Leterrier54 — [Leterrier (2022), Corollary 1.4](https://doi.org/10.1007/s40993-022-00321-0); [derivation](research/range48_96_20261115/verify_range.py) | **≥3.95931817049999e-10**<br>[Explicit P48n quaternionic lattice](research/p48n_hurwitz_20261122/) | **261.588292%** |
 | 53 | ≈1.256125809644e-10 (**derived**)<br>One Blichfeldt section of Leterrier54 — [Leterrier (2022), Corollary 1.4](https://doi.org/10.1007/s40993-022-00321-0); [comparison derivation](research/range48_96_20261115/verify_range.py) | **≥1.8072126981877757212707e-10**<br>[MW64 parity section](research/mw64_parity_20261212/README.md#three-projected-vectors-for-53d) | **43.87195%** |
+| 55 | ≈7.403792068182e-11 (**derived**)<br>[Repaired Leterrier lamination](research/tilted55_20261116/PROOF.md#external-source-correction) | **≥1.0727742249847613551259e-10**<br>[Barnes–Wall section](research/bw64_layers_20261212/SECTIONS.md) | **44.89%** |
 | 56 | ≈5.35530073542807e-11<br>[Shioda MW56](https://link.springer.com/book/10.1007/978-981-32-9301-4) | **≥7.154767656643975223297e-11**<br>[MW64 parity section](research/mw64_parity_20261212/README.md) | **33.6016%** |
 | 57 | ≈8.85119018168e-12 (**derived**)<br>MW56 × A1 — [Schütt–Shioda, Theorem 13.35, p=29](https://web.archive.org/web/20200209144320id_/http://www2.iag.uni-hannover.de/%7Eschuett/BookMWL17.pdf) | **≥3.344708982933937377261e-11**<br>[MW64 parity section](research/mw64_parity_20261212/README.md) | **277.8823%** |
 | 58 | ≈4.474935526505e-12 (**derived**)<br>Γ72 perpendicular to a rank-14 Leech block — [Nebe (2012), §4.2](https://arxiv.org/abs/1008.2862); [exact derived section](research/novel_routes_20261113/audits/verify_gamma72_leech_sections.py) | **≥1.789974210601984405032e-11**<br>[MW64 parity section](research/mw64_parity_20261212/README.md) | **300.0000%** |
@@ -164,7 +165,7 @@ The [literature review dated 16 November 2026](research/covering_and_deep_cosets
 
 **Scope:** Some rows are existence bounds, not explicit packings. Named comparisons include derived guarantees; they do not establish exhaustive priority. [Sources and exact gains](research/covering_and_deep_cosets_20261115/PRIORITY.md) · [Full audit and research notes](RELEASE_NOTES_20261117.md#packing-comparison-and-research-notes).
 
-**55D** has a verified [lattice packing](research/mw64_parity_20261212/) of occupied density **≥8.75916486807448e-11**. It improves the [previous unrestricted bound](research/uneven_layers55_20261122/) by 16.07% and remains below the [disputed printed figure](research/tilted55_20261116/PROOF.md#external-source-correction).
+**55D** also exceeds the [disputed printed figure](research/tilted55_20261116/PROOF.md#external-source-correction) by **12.23%**. The tables use the repaired lamination as the historical comparison. [Exact calculation](research/bw64_layers_20261212/SECTIONS.md)
 
 <a id="registered-results"></a>
 
@@ -252,6 +253,7 @@ occupied-volume fractions. Periodic packings that are not lattices are excluded.
 | 51 | ≈1.79842551173e-10<br>[Thompson’s P48q x classical 3D lattice](research/lattice_lower_49_96_20261122/SOURCE_NOTES.md#dates-for-derived-comparators) (derived; 1971/1982 sources) | **≥9.34489307985e-10**<br>[P48n quaternionic extension](research/p48n_hurwitz_20261122/README.md) | **+419.61%** |
 | 52 | ≈1.09497963768e-10<br>[Leterrier54, Corollary 1.4 / Blichfeldt section to 52D](https://doi.org/10.1007/s40993-022-00321-0) (derived; 2022 source) | **≥3.95931817049e-10**<br>[P48n quaternionic extension](research/p48n_hurwitz_20261122/README.md) | **+261.58%** |
 | 53 | ≈1.25612580964e-10<br>[Leterrier54, Corollary 1.4 / Blichfeldt section to 53D](https://doi.org/10.1007/s40993-022-00321-0) (derived; 2022 source) | **≥1.80721269818e-10**<br>[MW64 parity section](research/mw64_parity_20261212/README.md) | **+43.87%** |
+| 55 | ≈7.40379206818e-11<br>[Repaired order-three Leterrier lamination](research/tilted55_20261116/PROOF.md#external-source-correction) (derived; 2024 source) | **≥1.07277422498e-10**<br>[Barnes–Wall section](research/bw64_layers_20261212/SECTIONS.md) | **+44.89%** |
 | 56 | ≈5.35530073542e-11<br>[Shioda MW56](https://web.archive.org/web/20200209144320id_/http://www2.iag.uni-hannover.de/%7Eschuett/BookMWL17.pdf) | **≥7.15476765664e-11**<br>[MW64 parity section](research/mw64_parity_20261212/README.md) | **+33.60%** |
 | 57 | ≈8.85119018167e-12<br>[Shioda MW56 x classical 1D lattice](https://web.archive.org/web/20200209144320id_/http://www2.iag.uni-hannover.de/%7Eschuett/BookMWL17.pdf) (derived; 1991/2019 sources) | **≥3.34470898293e-11**<br>[MW64 parity section](research/mw64_parity_20261212/README.md) | **+277.88%** |
 | 58 | ≈4.47493552650e-12<br>[Classical Gamma72/Leech-block section](research/novel_routes_20261113/audits/verify_gamma72_leech_sections.py) (derived; 2010/2012 sources) | **≥1.78997421060e-11**<br>[MW64 parity section](research/mw64_parity_20261212/README.md) | **+300.00%** |

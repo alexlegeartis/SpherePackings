@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "dimension": 55,
+      "minimum_squared": 16,
+      "horizontal_classes": {
+        "Walsh": 1010,
+        "sign then Walsh": 13
+      },
+      "coordinate_steps": [
+        2,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "gram_determinant": "75557863725914323419136",
+      "center_density_squared": "17179869184",
+      "occupied_density_floor": "1.0727742249847613551259e-10",
+      "gain_over_previous_percent_floor": "22.47448713",
+      "gain_over_printed_percent_floor": "12.23536991"
+    }
+  ]
+}

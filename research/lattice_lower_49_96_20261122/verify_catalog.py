@@ -103,12 +103,15 @@ def build(data):
             return f"{float_floor(q)} · [{item['description']}]({item['link']}){tag}"
         g='—'
         if new and now>upper:
-            g='+'+gain(now,upper) if not r.get('disputed') else '+'+gain(now,upper)+' (repaired comparison only)'
-            if not r.get('disputed'): improved.append(n)
+            assert not r.get('disputed')
+            g='+'+gain(now,upper)
+            if n == 55:
+                assert now == 2**34 > Q(5, 2)**55/(2*3**24) > upper
+            improved.append(n)
         lines.append(f"| {n} | {cell(before,old)} | {cell(new,now) if new else '—'} | {g} | {float_floor(max(old,now)*ball_squared(n,p))} |")
     assert data['strict_comparison_dimensions']==improved
     lines.extend(['','## Scope and replay','',
-      '- The 55D thesis target is disputed: the displayed lattice has an explicit shorter vector. The row compares with the [rigorous repair](research/tilted55_20261116/PROOF.md), not the printed target. It is excluded from the improvement count.',
+      '- The 55D row compares with the [rigorous repair](research/tilted55_20261116/PROOF.md). The [Barnes–Wall section](research/bw64_layers_20261212/SECTIONS.md) also exceeds the higher disputed thesis figure by 12.23%.',
       '- The 89–91D comparison intervals are bounds for a cited derived construction guarantee, not upper bounds on the optimal density. The same distinction applies to historical printed decimal prefixes in other rows.',
       '- The 79D and 86–91D periodic packings and the nine-translate 96D packing are not counted as lattices. In 86–91D the listed bare kernels form single lattices and retain the parent minimum lower bound.',
       '- This catalog makes no lattice-optimality claim. Printed and derived comparisons, exact squared values, and the proof paths are in [catalog.json](research/lattice_lower_49_96_20261122/catalog.json).',

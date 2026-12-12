@@ -3,7 +3,7 @@
 Two different subspaces of the same 22-dimensional binary quotient
 give the packings below. All seven have **squared minimum exactly 16**.
 The gains compare to the preceding verified bounds in the repository.
-The 55D row is subject to the source qualification below.
+The 55D row is subject to the source qualification below. A [later 55D section](../bw64_layers_20261212/SECTIONS.md) exceeds even the printed thesis value. The [triangular grid](../bw64_layers_20261212/) supersedes the square grid in 66D.
 
 | Dimension | Construction | Exact center density | Occupied density at least | Lattice gain | Unrestricted gain |
 |---:|---|---:|---:|---:|---:|
