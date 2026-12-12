@@ -1,6 +1,6 @@
 # Triangular and face-centered cubic layers in 66D and 67D
 
-A [separate 55D section](SECTIONS.md) uses the same subcube basis with another binary subspace.
+[Sections in 53–55D](SECTIONS.md) use the same subcube basis with another binary subspace.
 
 These two periodic sphere packings have **squared minimum 16** and
 improve the unrestricted bounds. The 66D construction is a section

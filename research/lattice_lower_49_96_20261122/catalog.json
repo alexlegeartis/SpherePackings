@@ -96,11 +96,11 @@
       },
       "repository": {
         "kind": "explicit lattice",
-        "description": "MW64 parity section",
-        "link": "research/mw64_parity_20261212/README.md",
-        "center_density_squared": "17179869184/27",
+        "description": "Barnes–Wall section",
+        "link": "research/bw64_layers_20261212/SECTIONS.md",
+        "center_density_squared": "1073741824",
         "minimum_squared": "16",
-        "gram_determinant": "127503895037480420769792"
+        "gram_determinant": "75557863725914323419136"
       }
     },
     {
@@ -112,6 +112,14 @@
         "center_density_squared": "55511151231257827021181583404541015625/15263394663051042073620774912",
         "minimum_squared": "10",
         "gram_determinant": "847288609443"
+      },
+      "repository": {
+        "kind": "explicit lattice",
+        "description": "Barnes–Wall section",
+        "link": "research/bw64_layers_20261212/SECTIONS.md",
+        "center_density_squared": "4294967296",
+        "minimum_squared": "16",
+        "gram_determinant": "75557863725914323419136"
       }
     },
     {
@@ -952,6 +960,7 @@
     51,
     52,
     53,
+    54,
     55,
     56,
     57,

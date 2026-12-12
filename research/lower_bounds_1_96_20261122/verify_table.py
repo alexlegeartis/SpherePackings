@@ -333,13 +333,15 @@ def build_table():
 
     sections = data(f"{path}/sections.json")
     assert sections["status"] == "PASS"
-    sec, = sections["rows"]
-    assert sec["dimension"] == 55 and sec["minimum_squared"] == 16
-    assert int(sec["gram_determinant"]) == 2**76
-    q = Fraction(sec["center_density_squared"])
-    assert q == 2**34 > max(x[0] for x in candidates[55])
-    assert q > Fraction(5, 2)**55 / (2 * 3**24)
-    add(55, q, "Barnes–Wall section", f"{path}/SECTIONS.md", sec["occupied_density_floor"])
+    assert [sec["dimension"] for sec in sections["rows"]] == [53, 54, 55]
+    for sec in sections["rows"]:
+        n = sec["dimension"]
+        assert sec["minimum_squared"] == 16 and int(sec["gram_determinant"]) == 2**76
+        q = Fraction(sec["center_density_squared"])
+        assert q == 2**(2*n - 76) > max(x[0] for x in candidates[n])
+        if n == 55:
+            assert q > Fraction(5, 2)**55 / (2 * 3**24)
+        add(n, q, "Barnes–Wall section", f"{path}/SECTIONS.md", sec["occupied_density_floor"])
 
     assert set(candidates) == set(range(1, 97))
     pi_lower, _ = pi_interval()

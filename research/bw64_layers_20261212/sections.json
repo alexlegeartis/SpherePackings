@@ -2,6 +2,55 @@
   "status": "PASS",
   "rows": [
     {
+      "dimension": 53,
+      "minimum_squared": 16,
+      "horizontal_classes": {
+        "Walsh": 1010,
+        "sign then Walsh": 13
+      },
+      "coordinate_steps": [
+        2,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "gram_determinant": "75557863725914323419136",
+      "center_density_squared": "1073741824",
+      "occupied_density_floor": "2.3476381600086499831016e-10",
+      "gain_over_previous_percent_floor": "29.90381056"
+    },
+    {
+      "dimension": 54,
+      "minimum_squared": 16,
+      "horizontal_classes": {
+        "Walsh": 1010,
+        "sign then Walsh": 13
+      },
+      "coordinate_steps": [
+        2,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "gram_determinant": "75557863725914323419136",
+      "center_density_squared": "4294967296",
+      "occupied_density_floor": "1.5942032949204673137582e-10",
+      "gain_over_previous_percent_floor": "8.67142963"
+    },
+    {
       "dimension": 55,
       "minimum_squared": 16,
       "horizontal_classes": {

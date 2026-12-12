@@ -20,8 +20,8 @@ Years in derived rows date the cited inputs, not publication of the derived boun
 | 50 | 4.85958960397e+3 · [Thompson’s P48q x classical 2D lattice](research/lattice_lower_49_96_20261122/SOURCE_NOTES.md#dates-for-derived-comparators) (derived; 1971/1982 sources) | 1.45787688119e+4 · [P48q deep plane with fitted vertical metric](research/adaptive_layers_20261115/results.json) | +200.00% | 2.52244663789e-9 |
 | 51 | 2.97587872226e+3 · [Thompson’s P48q x classical 3D lattice](research/lattice_lower_49_96_20261122/SOURCE_NOTES.md#dates-for-derived-comparators) (derived; 1971/1982 sources) | 1.54631194323e+4 · [P48n quaternionic extension](research/p48n_hurwitz_20261122/README.md) | +419.61% | 9.34489307985e-10 |
 | 52 | 5.23755238637e+3 · [Leterrier54, Corollary 1.4 / Blichfeldt section to 52D](https://doi.org/10.1007/s40993-022-00321-0) (derived; 2022 source) | 1.89383762205e+4 · [P48n quaternionic extension](research/p48n_hurwitz_20261122/README.md) | +261.58% | 3.95931817049e-10 |
-| 53 | 1.75328256422e+4 · [Leterrier54, Corollary 1.4 / Blichfeldt section to 53D](https://doi.org/10.1007/s40993-022-00321-0) (derived; 2022 source) | 2.52248181610e+4 · [MW64 parity section](research/mw64_parity_20261212/README.md) | +43.87% | 1.80721269818e-10 |
-| 54 | 6.03065591597e+4 · [Leterrier54 (2022), Corollary 1.4](https://doi.org/10.1007/s40993-022-00321-0) | — | — | 1.46699394710e-10 |
+| 53 | 1.75328256422e+4 · [Leterrier54, Corollary 1.4 / Blichfeldt section to 53D](https://doi.org/10.1007/s40993-022-00321-0) (derived; 2022 source) | 3.27680000000e+4 · [Barnes–Wall section](research/bw64_layers_20261212/SECTIONS.md) | +86.89% | 2.34763816000e-10 |
+| 54 | 6.03065591597e+4 · [Leterrier54 (2022), Corollary 1.4](https://doi.org/10.1007/s40993-022-00321-0) | 6.55360000000e+4 · [Barnes–Wall section](research/bw64_layers_20261212/SECTIONS.md) | +8.67% | 1.59420329492e-10 |
 | 55 | 9.04598387395e+4 · [Repaired order-three Leterrier lamination](research/tilted55_20261116/PROOF.md#external-source-correction) (derived; 2024 source) | 1.31072000000e+5 · [Barnes–Wall section](research/bw64_layers_20261212/SECTIONS.md) | +44.89% | 1.07277422498e-10 |
 | 56 | 1.96213213811e+5 · [Shioda MW56](https://web.archive.org/web/20200209144320id_/http://www2.iag.uni-hannover.de/%7Eschuett/BookMWL17.pdf) | 2.62144000000e+5 · [MW64 parity section](research/mw64_parity_20261212/README.md) | +33.60% | 7.15476765664e-11 |
 | 57 | 9.81066069059e+4 · [Shioda MW56 x classical 1D lattice](https://web.archive.org/web/20200209144320id_/http://www2.iag.uni-hannover.de/%7Eschuett/BookMWL17.pdf) (derived; 1991/2019 sources) | 3.70727600094e+5 · [MW64 parity section](research/mw64_parity_20261212/README.md) | +277.88% | 3.34470898293e-11 |
@@ -72,6 +72,6 @@ Years in derived rows date the cited inputs, not publication of the derived boun
 - The 79D and 86–91D periodic packings and the nine-translate 96D packing are not counted as lattices. In 86–91D the listed bare kernels form single lattices and retain the parent minimum lower bound.
 - This catalog makes no lattice-optimality claim. Printed and derived comparisons, exact squared values, and the proof paths are in [catalog.json](research/lattice_lower_49_96_20261122/catalog.json).
 
-Verified improvements over the named non-disputed prior bounds: **39 dimensions**.
+Verified improvements over the named non-disputed prior bounds: **40 dimensions**.
 
 Run the Python script in [the proof directory](research/lattice_lower_49_96_20261122/verify_catalog.py) to check the table, or add --write to rebuild it.

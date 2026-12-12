@@ -38,10 +38,10 @@ def parent(generators):
     return basis
 
 
-def restrict(basis, indices):
-    """Kernel of the sum of the given coordinates by unimodular operations."""
+def restrict(basis, indices, last_sign):
+    """Kernel of the signed coordinate sum by unimodular operations."""
     def value(row):
-        return sum(row[j] for j in indices)
+        return sum(row[j] for j in indices[:-1]) + last_sign*row[indices[-1]]
 
     work = list(basis)
     while True:
@@ -84,41 +84,48 @@ def gain(new, prior):
 
 
 def section(n, dest):
-    witness = json.loads((HERE/f'section-{n}.json').read_text())
-    assert witness['dimension'] == n == 55
+    witness = json.loads((HERE/'section-55.json').read_text())
+    assert witness['dimension'] == 55 and 53 <= n <= 55
     g = witness['generators']
     assert len(g) == 10 and all(0 <= v < 2**32 for v in g)
     counts = check_horizontal(span(g))
     basis = parent(g)
     det = determinant(gram(basis))
     assert det == 2**76
-    constraints = [[i] for i in range(8)] + [[8, 9]]
+    constraints = [([i], 1) for i in range(8)]
+    constraints += [([8, 9], 1), ([8, 9], -1), ([10, 11], 1)]
     steps = []
-    for indices in constraints:
-        basis, step = restrict(basis, indices)
+    for indices, sign in constraints[:64-n]:
+        basis, step = restrict(basis, indices, sign)
         steps.append(step)
         det = Q(det*8*len(indices), step**2)
     assert len(basis) == n
-    assert all(sum(row[i] for i in ix) == 0 for row in basis for ix in constraints)
+    assert all(not any(row[:8]) and row[8]+row[9] == 0 for row in basis)
+    if n <= 54:
+        assert all(row[8] == row[9] == 0 for row in basis)
+    if n == 53:
+        assert all(row[10]+row[11] == 0 for row in basis)
     a = gram(basis)
     assert determinant(a) == det == 2**76
     j = next(i for i, r in enumerate(a) if r[i] == 16)
     vec = [int(i == j) for i in range(n)]
     delta_sq = Q(4**n, det)
-    assert delta_sq == 2**34
-    previous = Q(2**35, 3)
-    printed = Q(5, 2)**55 / (3**25 * Q(2, 3))
-    assert previous < printed < 116784**2
+    assert delta_sq == 2**(2*n-76)
+    previous = {53: Q(2**34, 27), 54: Q(5, 2)**54 / 3**25, 55: Q(2**35, 3)}[n]
     if dest is not None:
         dest.mkdir(parents=True, exist_ok=True)
         data = dict(gram=a, motif=[['0']*n], minimum_vector=vec)
         (dest / f'packing-{n}-1.json').write_text(json.dumps(data)+'\n')
-    return dict(dimension=n, minimum_squared=16, horizontal_classes=counts,
-                coordinate_steps=steps, gram_determinant=str(det),
-                center_density_squared=str(delta_sq),
-                occupied_density_floor=volume_floor(n, delta_sq),
-                gain_over_previous_percent_floor=gain(delta_sq, previous),
-                gain_over_printed_percent_floor=gain(delta_sq, printed))
+    row = dict(dimension=n, minimum_squared=16, horizontal_classes=counts,
+               coordinate_steps=steps, gram_determinant=str(det),
+               center_density_squared=str(delta_sq),
+               occupied_density_floor=volume_floor(n, delta_sq),
+               gain_over_previous_percent_floor=gain(delta_sq, previous))
+    if n == 55:
+        printed = Q(5, 2)**55 / (3**25 * Q(2, 3))
+        assert previous < printed < 116784**2
+        row["gain_over_printed_percent_floor"] = gain(delta_sq, printed)
+    return row
 
 
 def main():
@@ -128,7 +135,7 @@ def main():
     parser.add_argument('--write', action='store_true')
     parser.add_argument('--export', type=Path)
     opt = parser.parse_args()
-    result = dict(status='PASS', rows=[section(55, opt.export)])
+    result = dict(status='PASS', rows=[section(n, opt.export) for n in (53, 54, 55)])
     path = HERE/'sections.json'
     if opt.write:
         path.write_text(json.dumps(result, indent=2)+'\n')
