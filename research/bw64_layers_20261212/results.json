@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "horizontal_classes": {
+    "Walsh": 1010,
+    "sign then Walsh": 13
+  },
+  "cross_classes_checked": 338944,
+  "rows": [
+    {
+      "dimension": 66,
+      "minimum_squared": 16,
+      "translates": 9,
+      "gram_determinant": "18360560885397180590850048",
+      "closest_residue_pairs": 27,
+      "horizontal_differences": 36,
+      "center_density_squared": "72057594037927936/3",
+      "occupied_density_floor": "4.54505730411327075767e-13",
+      "gain_percent_floor": "15.47005383"
+    },
+    {
+      "dimension": 67,
+      "minimum_squared": 16,
+      "translates": 27,
+      "gram_determinant": "220326730624766167090200576",
+      "closest_residue_pairs": 162,
+      "horizontal_differences": 331,
+      "center_density_squared": "72057594037927936",
+      "occupied_density_floor": "2.40177368249381766281e-13",
+      "gain_percent_floor": "6.39542722"
+    }
+  ]
+}

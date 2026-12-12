@@ -317,6 +317,20 @@ def build_table():
     add(66, q, "MW64 square grid, nine translates", f"{path}/README.md",
         grid["occupied_density_floor"])
 
+    path = "research/bw64_layers_20261212"
+    bw = data(f"{path}/results.json")
+    assert bw["status"] == "PASS" and bw["cross_classes_checked"] == 338944
+    assert [row["dimension"] for row in bw["rows"]] == [66, 67]
+    for row, name in zip(bw["rows"], ["triangular grid", "FCC grid"]):
+        n = row["dimension"]
+        k = n - 64
+        assert row["minimum_squared"] == 16 and row["translates"] == 3**k
+        assert int(row["gram_determinant"]) == 2**76 * 9**k * (k+1)
+        q = Fraction(row["center_density_squared"])
+        assert q == Fraction(2**(2*n-76), k+1) > max(x[0] for x in candidates[n])
+        add(n, q, f"Barnes–Wall {name}, {3**k} translates", f"{path}/README.md",
+            row["occupied_density_floor"])
+
     assert set(candidates) == set(range(1, 97))
     pi_lower, _ = pi_interval()
     lines = [

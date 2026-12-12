@@ -77,8 +77,8 @@ challenge value is discussed in that proof.
 | 63 | 2.34183083200e-12 | [MW64 norm-2 dual section](research/mw64_jet_parity_20261204/DUAL_NORM2.md) |
 | 64 | 2.06730267406e-12 | [MW64 jet-parity lattice](research/mw64_jet_parity_20261204/) |
 | 65 | 9.05486589265e-13 | [MW64 three-phase layers](research/mw64_jet_parity_20261204/LAYERS_65_66.md#65d) |
-| 66 | 3.93613508701810746666e-13 | [MW64 square grid, nine translates](research/mw64_parity_20261212/README.md) |
-| 67 | 2.25740310941595e-13 | [Gamma72 product-normal packing, 12 translates](constructions/dim67/) |
+| 66 | 4.54505730411327075767e-13 | [Barnes–Wall triangular grid, 9 translates](research/bw64_layers_20261212/README.md) |
+| 67 | 2.40177368249381766281e-13 | [Barnes–Wall FCC grid, 27 translates](research/bw64_layers_20261212/README.md) |
 | 68 | 2.20071022066104e-13 | [Gamma72 antipode, 5 translates](research/novel_routes_20261113/higher_parent/gamma72_verified.json) |
 | 69 | 1.90860666781911e-13 | [Gamma72 antipode, 4 translates](research/novel_routes_20261113/higher_parent/gamma72_verified.json) |
 | 70 | 1.73198888182953e-13 | [Gamma72 antipode, 3 translates](research/novel_routes_20261113/higher_parent/gamma72_verified.json) |
