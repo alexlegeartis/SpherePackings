@@ -13,7 +13,7 @@ is separate. This table does not claim optimality or exhaustive priority.
 
 | Dimension | Historical center density / source | New exact center density | Occupied density (lower bound) | Gain vs. historical lattice | Construction |
 |---:|---|---:|---:|---:|---|
-| 29 | `3^(-1/2)` · [B29 — Bacher (1996)](https://doi.org/10.1007/S002220050180) | **`1/sqrt(2)`** | **3.4144646907422e-5** | **22.47%** | [Section of quaternary-code lattice](research/quaternary_29_30_20261122/) |
+| 29 | `3^(-1/2)` · [B29 — Bacher (1996)](https://doi.org/10.1007/S002220050180) | **`sqrt(2/3)`** | **3.9426842166770e-5** | **41.42%** | [A3 layers over Bacher’s 26D lattice](research/bacher26_layers_20261212/) |
 | 30 | `2^-22 * 3^(27/2)` · [Q30 — Quebbemann (1984)](https://doi.org/10.1112/S0025579300010731) | **`1`** | **2.1915353447830e-5** | **51.89%** | [Quaternary-code lattice](research/quaternary_29_30_20261122/) |
 | 31 | `2^(-47/2) * 3^15` · [Q31 — Quebbemann (1984)](https://doi.org/10.1112/S0025579300010731) | **`sqrt(2)`** | **1.3841106049519e-5** | **16.92%** | [Shortened Cheng–Sloane code with a parity-corrected weight-24 glue](research/cheng_sloane_lattice31_20261125/) |
 | 33 | `2^-25 * 3^(33/2)` · [Q33 — Elkies, in Conway–Sloane (1999), p. xx](https://neilsloane.com/doc/splag.html) | **`4/sqrt(3)`** | **4.3034929001366e-6** | **3.93%** | [Primitive section of D6/E7 glue](research/e7_d6_lattice34_20261125/) |
@@ -23,10 +23,11 @@ is separate. This table does not claim optimality or exhaustive priority.
 | 37 | `2^(5/2)` · [D37 — Conway–Sloane (1999), p. xxxvii](https://www.math.rwth-aachen.de/homes/Gabriele.Nebe/LATTICES/density.html) | **`16/sqrt(3)`** | **5.2477247835978e-7** | **63.30%** | [Hermitian E7 glue: primitive section of the coupled lift](research/e7_37_section_20261123/) |
 | 38 | `2^-19 * 3^(31/2) * 5^-1` · [Dorofeev–Sun–Wang (2026), Table 1](https://arxiv.org/html/2607.20359v4#S1.T1) | **`8*sqrt(2)`** | **2.5963183618476e-7** | **19.33%** | [Hermitian E7 glue: coupled rank-three lift](research/e7_lattice38_20261123/) |
 
-The 29D and 30D lattices are strictly denser than B29 and Q30, respectively,
-and match the listed unrestricted B29* and T30 lower bounds. They supersede
-the repository’s [shifted Bacher lattices](research/bacher_slip_29_30_20261122/)
-by 1.55% and 28.09%, respectively.
+The 29D A3 layers improve the [previous 29D lattice](research/quaternary_29_30_20261122/)
+by 15.47%. The [unrestricted 29D packing](research/vardy28_stack29_20261122/)
+has center density 1. In 30D the quaternary-code lattice matches T30
+and improves the [shifted Bacher lattice](research/bacher_slip_29_30_20261122/)
+by 28.09%.
 
 The 31D parity-corrected binary-code lattice improves the listed Q31 lattice
 and matches the repository’s existing unrestricted lower bound.
@@ -76,7 +77,7 @@ construction references in the pinned Cohn table, as listed on the review date.
 | 26 | `3^(-1/2)` | 2.6922005043380e-4 | [Cohn, ref. 12](https://cohn.mit.edu/sphere-packing/#12) |
 | 27 | `3^(-1/2)` | 1.2867528120269e-4 | [Cohn, ref. 1](https://cohn.mit.edu/sphere-packing/#1) |
 | 28 | `2 * 3^-1` | 6.9758736616563e-5 | [Cohn, ref. 1](https://cohn.mit.edu/sphere-packing/#1) |
-| 29 | **`1/sqrt(2)`** | 3.4144646907422e-5 | [Section of quaternary-code lattice](research/quaternary_29_30_20261122/) (improves the historical external comparison) |
+| 29 | **`sqrt(2/3)`** | 3.9426842166770e-5 | [A3 layers over Bacher’s 26D lattice](research/bacher26_layers_20261212/) (improves the historical external comparison) |
 | 30 | **`1`** | 2.1915353447830e-5 | [Quaternary-code lattice](research/quaternary_29_30_20261122/) (improves the historical external comparison) |
 | 31 | **`sqrt(2)`** | 1.3841106049519e-5 | [Shortened Cheng–Sloane code with a parity-corrected weight-24 glue](research/cheng_sloane_lattice31_20261125/) (improves the historical external comparison) |
 | 32 | `2^-24 * 3^16` | 1.1040749308859e-5 | [Cohn, ref. 32](https://cohn.mit.edu/sphere-packing/#32) |
@@ -106,6 +107,7 @@ this catalog (add `--write` to rebuild it). This checks density arithmetic
 with rational enclosures of π; it does not re-prove the source packings.
 For the new lattices, run `python3 research/quaternary_29_30_20261122/verify.py` and
 `python3 research/e7_hermitian35_20261123/verify.py` (with `basis.py` for the four Gram determinants).
+Run `python3 research/bacher26_layers_20261212/verify.py` to enumerate the full 29D lattice through its minimum.
 The 38D package includes its own basis and coset-minimum verification.
 The 37D section package replays that parent and checks the section basis.
 The 31D package `python3 research/cheng_sloane_lattice31_20261125/verify.py` checks the binary-code lift.

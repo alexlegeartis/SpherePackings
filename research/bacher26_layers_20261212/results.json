@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "kind": "explicit lattice",
+  "dimension": 29,
+  "method": "A3 layers over Bacher’s 26D lattice",
+  "gram_determinant": "3/2",
+  "minimum_squared": 4,
+  "kissing_number": 141540,
+  "contacts_by_parity": [
+    117948,
+    3920,
+    3920,
+    3920,
+    3920,
+    3920,
+    3920,
+    72
+  ],
+  "center_density": "sqrt(2/3)",
+  "center_density_squared": "2/3",
+  "preceding_center_density_squared": "1/2",
+  "cohn_center_density_squared": "1/3"
+}

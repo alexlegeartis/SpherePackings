@@ -1,0 +1,156 @@
+{
+  "status": "PASS",
+  "four_times_normal_gram": [
+    [
+      8,
+      -4,
+      0,
+      0,
+      0,
+      -4,
+      0,
+      0,
+      2
+    ],
+    [
+      -4,
+      8,
+      -4,
+      -4,
+      0,
+      0,
+      0,
+      0,
+      -2
+    ],
+    [
+      0,
+      -4,
+      8,
+      0,
+      -4,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      -4,
+      0,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      -4,
+      0,
+      8,
+      0,
+      -4,
+      0,
+      2
+    ],
+    [
+      -4,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      -4,
+      0,
+      8,
+      -4,
+      -2
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -4,
+      8,
+      2
+    ],
+    [
+      2,
+      -2,
+      0,
+      0,
+      2,
+      0,
+      -2,
+      2,
+      8
+    ]
+  ],
+  "rows": [
+    {
+      "dimension": 55,
+      "normal_determinant": "3/2",
+      "gram_determinant": "113336795588871485128704",
+      "minimum_squared": 16,
+      "center_density_squared": "34359738368/3",
+      "occupied_density_floor": "8.759164868074487743392e-11",
+      "gain_over_previous_lattice_percent_floor": 17.17432229941,
+      "gain_over_previous_unrestricted_percent_floor": 16.07707466988
+    },
+    {
+      "dimension": 56,
+      "normal_determinant": "1",
+      "gram_determinant": "75557863725914323419136",
+      "minimum_squared": 16,
+      "center_density_squared": "68719476736",
+      "occupied_density_floor": "7.154767656643975223297e-11",
+      "gain_over_previous_lattice_percent_floor": 33.60160353482,
+      "gain_over_previous_unrestricted_percent_floor": 33.60160353482
+    },
+    {
+      "dimension": 57,
+      "normal_determinant": "2",
+      "gram_determinant": "151115727451828646838272",
+      "minimum_squared": 16,
+      "center_density_squared": "137438953472",
+      "occupied_density_floor": "3.344708982933937377261e-11",
+      "gain_over_previous_lattice_percent_floor": 68.99414648833,
+      "gain_over_previous_unrestricted_percent_floor": 68.99414648833
+    },
+    {
+      "dimension": 58,
+      "normal_determinant": "3",
+      "gram_determinant": "226673591177742970257408",
+      "minimum_squared": 16,
+      "center_density_squared": "1099511627776/3",
+      "occupied_density_floor": "1.789974210601984405032e-11",
+      "gain_over_previous_lattice_percent_floor": 75,
+      "gain_over_previous_unrestricted_percent_floor": 75
+    },
+    {
+      "dimension": 59,
+      "normal_determinant": "4",
+      "gram_determinant": "302231454903657293676544",
+      "minimum_squared": 16,
+      "center_density_squared": "1099511627776",
+      "occupied_density_floor": "1.007467828703878817869e-11",
+      "gain_over_previous_lattice_percent_floor": 32.28756555322,
+      "gain_over_previous_unrestricted_percent_floor": 32.28756555322
+    }
+  ]
+}

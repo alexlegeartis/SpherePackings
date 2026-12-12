@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "dimension": 66,
+  "kind": "explicit nonlattice periodic",
+  "minimum_squared": 16,
+  "motif_size": 9,
+  "tag_rank": 22,
+  "height12_tests": [
+    63457,
+    253828,
+    9408,
+    5292
+  ],
+  "unsigned_height12": 44706816,
+  "forbidden_tags": 43659,
+  "subspace_size": 1024,
+  "safe_neighbor_cosets": 6,
+  "grid_checks": 180,
+  "center_density": "2^27",
+  "center_density_squared": "18014398509481984",
+  "occupied_density_floor": "3.93613508701810746666e-13",
+  "gain_over_rhombus_percent_floor": 31.095688060447
+}

@@ -130,11 +130,11 @@
       "disputed": true,
       "repository": {
         "kind": "explicit lattice",
-        "description": "Cross-coset Leterrier54 tilt",
-        "link": "research/cross_coset55_20261116/PROOF.md",
-        "center_density_squared": "1942890293094023945741355419158935546875/232908096339889975345620713472",
-        "minimum_squared": "10",
-        "gram_determinant": "174541453545258/189"
+        "description": "MW64 parity section",
+        "link": "research/mw64_parity_20261212/README.md",
+        "center_density_squared": "34359738368/3",
+        "minimum_squared": "16",
+        "gram_determinant": "113336795588871485128704"
       }
     },
     {
@@ -146,6 +146,14 @@
         "center_density_squared": "1387778780781445675529539585113525390625/36046552944073389769014378496",
         "minimum_squared": "10",
         "gram_determinant": "500246412961"
+      },
+      "repository": {
+        "kind": "explicit lattice",
+        "description": "MW64 parity section",
+        "link": "research/mw64_parity_20261212/README.md",
+        "center_density_squared": "68719476736",
+        "minimum_squared": "16",
+        "gram_determinant": "75557863725914323419136"
       }
     },
     {
@@ -162,11 +170,11 @@
       },
       "repository": {
         "kind": "explicit lattice",
-        "description": "Depth-8 MW56 cyclic-phase line lattice",
-        "link": "research/mw56_depth8_split_20261128/README.md",
-        "center_density_squared": "6938893903907228377647697925567626953125/144186211776293559076057513984",
-        "minimum_squared": "10",
-        "gram_determinant": "1000492825922"
+        "description": "MW64 parity section",
+        "link": "research/mw64_parity_20261212/README.md",
+        "center_density_squared": "137438953472",
+        "minimum_squared": "16",
+        "gram_determinant": "151115727451828646838272"
       }
     },
     {
@@ -183,11 +191,11 @@
       },
       "repository": {
         "kind": "explicit lattice",
-        "description": "MW64 coupled norm-2 dual section",
-        "link": "research/mw64_jet_parity_20261204/DUAL_NORM2_COUPLED.md",
-        "center_density_squared": "17592186044416/147",
+        "description": "MW64 parity section",
+        "link": "research/mw64_parity_20261212/README.md",
+        "center_density_squared": "1099511627776/3",
         "minimum_squared": "16",
-        "gram_determinant": "694187872981837846413312"
+        "gram_determinant": "226673591177742970257408"
       }
     },
     {
@@ -204,11 +212,11 @@
       },
       "repository": {
         "kind": "explicit lattice",
-        "description": "MW64 coupled norm-2 dual section",
-        "link": "research/mw64_jet_parity_20261204/DUAL_NORM2_COUPLED.md",
-        "center_density_squared": "4398046511104/7",
+        "description": "MW64 parity section",
+        "link": "research/mw64_parity_20261212/README.md",
+        "center_density_squared": "1099511627776",
         "minimum_squared": "16",
-        "gram_determinant": "528905046081400263933952"
+        "gram_determinant": "302231454903657293676544"
       }
     },
     {
@@ -619,11 +627,11 @@
       },
       "repository": {
         "kind": "explicit lattice",
-        "description": "MW80 half-coset lift",
-        "link": "research/mw80_half_coset_81_20261123/README.md",
-        "center_density_squared": "283753509180010707824461062763116716606126555757084586223347181136007/218220688037895415437473612110773751327490048",
+        "description": "Displaced MW80 layers",
+        "link": "research/mw80_tilt_20261212/README.md",
+        "center_density_squared": "8640404967771578489711082060577155324784763207552485764077028689113205480533089127601992222244253823/6093112931229182082216040162059157040268400997859074270245673227283507183616",
         "minimum_squared": "14",
-        "gram_determinant": "90253961201464744324"
+        "gram_determinant": "2520052443404464412056743257678042617674371366997408/30450389821576381860350325935689"
       }
     },
     {
@@ -640,11 +648,11 @@
       },
       "repository": {
         "kind": "explicit lattice",
-        "description": "A2 section of the 83D extension",
-        "link": "research/l80_a2_section_20261122/README.md",
-        "center_density_squared": "4835703278458516698824704/3",
-        "minimum_squared": "8",
-        "gram_determinant": "3"
+        "description": "Displaced MW80 layers",
+        "link": "research/mw80_tilt_20261212/README.md",
+        "center_density_squared": "1841725896394507755699936867798775096458949754330329560086222383573052631029621313904636674228521411292745089024957486080322632723329/1020783836579190991789638408411702471889485039177825658394554143659991092876041554058288997403377941906194432",
+        "minimum_squared": "14",
+        "gram_determinant": "211093149806451225685786523209876587904743061918481523000073791629273498661841214208/927226240285962516708173432781214155072298060664296373363904721"
       }
     },
     {
@@ -728,11 +736,11 @@
       },
       "repository": {
         "kind": "audited lattice section",
+        "description": "Primitive MW92 section",
+        "link": "research/mw92_dual_20261212/README.md",
+        "center_density_squared": "374144419156711147060143317175368453031918731001856/7934413042314494376185307",
         "minimum_squared": "16",
-        "gram_determinant": "136906925353591860016036347",
-        "center_density_squared": "5986310706507378352962293074805895248510699696029696/136906925353591860016036347",
-        "description": "Primitive MW92 kernel section",
-        "link": "research/lattice_lower_49_96_20261122/SOURCE_NOTES.md#8691d-mw92-bare-kernels"
+        "gram_determinant": "126950608677031910018964912"
       }
     },
     {
@@ -750,11 +758,11 @@
       },
       "repository": {
         "kind": "audited lattice section",
+        "description": "Primitive MW92 section",
+        "link": "research/mw92_dual_20261212/README.md",
+        "center_density_squared": "2993155353253689176481146537402947624255349848014848/7483106701826526614459917",
         "minimum_squared": "16",
-        "gram_determinant": "63900189944629684910124756",
-        "center_density_squared": "5986310706507378352962293074805895248510699696029696/15975047486157421227531189",
-        "description": "Primitive MW92 kernel section",
-        "link": "research/lattice_lower_49_96_20261122/SOURCE_NOTES.md#8691d-mw92-bare-kernels"
+        "gram_determinant": "59864853614612212915679336"
       }
     },
     {
@@ -769,11 +777,11 @@
       },
       "repository": {
         "kind": "audited lattice section",
+        "description": "Primitive MW92 section",
+        "link": "research/mw92_dual_20261212/README.md",
+        "center_density_squared": "95780971304118053647396689196894323976171195136475136/21172411473522155332944481",
         "minimum_squared": "16",
-        "gram_determinant": "22076758873879228531411281",
-        "center_density_squared": "95780971304118053647396689196894323976171195136475136/22076758873879228531411281",
-        "description": "Primitive MW92 kernel section",
-        "link": "research/lattice_lower_49_96_20261122/SOURCE_NOTES.md#8691d-mw92-bare-kernels"
+        "gram_determinant": "21172411473522155332944481"
       }
     },
     {
@@ -792,11 +800,11 @@
       },
       "repository": {
         "kind": "audited lattice section",
+        "description": "Primitive MW92 section",
+        "link": "research/mw92_dual_20261212/README.md",
+        "center_density_squared": "47890485652059026823698344598447161988085597568237568/1140775397641302393207047",
         "minimum_squared": "16",
-        "gram_determinant": "9217776902775561129384102",
-        "center_density_squared": "191561942608236107294793378393788647952342390272950272/4608888451387780564692051",
-        "description": "Primitive MW92 kernel section",
-        "link": "research/lattice_lower_49_96_20261122/SOURCE_NOTES.md#8691d-mw92-bare-kernels"
+        "gram_determinant": "9126203181130419145656376"
       }
     },
     {
@@ -945,6 +953,7 @@
     51,
     52,
     53,
+    56,
     57,
     58,
     59,

@@ -2,6 +2,7 @@
 
 import argparse
 from collections import defaultdict
+from decimal import Decimal
 from fractions import Fraction
 import json
 from pathlib import Path
@@ -257,10 +258,70 @@ def build_table():
         add(row["dimension"], row["center_density_squared"], "Primitive MW92 bare lattice section",
             "research/lattice_lower_49_96_20261122/SOURCE_NOTES.md#8691d-mw92-bare-kernels")
 
+    mw64 = "research/mw64_jet_parity_20261204"
+    for n, det, floor in [
+        (58, Fraction(147, 16), "1.02284240605e-11"),
+        (59, 7, "7.61574093899e-12"),
+        (60, 4, "6.49330817037e-12"),
+        (61, 4, "4.15088987460e-12"),
+        (62, 3, "3.03936986611e-12"),
+        (63, 2, "2.34183083200e-12"),
+    ]:
+        coupled = n <= 59
+        add(n, Fraction(2**(2*n-76), det),
+            "MW64 coupled norm-2 dual section" if coupled else "MW64 norm-2 dual section",
+            f"{mw64}/DUAL_NORM2{'_COUPLED' if coupled else ''}.md", floor)
+    add(64, 2**52, "MW64 jet-parity lattice", f"{mw64}/", "2.06730267406e-12")
+    add(65, 2**53, "MW64 three-phase layers", f"{mw64}/LAYERS_65_66.md#65d",
+        "9.05486589265e-13")
+    add(66, Fraction(2**56, 7), "MW64 sheared six-layer packing",
+        f"{mw64}/LAYERS_65_66.md#66d", "2.97543844771e-13")
+    add(67, Fraction(229, 120)**67 / 100, "Gamma72 product-normal packing, 12 translates",
+        "constructions/dim67/", "2.25740310941595e-13")
+
+    pack = "research/mw92_cyclic_93_96_20261128"
+    mw92 = data(f"{pack}/results.json")
+    assert mw92["minimum_squared"] == 16 and int(mw92["parent_covolume"]) == 47**7
+    for row in mw92["rows"]:
+        n = row["dimension"]
+        assert n in (93, 94, 95, 96)
+        floor = format(Decimal(row["occupiedDensityFloor"]).normalize(), "e")
+        add(n, Fraction(4**n, 47**14 * int(row["verticalGramDeterminant"])),
+            "Explicit MW92 cyclic-phase lattice", f"{pack}/README.md", floor)
+
+    for pack, filename, label, expected in [
+        ("mw64_parity_20261212", "sections", "MW64 parity section", set(range(55, 60))),
+        ("mw80_tilt_20261212", "results", "Displaced MW80 layers", {81, 82}),
+        ("mw92_dual_20261212", "results", "Primitive MW92 section", {86, 87, 88, 89}),
+    ]:
+        path = f"research/{pack}"
+        proof = data(f"{path}/{filename}.json")
+        assert proof["status"] == "PASS"
+        assert {x["dimension"] for x in proof["rows"]} == expected
+        for row in proof["rows"]:
+            n, t = row["dimension"], row.get("translates", 1)
+            q = Fraction(row["center_density_squared"])
+            m = Fraction(row["minimum_squared"])
+            assert q == t*t*(m/4)**n/Fraction(row["gram_determinant"])
+            if pack != "mw92_dual_20261212" or t > 1:
+                assert q > max(x[0] for x in candidates[n])
+            title = label if t == 1 else f"MW92 projection, {t} translates"
+            add(n, q, title, f"{path}/README.md", row["occupied_density_floor"])
+
+    path = "research/mw64_parity_20261212"
+    grid = data(f"{path}/results.json")
+    assert grid["status"] == "PASS" and grid["dimension"] == 66
+    assert grid["minimum_squared"] == 16 and grid["motif_size"] == 9
+    q = Fraction(grid["center_density_squared"])
+    assert q == Fraction(9*2**66, 18*2**38)**2 > max(x[0] for x in candidates[66])
+    add(66, q, "MW64 square grid, nine translates", f"{path}/README.md",
+        grid["occupied_density_floor"])
+
     assert set(candidates) == set(range(1, 97))
     pi_lower, _ = pi_interval()
     lines = [
         "# Sphere-packing lower bounds in dimensions 1–96", "",
+        "[Cohn’s 1–48D unrestricted table](research/cohn_listing_20261128/) checked 28 November 2026 (Moscow time).", "",
         "The table gives occupied-volume density floors. It uses Cohn’s literature table for",
         "1–48D and replaces its bounds where this repository has verified improvements.",
         "For 49–96D it uses the strongest checked constructions in the repository’s audit",

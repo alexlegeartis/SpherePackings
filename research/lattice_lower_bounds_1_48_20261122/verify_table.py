@@ -10,6 +10,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 DEST = ROOT / "LATTICE_LOWER_BOUNDS_1_48.md"
 PACK = "research/quaternary_29_30_20261122"
+B29 = "research/bacher26_layers_20261212"
 SLIP = "research/bacher_slip_29_30_20261122"
 E7 = "research/e7_hermitian35_20261123"
 E7L38 = "research/e7_lattice38_20261123"
@@ -123,10 +124,15 @@ def render():
     lift35 = lift35["rows"][0]
     assert lift35["dimension"] == 35 and lift35["kind"] == "explicit lattice"
     assert F(lift35["preceding_center_density_squared"]) == F(e7_rows[35]["center_density_squared"])
-    updates = {**e7_rows, 31: lift31, **d6_rows, 35: lift35}
+    layers = json.loads((ROOT / B29 / "results.json").read_text())
+    assert layers["status"] == "PASS" and layers["kind"] == "explicit lattice"
+    assert layers["dimension"] == 29 and F(layers["center_density_squared"]) == F(2, 3)
+    assert F(layers["preceding_center_density_squared"]) == F(improvements[29]["center_density_squared"])
+    assert F(improvements[29]["preceding_repository_center_density_squared"]) == predecessor[29]
+    updates = {29: layers, **e7_rows, 31: lift31, **d6_rows, 35: lift35}
     improvements.update(updates)
     e7_path = {n: {37:E7L37,38:E7L38}.get(n,E7) for n in e7_rows}
-    update_paths = {**e7_path, 31: L31, 33: D6E7, 34: D6E7, 35: LIFT35}
+    update_paths = {29: B29, **e7_path, 31: L31, 33: D6E7, 34: D6E7, 35: LIFT35}
     pi_lo, pi_hi = pi_interval()
     t = ["""# Lattice sphere-packing lower bounds, dimensions 1–48
 
@@ -136,7 +142,7 @@ These are densities attained by **lattice packings**. A genuinely nonlattice
 union of translates does not qualify. The gain column uses the older named
 external construction, not the live Cohn table (which may now list our work).
 The [22 November source snapshot](research/lattice_lower_bounds_1_48_20261122/cohn_inputs.json)
-is retained unchanged for provenance. The [unrestricted lower-bound catalog](LOWER_BOUNDS_1_96.md)
+is retained unchanged for provenance. The [live 1–48D lattice table](research/cohn_listing_20261128/) was checked again on 28 November 2026 (Moscow time). The [unrestricted lower-bound catalog](LOWER_BOUNDS_1_96.md)
 is separate. This table does not claim optimality or exhaustive priority.
 
 ## Improvements over named historical lattice comparisons
@@ -172,10 +178,11 @@ is separate. This table does not claim optimality or exhaustive priority.
         source = f"`{center_formula(external_factors)}` · [{label}]({url})"
         t.append(f"| {n} | {source} | **`{expression}`** | **{occupied}** | **{gain_display}** | [{method}]({package}/) |")
     t.append("""
-The 29D and 30D lattices are strictly denser than B29 and Q30, respectively,
-and match the listed unrestricted B29* and T30 lower bounds. They supersede
-the repository’s [shifted Bacher lattices](research/bacher_slip_29_30_20261122/)
-by 1.55% and 28.09%, respectively.
+The 29D A3 layers improve the [previous 29D lattice](research/quaternary_29_30_20261122/)
+by 15.47%. The [unrestricted 29D packing](research/vardy28_stack29_20261122/)
+has center density 1. In 30D the quaternary-code lattice matches T30
+and improves the [shifted Bacher lattice](research/bacher_slip_29_30_20261122/)
+by 28.09%.
 
 The 31D parity-corrected binary-code lattice improves the listed Q31 lattice
 and matches the repository’s existing unrestricted lower bound.
@@ -198,7 +205,11 @@ construction references in the pinned Cohn table, as listed on the review date.
 | Dimension | Exact center density | Occupied density (lower bound) | Construction or source |
 |---:|---:|---:|---|
 """.rstrip())
+    # Keep reference numbers synchronized with the 28 November citation update.
+    refs = json.loads((HERE.parent / "cohn_listing_20261128/snapshot.json").read_text())["lattice_table"]
     for n, factors, ref in rows:
+        if n not in improvements and ref is not None:
+            ref = int(refs[str(n)][1][0])
         sq, expression = density_squared(factors), center_formula(factors)
         source = f"[Cohn, ref. {ref}]({COHN}#{ref})" if ref is not None else "Integer lattice"
         if n in updates:
@@ -227,6 +238,7 @@ this catalog (add `--write` to rebuild it). This checks density arithmetic
 with rational enclosures of π; it does not re-prove the source packings.
 For the new lattices, run `python3 {PACK}/verify.py` and
 `python3 {E7}/verify.py` (with `basis.py` for the four Gram determinants).
+Run `python3 {B29}/verify.py` to enumerate the full 29D lattice through its minimum.
 The 38D package includes its own basis and coset-minimum verification.
 The 37D section package replays that parent and checks the section basis.
 The 31D package `python3 {L31}/verify.py` checks the binary-code lift.

@@ -66,18 +66,18 @@ challenge value is discussed in that proof.
 | 52 | 3.95931817049999e-10 | [Explicit P48n quaternionic lattice](research/p48n_hurwitz_20261122/README.md) |
 | 53 | 1.66176494990127e-10 | [Explicit P48n quaternionic lattice](research/p48n_hurwitz_20261122/README.md) |
 | 54 | 1.46699394710872e-10 | [Leterrier54, Corollary 1.4 (2022)](https://doi.org/10.1007/s40993-022-00321-0) |
-| 55 | 7.54599036285564e-11 | [Three unevenly spaced Leterrier54 layers](research/uneven_layers55_20261122/README.md) |
-| 56 | 5.35530073542807e-11 | [Shioda MW56](https://web.archive.org/web/20200209144320id_/http://www2.iag.uni-hannover.de/%7Eschuett/BookMWL17.pdf) |
-| 57 | 1.97918629280145573e-11 | [Depth-8 MW56 extension](research/mw56_depth8_split_20261128/README.md) |
-| 58 | 1.02284240605e-11 | [MW64 coupled norm-2 dual section](research/mw64_jet_parity_20261204/DUAL_NORM2_COUPLED.md) |
-| 59 | 7.61574093899e-12 | [MW64 coupled norm-2 dual section](research/mw64_jet_parity_20261204/DUAL_NORM2_COUPLED.md) |
+| 55 | 8.759164868074487743392e-11 | [MW64 parity section](research/mw64_parity_20261212/README.md) |
+| 56 | 7.154767656643975223297e-11 | [MW64 parity section](research/mw64_parity_20261212/README.md) |
+| 57 | 3.344708982933937377261e-11 | [MW64 parity section](research/mw64_parity_20261212/README.md) |
+| 58 | 1.789974210601984405032e-11 | [MW64 parity section](research/mw64_parity_20261212/README.md) |
+| 59 | 1.007467828703878817869e-11 | [MW64 parity section](research/mw64_parity_20261212/README.md) |
 | 60 | 6.49330817037e-12 | [MW64 norm-2 dual section](research/mw64_jet_parity_20261204/DUAL_NORM2.md) |
 | 61 | 4.15088987460e-12 | [MW64 norm-2 dual section](research/mw64_jet_parity_20261204/DUAL_NORM2.md) |
 | 62 | 3.03936986611e-12 | [MW64 norm-2 dual section](research/mw64_jet_parity_20261204/DUAL_NORM2.md) |
 | 63 | 2.34183083200e-12 | [MW64 norm-2 dual section](research/mw64_jet_parity_20261204/DUAL_NORM2.md) |
 | 64 | 2.06730267406e-12 | [MW64 jet-parity lattice](research/mw64_jet_parity_20261204/) |
 | 65 | 9.05486589265e-13 | [MW64 three-phase layers](research/mw64_jet_parity_20261204/LAYERS_65_66.md#65d) |
-| 66 | 2.97543844771e-13 | [MW64 sheared six-layer packing](research/mw64_jet_parity_20261204/LAYERS_65_66.md#66d) |
+| 66 | 3.93613508701810746666e-13 | [MW64 square grid, nine translates](research/mw64_parity_20261212/README.md) |
 | 67 | 2.25740310941595e-13 | [Gamma72 product-normal packing, 12 translates](constructions/dim67/) |
 | 68 | 2.20071022066104e-13 | [Gamma72 antipode, 5 translates](research/novel_routes_20261113/higher_parent/gamma72_verified.json) |
 | 69 | 1.90860666781911e-13 | [Gamma72 antipode, 4 translates](research/novel_routes_20261113/higher_parent/gamma72_verified.json) |
@@ -92,15 +92,15 @@ challenge value is discussed in that proof.
 | 78 | 2.53967358970778e-16 | [Half-root Γ72–D4 lattice](research/gamma72_root_tilt_20261122/README.md) |
 | 79 | 1.11920881328318e-16 | [Explicit MW80 antipode, 2 translates](research/creative_sections_20261116/results.json) |
 | 80 | 1.14912817562331e-16 | [Shioda MW80](https://web.archive.org/web/20200209144320id_/http://www2.iag.uni-hannover.de/%7Eschuett/BookMWL17.pdf) |
-| 81 | 2.98455470421258e-17 | [MW80 half-coset lift](research/mw80_half_coset_81_20261123/README.md) |
-| 82 | 9.17033181889404e-18 | [A2 section of the 83D Bachoc–Nebe extension](research/l80_a2_section_20261122/README.md) |
+| 81 | 3.11676686777472220e-17 | [Displaced MW80 layers](research/mw80_tilt_20261212/README.md) |
+| 82 | 9.70200425175655943e-18 | [Displaced MW80 layers](research/mw80_tilt_20261212/README.md) |
 | 83 | 3.08087078338732e-18 | [Bachoc–Nebe parity extension](research/packing83_85_deep_verified_20261117/README_DEEP.md) |
 | 84 | 1.18808157306620e-18 | [Bachoc–Nebe parity extension](research/packing83_85_deep_verified_20261117/README_DEEP.md) |
 | 85 | 4.55474871517601e-19 | [Bachoc–Nebe parity extension](research/packing83_85_deep_verified_20261117/README_DEEP.md) |
-| 86 | 3.2157847626326119e-19 | [MW92 projected-simplex packing](research/mw92_small_simplexes_20261122/README.md) |
-| 87 | 2.807304451015927e-19 | [MW92 six-translate projection](research/mw92_87d_six_bank_20261129/README.md) |
+| 86 | 3.29986635671396336e-19 | [MW92 projection, 7 translates](research/mw92_dual_20261212/README.md) |
+| 87 | 2.83042893091907911e-19 | [MW92 projection, 6 translates](research/mw92_dual_20261212/README.md) |
 | 88 | 2.42250297455694e-19 | [Correlated MW92 antipode](research/packing_release8590_20261117/README.md) |
-| 89 | 1.98411302345717e-19 | [Correlated MW92 antipode](research/packing_release8590_20261117/README.md) |
+| 89 | 1.98839756239036865e-19 | [MW92 projection, 4 translates](research/mw92_dual_20261212/README.md) |
 | 90 | 1.61584267273781e-19 | [Correlated MW92 antipode](research/packing_release8590_20261117/README.md) |
 | 91 | 1.28046110298280e-19 | [Primitive MW92 bare lattice section](research/lattice_lower_49_96_20261122/SOURCE_NOTES.md#8691d-mw92-bare-kernels) |
 | 92 | 1.31340615344155e-19 | [Shioda MW92](https://web.archive.org/web/20200209144320id_/http://www2.iag.uni-hannover.de/%7Eschuett/BookMWL17.pdf) |

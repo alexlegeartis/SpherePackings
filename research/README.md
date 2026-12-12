@@ -16,6 +16,13 @@ linked from a leaderboard can also remain here: moving them would break their
 replay and provenance paths. Historical certificates remain available after a
 stronger result replaces their leaderboard entry.
 
+## Lower bounds of 12 December 2026
+
+- [29D lattice from A3 layers on Bacher’s lattice](bacher26_layers_20261212/).
+- [MW64 parity sections in 55–59D and a periodic packing in 66D](mw64_parity_20261212/). The 55D improvement is relative to verified constructions.
+- [Displaced MW80 layers in 81D and 82D](mw80_tilt_20261212/).
+- [MW92 lattices in 86–89D and separate periodic packings in 86D, 87D and 89D](mw92_dual_20261212/).
+
 ## Reconciled branches
 
 | Workstream | Outcome and current location |
