@@ -290,7 +290,7 @@ def build_table():
             "Explicit MW92 cyclic-phase lattice", f"{pack}/README.md", floor)
 
     for pack, filename, label, expected in [
-        ("mw64_parity_20261212", "sections", "MW64 parity section", set(range(55, 60))),
+        ("mw64_parity_20261212", "sections", "MW64 parity section", {53, *range(55, 60)}),
         ("mw80_tilt_20261212", "results", "Displaced MW80 layers", {81, 82}),
         ("mw92_dual_20261212", "results", "Primitive MW92 section", {86, 87, 88, 89}),
     ]:

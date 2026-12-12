@@ -64,7 +64,7 @@ challenge value is discussed in that proof.
 | 50 | 2.52244663789755e-9 | [P48q deep plane and fitted vertical metric](research/adaptive_layers_20261115/results.json) |
 | 51 | 9.34489307985541e-10 | [Explicit P48n quaternionic lattice](research/p48n_hurwitz_20261122/README.md) |
 | 52 | 3.95931817049999e-10 | [Explicit P48n quaternionic lattice](research/p48n_hurwitz_20261122/README.md) |
-| 53 | 1.66176494990127e-10 | [Explicit P48n quaternionic lattice](research/p48n_hurwitz_20261122/README.md) |
+| 53 | 1.8072126981877757212707e-10 | [MW64 parity section](research/mw64_parity_20261212/README.md) |
 | 54 | 1.46699394710872e-10 | [Leterrier54, Corollary 1.4 (2022)](https://doi.org/10.1007/s40993-022-00321-0) |
 | 55 | 8.759164868074487743392e-11 | [MW64 parity section](research/mw64_parity_20261212/README.md) |
 | 56 | 7.154767656643975223297e-11 | [MW64 parity section](research/mw64_parity_20261212/README.md) |

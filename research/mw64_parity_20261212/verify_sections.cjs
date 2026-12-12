@@ -16,9 +16,9 @@ for(const x of span(S)) {
 const den=BigInt(coefficientDenominator);
 assert.equal(den,8n*d);
 const C=coefficients.map(row), X=twicePairings.map(row);
-assert.equal(C.length,9);
-assert.equal(X.length,9);
-for(let i=0;i<9;i++) {
+assert.equal(C.length,11);
+assert.equal(X.length,11);
+for(let i=0;i<11;i++) {
     for(let j=0;j<64;j++) assert.equal(2n*dot(C[i],G[j]),den*X[i][j]);
     assert.equal(dot(X[i],a)%d,0n);
     assert.equal(dot(X[i],shortest),0n);
@@ -36,7 +36,7 @@ const pairings=lifts.map(mask=>X.map(row=>{
     return s/2n;
 }));
 for(let j=0;j<64;j++) pairings.push(X.map(row=>row[j]));
-for(let k=0;k<9;k++) {
+for(let k=0;k<11;k++) {
     for(let i=k+1;i<pairings.length;i++) while(pairings[i][k]!==0n) {
         const t=pairings[k][k]/pairings[i][k];
         const diff=pairings[k].map((x,j)=>x-t*pairings[i][j]);
@@ -49,14 +49,24 @@ const H=C.map(x=>X.map(y=>{
     assert.equal(v%den,0n);
     return v/den;
 }));
-const det4=[8n,48n,256n,1024n,4096n,12288n,32768n,65536n,393216n];
-for(let k=1;k<=9;k++) {
+const det4=[8n,48n,256n,1024n,4096n,12288n,32768n,65536n,393216n,1769472n,7077888n];
+for(let k=1;k<=11;k++) {
     const block=H.slice(0,k).map(r=>r.slice(0,k));
     assert.equal(bareiss(block),det4[k-1]);
 }
 const edges=[[0,1],[1,2],[1,3],[2,4],[0,5],[4,6],[6,7]];
 for(let i=0;i<8;i++) for(let j=i;j<8;j++)
     assert.equal(H[i][j],i===j?8n:edges.some(([a,b])=>a===i&&b===j)?-4n:0n);
+
+// The Schur complement of the first eight rows of H is three times
+// (I+J), with J the all-ones matrix. Check the three vectors and
+// their three pair differences by symmetric bordered determinants.
+for(let i=8;i<11;i++) for(let j=8;j<=i;j++) {
+    const v=H[i].slice(0,8).map((x,k)=>i===j?x:x-H[j][k]);
+    const d=i===j?H[i][i]:H[i][i]+H[j][j]-2n*H[i][j];
+    const block=H.slice(0,8).map((a,k)=>a.slice(0,8).concat(v[k]));
+    assert.equal(bareiss(block.concat([v.concat(d)])),det4[7]*6n);
+}
 
 function simplify(x,y) {
     const g=gcd(x,y);
@@ -88,6 +98,7 @@ function occupied(n,x,y) {
 }
 const old55=[1942890293094023945741355419158935546875n,232908096339889975345620713472n];
 const old={
+    53:[3n**53n,2n**55n],
     55:[6938893903907228377647697925567626953125n,816308959016507583492903665664n],
     56:[5n**56n,2n**56n*29n**8n],
     57:[5n**57n,2n**58n*29n**8n],
@@ -99,7 +110,7 @@ function gain(x,y,[u,v]) {
     return Number(f-10n**13n)/1e11;
 }
 const rows=[];
-for(let k=9;k>=5;k--) {
+for(let k of [11,9,8,7,6,5]) {
     const dim=64-k, g=det4[k-1], scale=4n**BigInt(k);
     const det=2n**76n*g/scale, x=4n**BigInt(dim);
     assert.equal(det*scale,2n**76n*g);

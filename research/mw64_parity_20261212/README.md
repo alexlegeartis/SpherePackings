@@ -1,12 +1,13 @@
-# Five lattice sections and a square grid over MW64
+# Six lattice sections and a square grid over MW64
 
 Two different subspaces of the same 22-dimensional binary quotient
-give the packings below. All six have **squared minimum exactly 16**.
+give the packings below. All seven have **squared minimum exactly 16**.
 The gains compare to the preceding verified bounds in the repository.
 The 55D row is subject to the source qualification below.
 
 | Dimension | Construction | Exact center density | Occupied density at least | Lattice gain | Unrestricted gain |
 |---:|---|---:|---:|---:|---:|
+| 53 | Eleven normal vectors | $2^{17}/(3\sqrt{3})$ | 1.80721269818777e-10 | 8.7526% | 8.7526% |
 | 55 | Nine normal vectors | $2^{17}\sqrt{2/3}$ | 8.75916486807448e-11 | 17.1743% | 16.0770% |
 | 56 | E8 section | $2^{18}$ | 7.15476765664397e-11 | 33.6016% | 33.6016% |
 | 57 | E7 section | $2^{19}/\sqrt{2}$ | 3.34470898293393e-11 | 68.9941% | 68.9941% |
@@ -15,6 +16,7 @@ The 55D row is subject to the source qualification below.
 | 66 | Nine translates per period | $2^{27}$ | 3.93613508701810e-13 | — | 31.0956% |
 
 All displayed gains are rounded down. The comparison constructions are
+the [53D quaternionic extension](../p48n_hurwitz_20261122/),
 the [55D lattice](../cross_coset55_20261116/PROOF.md) and
 [55D periodic packing](../uneven_layers55_20261122/), Shioda’s MW56,
 the [57D lift](../mw56_depth8_split_20261128/), the
@@ -105,22 +107,22 @@ height pairing. The gcd of d and all the coefficients is one.
 Thus Q has order d modulo the literal span and completes it to M.
 The [spanning data](spanning.json) also specify a point of height 16
 as a sum of a multiple of Q and a combination of the basis points.
-The checker verifies its tag is zero and its pairings with all nine
+The checker verifies its tag is zero and its pairings with all eleven
 normals below vanish. This supplies equality in every minimum claim.
 
-## The sections in 55–59 dimensions
+## The sections in 53 and 55–59 dimensions
 
-Use S in [normals.json](normals.json). The nine rows of
+Use S in [normals.json](normals.json). The eleven rows of
 `coefficients`, divided by $8d$, give the normal vectors in the
 literal basis. Write X for the matrix of twice their pairings with
 that basis. The verifier checks the pairings on the full lattice
 including Q. The binary lifts of S and the 42 radical directions,
 together with all twice-basis vectors, generate the preimage inside
 the literal span. The pairings on these generators are integral, and
-integer row operations show they generate $\mathbb Z^9$. The
+integer row operations show they generate $\mathbb Z^{11}$. The
 preimage has odd index in L. Since twice the pairings on M are
 integral, the pairings on L are integral too. They remain onto for
-each prefix of the nine rows.
+each prefix of the eleven rows.
 
 The first eight normals form a simple-root basis of E8. The first
 five, six and seven have types D5, E6 and E7. The ninth normal has
@@ -138,6 +140,31 @@ To improve the ninth normal, the search reversed the order. It found
 E8 configurations among short dual vectors of the kernel of the tag
 map, determined which tags they allowed, then searched for compatible
 binary subspaces without the invariance condition.
+
+### Three projected vectors for 53D
+
+Project the final three normals orthogonally away from the first
+eight. The three projected vectors and their three pair differences
+all have squared norm $3/2$. This gives the Gram matrix
+
+$$
+\frac{3}{4}\begin{pmatrix}
+2&1&1\\1&2&1\\1&1&2
+\end{pmatrix},
+$$
+
+of determinant $27/16$. The replay checks those six squared lengths
+by bordering the E8 Gram and taking ratios of determinants. The
+first eight normals have determinant one, so the determinant of all
+eleven normals is also $27/16$. The 53D section has Gram determinant
+$27\cdot 2^{72}$ and squared center density $2^{34}/27$. The previous
+P48n extension had squared center density $3^{53}/2^{55}$.
+
+To find this triple, the search took 192 short dual vectors whose
+projections have squared norm $3/2$ and joined two vertices when
+their projected inner product was $3/4$. A triangle containing the
+ninth normal gave the stated Gram. The 54D prefix falls below the
+known 54D bound and is omitted.
 
 ## The 66D periodic packing
 
@@ -172,9 +199,9 @@ without changing the original file. Add `--write` to refresh
 The decimal floors use integer square roots and alternating bounds
 on Machin’s formula.
 
-For a separate reconstruction of the six period Grams run
+For a separate reconstruction of the seven period Grams run
 `python export.py DIRECTORY` with python-flint and Node.js available.
 Each exported JSON file gives the Gram, a motif in row coefficients
 of the period basis, and a vector attaining the minimum. The
-reconstruction computes the six determinants directly by integer
+reconstruction computes the seven determinants directly by integer
 linear algebra.
