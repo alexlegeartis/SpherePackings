@@ -200,7 +200,7 @@ def write_readme(text, high_rows):
         'unrestricted 29D packing has center density 1. The 30D lattice matches the',
         'unrestricted bound. The 34–37D E7 rows improve both pinned tables. The 36D',
         'gain is measured against the preceding Cohn-listed metric-deformation lattice.',
-        'The 38D lattice matches the previously verified periodic density. Its 37D section improves the prior 37D density.',
+        'The 38D triangular lift improves the [previous lattice](research/e7_lattice38_20261123/) and the [periodic packing](research/e7_periodic38_20261123/) by 8.87%. The 37D section uses the previous lattice.',
         'From 49D onward, the gains are rounded down and use the upper end of a prior',
         'comparison interval where applicable. Years in derived rows date the cited',
         'sources, not publication of the derived bound. The catalogs include ties, source',

@@ -19,6 +19,8 @@ Reproducible certificates for unrestricted sphere packings, lattice-only upper b
 
 **12 December, lower bounds.** The [29D A3 lift](research/bacher26_layers_20261212/) raises the verified lattice center density from `1/sqrt(2)` to `sqrt(2/3)`. The 29D unrestricted packing remains denser.
 
+The [38D triangular lift](research/e7_triangular38_20261212/) raises **both lower bounds by 8.87%**, from center density `8*sqrt(2)` to `64/(3*sqrt(3))`. The lattice has 476,900 shortest vectors.
+
 [Barnes–Wall sections](research/bw64_layers_20261212/SECTIONS.md) improve both bounds in **53–55D**. The center densities are **32,768**, **65,536** and **131,072**. This beats Leterrier’s verified 54D result by **8.67%** and the disputed 55D figure by **12.23%**.
 
 [MW64 parity sections](research/mw64_parity_20261212/) improve both bounds in **56–59D**, by up to **75% in 58D**.
@@ -119,7 +121,7 @@ The [literature review dated 16 November 2026](research/covering_and_deep_cosets
 | 35 | ≈9.46190415115372e-7<br>[B35 — Nebe–Sloane catalogue](https://www.math.rwth-aachen.de/homes/Gabriele.Nebe/LATTICES/density.html) | **≥1.54512247769657e-6**<br>[Nonradical D6/E7 lattice lift; center density `8/sqrt(3)`](research/e7_d6_nonradical_lift35_20261125/) | **63.30%** |
 | 36 | ≈6.16146609469180e-7<br>[KP36 — Kschischang–Pasupathy (1992)](https://doi.org/10.1109/18.119683) | **≥1.11031619697710e-6**<br>[Hermitian E7 glue: order-four lift; center density `8`](research/e7_hermitian35_20261123/) | **80.20%** |
 | 37 | ≈3.21356200759300e-7<br>[D37 — Conway–Sloane (1999), p. xxxvii](https://www.math.rwth-aachen.de/homes/Gabriele.Nebe/LATTICES/density.html) | **≥5.24772478359786e-7**<br>[Primitive 37D section of the coupled E7 lift; center density `16/sqrt(3)`](research/e7_37_section_20261123/) | **63.30%** |
-| 38 | ≈2.17566730891289e-7<br>[Dorofeev–Sun–Wang (2026), Table 1](https://arxiv.org/html/2607.20359v4#S1.T1) | **≥2.59631836184760e-7**<br>[Coupled E7 lattice, exact center density `8*sqrt(2)`](research/e7_lattice38_20261123/); [earlier periodic construction](research/e7_periodic38_20261123/) | **19.33%** |
+| 38 | ≈2.17566730891289e-7<br>[Dorofeev–Sun–Wang (2026), Table 1](https://arxiv.org/html/2607.20359v4#S1.T1) | **≥2.8265134205979e-7**<br>[Triangular E7 lift, center density `64/(3*sqrt(3))`](research/e7_triangular38_20261212/) | **29.91%** |
 | 49 | ≈4.128837170599e-9 (**derived**)<br>P48q × A1 — [Bos–Conway–Sloane (1982), §5](https://neilsloane.com/doc/Me103.pdf); [exact comparison](research/covering_and_deep_cosets_20261115/literature_comparisons.json) | ≈7.151355755657e-9<br>[Explicit deeper P48q half-coset; full minimum certificate](research/covering_and_deep_cosets_20261115/DEEPER_PROOF.md) | **73.205081%** |
 | 50 | ≈8.408155459659e-10 (**derived**)<br>P48q × A2 — [Bos–Conway–Sloane (1982), §5](https://neilsloane.com/doc/Me103.pdf); [exact comparison](research/covering_and_deep_cosets_20261115/literature_comparisons.json) | ≈2.522446637898e-9<br>[Deep plane + fitted metric; explicit minimum-6 lattice](research/adaptive_layers_20261115/P48_PROOF.md) | **200.000000%** |
 | 51 | ≈1.798425511734e-10 (**derived**)<br>P48q × A3 — [Bos–Conway–Sloane (1982), §5](https://neilsloane.com/doc/Me103.pdf); [exact comparison](research/covering_and_deep_cosets_20261115/literature_comparisons.json) | **≥9.34489307985541e-10**<br>[Explicit P48n quaternionic lattice](research/p48n_hurwitz_20261122/) | **419.615242%** |
@@ -250,7 +252,7 @@ occupied-volume fractions. Periodic packings that are not lattices are excluded.
 | 35 | ≈9.46190415115372e-7<br>[B35 — Nebe–Sloane catalogue](https://www.math.rwth-aachen.de/homes/Gabriele.Nebe/LATTICES/density.html) | **≥1.54512247769657e-6**<br>[Nonradical D6/E7 lattice lift; center density `8/sqrt(3)`](research/e7_d6_nonradical_lift35_20261125/) | **63.30%** |
 | 36 | ≈6.16146609469180e-7<br>[KP36 — Kschischang–Pasupathy (1992)](https://doi.org/10.1109/18.119683) | **≥1.11031619697710e-6**<br>[Hermitian E7 glue: order-four lift; center density `8`](research/e7_hermitian35_20261123/) | **80.20%** |
 | 37 | ≈3.21356200759300e-7<br>[D37 — Conway–Sloane (1999), p. xxxvii](https://www.math.rwth-aachen.de/homes/Gabriele.Nebe/LATTICES/density.html) | **≥5.24772478359786e-7**<br>[Primitive 37D section of the coupled E7 lift; center density `16/sqrt(3)`](research/e7_37_section_20261123/) | **63.30%** |
-| 38 | ≈2.17566730891289e-7<br>[Dorofeev–Sun–Wang (2026), Table 1](https://arxiv.org/html/2607.20359v4#S1.T1) | **≥2.59631836184760e-7**<br>[Coupled E7 lift; center density `8*sqrt(2)`](research/e7_lattice38_20261123/) | **19.33%** |
+| 38 | ≈2.17566730891289e-7<br>[Dorofeev–Sun–Wang (2026), Table 1](https://arxiv.org/html/2607.20359v4#S1.T1) | **≥2.8265134205979e-7**<br>[Triangular E7 lift, center density `64/(3*sqrt(3))`](research/e7_triangular38_20261212/) | **29.91%** |
 | 49 | ≈4.12883717059e-9<br>[Thompson’s P48q x classical 1D lattice](research/lattice_lower_49_96_20261122/SOURCE_NOTES.md#dates-for-derived-comparators) (derived; 1971/1982 sources) | **≥7.15135575565e-9**<br>[P48q half-coset lift](research/covering_and_deep_cosets_20261115/DEEPER_PROOF.md) | **+73.20%** |
 | 50 | ≈8.40815545965e-10<br>[Thompson’s P48q x classical 2D lattice](research/lattice_lower_49_96_20261122/SOURCE_NOTES.md#dates-for-derived-comparators) (derived; 1971/1982 sources) | **≥2.52244663789e-9**<br>[P48q deep plane with fitted vertical metric](research/adaptive_layers_20261115/results.json) | **+200.00%** |
 | 51 | ≈1.79842551173e-10<br>[Thompson’s P48q x classical 3D lattice](research/lattice_lower_49_96_20261122/SOURCE_NOTES.md#dates-for-derived-comparators) (derived; 1971/1982 sources) | **≥9.34489307985e-10**<br>[P48n quaternionic extension](research/p48n_hurwitz_20261122/README.md) | **+419.61%** |
@@ -296,7 +298,7 @@ The 29D A3 lift improves the preceding quaternary lattice by 15.47%. The
 unrestricted 29D packing has center density 1. The 30D lattice matches the
 unrestricted bound. The 34–37D E7 rows improve both pinned tables. The 36D
 gain is measured against the preceding Cohn-listed metric-deformation lattice.
-The 38D lattice matches the previously verified periodic density. Its 37D section improves the prior 37D density.
+The 38D triangular lift improves the [previous lattice](research/e7_lattice38_20261123/) and the [periodic packing](research/e7_periodic38_20261123/) by 8.87%. The 37D section uses the previous lattice.
 From 49D onward, the gains are rounded down and use the upper end of a prior
 comparison interval where applicable. Years in derived rows date the cited
 sources, not publication of the derived bound. The catalogs include ties, source

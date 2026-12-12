@@ -14,6 +14,7 @@ B29 = "research/bacher26_layers_20261212"
 SLIP = "research/bacher_slip_29_30_20261122"
 E7 = "research/e7_hermitian35_20261123"
 E7L38 = "research/e7_lattice38_20261123"
+TRI38 = "research/e7_triangular38_20261212"
 E7L37 = "research/e7_37_section_20261123"
 L31 = "research/cheng_sloane_lattice31_20261125"
 D6E7 = "research/e7_d6_lattice34_20261125"
@@ -109,7 +110,12 @@ def render():
     assert F(sec37["preceding_center_density_squared"]) == F(e7_rows[37]["center_density_squared"])
     assert F(sec37["cohn_center_density_squared"]) == F(e7_rows[37]["preceding_center_density_squared"])
     e7_rows[37] = sec37
-    e7_rows[38] = lift
+    tri = json.loads((ROOT / TRI38 / "results.json").read_text())
+    assert tri["status"] == "PASS" and tri["kind"] == "explicit lattice"
+    assert tri["dimension"] == 38 and F(tri["center_density_squared"]) == F(4096, 27)
+    assert F(tri["preceding_center_density_squared"]) == F(lift["center_density_squared"]) == 128
+    assert F(tri["cohn_center_density_squared"]) == F(lift["preceding_center_density_squared"])
+    e7_rows[38] = tri
     lift31 = json.loads((ROOT / L31 / "results.json").read_text())
     assert lift31["status"] == "PASS" and lift31["kind"] == "explicit lattice"
     assert lift31["dimension"] == 31
@@ -131,7 +137,7 @@ def render():
     assert F(improvements[29]["preceding_repository_center_density_squared"]) == predecessor[29]
     updates = {29: layers, **e7_rows, 31: lift31, **d6_rows, 35: lift35}
     improvements.update(updates)
-    e7_path = {n: {37:E7L37,38:E7L38}.get(n,E7) for n in e7_rows}
+    e7_path = {n: {37:E7L37,38:TRI38}.get(n,E7) for n in e7_rows}
     update_paths = {29: B29, **e7_path, 31: L31, 33: D6E7, 34: D6E7, 35: LIFT35}
     pi_lo, pi_hi = pi_interval()
     t = ["""# Lattice sphere-packing lower bounds, dimensions 1–48
@@ -187,11 +193,10 @@ by 28.09%.
 The 31D parity-corrected binary-code lattice improves the listed Q31 lattice
 and matches the repository’s existing unrestricted lower bound.
 
-The new Hermitian E7 family raises lattice and unrestricted lower bounds
-in 34–37D. The 38D coupled lift improves the listed lattice bound and
-matches the repository’s earlier periodic bound. Its primitive 37D section
-improves the preceding 37D lattice and unrestricted lower bound. In 36D the historical
-comparison is KP36; the separate gain over our earlier
+The 38D triangular lift improves the [previous 38D lattice](research/e7_lattice38_20261123/)
+and the [periodic packing](research/e7_periodic38_20261123/) by 8.87%.
+The 37D construction is a primitive section of that previous 38D lattice.
+In 36D the historical comparison is KP36. The separate gain over our earlier
 [metric-deformation lattice](constructions/dim36/) is 51.47%.
 
 ## Full 1–48D catalog
@@ -239,8 +244,8 @@ with rational enclosures of π; it does not re-prove the source packings.
 For the new lattices, run `python3 {PACK}/verify.py` and
 `python3 {E7}/verify.py` (with `basis.py` for the four Gram determinants).
 Run `python3 {B29}/verify.py` to enumerate the full 29D lattice through its minimum.
-The 38D package includes its own basis and coset-minimum verification.
-The 37D section package replays that parent and checks the section basis.
+Run `python3 {TRI38}/verify.py` for the triangular lift in 38D.
+The 37D section package replays the earlier coupled lift and checks the section basis.
 The 31D package `python3 {L31}/verify.py` checks the binary-code lift.
 """.rstrip())
     return "\n".join(t) + "\n"

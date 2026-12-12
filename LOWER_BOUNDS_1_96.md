@@ -48,7 +48,7 @@ the disputed Leterrier figure by 12.23%. Its proof gives the exact comparison.
 | 35 | 1.54512247769657e-6 | [Nonradical D6/E7 lattice lift](research/e7_d6_nonradical_lift35_20261125/README.md) |
 | 36 | 1.11031619697710e-6 | [Hermitian E7 glue: order-four lift](research/e7_hermitian35_20261123/README.md) |
 | 37 | 5.24772478359786e-7 | [Hermitian E7 glue: primitive section of the coupled lift](research/e7_37_section_20261123/README.md) |
-| 38 | 2.59631836184760e-7 | [Hermitian E7 glue: coupled rank-three lift](research/e7_lattice38_20261123/README.md) |
+| 38 | 2.82651342059792e-7 | [Triangular layers over five E7 blocks](research/e7_triangular38_20261212/README.md) |
 | 39 | 1.68028177365432e-7 | [Cohn’s literature table](https://cohn.mit.edu/sphere-packing/#data) |
 | 40 | 1.47983399313426e-7 | [Cohn’s literature table](https://cohn.mit.edu/sphere-packing/#data) |
 | 41 | 8.63683035795082e-8 | [Cohn’s literature table](https://cohn.mit.edu/sphere-packing/#data) |

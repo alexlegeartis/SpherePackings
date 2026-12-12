@@ -132,6 +132,15 @@ def build_table():
     assert new == Fraction(lattice["minimum_squared"], 4)**38 / int(lattice["gram_determinant"])
     add(38, new, lattice["method"], f"{package}/README.md")
 
+    package = "research/e7_triangular38_20261212"
+    tri = data(f"{package}/results.json")
+    assert tri["status"] == "PASS" and tri["kind"] == "explicit lattice"
+    assert tri["dimension"] == 38 and tri["minimum_squared"] == 8
+    q = Fraction(tri["center_density_squared"])
+    assert q == Fraction(4096, 27) == Fraction(2**38, tri["gram_determinant"])
+    assert q > Fraction(tri["preceding_center_density_squared"]) == max(x[0] for x in candidates[38])
+    add(38, q, tri["method"], f"{package}/README.md")
+
     history = data("research/range48_96_20261115/results.json")
     for row in history["rows"]:
         best = row["best_checked"]

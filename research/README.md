@@ -19,6 +19,7 @@ stronger result replaces their leaderboard entry.
 ## Lower bounds of 12 December 2026
 
 - [29D lattice from A3 layers on Bacher’s lattice](bacher26_layers_20261212/).
+- [38D triangular lift over five E7 blocks](e7_triangular38_20261212/), improving both lower bounds by 8.87%.
 - [MW64 parity sections in 53D and 55–59D and a periodic packing in 66D](mw64_parity_20261212/). The 53D, 55D and 66D results were superseded below.
 - [53–55D sections of a Barnes–Wall sublattice](bw64_layers_20261212/SECTIONS.md), including gains over Leterrier’s 54D theorem and the printed 55D thesis target.
 - [Triangular and face-centered cubic layers in 66D and 67D](bw64_layers_20261212/).
