@@ -26,6 +26,8 @@ stronger result replaces their leaderboard entry.
 - [Displaced MW80 layers in 81D and 82D](mw80_tilt_20261212/).
 - [MW92 lattices in 86–89D and separate periodic packings in 86D, 87D and 89D](mw92_dual_20261212/).
 
+The [19D Coxeter–Todd layer bound](k12_e7_nonperiodic_20261212/) rules out improvements for the stated range of E7 scales even with arbitrary vacancies and nonperiodic choices of shifts. Both 19D records remain unchanged.
+
 ## Reconciled branches
 
 | Workstream | Outcome and current location |
