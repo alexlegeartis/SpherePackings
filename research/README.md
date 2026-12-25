@@ -21,6 +21,12 @@ linked from a leaderboard can also remain here: moving them would break their
 replay and provenance paths. Historical certificates remain available after a
 stronger result replaces their leaderboard entry.
 
+## Lower bounds of 25 December 2026
+
+- [Exact replay of Kummer’s eight translates in 26D](kummer26_20261225/), with the minimum checked over all translates.
+- [Two MW92 triangles in 87D](mw92_triangles_20261225/), a six-translate packing improving the unrestricted bound by 0.745027283%.
+- [MW92 disphenoid section in 89D](mw92_disphenoid_20261225/), a 0.721684648% lattice gain. The unrestricted bound is unchanged.
+
 ## Lower bounds of 12 December 2026
 
 - [29D lattice from A3 layers on Bacher’s lattice](bacher26_layers_20261212/).

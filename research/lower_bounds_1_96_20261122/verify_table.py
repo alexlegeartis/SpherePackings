@@ -51,15 +51,15 @@ def build_table():
             source = cohn["source"] + "#data"
         add(n, center_squared, label, source)
 
-    # Cohn truncates Kummer's 26D center density with an ellipsis. Use
-    # only the displayed digits as a rational floor, never as an exact value.
+    # Kummer's exact replay bounds 2/h between consecutive 24-place decimals.
     snapshot = data("research/cohn_listing_20261225/snapshot.json")
     cells, refs = snapshot["unrestricted_table"]["26"]
     assert refs[0] == "30" and cells[1].endswith("…") and cells[2] == "8"
-    kummer = Fraction(cells[1][:-1])
+    kummer = Fraction(578481961128931346848716, 10**24)
+    assert Fraction(cells[1][:-1]) < kummer < Fraction(cells[1][:-1])+Fraction(1,10**16)
     assert kummer**2 > max(x[0] for x in candidates[26])
     add(26, kummer**2, "Kummer (2026), eight translates",
-        "https://doi.org/10.5281/zenodo.25582915")
+        "research/kummer26_20261225/README.md", "2.697477615603716753412e-4")
 
     # Constructed with 72(N-1)+1 centers in the axial supercell.
     n_layers = 14_784_265_480
@@ -362,14 +362,27 @@ def build_table():
             assert q > Fraction(5, 2)**55 / (2 * 3**24)
         add(n, q, "Barnes–Wall section", f"{path}/SECTIONS.md", sec["occupied_density_floor"])
 
+    path = "research/mw92_triangles_20261225"
+    tri = data(f"{path}/results.json")
+    assert tri["dimension"] == 87 and tri["translates"] == 6
+    assert tri["kind"] == "periodic nonlattice"
+    m = Fraction(tri["minimum_squared"])
+    det = int(tri["gram_determinant"])
+    assert m == 16 - Fraction(tri["maximum_loss"]) == Fraction(640012, 41211)
+    assert det == 47**9 * 79256170980
+    q = Fraction(tri["center_density_squared"])
+    assert q == 36 * (m/4)**87 / det > max(x[0] for x in candidates[87])
+    add(87, q, "MW92 paired triangles, 6 translates", f"{path}/README.md",
+        tri["occupied_density_floor"])
+
     assert set(candidates) == set(range(1, 97))
     pi_lower, _ = pi_interval()
     lines = [
         "# Sphere-packing lower bounds in dimensions 1–96", "",
         "[Cohn’s unrestricted table, 25 December 2026](research/cohn_listing_20261225/) · [Lattice catalog](LATTICE_LOWER_BOUNDS_1_48.md)", "",
         "These lower bounds measure the occupied fraction of space. Cohn lists exact",
-        "optima in 1–4D, 8D and 24D. In 26D we use the printed digits of Kummer’s",
-        "center density as a lower bound. The 49–96D entries use the November review",
+        "optima in 1–4D, 8D and 24D. In 26D an [exact replay](research/kummer26_20261225/) bounds Kummer’s",
+        "center density. The 49–96D entries use the November review",
         "and subsequent repository certificates. The 55D lattice exceeds",
         "the disputed Leterrier figure by 12.23%. Its proof gives the exact comparison.", "",
         "| Dimension | Occupied density at least | Construction or source |",
