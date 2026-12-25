@@ -1,6 +1,7 @@
 # Research index
 
 The [1–96D lower-bound table](../LOWER_BOUNDS_1_96.md) gives the current occupied-density floors.
+The [84 new unrestricted certificates](two_shells_20261225/) include 37 bounds below the values in Cohn’s table.
 See the [25 December comparison](cohn_listing_20261225/) for external bounds through 48D.
 The [project upper-bound table](../README.md#general-upper-bounds) includes the
 December 4–7D refinements. The [registry](../RESULTS.md) retains the earlier

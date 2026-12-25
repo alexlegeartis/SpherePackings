@@ -6,6 +6,10 @@ Each entry describes the results and comparisons available at the time. Later co
 
 ## December 2026
 
+### 25 December · unrestricted upper bounds
+
+The [84 certificates](research/two_shells_20261225/) include two-shell kernels for 34 dimensions and one-shell profiles for another 50. They lower 37 entries from the snapshot below and nine previous project bounds in 49–58D. The [59–96D comparisons](research/two_shells_20261225/BOUNDS.md) use numerical targets.
+
 ### 25 December · external comparisons
 
 Cohn’s tables now include the 29D lattice lift and both 38D results. The [updated comparison](research/cohn_listing_20261225/) records the new 4D optimum, Kummer’s 26D packing, the change in 44D lattice credit and all 43 unrestricted upper bounds.

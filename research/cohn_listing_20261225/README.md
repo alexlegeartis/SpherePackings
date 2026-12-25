@@ -28,7 +28,7 @@ project catalog and now appear in Cohn’s tables too.
 
 ## Unrestricted upper bounds
 
-Cohn’s table gives a smaller upper bound in all 43 dimensions compared below.
+This comparison uses the December 12 and 14 certificates. Cohn’s table gives a smaller upper bound in all 43 dimensions compared below. The [subsequent certificates](../two_shells_20261225/) improve on 37 of those entries.
 The source depends on the dimension.
 
 | Dimensions | Source in Cohn’s table | Project comparison |

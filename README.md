@@ -4,7 +4,7 @@ This repository collects sphere packings, density bounds and reproducible proofs
 
 | Packing class | Lower bounds and constructions | Upper bounds and proofs |
 | --- | --- | --- |
-| Unrestricted | [1–96D catalog](LOWER_BOUNDS_1_96.md) · [Project gains](#general-lower-bounds) | [4–7, 9–23 and 25–48D](#general-upper-bounds) · [49–58D certificates](NUMERICAL_BENCHMARKS49_96.md#certified-results-compared-with-these-numerical-benchmarks) |
+| Unrestricted | [1–96D catalog](LOWER_BOUNDS_1_96.md) · [Project gains](#general-lower-bounds) | [4–7, 9–23 and 25–48D](#general-upper-bounds) · [49–96D certificates](research/two_shells_20261225/BOUNDS.md#4958d-compared-with-earlier-certificates) |
 | Lattice only | [1–48D](LATTICE_LOWER_BOUNDS_1_48.md) · [49–96D](LATTICE_LOWER_BOUNDS_49_96.md) · [Project gains](#lattice-only-lower-bounds) | [9–48D catalog](LATTICE_RESULTS.md) · [Benchmark comparison](#lattice-only-upper-bounds) |
 
 [Recent updates](#recent-updates) · [Reproduce](#reproduce) · [History](HISTORY.md) · [Research index](research/README.md) · [Citation](#citation)
@@ -20,7 +20,7 @@ On **25 December 2026**, [Henry Cohn’s tables](https://cohn.mit.edu/sphere-pac
 
 Cohn now lists the exact unrestricted density **π²/16 in 4D** and [Kummer’s denser packing in 26D](https://doi.org/10.5281/zenodo.25582915).
 
-The table gives stronger unrestricted upper bounds in all 43 dimensions compared here. For the 39 dimensions covered by our compact cyclic profiles, [K. Hashimoto](https://doi.org/10.5281/zenodo.25161938) lowered the bounds by a median of **0.001432%**.
+The snapshot predates our [new unrestricted upper bounds](research/two_shells_20261225/). They improve on the values listed for [K. Hashimoto](https://doi.org/10.5281/zenodo.25161938) in **37 of 39** dimensions covered by our December 12 profiles. The table still gives stronger bounds in 4–7D, 9D and 16D.
 
 [Side-by-side comparison and sources](research/cohn_listing_20261225/) · [Dated data](research/cohn_listing_20261225/snapshot.json) · [MIT archive](https://dspace.mit.edu/handle/1721.1/153311)
 
@@ -28,6 +28,7 @@ The table gives stronger unrestricted upper bounds in all 43 dimensions compared
 
 | Date in 2026 | Dimensions | Result |
 | --- | --- | --- |
+| 25 Dec | 10–15, 17–23, 25–50, 52–96 | [84 unrestricted upper bounds](research/two_shells_20261225/BOUNDS.md). In 55D the bound falls by **8.81%** to **<3.3132940774938e-8**. |
 | 14 Dec | 4–7 | Refined unrestricted upper bounds using [Voronoi flags in 4D and 5D](research/d4-d5-coupled-flag-exterior-20261214/), [coupled hinges in 6D](research/d6-coupled-hinge-exterior-20261214/) and [sliced flags in 7D](research/d7-sliced-flag-exterior-20261214/). |
 | 12 Dec | 9–23, 25–48 | [Compact cyclic profiles](research/compact_profiles_20261212/) lowered 37 of Kremer’s bounds and two earlier project bounds. |
 | 12 Dec | 29, 38 | [A3 layers](research/bacher26_layers_20261212/) raised the 29D lattice center density to √(2/3). A [triangular lift](research/e7_triangular38_20261212/) raised both 38D lower bounds by 8.87%. |
@@ -120,10 +121,18 @@ The [1–96D catalog](LOWER_BOUNDS_1_96.md) includes published bounds and projec
 
 ## General upper bounds
 
-The [25 December comparison](research/cohn_listing_20261225/#unrestricted-upper-bounds) lists the stronger external bounds. The table below preserves our certificates. In 4–7D it includes the December refinements that followed the [original registry](RESULTS.md). In 9–23D and 25–48D it uses the [compact profiles](research/compact_profiles_20261212/results.csv).
+[All 84 new bounds](research/two_shells_20261225/BOUNDS.md) · [Two-shell proof](research/two_shells_20261225/PROOF.md) · [Verification instructions](research/two_shells_20261225/#replay)
+
+| Dimensions | Result on 25 December | Comparison |
+| --- | --- | --- |
+| 10–15, 17–23, 25–48 | 37 improvements, median **0.008839%** and maximum **0.025761%** in 37D | [Cohn’s published table](research/cohn_listing_20261225/) |
+| 49–58 | 9 improvements, maximum **8.807348%** in 55D. The [51D certificate](verifications/general51_jointp6_20261117/) remains stronger. | [Earlier project certificates](NUMERICAL_BENCHMARKS49_96.md#certified-results-compared-with-these-numerical-benchmarks) |
+| 59–96 | 38 certified bounds **9.22–16.26%** below the numerical values | [Numerical benchmarks from 2020](NUMERICAL_BENCHMARKS49_96.md), with no prior certificate implied |
 
 <details>
-<summary>43 unrestricted upper bounds, proof packages and historical gains</summary>
+<summary>Earlier 4–7D, 9–23D and 25–48D certificates and historical gains</summary>
+
+This table preserves the December 14 refinements in 4–7D and the [December 12 compact profiles](research/compact_profiles_20261212/) in 9–23D and 25–48D. See the [original registry](RESULTS.md) for the earlier 4–7D values.
 
 **L** and **U** are the lower and upper bounds used for each historical comparison. **N** is our upper bound. The upper decrease is (U − N)/U and the gap decrease is (U − N)/(U − L). See [sources and conventions](COMPARISONS.md#table-comparison-methods-and-sources).
 
@@ -306,6 +315,8 @@ python -m pip install -r requirements.txt
 python run_all.py
 ```
 
+Run the [25 December certificates](research/two_shells_20261225/) separately with `python research/two_shells_20261225/verify.py --jobs 4`.
+
 The [root suite](run_all.py) covers the registered unrestricted certificates. The [lattice replay](verifications/lattice/replay.py), individual packing constructions and later refinements have separate instructions. Follow the proof link for the result you want to check. The external comparisons use published values.
 
 ## Layout
@@ -314,7 +325,7 @@ The [root suite](run_all.py) covers the registered unrestricted certificates. Th
 | --- | --- |
 | [Constructions](constructions/) · [Research index](research/README.md) | Packing witnesses, search code, source reviews and unsuccessful approaches |
 | [Verifications](verifications/) · [Methods](METHODS_AND_EXPERIMENTS.md) | Proof packages, dependencies and replay instructions |
-| [Unrestricted registry](RESULTS.json) · [Lattice bounds](LATTICE_UPPER_BOUNDS_9_48.json) | Machine-readable upper bounds with their own release dates |
+| [December 25 bounds](research/two_shells_20261225/results.json) · [Unrestricted registry](RESULTS.json) · [Lattice bounds](LATTICE_UPPER_BOUNDS_9_48.json) | Machine-readable upper bounds with their own release dates |
 | [History](HISTORY.md) · [Earlier release notes](RELEASE_NOTES_20261117.md) | Previous bounds, intermediate proofs and audit notes |
 
 <a id="research-tools"></a>

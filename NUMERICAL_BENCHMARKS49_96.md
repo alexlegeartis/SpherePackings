@@ -1,5 +1,7 @@
 # Numerical spinless-bootstrap comparison benchmarks: dimensions 49–96
 
+For current certified upper bounds, see the [25 December tables](research/two_shells_20261225/BOUNDS.md) and the [51D proof](verifications/general51_jointp6_20261117/). The November certificates below provide the historical comparisons.
+
 Comparison method: **Afkhami-Jeddi, Cohn, Hartman, de Laat and Tajdini (2020), numerical spinless modular bootstrap**. [Primary paper, JHEP 12 (2020) 066](https://doi.org/10.1007/JHEP12%282020%29066) · [Original MIT dataset](https://hdl.handle.net/1721.1/125646).
 
 These values are **numerical benchmarks, not certified sphere-packing upper bounds and not achieved packing densities**. They are converted from the authors' highest available truncation order N in `dataminusone.txt`. The source supplies optimized spectra, not sign-certified Cohn–Elkies functions; the general same-radius lift is conjectural (paper Section 2.3). They are useful as expected Cohn–Elkies comparison targets, with that distinction intact.
@@ -61,7 +63,7 @@ For Euclidean dimension n = c_total and first scaling gap Delta1, the displayed 
 
 ## Certified results compared with these numerical benchmarks
 
-- **49D:** certified density **<2.85041752e-7**, versus numerical benchmark ≈3.1579639678630e-7 (N=463), a9.7387573447% decrease from that numerical value.
+- **49D:** certified density **<2.85041752e-7**, versus numerical benchmark ≈3.1579639678630e-7 (N=463), a 9.7387573447% decrease from that numerical value.
 - **50D:** certified density **<1.99548924e-7**, versus numerical benchmark ≈2.2003929580188e-7 (N=460), a **9.3121420550%** decrease from that numerical value. [Complete degree-29 compact-kernel proof and independent replay](verifications/general50_pc29_20261117/). The earlier certified <2.04993038e-7 remains preserved in its original package.
 
 [Exact values, method, complete verification and audit scope](verifications/general49_50_20261117/). These comparisons do not certify the external numerical optimizer or establish global priority. The 57D and 58D numerical comparisons are documented below; no result in other unlisted dimensions is claimed here.
