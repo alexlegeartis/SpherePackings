@@ -267,28 +267,56 @@ optimality or exhaustive historical priority.
 <!-- lattice-upper-20261116:start -->
 ## Lattice-only upper bounds
 
-Across Zubrilina’s 36 benchmark dimensions, the [9–48D register](LATTICE_RESULTS.md) gives **35 smaller upper bounds** and a tie at the exact 24D optimum. The largest reduction is **0.383695% in 38D**.
+Across [Zubrilina’s 36 benchmark dimensions](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md), the project improves **35 upper bounds** and ties the exact **24D** optimum. The largest reduction is **0.383695% in 38D**.
 
-### Selected lattice bounds and reductions against Zubrilina
+**Gain** measures the decrease in the upper bound, (U − N)/U. **Gap** measures the fraction of the original gap closed, (U − N)/(U − L). We use the [prior and new upper bounds U and N](LATTICE_UPPER_BOUNDS_9_48.json) and the [lattice lower bound L](LATTICE_LOWER_BOUNDS_1_48.md#full-148d-catalog) before rounding for display.
 
-| Dimension | Project upper bound | Below Zubrilina’s 13–48D bound |
-|---:|---:|---:|
-| 14 | **0.033996852420018639356** | 0.00008% |
-| 15 | **0.025163909222702077102** | 0.000026% |
-| 16 | **0.017231432341539144664** | 2.89e−10% |
-| 19 | **0.0076312827957442716237** | 8.3193e−12% |
-| 23 | **0.0025265652019047523943** | 1.9131e−12% |
-| 25 | **0.0012865460837431921899** | 0.00093% |
-| 31 | **0.00013541049750198333762** | 0.01411% |
-| 32 | **0.000095866360403730692796** | 0.010993% |
-| 36 | **0.000027145852648811524495** | 0.000109% |
-| 37 | **0.00001817642454038903306** | 0.378933% |
-| 38 | **0.00001229554573503757040** | 0.383695% |
-| 39 | **0.00000845291367154137428** | 0.282223% |
-| 42 | **0.00000346603735498588186** | 0.18193% |
-| 48 | **0.00000034507530298811410697** | 0.066706% |
+Lower bounds round down and upper bounds round up. In 9–12D and 24D the bounds coincide exactly. Vₙ denotes the volume of the unit ball in dimension n. The benchmark starts at 13D, where the improvement is too small to show in the density columns.
 
-[Pinned benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) · [All 40 rows](LATTICE_UPPER_BOUNDS_9_48.json) · [Earlier project registry](LATTICE_RESULTS.json)
+| n | Lower | Prior / source | New | Gain ≈ | Gap ≈ | Method |
+|---:|---:|---:|---:|---:|---:|---|
+| 9 | V₉/√512 | — | **V₉/√512** | — | — | [Published Hermite value](https://arxiv.org/abs/2508.20719) |
+| 10 | V₁₀/√768 | — | **V₁₀/√768** | — | — | [Published Hermite values](https://eprint.iacr.org/2026/2825) |
+| 11 | V₁₁/√972 | — | **V₁₁/√972** | — | — | [Published Hermite values](https://eprint.iacr.org/2026/2825) |
+| 12 | V₁₂/27 | — | **V₁₂/27** | — | — | [Published Hermite values](https://eprint.iacr.org/2026/2825) |
+| 13 | 0.0292084 | 0.0420235135626<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.0420235135626** | 8.0307e−636% | 2.6335e−635% | [Perfect determinant and Farey neighbors](verifications/lattice/perfect_determinant_13/) |
+| 14 | 0.0216240 | 0.0339968796176<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.0339968524201** | 0.00008% | 0.00022% | [Reciprocal vectors](verifications/lattice/universal_refinements_20261122/#replay) |
+| 15 | 0.0168575 | 0.0251639157654<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.0251639092228** | 0.000026% | 0.000078766% | [Reciprocal vectors](verifications/lattice/universal_refinements_20261122/#replay) |
+| 16 | 0.0147081 | 0.01723143234159<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.01723143234154** | 2.8900e−10% | 1.9736e−9% | [Reciprocal vectors](verifications/lattice/universal_refinements_20261122/#replay) |
+| 17 | 0.00881131 | 0.0136262383932<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.0136262383853** | 5.7491e−8% | 1.6270e−7% | [Superlattice saturation](verifications/lattice/superlattice_saturation_20261122/) |
+| 18 | 0.00592836 | 0.0102098093967<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.0102097902194** | 0.000188% | 0.000448% | [Superlattice saturation](verifications/lattice/superlattice_saturation_20261122/) |
+| 19 | 0.00412080 | 0.00763128279574491<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.00763128279574428** | 8.3193e−12% | 1.8085e−11% | [Reciprocal planes](verifications/lattice/universal_refinements_20261122/#replay) |
+| 20 | 0.00322586 | 0.00581287464641<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.00581287464030** | 1.0512e−7% | 2.3619e−7% | [Superlattice saturation](verifications/lattice/superlattice_saturation_20261122/) |
+| 21 | 0.00246588 | 0.00440919341486<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.00440919341232** | 5.7810e−8% | 1.3117e−7% | [Superlattice saturation](verifications/lattice/superlattice_saturation_20261122/) |
+| 22 | 0.00212766 | 0.00333006729412<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.00333006729283** | 3.8670e−8% | 1.0710e−7% | [Superlattice saturation](verifications/lattice/superlattice_saturation_20261122/) |
+| 23 | 0.00190532 | 0.00252656520190481<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.00252656520190476** | 1.9131e−12% | 7.7807e−12% | [Reciprocal planes](verifications/lattice/universal_refinements_20261122/#replay) |
+| 24 | π¹²/12! | π¹²/12!<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **π¹²/12!** | 0% | — | [Leech lattice optimum](https://arxiv.org/abs/1603.06518) |
+| 25 | 0.000677212 | 0.00128655804669<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.00128654608375** | 0.00093% | 0.001963% | [Poisson counts for short vectors](verifications/lattice/poisson_anchor_windows_20261122/) |
+| 26 | 0.000269220 | 0.000869110293814<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.000869002438878** | 0.01241% | 0.017979% | [Angular counts](verifications/lattice/angular_kernel_followup_20261122/) |
+| 27 | 0.000128675 | 0.000580593927515<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.000580487524708** | 0.018327% | 0.023545% | [Angular counts](verifications/lattice/angular_kernel_followup_20261122/) |
+| 28 | 0.0000697587 | 0.000391850205808<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.000391798824223** | 0.013113% | 0.015952% | [Angular counts](verifications/lattice/angular_kernel_followup_20261122/) |
+| 29 | 0.0000394268 | 0.000271857853000<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.000271857399467** | 0.000167% | 0.000195% | [Angular counts](verifications/lattice/angular_kernel_followup_20261122/) |
+| 30 | 0.0000219153 | 0.000189146062527<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.000189145770345** | 0.000154% | 0.000175% | [Angular counts](verifications/lattice/angular_kernel_followup_20261122/) |
+| 31 | 0.0000138411 | 0.000135429606980<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.000135410497502** | 0.01411% | 0.015717% | [Poisson counts for short vectors](verifications/lattice/poisson_anchor_windows_20261122/) |
+| 32 | 0.0000110407 | 9.58769001281e-5<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤9.58663604038e-5** | 0.010993% | 0.012424% | [Poisson counts for short vectors](verifications/lattice/poisson_anchor_windows_20261122/) |
+| 33 | 0.00000430349 | 7.34524968735e-5<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤7.34453250083e-5** | 0.009764% | 0.010372% | [Angular counts](verifications/lattice/angular_kernel_followup_20261122/) |
+| 34 | 0.00000318082 | 5.27655054273e-5<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤5.27583769628e-5** | 0.01351% | 0.014376% | [Angular counts](verifications/lattice/angular_kernel_followup_20261122/) |
+| 35 | 0.00000154512 | 3.74695070687e-5<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤3.74650450435e-5** | 0.011908% | 0.012421% | [Angular counts](verifications/lattice/angular_kernel_followup_20261122/) |
+| 36 | 0.00000111031 | 2.71458822565e-5<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤2.71458526489e-5** | 0.000109% | 0.000114% | [Joint spatial and radial moments](verifications/lattice/universal_refinements_20261122/#replay) |
+| 37 | 5.24772e-7 | 1.82455629731e-5<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤1.81764245404e-5** | 0.378933% | 0.390154% | [Joint Fourier and plane bounds](verifications/lattice/joint_fourier_plane_20261122/) |
+| 38 | 2.82651e-7 | 1.23429048443e-5<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤1.22955457351e-5** | 0.383695% | 0.392688% | [Joint Fourier and plane bounds](verifications/lattice/joint_fourier_plane_20261122/) |
+| 39 | 1.68028e-7 | 8.47683724184e-6<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤8.45291367155e-6** | 0.282223% | 0.28793% | [Joint Fourier and plane bounds](verifications/lattice/joint_fourier_plane_20261122/) |
+| 40 | 1.47983e-7 | 5.97599547630e-6<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤5.97599547480e-6** | 2.5152e−8% | 2.5791e−8% | [Reciprocal vectors and angular energy](verifications/lattice/dual_mass_angular_energy_38_48_20261122/) |
+| 41 | 8.63683e-8 | 4.39153950073e-6<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤4.39153949643e-6** | 9.8047e−8% | 1.0001e−7% | [Reciprocal vectors and angular energy](verifications/lattice/dual_mass_angular_energy_38_48_20261122/) |
+| 42 | 5.75168e-8 | 3.47235461087e-6<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤3.46603735499e-6** | 0.18193% | 0.184994% | [Joint Fourier and plane bounds](verifications/lattice/joint_fourier_plane_20261122/) |
+| 43 | 4.01571e-8 | 2.53598810940e-6<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤2.53598810694e-6** | 9.7107e−8% | 9.8670e−8% | [Reciprocal vectors and angular energy](verifications/lattice/dual_mass_angular_energy_38_48_20261122/) |
+| 44 | 3.20085e-8 | 1.76674994052e-6<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤1.76674771107e-6** | 0.00012619% | 0.000129% | [Joint radial and origin refit](verifications/lattice/dim44_joint_origin_refit_20261201/) |
+| 45 | 2.52315e-8 | 1.17272262220e-6<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤1.17272259399e-6** | 0.0000024052% | 0.0000024581% | [Reciprocal vectors and angular energy](verifications/lattice/dual_mass_angular_energy_38_48_20261122/) |
+| 46 | 2.27179e-8 | 7.71767424576e-7<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤7.71767411987e-7** | 0.0000016312% | 0.0000016806% | [Reciprocal vectors and angular energy](verifications/lattice/dual_mass_angular_energy_38_48_20261122/) |
+| 47 | 2.14660e-8 | 5.12725633320e-7<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤5.12725628087e-7** | 0.0000010206% | 0.0000010652% | [Reciprocal vectors and angular energy](verifications/lattice/dual_mass_angular_energy_38_48_20261122/) |
+| 48 | 2.31782e-8 | 3.45305642424e-7<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤3.45075302989e-7** | 0.066706% | 0.071506% | [Signed plane weights and radial moments](verifications/lattice/signed_plane_schur_48_20261130/) |
+
+[Longer decimals and earlier project bounds](LATTICE_RESULTS.md#current-lattice-upper-bounds-in-dimensions-948) · [Earlier project registry](LATTICE_RESULTS.json) · [Proofs and replay](verifications/lattice/replay.py)
 <!-- lattice-upper-20261116:end -->
 
 ## Reproduce
