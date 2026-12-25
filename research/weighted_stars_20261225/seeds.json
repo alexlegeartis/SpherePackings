@@ -1,0 +1,42 @@
+[
+  {
+    "dimension": 12,
+    "seed": "kissing-upper-bounds/certs/kissing_d12.cert.json",
+    "sha256": "54087a07c03bb92a7b57b1d21419806bcf0caa48c1e9f23420c38bc3ce4c1f06"
+  },
+  {
+    "dimension": 42,
+    "seed": "kissing-upper-bounds/wave4/certs/kissing_d42.cert.json",
+    "sha256": "32641389494a49e7afe39e35adba7624b71a3db8a5bf7cd823eab98dcc1f6df4"
+  },
+  {
+    "dimension": 43,
+    "seed": "kissing-upper-bounds/wave4/certs/kissing_d43.cert.json",
+    "sha256": "12931b8a4b16024042c34106179651e97ab64280004ff38d468d26f443017a43"
+  },
+  {
+    "dimension": 44,
+    "seed": "kissing-upper-bounds/wave4b/certs/kissing_d44.cert.json",
+    "sha256": "75eb664b2191c54b14a1932a369122c9a70920505299b750bf54b7d180ae629d"
+  },
+  {
+    "dimension": 45,
+    "seed": "kissing-upper-bounds/wave4b/certs/kissing_d45.cert.json",
+    "sha256": "c3232bef5189c6a012a16063fc96383e2aa25c52f12a5a11774aeb12a3010469"
+  },
+  {
+    "dimension": 46,
+    "seed": "kissing-upper-bounds/wave4b/certs/kissing_d46.cert.json",
+    "sha256": "9a27929cdcb7d4edadb1ca1c4455a32432df9cce6d6e0b204e34528c6a517ab9"
+  },
+  {
+    "dimension": 47,
+    "seed": "kissing-upper-bounds/wave4b/certs/kissing_d47.cert.json",
+    "sha256": "65eec0cac69e81815aca2888f4540be69f49d261964284c436dbe0afbad62fbd"
+  },
+  {
+    "dimension": 48,
+    "seed": "kissing-upper-bounds/wave4b/certs/kissing_d48.cert.json",
+    "sha256": "f850657163bea5b824ab5870b708e8580444f925537f32c8f7b8479d5ef05154"
+  }
+]
