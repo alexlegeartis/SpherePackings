@@ -28,6 +28,8 @@ project catalog and now appear in Cohn’s tables too.
 
 ## Unrestricted upper bounds
 
+For the later results see the [42 improvements against this snapshot](../contact_layers_20261225/BOUNDS.md). The historical comparison below also includes the now exact 4D case.
+
 This comparison uses the December 12 and 14 certificates. Cohn’s table gives a smaller upper bound in all 43 dimensions compared below. The [subsequent certificates](../two_shells_20261225/) improve on 37 of those entries.
 The source depends on the dimension.
 

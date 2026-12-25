@@ -2,7 +2,7 @@
 
 ## December 2026
 
-The [25 December comparison](research/cohn_listing_20261225/) covers both of Cohn’s tables. The unrestricted upper bounds below are historical. The [project table](README.md#general-upper-bounds) includes the 14 December refinements in dimensions 4–7, while [RESULTS.md](RESULTS.md) retains the earlier registry entries for these dimensions. The lower bounds used to calculate historical gaps remain fixed.
+The [25 December comparison](research/cohn_listing_20261225/) records both tables. See [42 current unrestricted upper bounds](research/contact_layers_20261225/BOUNDS.md) for separate comparisons with this snapshot and the previous project results. The unrestricted bounds below and the [registry](RESULTS.md) retain their original comparison dates. Historical gap calculations use fixed lower bounds.
 
 ## November 2026
 

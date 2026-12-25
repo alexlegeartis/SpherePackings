@@ -1,11 +1,11 @@
 #include <algorithm>
 #include <cmath>
 extern "C" double evaluate(double *x, double *L, double *out) {
-  double f[3][25], df[3][25], g[3] = {}, value = 0;
+  double f[3][(DEG+1)], df[3][(DEG+1)], g[3] = {}, value = 0;
   double h[3] = {1, 1, 1}, hu[3] = {}, hv[3] = {}, ht[3] = {};
   double old[3] = {}, ou[3] = {}, ov[3] = {}, ot[3] = {};
-  for (int k = 0; k <= 24; k++) {
-    int n = 25 - k;
+  for (int k = 0; k <= DEG; k++) {
+    int n = (DEG+1) - k;
     for (int m = 0; m < 3; m++) {
       double a = 1, b = 0, c = 0, d = 0;
       std::fill_n(f[m], n, 0);
@@ -15,7 +15,7 @@ extern "C" double evaluate(double *x, double *L, double *out) {
           f[m][j] += a * L[i * n + j];
           df[m][j] += c * L[i * n + j];
         }
-        double t = (2. * i + 35 + 2 * k) / (i + 35 + 2 * k), r = 1. - t;
+        double t = (2. * i + (DIM-2) + 2 * k) / (i + (DIM-2) + 2 * k), r = 1. - t;
         double na = t * x[m] * a + r * b, nc = t * (x[m] * c + a) + r * d;
         b = a;
         a = na;
@@ -35,7 +35,7 @@ extern "C" double evaluate(double *x, double *L, double *out) {
       g[i] += b * h[i] + a * hu[i];
       g[j] += c * h[i] + a * hv[i];
       g[l] += a * ht[i];
-      double r = (2. * k + 34) / (k + 34), s = 1 - r;
+      double r = (2. * k + (DIM-3)) / (k + (DIM-3)), s = 1 - r;
       double e = r * (t - u * v), z = s * (1 - u * u) * (1 - v * v);
       double H = e * h[i] + z * old[i],
              U = e * hu[i] + z * ou[i] - r * v * h[i] -

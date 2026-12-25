@@ -20,7 +20,7 @@ On **25 December 2026**, [Henry Cohn’s tables](https://cohn.mit.edu/sphere-pac
 
 Cohn now lists the exact unrestricted density **π²/16 in 4D** and [Kummer’s denser packing in 26D](https://doi.org/10.5281/zenodo.25582915).
 
-The snapshot predates our [new unrestricted upper bounds](research/two_shells_20261225/). They improve on the values listed for [K. Hashimoto](https://doi.org/10.5281/zenodo.25161938) in **37 of 39** dimensions covered by our December 12 profiles. The table still gives stronger bounds in 4–7D, 9D and 16D.
+The [latest project bounds](research/contact_layers_20261225/BOUNDS.md) are below the listed unrestricted upper bounds in **all 42 dimensions through 48D without a listed exact answer**. The snapshot predates these proofs. The attribution counts above refer to the snapshot. The comparisons below use its published decimal endpoints.
 
 [Side-by-side comparison and sources](research/cohn_listing_20261225/) · [Dated data](research/cohn_listing_20261225/snapshot.json) · [MIT archive](https://dspace.mit.edu/handle/1721.1/153311)
 
@@ -28,6 +28,7 @@ The snapshot predates our [new unrestricted upper bounds](research/two_shells_20
 
 | Date in 2026 | Dimensions | Result |
 | --- | --- | --- |
+| 25 Dec | 5–7, 9–23, 25–48 | [42 unrestricted upper bounds](research/contact_layers_20261225/BOUNDS.md). The largest decrease against the listing is **0.424488% in 34D**. |
 | 25 Dec | 37 | [Nine nested neighbor counts](research/nested_counts_37_20261225/) reduce the unrestricted upper bound to **<0.000020584246696046**, **0.343920%** below the value in Cohn’s table. |
 | 25 Dec | 10–15, 17–23, 25–50, 52–96 | [84 unrestricted upper bounds](research/two_shells_20261225/BOUNDS.md). In 55D the bound falls by **8.81%** to **<3.3132940774938e-8**. |
 | 14 Dec | 4–7 | Refined unrestricted upper bounds using [Voronoi flags in 4D and 5D](research/d4-d5-coupled-flag-exterior-20261214/), [coupled hinges in 6D](research/d6-coupled-hinge-exterior-20261214/) and [sliced flags in 7D](research/d7-sliced-flag-exterior-20261214/). |
@@ -122,13 +123,17 @@ The [1–96D catalog](LOWER_BOUNDS_1_96.md) includes published bounds and projec
 
 ## General upper bounds
 
-**37D update.** [Nine neighbor counts](research/nested_counts_37_20261225/) lower the earlier two-shell bound by **0.318241%**. A [dual certificate](research/nested_counts_37_20261225/dual.py) leaves less than 0.002% further improvement within this fixed radial program.
+[All 42 strict bounds and both comparisons](research/contact_layers_20261225/BOUNDS.md) · [Voronoi proof in 5–7D](research/vertex_transfer_20261225/) · [Angular kernels and contact counts in 9–48D](research/contact_layers_20261225/)
+
+The 5–7D proof groups flags at a shared Voronoi vertex. It uses Li’s cropped-cell bounds in 5D and 6D and janahesse580’s 7D estimates. The 9D calculation uses a published average neighbour bound. The other rows have self-contained certificate replay in this repository. These are proposed improvements awaiting independent review.
+
+In **34D** two near-contact counts give **<0.000062550261041083**. In **37D** a tenth count lowers the bound to **<0.000020583889674533**. The [earlier dual certificate](research/nested_counts_37_20261225/dual.py) applies to the nine-count program only.
 
 [Original 84 bounds](research/two_shells_20261225/BOUNDS.md) · [Two-shell proof](research/two_shells_20261225/PROOF.md) · [Verification instructions](research/two_shells_20261225/#replay)
 
 | Dimensions | Result on 25 December | Comparison |
 | --- | --- | --- |
-| 10–15, 17–23, 25–48 | 37 improvements, median **0.008839%** and maximum **0.343920%** in 37D | [Cohn’s published table](research/cohn_listing_20261225/) |
+| 5–7, 9–23, 25–48 | 42 improvements, median **0.062544%** and maximum **0.424488%** in 34D | [Cohn’s published table](research/cohn_listing_20261225/) |
 | 49–58 | 9 improvements, maximum **8.807348%** in 55D. The [51D certificate](verifications/general51_jointp6_20261117/) remains stronger. | [Earlier project certificates](NUMERICAL_BENCHMARKS49_96.md#certified-results-compared-with-these-numerical-benchmarks) |
 | 59–96 | 38 certified bounds **9.22–16.26%** below the numerical values | [Numerical benchmarks from 2020](NUMERICAL_BENCHMARKS49_96.md), with no prior certificate implied |
 
@@ -318,7 +323,15 @@ python -m pip install -r requirements.txt
 python run_all.py
 ```
 
-For the [37D refinement](research/nested_counts_37_20261225/), run `python research/nested_counts_37_20261225/verify.py --jobs 3` and `python research/nested_counts_37_20261225/dual.py`. The [distance obstruction](research/nested_counts_37_20261225/geometry.py) has a separate replay.
+For the [42 current bounds](research/contact_layers_20261225/), use Python with assertions enabled, python-flint 0.9.0 and a C11 compiler.
+
+```sh
+python research/vertex_transfer_20261225/verify.py
+python research/contact_layers_20261225/verify.py --jobs 4
+python research/contact_layers_20261225/catalog.py
+```
+
+For the [earlier 37D refinement](research/nested_counts_37_20261225/), run `python research/nested_counts_37_20261225/verify.py --jobs 3` and `python research/nested_counts_37_20261225/dual.py`. The [distance obstruction](research/nested_counts_37_20261225/geometry.py) has a separate replay.
 
 Run the [original 25 December certificates](research/two_shells_20261225/) separately with `python research/two_shells_20261225/verify.py --jobs 4`.
 
@@ -330,7 +343,7 @@ The [root suite](run_all.py) covers the registered unrestricted certificates. Th
 | --- | --- |
 | [Constructions](constructions/) · [Research index](research/README.md) | Packing witnesses, search code, source reviews and unsuccessful approaches |
 | [Verifications](verifications/) · [Methods](METHODS_AND_EXPERIMENTS.md) | Proof packages, dependencies and replay instructions |
-| [December 25 bounds](research/two_shells_20261225/results.json) · [Unrestricted registry](RESULTS.json) · [Lattice bounds](LATTICE_UPPER_BOUNDS_9_48.json) | Machine-readable upper bounds with their own release dates |
+| [9–48D bounds](research/contact_layers_20261225/results.json) · [Two-shell bounds through 96D](research/two_shells_20261225/results.json) · [Unrestricted registry](RESULTS.json) · [Lattice bounds](LATTICE_UPPER_BOUNDS_9_48.json) | Machine-readable upper bounds with their own release dates |
 | [History](HISTORY.md) · [Earlier release notes](RELEASE_NOTES_20261117.md) | Previous bounds, intermediate proofs and audit notes |
 
 <a id="research-tools"></a>

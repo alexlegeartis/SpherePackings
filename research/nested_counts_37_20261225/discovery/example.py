@@ -34,10 +34,10 @@ def factors():
             ]
         )
         M = np.array(mp.cholesky(K).tolist(), float)
-        M *= comb(np.arange(len(M)) + 34 + 2 * k, np.arange(len(M)))[:, None]
+        M *= comb(np.arange(len(M)) + (dim - 3) + 2 * k, np.arange(len(M)))[:, None]
         # Mix columns in a stable basis
         x = np.linspace(-0.9, 0.5, 201)
-        T = s.geg(37 + 2 * k, 24 - k, x)[:, : 25 - k] @ M
+        T = s.geg(dim + 2 * k, deg - k, x)[:, : (deg + 1) - k] @ M
         _, _, V = np.linalg.svd(
             T * ((1 - x * x) ** (k * 0.5 + 4))[:, None], full_matrices=False
         )
@@ -76,11 +76,13 @@ def jac(tx, L, grad=True):
         z = (1 - u * u) * (1 - v * v)
         g = t - u * v
         H = [np.ones_like(u), g]
-        for k in range(1, 24):
-            H.append(((2 * k + 34) * g * H[-1] - k * z * H[-2]) / (k + 34))
+        for k in range(1, deg):
+            H.append(
+                ((2 * k + (dim - 3)) * g * H[-1] - k * z * H[-2]) / (k + (dim - 3))
+            )
         for k, h in enumerate(H):
-            U = s.geg(37 + 2 * k, 24 - k, u)[..., : 25 - k]
-            V = s.geg(37 + 2 * k, 24 - k, v)[..., : 25 - k]
+            U = s.geg(dim + 2 * k, deg - k, u)[..., : (deg + 1) - k]
+            V = s.geg(dim + 2 * k, deg - k, v)[..., : (deg + 1) - k]
             F = U @ L[k]
             D = V @ L[k]
             val += h * np.sum(F * D, axis=1)
@@ -105,7 +107,7 @@ def dat(tx, px, L, grad=True):
     else:
         val = out
     val[: len(tx)] += 3 * b11
-    val[len(tx) :] += 1 + 2 * b01 + b11 + s.geg(37, len(a), px)[:, 1:] @ a
+    val[len(tx) :] += 1 + 2 * b01 + b11 + s.geg(dim, len(a), px)[:, 1:] @ a
     if grad:
         return val, J
     return val
@@ -114,8 +116,8 @@ def dat(tx, px, L, grad=True):
 def unpack(u):
     pos = 0
     ans = []
-    for k in range(25):
-        n = 25 - k
+    for k in range((deg + 1)):
+        n = (deg + 1) - k
         ans.append(u[pos : pos + n * n].reshape(n, n))
         pos += n * n
     return ans
@@ -131,12 +133,12 @@ def origin(L):
 
 def newbasis(c, px, ex):
     out = []
-    for k in range(25):
-        V = s.geg(37 + 2 * k, 24 - k, px)[:, : 25 - k]
+    for k in range((deg + 1)):
+        V = s.geg(dim + 2 * k, deg - k, px)[:, : (deg + 1) - k]
         diag = np.linalg.norm(V @ L[k], axis=1)
         wt = 1 / (diag + 1e-14)
         if k == 0:
-            V = np.vstack([V, np.ones(25)])
+            V = np.vstack([V, np.ones((deg + 1))])
             wt = np.r_[wt, 0.001]
         A = V * wt[:, None]
         _, D, W = np.linalg.svd(A, full_matrices=False)
@@ -171,9 +173,9 @@ def piv(C, d):
 
 
 def project(y, J, basis, f, reg, frac, slack):
-    """Regularized least-norm step with 25 additional origin constraints."""
-    E = np.zeros((25, len(f)))
-    E[:, :625] = np.tile(np.eye(25), 25)
+    """Regularized least-norm step with one origin constraint per column."""
+    E = np.zeros(((deg + 1), len(f)))
+    E[:, : (deg + 1) ** 2] = np.tile(np.eye((deg + 1)), (deg + 1))
     J = np.vstack([J, E, -E])
     og = unpack(f)[0].sum(axis=0) - L[0].sum(axis=0) * (1 + frac)
     y = np.r_[y, og - slack, -og - slack]
@@ -209,11 +211,13 @@ def calc(tx, B):
         z = (1 - u * u) * (1 - v * v)
         g = t - u * v
         H = [np.ones_like(u), g]
-        for k in range(1, 24):
-            H.append(((2 * k + 34) * g * H[-1] - k * z * H[-2]) / (k + 34))
+        for k in range(1, deg):
+            H.append(
+                ((2 * k + (dim - 3)) * g * H[-1] - k * z * H[-2]) / (k + (dim - 3))
+            )
         for k, h in enumerate(H):
-            U = s.geg(37 + 2 * k, 24 - k, u)[..., : 25 - k]
-            V = s.geg(37 + 2 * k, 24 - k, v)[..., : 25 - k]
+            U = s.geg(dim + 2 * k, deg - k, u)[..., : (deg + 1) - k]
+            V = s.geg(dim + 2 * k, deg - k, v)[..., : (deg + 1) - k]
 
             def sq(y):
                 return np.sum(y * y, axis=1)
@@ -256,7 +260,7 @@ def run(c, N, reg, frac, name, steps=40):
         tx = np.unique(np.vstack([tx, dat0["tx"]]), axis=0)
         px = np.unique(np.r_[px, dat0["px"]])
     norm = calc(np.vstack([tx, np.c_[px, px, np.ones(len(px))]]), B)
-    scale = np.r_[np.full(len(tx), 3e-10), np.full(len(px), 2e-5)]
+    scale = np.r_[np.full(len(tx), 2 * tmargin), np.full(len(px), 2e-5)]
     print("start", len(tx), time.time() - st, flush=True)
     act = np.array([], int)
     for i in range(steps):
@@ -269,7 +273,7 @@ def run(c, N, reg, frac, name, steps=40):
         idx = np.r_[ids, len(tx) + pids]
         v, J = dat(tx[ids], px[pids], unpack(f))
         v += scale[idx] * 0.52
-        raw, dx, num, worst = project(v, J, B, f, reg, frac, 1.0)
+        raw, dx, num, worst = project(v, J, B, f, reg, frac, slack)
         act = idx[raw[raw < len(idx)]]
         print(
             i,
@@ -325,7 +329,7 @@ def locate(x, f, c, limit=240):
         )
         if max(A @ r.x - b) > 1e-9:
             continue
-        if raw(r.x)[0] < 1.0e-10:
+        if raw(r.x)[0] < (tmargin if batch else 1.0e-10):
             res.append(np.sort(np.cos(r.x)))
     return np.unique(np.array(res).reshape(-1, 3).round(10), axis=0)
 
@@ -345,7 +349,7 @@ def export(f, c, dest):
         N = len(g)
         vals = mp.matrix(
             [
-                [mp.mpf(float(x)) / math.comb(34 + 2 * k + i, i) for x in row]
+                [mp.mpf(float(x)) / math.comb((dim - 3) + 2 * k + i, i) for x in row]
                 for i, row in enumerate(g)
             ]
         )
@@ -384,6 +388,15 @@ def go(c, name, frac, reg, prec):
         if need:
             probes = oracle(c, f, name)
             print("oracle", len(probes), round(time.time() - st, 2), flush=True)
+            if batch and len(probes) < 90:
+                report = subprocess.run(
+                    [checker, "--cert", name + ".json"], capture_output=True, text=True
+                )
+                if (
+                    report.returncode == 0
+                    and "C11_INDEPENDENT_CHECK PASS" in report.stdout
+                ):
+                    return
             if not len(probes):
                 return
             if len(probes) > 500:
@@ -399,12 +412,12 @@ def go(c, name, frac, reg, prec):
         A = y[: len(tx)]
         P = y[len(tx) :]
         # raise margins in extrapolation bands
-        width = 1.5e-10 + prec * np.minimum(tn, 1e2)
+        width = tmargin + prec * np.minimum(tn, 1e2)
         ids = np.unique(np.r_[aid, np.argsort((A + width) / tn)[-310:]])
         pids = np.unique(np.r_[pid, np.argsort((P + 1e-5) / pn)[-80:]])
         v, J = dat(tx[ids], px[pids], unpack(f))
         v += np.r_[width[ids], np.full(len(pids), 1.1e-5)]
-        raw, dx, num, worst = project(v, J, B, f, reg, frac, 1.0)
+        raw, dx, num, worst = project(v, J, B, f, reg, frac, slack)
         aid = ids[raw[raw < len(ids)]]
         pid = pids[raw[(raw >= len(ids)) & (raw < len(ids) + len(pids))] - len(ids)]
         print(
@@ -477,20 +490,34 @@ def build_scanner(directory):
 
 
 def main():
+    global dim, deg, tmargin, slack, batch, checker
     global d, a, b00, b01, b11, L, scanner, fun
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("seed", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("--cap", type=float, default=0.50022)
     parser.add_argument("--growth", type=float, default=0.0051)
+    parser.add_argument(
+        "--batch",
+        action="store_true",
+        help="Use dimension-dependent scaling and a seed from the contact-layer index",
+    )
     args = parser.parse_args()
+    batch = args.batch
     raw = args.seed.read_bytes()
-    if (
+    if batch:
+        index = HERE.parents[1] / "contact_layers_20261225" / "seeds.json"
+        if hashlib.sha256(raw).hexdigest() not in {
+            row["sha256"] for row in json.loads(index.read_text())
+        }:
+            parser.error("Use a seed listed in seeds.json")
+    elif (
         hashlib.sha256(raw).hexdigest()
         != "b864d9dd8c83178d375feaffdc10aa85b826931bbb0ba4506b7434622f07b585"
     ):
         parser.error("Use the pinned Calistra 37D certificate")
     d = json.loads(raw)
+    dim, deg = d["dim"], d["d_bv"]
 
     def number(v):
         return sum(map(float.fromhex, v))
@@ -498,9 +525,30 @@ def main():
     a = np.array(list(map(number, d["a"])))
     b00, b01, b11 = map(number, d["b"].values())
     L = factors()
+    tmargin, slack = 1.5e-10, 1.0
+    if batch:
+        ratio = origin(L) / 18e6
+        tmargin = max(7e-12, min(1e-6, 1.5e-10 / ratio**1.15))
+        slack = ratio**0.5
     with tempfile.TemporaryDirectory() as tmp:
         directory = Path(tmp)
         scanner = build_scanner(directory)
+        if batch:
+            checker = directory / "check"
+            subprocess.run(
+                [
+                    "cc",
+                    "-O3",
+                    "-std=c11",
+                    "-ffp-contract=off",
+                    "-fno-fast-math",
+                    HERE.parent / "calistra/bv3_c11_verifier.c",
+                    "-lm",
+                    "-o",
+                    checker,
+                ],
+                check=True,
+            )
         lib = directory / "grad.so"
         subprocess.run(
             [
@@ -510,6 +558,8 @@ def main():
                 "-ffast-math",
                 "-shared",
                 "-fPIC",
+                f"-DDIM={dim}",
+                f"-DDEG={deg}",
                 HERE / "grad.cpp",
                 "-o",
                 lib,
@@ -520,8 +570,11 @@ def main():
         fun.argtypes = [ct.c_void_p] * 3
         fun.restype = ct.c_double
         name = str(directory / "candidate")
-        run(args.cap, 31, 1e-10, args.growth, name)
-        go(args.cap, name, args.growth, 1e-10, 1e-7)
+        if batch:
+            run(args.cap, 22, 1e-10, args.growth, name, 32)
+        else:
+            run(args.cap, 31, 1e-10, args.growth, name)
+        go(args.cap, name, args.growth, 1e-10, 2e-7 if batch else 1e-7)
         with args.output.open("xb") as stream:
             stream.write(Path(name + ".json").read_bytes())
     print("Search complete. Replay the candidate with the unmodified C11 checker.")

@@ -6,6 +6,10 @@ Each entry describes the results and comparisons available at the time. Later co
 
 ## December 2026
 
+### 25 December · 42 unrestricted upper bounds
+
+The [complete comparison](research/contact_layers_20261225/BOUNDS.md) separates decreases against the dated Cohn listing from gains over previous project results. The [Voronoi proof](research/vertex_transfer_20261225/) uses all flags at a common Delaunay simplex. The [39 higher-dimensional certificates](research/contact_layers_20261225/) include independent outer angular blocks, widened spherical code bounds and degree-135 radial fits.
+
 ### 25 December · near-contact counts in 37D
 
 [Nine spherical certificates](research/nested_counts_37_20261225/) improve the 37D two-shell bound below by 0.318241%. A finite dual certificate limits further gains from the same radial program to less than 0.002%.

@@ -20,13 +20,13 @@ if not __debug__:
     raise RuntimeError("Run without -O or -OO")
 
 
-def parameters(row):
+def parameters(row, n=37, directory=HERE):
     """Recover the exact code cap from the checker's hexadecimal input."""
-    path = HERE / "caps" / row["file"]
+    path = directory / "caps" / row["file"]
     raw = path.read_bytes()
     assert sha256(raw).hexdigest() == row["sha256"]
     data = json.loads(raw)
-    assert data["dim"] == 37 and data["d_bv"] == 24
+    assert data["dim"] == n and (n != 37 or data["d_bv"] == 24)
     cap = base.rational(float.fromhex(data["s0_hex"]))
     assert cap == Q(row["cap"]) and Q(1, 2) < cap < Q(3, 4)
     assert type(row["count"]) is int and row["count"] > 0
@@ -35,13 +35,13 @@ def parameters(row):
     return path, tau, row["count"]
 
 
-def check_codes(rows, jobs):
+def check_codes(rows, jobs, n=37, directory=HERE):
     src = HERE / "calistra" / "bv3_c11_verifier.c"
     assert (
         sha256(src.read_bytes()).hexdigest()
         == "2d2675e1eb171aa4d8501f307c9955c95eca46b11024680e3bbc32d7461e13ea"
     )
-    codes = [parameters(r) for r in rows]
+    codes = [parameters(r, n, directory) for r in rows]
     with tempfile.TemporaryDirectory() as tmp:
         exe = Path(tmp) / "bv3"
         subprocess.run(
@@ -67,7 +67,9 @@ def check_codes(rows, jobs):
                 text=True,
             )
             assert (
-                report.returncode == 0 and "C11_INDEPENDENT_CHECK PASS" in report.stdout
+                report.returncode == 0
+                and "C11_INDEPENDENT_CHECK PASS" in report.stdout
+                and f" dim={n} " in report.stdout
             ), (report.stdout + report.stderr)
             return f"PASS {path.name}  v < {tau}  count <= {count}"
 

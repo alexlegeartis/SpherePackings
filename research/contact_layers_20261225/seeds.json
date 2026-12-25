@@ -1,0 +1,142 @@
+[
+  {
+    "dimension": 13,
+    "seed": "kissing-upper-bounds/wave4/certs/kissing_d13.cert.json",
+    "sha256": "1e6fcbefd875d0f6df030010a16ee2c5512133210a78bc6c3f708953cc19cab5"
+  },
+  {
+    "dimension": 14,
+    "seed": "kissing-upper-bounds/certs/kissing_d14.cert.json",
+    "sha256": "d8bb7bb92a551ce8172a6643d59bb78b66ce49b5da519c83b879e76cd44c5e4f"
+  },
+  {
+    "dimension": 15,
+    "seed": "kissing-upper-bounds/wave2/certs/kissing_d15.cert.json",
+    "sha256": "dc5b682f377ceeeb82fb82b1f109d9809d0a79fa4a8abbcdc1bf16f79146a6bb"
+  },
+  {
+    "dimension": 16,
+    "seed": "kissing-upper-bounds/wave4/certs/kissing_d16.cert.json",
+    "sha256": "4bea4a483b2191402433ffa61c52d28d22dc0cc26f69f1f805889769f3ecf201"
+  },
+  {
+    "dimension": 17,
+    "seed": "kissing-upper-bounds/wave4/certs/kissing_d17.cert.json",
+    "sha256": "a98821ce193a23d82b9bd6301d7fec840a1cb85edfddbb39ebe698df75fffe0b"
+  },
+  {
+    "dimension": 18,
+    "seed": "kissing-upper-bounds/wave4/certs/kissing_d18.cert.json",
+    "sha256": "506fe037cb65b780fdab710c4ef0880ae3f4dc65ba0c3c65ccad4a6e69892aa2"
+  },
+  {
+    "dimension": 19,
+    "seed": "kissing-upper-bounds/wave4/certs/kissing_d19.cert.json",
+    "sha256": "2d5f95753539c738509853168f7b777e49e26d0d094b09fb22b35eb1504e338f"
+  },
+  {
+    "dimension": 20,
+    "seed": "kissing-upper-bounds/certs/kissing_d20.cert.json",
+    "sha256": "f8bda304b9e222ccb56375bf64efa875f97cbe76ec45ffd06cd48a0e22473eb7"
+  },
+  {
+    "dimension": 21,
+    "seed": "kissing-upper-bounds/certs/kissing_d21.cert.json",
+    "sha256": "17ad6e41d178970114797eee62e54333d83644ce1be8d12f3eeb0fb2552b0edb"
+  },
+  {
+    "dimension": 22,
+    "seed": "kissing-upper-bounds/certs/kissing_d22.cert.json",
+    "sha256": "f1227990f6cc6fc6ecdebb1737c3bed49c6bebcf1d34418bcf30a45707ec583f"
+  },
+  {
+    "dimension": 23,
+    "seed": "kissing-upper-bounds/certs/kissing_d23.cert.json",
+    "sha256": "5fd03d70509190dd7281b4b9c7bbeed43a3e89602a790de7541ab79ffb1a76c4"
+  },
+  {
+    "dimension": 25,
+    "seed": "kissing-upper-bounds/certs/kissing_d25.cert.json",
+    "sha256": "1de08fcc8e13e61453f483ab109b5c4c6d8f8dae4dcab0978a21b6fe2d17148b"
+  },
+  {
+    "dimension": 26,
+    "seed": "kissing-upper-bounds/certs/kissing_d26.cert.json",
+    "sha256": "bad3ba2c570743d756fa0682f737714a22ab23578309000a7abcf1810f6eea41"
+  },
+  {
+    "dimension": 27,
+    "seed": "kissing-upper-bounds/wave2/certs/kissing_d27.cert.json",
+    "sha256": "8d0ed0e00d6ac6c8ed636bdcaeac1853c6057dee2c8418ba0d208d43c103e583"
+  },
+  {
+    "dimension": 28,
+    "seed": "kissing-upper-bounds/wave3/certs/kissing_d28.cert.json",
+    "sha256": "0672f8f80661f486b2d2885aac9448933bd887eed63801053d7ef8840877dd4a"
+  },
+  {
+    "dimension": 29,
+    "seed": "kissing-upper-bounds/wave2/certs/kissing_d29.cert.json",
+    "sha256": "9516cb9406698dcfa40364ffe081a5cca784b15c19625d6bf2f2973a69dd4a64"
+  },
+  {
+    "dimension": 30,
+    "seed": "kissing-upper-bounds/wave2/certs/kissing_d30.cert.json",
+    "sha256": "3ccfb81ed2d518377eaa10fc51c24fbcbe934a5893ac76e44a7feb6eb9763105"
+  },
+  {
+    "dimension": 31,
+    "seed": "kissing-upper-bounds/wave3/certs/kissing_d31.cert.json",
+    "sha256": "f10932cfa9f4f93a9538939be696c32d8ec3f341ca8da72705723746d17644ec"
+  },
+  {
+    "dimension": 32,
+    "seed": "kissing-upper-bounds/wave2/certs/kissing_d32.cert.json",
+    "sha256": "0d8477308ce54126aa824952a6ef15536f3a40b69a11b19989d1bb1c672f2646"
+  },
+  {
+    "dimension": 33,
+    "seed": "kissing-upper-bounds/wave2/certs/kissing_d33.cert.json",
+    "sha256": "0ec5708ddd528912c7e2b53b93f8ba9f697d6767749eac95ca9696bbb6d7c0ca"
+  },
+  {
+    "dimension": 34,
+    "seed": "kissing-upper-bounds/wave2/certs/kissing_d34.cert.json",
+    "sha256": "aa45a758ad493cc8515902946bb5e4d7b1c47ef7ebfdce61ee8199b90942c516"
+  },
+  {
+    "dimension": 35,
+    "seed": "kissing-upper-bounds/wave2/certs/kissing_d35.cert.json",
+    "sha256": "3c3b95d31696c5b0ff0509d9a515dfcc42dcdda16528b98646f38b78ec56aa78"
+  },
+  {
+    "dimension": 36,
+    "seed": "kissing-upper-bounds/wave2/certs/kissing_d36.cert.json",
+    "sha256": "5c860b357cda6cb8d903368a43a8f0e8f87d96630e8e4f69a10da2df205066fa"
+  },
+  {
+    "dimension": 37,
+    "seed": "kissing-upper-bounds/wave4/certs/kissing_d37.cert.json",
+    "sha256": "b864d9dd8c83178d375feaffdc10aa85b826931bbb0ba4506b7434622f07b585"
+  },
+  {
+    "dimension": 38,
+    "seed": "kissing-upper-bounds/wave3/certs/kissing_d38.cert.json",
+    "sha256": "497e6ad4c2aedd7335ce3d84e6f0b7ee01bbe25b79eb2fb7b21a47c5b0805933"
+  },
+  {
+    "dimension": 39,
+    "seed": "kissing-upper-bounds/wave4b/certs/kissing_d39.cert.json",
+    "sha256": "65eac5a7f52ffa8859338c83e5b38a0537f15f0536cc98f245c62d856f35bcf5"
+  },
+  {
+    "dimension": 40,
+    "seed": "kissing-upper-bounds/wave4/certs/kissing_d40.cert.json",
+    "sha256": "5fe0ac80fe1b2a89e8eaea1f94ac02e3c2de83d22876037801e444311fc09504"
+  },
+  {
+    "dimension": 41,
+    "seed": "kissing-upper-bounds/wave4/certs/kissing_d41.cert.json",
+    "sha256": "57ca99728be4cd81d87be64da15e8dc7a5634b9daa724f254d64a0769e2c6cca"
+  }
+]

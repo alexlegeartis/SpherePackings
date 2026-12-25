@@ -31,7 +31,7 @@ def cross(n, c, w, k):
     return P
 
 
-def mixed(short, between, R, F, j, k):
+def mixed(short, between, R, F, j, k, outer=None):
     """Prove the cyclic sign when exactly one or two sides are long."""
     assert 0 < j < len(R) - 1
     b = R[j]
@@ -43,6 +43,7 @@ def mixed(short, between, R, F, j, k):
 
     A = arb_poly(short)
     B = arb_poly(between)
+    D = arb_poly(outer) if outer is not None else None
 
     def val(p, y):
         m = y.mid()
@@ -70,7 +71,11 @@ def mixed(short, between, R, F, j, k):
             )
             # Enclose Y + D * Z from above, discarding a negative last term.
             Y = val(B, alpha)
-            Z = val(B, beta) if case == 1 else k * k * val(A, beta)
+            Z = (
+                val(B, beta)
+                if case == 1
+                else (k * k * val(A, beta) if D is None else val(D, beta))
+            )
             if not Z < 0:
                 Y += arb(phi(T - 1) - phi(T * (1 + l) - 1)).exp() * Z
             # The global sign of the first polynomial suffices in this case.
