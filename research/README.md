@@ -23,7 +23,7 @@ stronger result replaces their leaderboard entry.
 
 ## Lower bounds of 25 December 2026
 
-- [Exact replay of Kummer’s eight translates in 26D](kummer26_20261225/), with the minimum checked over all translates.
+- [Exact replay of Kummer’s eight translates in 26D](kummer26_20261225/), with the minimum checked over all translates and a [proof of strict local optimality in every fixed finite supercell](kummer26_20261225/RIGIDITY.md).
 - [Two MW92 triangles in 87D](mw92_triangles_20261225/), a six-translate packing improving the unrestricted bound by 0.745027283%.
 - [MW92 disphenoid section in 89D](mw92_disphenoid_20261225/), a 0.721684648% lattice gain. The unrestricted bound is unchanged.
 

@@ -30,6 +30,6 @@ On a grid of denominator $D=2\cdot10^7$ each coordinate error is at most $50/D$,
 
 The period covolume is $2^{38}\cdot4\cdot 2h=2^{41}h$. With eight centers and radius $\sqrt8$, this gives $8(\sqrt8)^{26}/(2^{41}h)=2/h$. The centers include zero and fail closure under doubling. Twice the second center has last coordinate $-2B$, forcing the fourth representative and no final generator. Its penultimate discrepancy is $2A$, which is not a multiple of four.
 
-## Deformation test
+## Local optimality
 
-A numerical linearization allowed the seven independent shifts and the two final period generators to move, keeping the horizontal lattice fixed. It found no first-order decrease of period area. Allowing a common horizontal displacement and opposite slips in the middle two colors of each four-color layer also gave no denser configuration. These are search observations and give no optimality theorem.
+The [rigidity proof](RIGIDITY.md) establishes a strict local density maximum for every fixed finite supercell, with all period generators and all centers free to vary. Its [verifier](rigidity.py) also requires python-flint 0.9.0. The theorem leaves open different configurations and gives no global upper bound.
