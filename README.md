@@ -134,8 +134,7 @@ In **34D** two near-contact counts give **<0.000062550261041083**. In **37D** a 
 | 49–58 | 9 improvements, maximum **8.807348%** in 55D. The [51D certificate](verifications/general51_jointp6_20261117/) remains stronger. | [Earlier project certificates](NUMERICAL_BENCHMARKS49_96.md#certified-results-compared-with-these-numerical-benchmarks) |
 | 59–96 | 38 certified bounds **9.22–16.26%** below the numerical values | [Numerical benchmarks from 2020](NUMERICAL_BENCHMARKS49_96.md), with no prior certificate implied |
 
-<details>
-<summary>Earlier 4–7D, 9–23D and 25–48D certificates and historical gains</summary>
+### Earlier 4–7D, 9–23D and 25–48D certificates and historical gains
 
 This table preserves the December 14 refinements in 4–7D and the [December 12 compact profiles](research/compact_profiles_20261212/) in 9–23D and 25–48D. See the [original registry](RESULTS.md) for the earlier 4–7D values.
 
@@ -189,14 +188,9 @@ This table preserves the December 14 refinements in 4–7D and the [December 12 
 
 The 4–7D proofs use Li’s cropped-cell bounds. The [9D certificate](research/compact_profiles_20261212/PROOF.md) uses a published average neighbor count. The 16D replay checks its spherical count locally. See the [continuum framework](https://arxiv.org/abs/2206.15373) and each package’s assumptions.
 
-</details>
-
 ## Lattice-only lower bounds
 
 The [1–48D](LATTICE_LOWER_BOUNDS_1_48.md) and [49–96D](LATTICE_LOWER_BOUNDS_49_96.md) catalogs give exact center densities. In 29D the unrestricted packing has center density 1, above the lattice value √(2/3). In 38D one lattice achieves both lower bounds.
-
-<details>
-<summary>Lattice improvements by dimension and construction</summary>
 
 <!-- lattice-lower-1-96:start -->
 ## Lattice-only lower bounds in 1D–96D
@@ -270,15 +264,12 @@ notes and exact center densities. The comparisons do not establish global
 optimality or exhaustive historical priority.
 <!-- lattice-lower-1-96:end -->
 
-</details>
-
 <!-- lattice-upper-20261116:start -->
 ## Lattice-only upper bounds
 
 Across Zubrilina’s 36 benchmark dimensions, the [9–48D register](LATTICE_RESULTS.md) gives **35 smaller upper bounds** and a tie at the exact 24D optimum. The largest reduction is **0.383695% in 38D**.
 
-<details>
-<summary>Selected lattice bounds and reductions against Zubrilina</summary>
+### Selected lattice bounds and reductions against Zubrilina
 
 | Dimension | Project upper bound | Below Zubrilina’s 13–48D bound |
 |---:|---:|---:|
@@ -298,8 +289,6 @@ Across Zubrilina’s 36 benchmark dimensions, the [9–48D register](LATTICE_RES
 | 48 | **0.00000034507530298811410697** | 0.066706% |
 
 [Pinned benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) · [All 40 rows](LATTICE_UPPER_BOUNDS_9_48.json) · [Earlier project registry](LATTICE_RESULTS.json)
-
-</details>
 <!-- lattice-upper-20261116:end -->
 
 ## Reproduce
