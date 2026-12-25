@@ -52,8 +52,7 @@ The [1–96D catalog](LOWER_BOUNDS_1_96.md) includes published bounds and projec
 
 <a id="packing-11d"></a>
 
-<details>
-<summary>Project constructions and gains over historical lower bounds</summary>
+### Project constructions and gains over historical lower bounds
 
 | n | Comparison density / method | Our density / method | Increase |
 | ---: | --- | --- | ---: |
@@ -116,8 +115,6 @@ The [1–96D catalog](LOWER_BOUNDS_1_96.md) includes published bounds and projec
 **Scope:** Some rows are existence bounds, not explicit packings. Named comparisons include derived guarantees; they do not establish exhaustive priority. [Sources and exact gains](research/covering_and_deep_cosets_20261115/PRIORITY.md) · [Full audit and research notes](RELEASE_NOTES_20261117.md#packing-comparison-and-research-notes).
 
 **55D** also exceeds the [disputed printed figure](research/tilted55_20261116/PROOF.md#external-source-correction) by **12.23%**. The tables use the repaired lamination as the historical comparison. [Exact calculation](research/bw64_layers_20261212/SECTIONS.md)
-
-</details>
 
 <a id="registered-results"></a>
 
