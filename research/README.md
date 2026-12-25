@@ -1,9 +1,11 @@
 # Research index
 
 The [1–96D lower-bound table](../LOWER_BOUNDS_1_96.md) gives the current occupied-density floors.
-The current upper-bound leaderboard is [RESULTS.md](../RESULTS.md), generated
-from [RESULTS.json](../RESULTS.json). Each entry links to its certificate,
-normalization, dependencies and comparison sources.
+See the [25 December comparison](cohn_listing_20261225/) for external bounds through 48D.
+The [project upper-bound table](../README.md#general-upper-bounds) includes the
+December 4–7D refinements. The [registry](../RESULTS.md) retains the earlier
+4–7D certificates and the [compact profiles](compact_profiles_20261212/) in
+9–23D and 25–48D.
 
 A successful experiment enters a leaderboard only after a complete certificate
 replay and a documented comparison with the registered result. An improvement

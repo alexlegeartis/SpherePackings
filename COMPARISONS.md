@@ -1,6 +1,12 @@
 # Comparison sources and conventions
 
-**30 November 2026, live 4–7D comparison:** [Cohn now attributes the unrestricted bounds in dimensions 4–7 to Kevin Li](https://cohn.mit.edu/sphere-packing/#31). [This exterior-volume argument](research/voronoi_exterior_4_7_20261130/) gives slightly stronger derived bounds in all four dimensions, with Li’s pinned **truncated-cell** certificates as mathematical inputs. The [4D full-width exterior refinement](research/d4-full-width-exterior-20261130/), including the [sign-graph credit](research/d4-sign-graph-credit-20261130/), further strengthens the unrestricted 4D ceiling to **<0.628063471**. The [common Delaunay hinge refinement in 5–7D](research/delaunay-hinge-5-7-20261130/) further improves these three unrestricted rows. They are new repository guarantees, not entries already attributed to us by Cohn. Earlier comparison sections and the original certificate registry retain their historical scope.
+## December 2026
+
+The [25 December comparison](research/cohn_listing_20261225/) covers both of Cohn’s tables. The unrestricted upper bounds below are historical. The [project table](README.md#general-upper-bounds) includes the 14 December refinements in dimensions 4–7, while [RESULTS.md](RESULTS.md) retains the earlier registry entries for these dimensions. The lower bounds used to calculate historical gaps remain fixed.
+
+## November 2026
+
+**30 November 2026.** Cohn’s table then credited [Kevin Li](https://github.com/Felpix-Studios/sphere-packing/tree/c575eb63575aa1634cbf98afc3a47627136a9fce/preprints) in dimensions 4–7. [This exterior-volume argument](research/voronoi_exterior_4_7_20261130/) gives slightly stronger derived bounds in all four dimensions, with Li’s pinned **truncated-cell** certificates as mathematical inputs. The [4D full-width exterior refinement](research/d4-full-width-exterior-20261130/), including the [sign-graph credit](research/d4-sign-graph-credit-20261130/), further strengthens the unrestricted 4D ceiling to **<0.628063471**. The [common Delaunay hinge refinement in 5–7D](research/delaunay-hinge-5-7-20261130/) further improves these three unrestricted rows. They are new repository guarantees, not entries already attributed to us by Cohn. Earlier comparison sections and the original certificate registry retain their historical scope.
 
 **25 November 2026, 35D lattice and unrestricted lower bounds:** the [nonradical D6/E7 lift](research/e7_d6_nonradical_lift35_20261125/) has center density `8/sqrt(3)`, **15.470054%** above the [preceding lattice](research/e7_hermitian35_20261123/) and **63.299316%** above historical B35 from the [Nebe–Sloane catalogue](https://www.math.rwth-aachen.de/homes/Gabriele.Nebe/LATTICES/density.html). Existing registered upper-bound comparisons are unchanged.
 
@@ -134,14 +140,14 @@ identified as secondary comparisons in the construction package.
 
 ## Lower bounds
 
-- **4D:** the D4 lattice has density pi^2/16, as tabulated by [Cohn](https://cohn.mit.edu/sphere-packing/). This is the known construction, not an optimality claim for unrestricted packings.
+- **4D:** the D4 lattice has density π²/16. [Cohn’s 25 December table](research/cohn_listing_20261225/) lists this as the unrestricted optimum, citing Li and Jaswal.
 
 - **21D:** Chen, Hu, Li, Wang and Wu, [New Sphere Packings from the Antipode Construction](https://arxiv.org/abs/2505.02394v1), 2025. Center density 2^(-41)*3^(-23/2)*43^(21/2), as listed in Cohn's general-packing table. Multiply by 4^11*11!*pi^10/22! for density L.
 
 - **19D:** Chen, Hu, Li, Wang and Wu, [New Sphere Packings from the Antipode Construction](https://arxiv.org/abs/2505.02394v1), 2025. Center density 3^(-9) * 5^(-21/2) * 13^(19/2), as listed in Cohn's general-packing table. Multiply by the unit-ball volume 4^10*10!*pi^9/20! for the density L. This is a cited construction, not a new lower bound.
 
 - **20D:** Chen, Hu, Li, Wang and Wu, [New Sphere Packings from the Antipode Construction](https://arxiv.org/abs/2505.02394v1), 2025. Non-lattice periodic packing, five spheres per underlying lattice cell. Exact density L = (pi^10/10!) * 3^20/(2^10 * 5^(21/2)).
-- **48D:** Leech and Sloane, [Sphere packings and error-correcting codes](https://doi.org/10.4153/CJM-1971-081-3), Canadian Journal of Mathematics 23 (1971), 718–745. Extremal lattice packing density L = (3*pi/2)^24/24!. The attribution and center density are independently tabulated by Cohn (reference 21). Lattice constructions also supply lower bounds for unrestricted packings; they do not establish optimality among all packings.
+- **48D:** Leech and Sloane, [Sphere packings and error-correcting codes](https://doi.org/10.4153/CJM-1971-081-3), Canadian Journal of Mathematics 23 (1971), 718–745. Extremal lattice packing density L = (3*pi/2)^24/24!. The attribution and center density are independently tabulated by Cohn (reference 34 in the 25 December snapshot). Lattice constructions also supply lower bounds for unrestricted packings; they do not establish optimality among all packings.
 
 ## Previous upper bounds
 
@@ -149,7 +155,7 @@ identified as secondary comparisons in the construction package.
 
 **4D historical comparison:** Cohn–de Laat–Salmon, [Three-point bounds for sphere packing](https://arxiv.org/abs/2206.15373), supplies the earlier upper 0.6361073321551329 from Cohn's table. The new package also assumes four published near-neighbor average-degree bounds from [de Laat–de Oliveira Filho–Vallentin, Table 2](https://arxiv.org/pdf/1206.2608). See the 4D proof for exact thresholds and the limits of its independent computational audit.
 
-For dimensions 19, 20, 21 and 48, Cohn's table attributes its upper bounds to Afkhami-Jeddi, Cohn, Hartman, de Laat and Tajdini, [High-dimensional sphere packing and the modular bootstrap](https://arxiv.org/abs/2006.02560v2), JHEP 12 (2020), 066, [DOI](https://doi.org/10.1007/JHEP12(2020)066). The table's upward-rounded entries are 0.0098179551395438 (19D), 0.0071270536033763 (20D), 0.0051596603948176 (21D), and 0.0000004529067791 (48D). These concern unrestricted packing density, not a lattice-only bound. We use these published-table decimals, not the unknown exact optimum of the Cohn–Elkies optimization problem.
+For dimensions 19, 20, 21 and 48, the earlier Cohn table attributed its upper bounds to Afkhami-Jeddi, Cohn, Hartman, de Laat and Tajdini, [High-dimensional sphere packing and the modular bootstrap](https://arxiv.org/abs/2006.02560v2), JHEP 12 (2020), 066, [DOI](https://doi.org/10.1007/JHEP12(2020)066). The table's upward-rounded entries are 0.0098179551395438 (19D), 0.0071270536033763 (20D), 0.0051596603948176 (21D), and 0.0000004529067791 (48D). These concern unrestricted packing density, not a lattice-only bound. We use these published-table decimals, not the unknown exact optimum of the Cohn–Elkies optimization problem.
 
 ## Arithmetic and interpretation
 
@@ -305,7 +311,7 @@ These four entries improve the pinned Cohn upper table citing arXiv:2006.02560v2
 
 - 22D: known lower pi^(22/2)/Gamma(22/2+1) * (2^(-23) * 3^(-21/2) * 11^11); strict new upper 0.003653383161.
 - 23D: known lower pi^(23/2)/Gamma(23/2+1) * (2^(-34) * 3^(-12) * 23^(23/2)); strict new upper 0.002642540089.
-- 26D: known lower pi^13/(13!*sqrt(3)); strict new upper 0.0009746292767.
+- 26D used the lattice lower bound pi^13/(13!*sqrt(3)) and the strict upper bound 0.0009746292767. [Kummer’s packing](https://doi.org/10.5281/zenodo.25582915) subsequently improved the unrestricted lower bound.
 - 27D: known lower 2^28*pi^13*14!/(28!*sqrt(2)); strict new upper 0.0006864321082.
 
 ## Remaining 25–40D Gaussian cyclic certificates

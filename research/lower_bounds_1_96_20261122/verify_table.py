@@ -51,6 +51,16 @@ def build_table():
             source = cohn["source"] + "#data"
         add(n, center_squared, label, source)
 
+    # Cohn truncates Kummer's 26D center density with an ellipsis. Use
+    # only the displayed digits as a rational floor, never as an exact value.
+    snapshot = data("research/cohn_listing_20261225/snapshot.json")
+    cells, refs = snapshot["unrestricted_table"]["26"]
+    assert refs[0] == "30" and cells[1].endswith("…") and cells[2] == "8"
+    kummer = Fraction(cells[1][:-1])
+    assert kummer**2 > max(x[0] for x in candidates[26])
+    add(26, kummer**2, "Kummer (2026), eight translates",
+        "https://doi.org/10.5281/zenodo.25582915")
+
     # Constructed with 72(N-1)+1 centers in the axial supercell.
     n_layers = 14_784_265_480
     center_squared = (72 + Fraction(1, n_layers - 1))**2
@@ -356,12 +366,11 @@ def build_table():
     pi_lower, _ = pi_interval()
     lines = [
         "# Sphere-packing lower bounds in dimensions 1–96", "",
-        "[Cohn’s 1–48D unrestricted table](research/cohn_listing_20261128/) checked 28 November 2026 (Moscow time).", "",
-        "The table gives occupied-volume density floors. It uses Cohn’s literature table for",
-        "1–48D and replaces its bounds where this repository has verified improvements.",
-        "For 49–96D it uses the strongest checked constructions in the repository’s audit",
-        "and later certificates. The source coverage reflects the 22 November 2026 review.",
-        "The bounds in 1–3D, 8D and 24D are exact optima. The 55D lattice exceeds",
+        "[Cohn’s unrestricted table, 25 December 2026](research/cohn_listing_20261225/) · [Lattice catalog](LATTICE_LOWER_BOUNDS_1_48.md)", "",
+        "These lower bounds measure the occupied fraction of space. Cohn lists exact",
+        "optima in 1–4D, 8D and 24D. In 26D we use the printed digits of Kummer’s",
+        "center density as a lower bound. The 49–96D entries use the November review",
+        "and subsequent repository certificates. The 55D lattice exceeds",
         "the disputed Leterrier figure by 12.23%. Its proof gives the exact comparison.", "",
         "| Dimension | Occupied density at least | Construction or source |",
         "|---:|---:|---|",
