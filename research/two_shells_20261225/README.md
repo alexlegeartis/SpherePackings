@@ -1,5 +1,7 @@
 # Unrestricted upper bounds in 84 dimensions
 
+**Later 37D result.** [Nine nested counts](../nested_counts_37_20261225/) lower the 37D endpoint in this release by a further 0.318241%.
+
 **25 December 2026.** The new certificates apply to arbitrary sphere packings. They include 34 two-shell kernels and 50 refinements or extensions of the [one-shell method](../compact_profiles_20261212/). None uses an external neighbor count.
 
 [All bounds and comparisons](BOUNDS.md) · [Proof](PROOF.md) · [Rational inputs](certificates/) · [Results and hashes](results.json) · [Verification log](replay.log)

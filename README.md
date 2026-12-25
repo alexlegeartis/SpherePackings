@@ -28,6 +28,7 @@ The snapshot predates our [new unrestricted upper bounds](research/two_shells_20
 
 | Date in 2026 | Dimensions | Result |
 | --- | --- | --- |
+| 25 Dec | 37 | [Nine nested neighbor counts](research/nested_counts_37_20261225/) reduce the unrestricted upper bound to **<0.000020584246696046**, **0.343920%** below the value in Cohn’s table. |
 | 25 Dec | 10–15, 17–23, 25–50, 52–96 | [84 unrestricted upper bounds](research/two_shells_20261225/BOUNDS.md). In 55D the bound falls by **8.81%** to **<3.3132940774938e-8**. |
 | 14 Dec | 4–7 | Refined unrestricted upper bounds using [Voronoi flags in 4D and 5D](research/d4-d5-coupled-flag-exterior-20261214/), [coupled hinges in 6D](research/d6-coupled-hinge-exterior-20261214/) and [sliced flags in 7D](research/d7-sliced-flag-exterior-20261214/). |
 | 12 Dec | 9–23, 25–48 | [Compact cyclic profiles](research/compact_profiles_20261212/) lowered 37 of Kremer’s bounds and two earlier project bounds. |
@@ -121,11 +122,13 @@ The [1–96D catalog](LOWER_BOUNDS_1_96.md) includes published bounds and projec
 
 ## General upper bounds
 
-[All 84 new bounds](research/two_shells_20261225/BOUNDS.md) · [Two-shell proof](research/two_shells_20261225/PROOF.md) · [Verification instructions](research/two_shells_20261225/#replay)
+**37D update.** [Nine neighbor counts](research/nested_counts_37_20261225/) lower the earlier two-shell bound by **0.318241%**. A [dual certificate](research/nested_counts_37_20261225/dual.py) leaves less than 0.002% further improvement within this fixed radial program.
+
+[Original 84 bounds](research/two_shells_20261225/BOUNDS.md) · [Two-shell proof](research/two_shells_20261225/PROOF.md) · [Verification instructions](research/two_shells_20261225/#replay)
 
 | Dimensions | Result on 25 December | Comparison |
 | --- | --- | --- |
-| 10–15, 17–23, 25–48 | 37 improvements, median **0.008839%** and maximum **0.025761%** in 37D | [Cohn’s published table](research/cohn_listing_20261225/) |
+| 10–15, 17–23, 25–48 | 37 improvements, median **0.008839%** and maximum **0.343920%** in 37D | [Cohn’s published table](research/cohn_listing_20261225/) |
 | 49–58 | 9 improvements, maximum **8.807348%** in 55D. The [51D certificate](verifications/general51_jointp6_20261117/) remains stronger. | [Earlier project certificates](NUMERICAL_BENCHMARKS49_96.md#certified-results-compared-with-these-numerical-benchmarks) |
 | 59–96 | 38 certified bounds **9.22–16.26%** below the numerical values | [Numerical benchmarks from 2020](NUMERICAL_BENCHMARKS49_96.md), with no prior certificate implied |
 
@@ -315,7 +318,9 @@ python -m pip install -r requirements.txt
 python run_all.py
 ```
 
-Run the [25 December certificates](research/two_shells_20261225/) separately with `python research/two_shells_20261225/verify.py --jobs 4`.
+For the [37D refinement](research/nested_counts_37_20261225/), run `python research/nested_counts_37_20261225/verify.py --jobs 3` and `python research/nested_counts_37_20261225/dual.py`. The [distance obstruction](research/nested_counts_37_20261225/geometry.py) has a separate replay.
+
+Run the [original 25 December certificates](research/two_shells_20261225/) separately with `python research/two_shells_20261225/verify.py --jobs 4`.
 
 The [root suite](run_all.py) covers the registered unrestricted certificates. The [lattice replay](verifications/lattice/replay.py), individual packing constructions and later refinements have separate instructions. Follow the proof link for the result you want to check. The external comparisons use published values.
 

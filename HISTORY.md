@@ -6,6 +6,10 @@ Each entry describes the results and comparisons available at the time. Later co
 
 ## December 2026
 
+### 25 December · near-contact counts in 37D
+
+[Nine spherical certificates](research/nested_counts_37_20261225/) improve the 37D two-shell bound below by 0.318241%. A finite dual certificate limits further gains from the same radial program to less than 0.002%.
+
 ### 25 December · unrestricted upper bounds
 
 The [84 certificates](research/two_shells_20261225/) include two-shell kernels for 34 dimensions and one-shell profiles for another 50. They lower 37 entries from the snapshot below and nine previous project bounds in 49–58D. The [59–96D comparisons](research/two_shells_20261225/BOUNDS.md) use numerical targets.

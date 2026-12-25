@@ -1,6 +1,7 @@
 # Research index
 
 The [1–96D lower-bound table](../LOWER_BOUNDS_1_96.md) gives the current occupied-density floors.
+The [37D refinement](nested_counts_37_20261225/) uses nine near-contact counts and includes a dual bound on further radial gains.
 The [84 new unrestricted certificates](two_shells_20261225/) include 37 bounds below the values in Cohn’s table.
 See the [25 December comparison](cohn_listing_20261225/) for external bounds through 48D.
 The [project upper-bound table](../README.md#general-upper-bounds) includes the
