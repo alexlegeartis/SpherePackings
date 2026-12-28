@@ -11,7 +11,7 @@ This repository collects sphere packings, density bounds and reproducible proofs
 
 ## Comparison with Cohn’s tables
 
-On **28 December 2026**, [Henry Cohn’s unrestricted table](https://cohn.mit.edu/sphere-packing/) listed [J. Urban](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) for 31 upper bounds through 48D and this project for the other 11 open rows in that range. Our [42 new strict upper bounds](research/variable_poles_20261228/BOUNDS.md) improve both source endpoints in every one of those rows. The new results await independent review.
+On **28 December 2026**, [Henry Cohn’s unrestricted table](https://cohn.mit.edu/sphere-packing/) listed [J. Urban](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) for 31 upper bounds through 48D and this project for the other 11 open rows in that range. Our [42 current strict upper bounds](research/wide_stars_20261228/BOUNDS.md) improve both source endpoints in every one of those rows. The [latest 25 certificates](research/wide_stars_20261228/) lower the earlier project bounds by over 1% in 19 dimensions. The new results await independent review.
 
 The following credit counts refer to **25 December 2026**. Both tables end at 48D.
 
@@ -28,7 +28,8 @@ The 25 December table listed the exact unrestricted density **π²/16 in 4D** an
 
 | Date in 2026 | Dimensions | Result |
 | --- | --- | --- |
-| 28 Dec | 5–7, 9–23, 25–48 | [42 unrestricted upper bounds](research/variable_poles_20261228/) using variable pole vectors and a signed dihedral estimate. The largest relative decrease from the better previous endpoint is **0.180263% in 42D**. Among the 31 rows credited to Urban it is **0.104744% in 17D**. |
+| 28 Dec | 9, 11–23, 25–35 | [Wide weighted stars](research/wide_stars_20261228/) lower 25 unrestricted upper bounds from the previous release. The largest reduction is **7.316821% in 33D**. Among the rows credited to Urban the largest reduction from his endpoint is **4.797806% in 31D**. |
+| 28 Dec | 5–7, 9–23, 25–48 | [Earlier 42 unrestricted upper bounds](research/variable_poles_20261228/) using variable pole vectors and a signed dihedral estimate. |
 | 25 Dec | 12–23, 25–48 | [Weighted near neighbors](research/weighted_stars_20261225/) improve 36 unrestricted density upper bounds. The largest relative decrease is **0.875157% in 44D** and the largest absolute decrease is **0.000093630378971 in 15D**. |
 | 25 Dec | 26, 87, 89 | [Two triangles of MW92 normals](research/mw92_triangles_20261225/) improve the 87D unrestricted bound by **0.7450%**. A [disphenoid section](research/mw92_disphenoid_20261225/) improves the 89D lattice bound by **0.7216%**. An [exact replay of Kummer’s 26D packing](research/kummer26_20261225/) verifies the published result. |
 | 25 Dec | 5–7, 9–23, 25–48 | [42 unrestricted upper bounds](research/contact_layers_20261225/BOUNDS.md). The largest decrease against the earlier snapshot is **0.424488% in 34D**. |
@@ -123,9 +124,11 @@ The [1–96D catalog](LOWER_BOUNDS_1_96.md) includes published bounds and projec
 
 ## General upper bounds
 
-[All 42 bounds and comparisons](research/variable_poles_20261228/BOUNDS.md) · [Voronoi proof in 5–7D](research/variable_poles_20261228/EXTERIOR.md) · [Variable pole vectors in 9–23D and 25–48D](research/variable_poles_20261228/PROOF.md) · [Verification](research/variable_poles_20261228/#replay)
+[All 42 bounds and comparisons](research/wide_stars_20261228/BOUNDS.md) · [Wide stars and dual controls](research/wide_stars_20261228/PROOF.md) · [Variable pole vectors](research/variable_poles_20261228/PROOF.md) · [Voronoi proof in 5–7D](research/variable_poles_20261228/EXTERIOR.md) · [Verification](research/wide_stars_20261228/#replay)
 
-The 28 December certificates give **<0.1875350926174887 in 9D**, **<0.01752463019438733 in 17D** and **<0.0000004004279487472346 in 48D**. A [dual comparison in 26D](research/variable_poles_20261228/PROOF.md#5-an-all-degree-comparison-in-26d) separates the effect of freeing the pole direction from increasing the harmonic degree. The 39 higher-dimensional certificates replay entirely from this repository. The 5–7D proof uses Urban’s flag calculations and crop refinements based on Li’s and Hesse’s results.
+The current unrestricted upper bounds include **<0.01679173787977562 in 17D**, **<0.00016131475599756606 in 31D**, **<0.00008122418919806597 in 33D** and **<0.0000004004279487472346 in 48D**. The latest search optimizes the pole vector and neighbor matrices together over wider neighborhoods. In [nine dimensions](research/wide_stars_20261228/#radial-controls) finite dual certificates bound the best possible radial refit with the previous angular inputs, scale and degree limit.
+
+The 39 higher-dimensional certificates replay entirely from this repository. The 5–7D proof uses Urban’s flag calculations and crop refinements based on Li’s and Hesse’s results.
 
 ### Earlier unrestricted bounds
 
@@ -343,12 +346,12 @@ python -m pip install -r requirements.txt
 python run_all.py
 ```
 
-For the [28 December proofs](research/variable_poles_20261228/#replay) use python-flint 0.9.0, assertions enabled and a C11 compiler. The commands below check the comparison table, regression tests and 39 higher-dimensional proofs. [Add the pinned sp2 checkout](research/variable_poles_20261228/#include-5d-through-7d) to include 5–7D.
+For the [current proofs](research/wide_stars_20261228/#replay) use python-flint 0.9.0, assertions enabled and a C11 compiler. The commands below check the comparison table, regression tests and 39 higher-dimensional proofs. [Add the pinned sp2 checkout](research/wide_stars_20261228/#include-5d-through-7d) to include 5–7D.
 
 ```sh
-python research/variable_poles_20261228/catalog.py
-python research/variable_poles_20261228/tests.py
-python research/variable_poles_20261228/verify.py --jobs 4
+python research/wide_stars_20261228/catalog.py
+python research/wide_stars_20261228/tests.py
+python research/wide_stars_20261228/verify.py --jobs 4
 ```
 
 For the [36 weighted proofs](research/weighted_stars_20261225/) and the [preceding 42 bounds](research/contact_layers_20261225/), use Python with assertions enabled, python-flint 0.9.0 and a C11 compiler.
@@ -373,7 +376,7 @@ The [root suite](run_all.py) covers the registered unrestricted certificates. Th
 | --- | --- |
 | [Constructions](constructions/) · [Research index](research/README.md) | Packing witnesses, search code, source reviews and unsuccessful approaches |
 | [Verifications](verifications/) · [Methods](METHODS_AND_EXPERIMENTS.md) | Proof packages, dependencies and replay instructions |
-| [28 December bounds](research/variable_poles_20261228/results.json) · [Weighted bounds](research/weighted_stars_20261225/results.json) · [Earlier 9–48D bounds](research/contact_layers_20261225/results.json) · [Two-shell bounds through 96D](research/two_shells_20261225/results.json) · [Unrestricted registry](RESULTS.json) · [Lattice bounds](LATTICE_UPPER_BOUNDS_9_48.json) | Machine-readable upper bounds with their own release dates |
+| [Current bounds](research/wide_stars_20261228/results.json) · [Variable poles](research/variable_poles_20261228/results.json) · [Weighted bounds](research/weighted_stars_20261225/results.json) · [Earlier 9–48D bounds](research/contact_layers_20261225/results.json) · [Two-shell bounds through 96D](research/two_shells_20261225/results.json) · [Unrestricted registry](RESULTS.json) · [Lattice bounds](LATTICE_UPPER_BOUNDS_9_48.json) | Machine-readable upper bounds with their own release dates |
 | [History](HISTORY.md) · [Earlier release notes](RELEASE_NOTES_20261117.md) | Previous bounds, intermediate proofs and audit notes |
 
 <a id="research-tools"></a>

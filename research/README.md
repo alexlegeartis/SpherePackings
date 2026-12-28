@@ -1,7 +1,8 @@
 # Research index
 
 The [1–96D lower-bound table](../LOWER_BOUNDS_1_96.md) gives the current occupied-density floors.
-The [28 December certificates](variable_poles_20261228/) improve [42 unrestricted upper bounds through 48D](variable_poles_20261228/BOUNDS.md). They use a [signed dihedral estimate](variable_poles_20261228/EXTERIOR.md) and [variable pole vectors](variable_poles_20261228/PROOF.md) with an all-degree comparison in 26D.
+The [wide-star certificates](wide_stars_20261228/) improve 25 unrestricted upper bounds. The [combined 5–48D table](wide_stars_20261228/BOUNDS.md) covers 42 open dimensions. [Nine dual comparisons](wide_stars_20261228/#radial-controls) quantify the gains beyond refitting earlier radial coefficients.
+The [preceding 28 December certificates](variable_poles_20261228/) improve [42 unrestricted upper bounds through 48D](variable_poles_20261228/BOUNDS.md). They use a [signed dihedral estimate](variable_poles_20261228/EXTERIOR.md) and [variable pole vectors](variable_poles_20261228/PROOF.md) with an all-degree comparison in 26D.
 The [weighted neighborhood proofs](weighted_stars_20261225/) lower the unrestricted upper bounds in [36 dimensions](weighted_stars_20261225/BOUNDS.md) and certify limits of the scalar count method in 37D and 44D.
 The [preceding unrestricted table](contact_layers_20261225/BOUNDS.md) covers 42 open dimensions through 48D. See [the vertex argument](vertex_transfer_20261225/) in 5–7D and [the angular and radial certificates](contact_layers_20261225/) in 9–23D and 25–48D.
 The [earlier 37D refinement](nested_counts_37_20261225/) uses nine near-contact counts and includes a dual bound on further radial gains.
