@@ -1,0 +1,44 @@
+5–7D use the external crop inequalities documented in EXTERIOR.md.
+PASS 5D  density < 0.5041593560254094  exterior=171/20 ppm, short=29451, other=184
+PASS 6D  density < 0.4001728223184940  exterior=813/10 ppm, short=36853, other=300
+PASS 7D  density < 0.3161419217797720  exterior=925 ppm, short=10805, other=5438
+PASS 9D  density < 0.1875350926174887  angular=4836, star tests=67807, radial=114, center < 0.05685450551968521
+PASS 10D  density < 0.1387083867853542  angular=8895, star tests=68138, radial=87, center < 0.05439194679885205
+PASS 11D  density < 0.1035404839707872  angular=6170, star tests=30843, radial=103, center < 0.05495476396148342
+PASS 12D  density < 0.07691431992624738  angular=6275, star tests=29145, radial=101, center < 0.05760238487906448
+PASS 13D  density < 0.05732543201780953  angular=5659, star tests=24605, radial=86, center < 0.06295148458325608
+PASS 14D  density < 0.04266371158663210  angular=6311, star tests=29435, radial=61, center < 0.07119345380743168
+PASS 15D  density < 0.03165680284547461  angular=15551, star tests=29435, radial=101, center < 0.08299216275915725
+PASS 16D  density < 0.02327039735895243  angular=6228, star tests=29435, radial=63, center < 0.09888384407700642
+PASS 17D  density < 0.01752463019438733  angular=6741, star tests=35536, radial=122, center < 0.1243048134434591
+PASS 18D  density < 0.01270657706113393  angular=9082, star tests=20455, radial=123, center < 0.1546830594365097
+PASS 19D  density < 0.009094556792913448  angular=11914, star tests=9, radial=119, center < 0.1950717391074585
+PASS 20D  density < 0.006528818787544860  angular=7122, star tests=12, radial=142, center < 0.2529874167669484
+PASS 21D  density < 0.004772788730741803  angular=7013, star tests=12, radial=127, center < 0.3421562310816587
+PASS 22D  density < 0.003545851563473538  angular=14860, star tests=15, radial=132, center < 0.4810914842822491
+PASS 23D  density < 0.002575223088586520  angular=7307, star tests=15, radial=122, center < 0.6757951458105196
+PASS 25D  density < 0.001347392700081694  angular=6323, star tests=9, radial=124, center < 1.406871853126355
+PASS 26D  density < 0.0009461731139819323  angular=7650, star tests=9, radial=110, center < 2.029095905662358, three all-degree scalar controls
+PASS 27D  density < 0.0006607944880288227  angular=8210, star tests=9, radial=109, center < 2.964904152348430
+PASS 28D  density < 0.0004604985654467691  angular=16231, star tests=6, radial=107, center < 4.400868744493350
+PASS 29D  density < 0.0003246563114530708  angular=13429, star tests=6, radial=118, center < 6.723357837200950
+PASS 30D  density < 0.0002335048837802364  angular=15822, star tests=6, radial=118, center < 10.65485365481774
+PASS 31D  density < 0.0001693223416942673  angular=17664, star tests=9, radial=130, center < 17.30049254590586
+PASS 32D  density < 0.0001205518688839303  angular=15062, star tests=9, radial=100, center < 28.01531940064515
+PASS 33D  density < 0.00008763638763706411  angular=15654, star tests=12, radial=115, center < 47.02867476924068
+PASS 34D  density < 0.00006236179378378135  angular=8313, star tests=12, radial=111, center < 78.42224634315869
+PASS 35D  density < 0.00004321438277889603  angular=8301, star tests=12, radial=121, center < 129.1798463378963
+PASS 36D  density < 0.00002999166084159271  angular=10567, star tests=15, radial=115, center < 216.0945570153561
+PASS 37D  density < 0.00002053929536160968  angular=10548, star tests=30, radial=172, center < 361.5545614908694
+PASS 38D  density < 0.00001424348911682374  angular=15373, star tests=6, radial=140, center < 620.6738212240259
+PASS 39D  density < 0.00001001725856442233  angular=19241, star tests=9, radial=125, center < 1094.515528216904
+PASS 40D  density < 0.000007173705682390543  angular=19760, star tests=12, radial=132, center < 1990.080836949148
+PASS 41D  density < 0.000005037085863004593  angular=12534, star tests=12, radial=125, center < 3591.338868663881
+PASS 42D  density < 0.000003552337384603808  angular=17290, star tests=18, radial=144, center < 6587.350793820252
+PASS 43D  density < 0.000002561970413455653  angular=14394, star tests=15, radial=122, center < 12500.85532898757
+PASS 44D  density < 0.000001797746879936255  angular=9153, star tests=21, radial=142, center < 23345.21816564485
+PASS 45D  density < 0.000001244464801685802  angular=9062, star tests=15, radial=127, center < 43489.14626402844
+PASS 46D  density < 0.0000008587299614480057  angular=14128, star tests=6, radial=111, center < 81640.18353214458
+PASS 47D  density < 0.0000005824821387805991  angular=12447, star tests=9, radial=124, center < 152264.5722588966
+PASS 48D  density < 0.0000004004279487472346  angular=21049, star tests=12, radial=130, center < 290825.9181843595
+PASS 42 strict comparisons, including 31 Urban rows.
