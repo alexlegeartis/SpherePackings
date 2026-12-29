@@ -65,7 +65,7 @@ Both formal examples have $k=0$ at $a=0.05$, so they would require $T\le Z$.
 | count | 60,116,262 | 4,627,725 | 446,330,447 | 57,315,501 |
 | density | 15,102,393 | 1,271,821 | 630,902,257 | 652,868,328 |
 
-The first example fails both checks. The second passes the orthogonality bound and fails the representation bound. This distinguishes the two mechanisms. Their numerical effect on the optimum of an enlarged system is still unknown.
+The first example fails both checks. The second passes the orthogonality bound and fails the representation bound. This distinguishes the two mechanisms. The [joint class calculation](../joint_classes/README.md) implements weighted versions of these constraints, improves the general density bound, and gives a [new obstruction](../joint_classes/LIMIT.md) even with integer counts in each class.
 
 ## Reproduction
 

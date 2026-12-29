@@ -1,5 +1,7 @@
 # Upper bounds for arbitrary lattices in ten dimensions
 
+**Update.** The [joint class method](joint_classes/README.md) improves all ten bounds below. The original conventions and arithmetic on this page are used in its proof.
+
 This is a computer-assisted research argument. The mathematical input is the cyclic summation method of [J. Urban, The lattice sphere packing problem in dimension sixteen, section 3, Proposition 4](https://github.com/JUrban/hl-bw16-optimality/blob/6ed79913de70222b8ecdb5f67316003f019eb290/papers/lattice.pdf). We use its density specialization with no extra objective, change the dimension and scale, and verify all multiplicities without a rank cutoff. This file gives the proof and describes how to check the new data.
 
 **Claim.** For every full lattice in dimension 13, 14, 15, 17, 18, 19, 20, 21, 22 or 23, its sphere packing density is strictly below the decimal in the `upper` column of [results.csv](results.csv). No assumption about arithmetic, perfection or a gap between shells is needed. The decimals are rounded outwards. These bounds alone do not prove optimality.
