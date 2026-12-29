@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "dimension": 66,
+  "kind": "explicit nonlattice periodic",
+  "minimum_squared": 16,
+  "motif_size": 16,
+  "center_density": "2^30/(3*sqrt(3)+2*sqrt(7))",
+  "center_density_squared_lower": "1048197093752995895306511335618282435373727416917/100000000000000000000000000000000",
+  "occupied_density_floor": "3.00249012401015992745e-13",
+  "gain_percent_floor": 0.909166052991,
+  "gain_over_gamma72_floor": 32.121111929344,
+  "coarse_basis_indices": [
+    0,
+    1
+  ],
+  "intra_cell_checks": 12,
+  "near_intercell_checks": 128,
+  "tight_intra_cell_pairs_directed": 10,
+  "tight_near_intercell_pairs_directed": 14
+}

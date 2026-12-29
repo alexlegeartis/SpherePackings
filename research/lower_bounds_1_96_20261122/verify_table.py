@@ -288,6 +288,19 @@ def build_table():
     add(67, Fraction(229, 120)**67 / 100, "Gamma72 product-normal packing, 12 translates",
         "constructions/dim67/", "2.25740310941595e-13")
 
+    pack = "research/mw64_rhombus66_20261205"
+    rhombus = data(f"{pack}/results.json")
+    assert rhombus["dimension"] == 66 and rhombus["status"] == "PASS"
+    assert rhombus["minimum_squared"] == 16 and rhombus["motif_size"] == 16
+    center_sq_lb = Fraction(rhombus["center_density_squared_lower"])
+    # Exact center density is 2^30/(3 sqrt(3)+2 sqrt(7)).
+    # Check the rational lower bound directly by isolating sqrt(21).
+    gap = Fraction(2**60, center_sq_lb) - 55
+    assert gap > 0 and gap**2 > 144*21
+    assert center_sq_lb > max(r[0] for r in candidates[66])
+    add(66, center_sq_lb, "MW64 rhombus-cluster packing", f"{pack}/README.md",
+        rhombus["occupied_density_floor"])
+
     pack = "research/mw92_cyclic_93_96_20261128"
     mw92 = data(f"{pack}/results.json")
     assert mw92["minimum_squared"] == 16 and int(mw92["parent_covolume"]) == 47**7

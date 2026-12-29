@@ -29,9 +29,11 @@ The [38D triangular lift](research/e7_triangular38_20261212/) raises **both lowe
 
 [Displaced MW80 layers](research/mw80_tilt_20261212/) improve both bounds in **81D and 82D**. [New MW92 sections and projections](research/mw92_dual_20261212/) improve lattices in **86–89D** and unrestricted packings in **86D, 87D and 89D**.
 
+**5 December, 66D unrestricted:** [MW64 rhombus clusters](research/mw64_rhombus66_20261205/README.md) raise the preceding periodic bound by **0.909166%** at the same exact squared minimum 16. The construction uses sixteen translates per period and leaves the lattice-only bound unchanged.
+
 **4 December, upward extensions:** [Jet-parity layers in 65D and 66D](research/mw64_jet_parity_20261204/LAYERS_65_66.md) give unrestricted improvements of **132.40% in 65D** and **14.75% in 66D**. A separate lattice improves the 65D lattice bound by **64.33%**; the 66D lattice matches the previously checked section and does not change that row. The three improving constructions have exact squared minimum 16.
 
-**5 December, 65D and 66D lattices:** an [exact height-14 pairing certificate](research/mw64_height14_tilt_20261205/README.md) permits a larger MW64 layer tilt. It raises the preceding lattice density bounds by **4.70% in 65D** and **9.62% in 66D**, with exact squared minimum 16 in both dimensions. The unrestricted bounds are unchanged.
+**5 December, 65D and 66D lattices:** an [exact height-14 pairing certificate](research/mw64_height14_tilt_20261205/README.md) permits a larger MW64 layer tilt. It raises the preceding lattice density bounds by **4.70% in 65D** and **9.62% in 66D**, with exact squared minimum 16 in both dimensions. The unrestricted bounds were unchanged by those lattice constructions.
 
 **4 December, coupled dual bank:** [A smaller normal Gram](research/mw64_jet_parity_20261204/DUAL_NORM2_COUPLED.md) improves both 58D lower bounds by a further **14.29%** and both 59D lower bounds by a further **6.90%**. The same literal shortest vector certifies squared minimum 16 in both the orthogonal and coupled section families.
 
