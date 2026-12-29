@@ -1,5 +1,7 @@
 # A necessary short-vector count for a denser 23D optimum
 
+**Update.** The [stronger 23D tests](windows23/README.md) increase these four thresholds to 5,715, 5,337, 4,853 and 4,243. They also give a limitation of direct upper bounds for these counts and two additional geometric inequalities. The original argument and its certificates remain below.
+
 Normalize the squared minimum to 4, write $q(x)=x\cdot x$ and let $D$ be the Gram determinant. Count one line for each pair $\{\pm x\}$ of nonzero vectors, with distinct multiples counted separately. Define
 
 $$
