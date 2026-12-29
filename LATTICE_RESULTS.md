@@ -2,7 +2,7 @@
 
 ## Current lattice upper bounds in dimensions 9–48
 
-These bounds apply to every full-rank lattice packing in the stated dimension. They tighten **35 of 36** rows in N. Zubrilina’s *Lattice sphere-packing density bounds through dimension 48*, with equality in **24D**. The largest reduction against that benchmark is **0.383695% in 38D**. [Benchmark and pinned revision](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) · [Machine-readable bounds](LATTICE_UPPER_BOUNDS_9_48.json)
+These bounds apply to every full-rank lattice packing in the stated dimension. They tighten **35 of 36** rows in N. Zubrilina’s *Lattice sphere-packing density bounds through dimension 48*, with equality in **24D**. The largest reduction against that benchmark is **20.715140% in 17D**. [Benchmark and pinned revision](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) · [Machine-readable bounds](LATTICE_UPPER_BOUNDS_9_48.json)
 
 The prior project column uses the registry before the 22 November follow-ups. A dash indicates that the corresponding source has no entry. Density decimals are rounded upward. Each reduction divides the difference by its own baseline before rounding the percentage. [Prior registry](https://github.com/alexlegeartis/SpherePackings/blob/9a9851887da20ca75825342bfb09e8ab031f4153/LATTICE_RESULTS.json)
 
@@ -12,17 +12,17 @@ The prior project column uses the registry before the 22 November follow-ups. A 
 | 10 | — | — | **0.092021118431305557794** | — | — | [Published Hermite values](https://eprint.iacr.org/2026/2825) |
 | 11 | — | — | **0.060432660108165394377** | — | — | [Published Hermite values](https://eprint.iacr.org/2026/2825) |
 | 12 | — | — | **0.049454176624244055403** | — | — | [Published Hermite values](https://eprint.iacr.org/2026/2825) |
-| 13 | — | 0.042023513562577391279 | **0.042023513562577391279** | 8.0307e−636% | — | [Perfect determinant and Farey neighbors](verifications/lattice/perfect_determinant_13/) |
-| 14 | 0.034712755778000000000 | 0.033996879617500575371 | **0.033996852420018639356** | 0.00008% | 2.062364% | [New exact replay](verifications/lattice/universal_refinements_20261122/#replay) |
-| 15 | 0.025511135431000000000 | 0.025163915765318475005 | **0.025163909222702077102** | 0.000026% | 1.361077% | [New exact replay](verifications/lattice/universal_refinements_20261122/#replay) |
-| 16 | 0.018655117428000000000 | 0.017231432341588943504 | **0.017231432341539144664** | 2.89e−10% | 7.631606% | [New exact replay](verifications/lattice/universal_refinements_20261122/#replay) |
-| 17 | 0.013832417384000000000 | 0.013626238393104560702 | **0.013626238385270738360** | 5.7491e−8% | 1.490549% | [Superlattice follow-up](verifications/lattice/superlattice_saturation_20261122/) |
-| 18 | 0.010343803448000000000 | 0.010209809396645684617 | **0.010209790219301887418** | 0.000188% | 1.295589% | [Superlattice follow-up](verifications/lattice/superlattice_saturation_20261122/) |
-| 19 | 0.0078084303270000000000 | 0.0076312827957449064956 | **0.0076312827957442716237** | 8.3193e−12% | 2.26867% | [New exact replay](verifications/lattice/universal_refinements_20261122/#replay) |
-| 20 | 0.0059546307160000000000 | 0.0058128746464007348550 | **0.0058128746402904153757** | 1.0512e−7% | 2.380602% | [Superlattice follow-up](verifications/lattice/superlattice_saturation_20261122/) |
-| 21 | 0.0045579591750000000000 | 0.0044091934148594921857 | **0.0044091934123105448398** | 5.781e−8% | 3.263868% | [Superlattice follow-up](verifications/lattice/superlattice_saturation_20261122/) |
-| 22 | 0.0034829323340000000000 | 0.0033300672941105808279 | **0.0033300672928228325478** | 3.867e−8% | 4.388975% | [Superlattice follow-up](verifications/lattice/superlattice_saturation_20261122/) |
-| 23 | 0.0026084015810000000000 | 0.0025265652019048007308 | **0.0025265652019047523943** | 1.9131e−12% | 3.137415% | [New exact replay](verifications/lattice/universal_refinements_20261122/#replay) |
+| 13 | — | 0.042023513562577391279 | **0.04017146278516134** | 4.407177% | — | [Cyclic kernels and Poisson summation](research/cyclic_lattice_20261229/PROOF.md) |
+| 14 | 0.034712755778000000000 | 0.033996879617500575371 | **0.02835323918213151** | 16.600466% | 18.320403% | [Cyclic kernels and Poisson summation](research/cyclic_lattice_20261229/PROOF.md) |
+| 15 | 0.025511135431000000000 | 0.025163915765318475005 | **0.02029585832862073** | 19.345389% | 20.443140% | [Cyclic kernels and Poisson summation](research/cyclic_lattice_20261229/PROOF.md) |
+| 16 | 0.018655117428000000000 | 0.017231432341588943504 | **0.01470816439743082528387** | 14.643402% | 21.157482% | [Urban, Barnes–Wall optimum](https://github.com/JUrban/hl-bw16-optimality/blob/6ed79913de70222b8ecdb5f67316003f019eb290/papers/lattice.pdf) |
+| 17 | 0.013832417384000000000 | 0.013626238393104560702 | **0.01080354400246760** | 20.715140% | 21.896920% | [Cyclic kernels and Poisson summation](research/cyclic_lattice_20261229/PROOF.md) |
+| 18 | 0.010343803448000000000 | 0.010209809396645684617 | **0.00811713233425704** | 20.496730% | 21.526619% | [Cyclic kernels and Poisson summation](research/cyclic_lattice_20261229/PROOF.md) |
+| 19 | 0.0078084303270000000000 | 0.0076312827957449064956 | **0.00618964935369609** | 18.891102% | 20.731196% | [Cyclic kernels and Poisson summation](research/cyclic_lattice_20261229/PROOF.md) |
+| 20 | 0.0059546307160000000000 | 0.0058128746464007348550 | **0.00488942714621154** | 15.886245% | 17.888659% | [Cyclic kernels and Poisson summation](research/cyclic_lattice_20261229/PROOF.md) |
+| 21 | 0.0045579591750000000000 | 0.0044091934148594921857 | **0.00386171602901514** | 12.416724% | 15.275327% | [Cyclic kernels and Poisson summation](research/cyclic_lattice_20261229/PROOF.md) |
+| 22 | 0.0034829323340000000000 | 0.0033300672941105808279 | **0.00294606457118747** | 11.531380% | 15.414246% | [Cyclic kernels and Poisson summation](research/cyclic_lattice_20261229/PROOF.md) |
+| 23 | 0.0026084015810000000000 | 0.0025265652019048007308 | **0.00226492540743003** | 10.355553% | 13.168071% | [Cyclic kernels and Poisson summation](research/cyclic_lattice_20261229/PROOF.md) |
 | 24 | — | π¹²/12! | **π¹²/12!** | 0% | — | [Exact Leech optimum](https://arxiv.org/abs/1603.06518) |
 | 25 | 0.0013252324330000000000 | 0.0012865580466895762002 | **0.0012865460837431921899** | 0.00093% | 2.919212% | [Poisson counts in short-vector windows](verifications/lattice/poisson_anchor_windows_20261122/) |
 | 26 | 0.00090720999700000000000 | 0.00086911029381370068778 | **0.00086900243887731789880** | 0.01241% | 4.211545% | [Angular follow-up](verifications/lattice/angular_kernel_followup_20261122/) |
@@ -49,9 +49,9 @@ The prior project column uses the registry before the 22 November follow-ups. A 
 | 47 | 0.00000051300335340000000000 | 0.00000051272563331981911329 | **0.00000051272562808697011342** | 0.000001% | 0.054137% | [Reciprocal and angular follow-up](verifications/lattice/dual_mass_angular_energy_38_48_20261122/) |
 | 48 | 0.00000034559190288000000000 | 0.00000034530564242393277929 | **0.00000034507530298811410697** | 0.066706% | 0.149483% | [Signed weighted-plane Schur and radial moments](verifications/lattice/signed_plane_schur_48_20261130/) |
 
-In 13D the two densities agree at the displayed precision. Its reduction compares the certified rational upper with the exact Mordell expression. [13D proof and replay](verifications/lattice/perfect_determinant_13/)
+The [ten cyclic certificates](research/cyclic_lattice_20261229/PROOF.md) for ranks 13–15 and 17–23 apply to arbitrary full-rank lattices. They combine a spherical kernel on short vectors with Poisson summation. Run `sh research/cyclic_lattice_20261229/verify.sh` with [these dependencies](research/cyclic_lattice_20261229/requirements.txt). The separate [integrality](research/cyclic_lattice_20261229/INTEGRAL.md) and [design](research/cyclic_lattice_20261229/DESIGN23.md) results have extra hypotheses. They do not enter the upper bounds in this table. The new proofs await independent review.
 
-The published 9–12D Hermite values use the classification and finite checks cited in their sources. The 13D and 14D bounds use the rank-12 input. The 16D refinement uses the class budgets from the published check kit. Its upstream replay covers the final stage and checks the hashes of the earlier audits. [Rank-9 proof](https://arxiv.org/abs/2508.20719) · [Rank-12 input](https://eprint.iacr.org/2026/2825) · [16D verification scope](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/dim16/README.md)
+The published 9–12D Hermite values use the classification and finite checks cited in their sources. The 16D value is [Urban’s theorem](https://github.com/JUrban/hl-bw16-optimality/blob/6ed79913de70222b8ecdb5f67316003f019eb290/papers/lattice.pdf), with exact density π⁸/(16 × 8!). The earlier [13D refinement](verifications/lattice/perfect_determinant_13/) is retained for historical comparison.
 
 ### Historical project registry
 

@@ -28,6 +28,7 @@ The 25 December table listed the exact unrestricted density **π²/16 in 4D** an
 
 | Date in 2026 | Dimensions | Result |
 | --- | --- | --- |
+| 29 Dec | 13–23 | [Cyclic kernels](research/cyclic_lattice_20261229/PROOF.md) lower ten lattice upper bounds in 13–15D and 17–23D. The 16D entry now gives [Urban’s exact optimum](https://github.com/JUrban/hl-bw16-optimality/blob/6ed79913de70222b8ecdb5f67316003f019eb290/papers/lattice.pdf). |
 | 28 Dec | 9, 11–23, 25–35 | [Wide weighted stars](research/wide_stars_20261228/) lower 25 unrestricted upper bounds from the previous release. The largest reduction is **7.316821% in 33D**. Among the rows credited to Urban the largest reduction from his endpoint is **4.797806% in 31D**. |
 | 28 Dec | 5–7, 9–23, 25–48 | [Earlier 42 unrestricted upper bounds](research/variable_poles_20261228/) using variable pole vectors and a signed dihedral estimate. |
 | 25 Dec | 12–23, 25–48 | [Weighted near neighbors](research/weighted_stars_20261225/) improve 36 unrestricted density upper bounds. The largest relative decrease is **0.875157% in 44D** and the largest absolute decrease is **0.000093630378971 in 15D**. |
@@ -276,11 +277,11 @@ optimality or exhaustive historical priority.
 <!-- lattice-upper-20261116:start -->
 ## Lattice-only upper bounds
 
-Across [Zubrilina’s 36 benchmark dimensions](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md), the project improves **35 upper bounds** and ties the exact **24D** optimum. The largest reduction is **0.383695% in 38D**.
+Across [Zubrilina’s 36 benchmark dimensions](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md), the catalog gives **35 smaller upper bounds** and ties the exact **24D** optimum. The largest reduction is **20.715140% in 17D**.
 
 **Gain** measures the decrease in the upper bound, (U − N)/U. **Gap** measures the fraction of the original gap closed, (U − N)/(U − L). We use the [prior and new upper bounds U and N](LATTICE_UPPER_BOUNDS_9_48.json) and the [lattice lower bound L](LATTICE_LOWER_BOUNDS_1_48.md#full-148d-catalog) before rounding for display.
 
-Lower bounds round down and upper bounds round up. In 9–12D and 24D the bounds coincide exactly. Vₙ denotes the volume of the unit ball in dimension n. The benchmark starts at 13D, where the improvement is too small to show in the density columns.
+Lower bounds round down and upper bounds round up. In 9–12D, 16D and 24D the bounds coincide exactly. Vₙ denotes the volume of the unit ball in dimension n. The benchmark starts at 13D. The ten [cyclic certificates](research/cyclic_lattice_20261229/PROOF.md) are research results awaiting independent review.
 
 | n | Lower | Prior / source | New | Gain ≈ | Gap ≈ | Method |
 |---:|---:|---:|---:|---:|---:|---|
@@ -288,17 +289,17 @@ Lower bounds round down and upper bounds round up. In 9–12D and 24D the bounds
 | 10 | V₁₀/√768 | — | **V₁₀/√768** | — | — | [Published Hermite values](https://eprint.iacr.org/2026/2825) |
 | 11 | V₁₁/√972 | — | **V₁₁/√972** | — | — | [Published Hermite values](https://eprint.iacr.org/2026/2825) |
 | 12 | V₁₂/27 | — | **V₁₂/27** | — | — | [Published Hermite values](https://eprint.iacr.org/2026/2825) |
-| 13 | 0.0292084 | 0.0420235135626<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.0420235135626** | 8.0307e−636% | 2.6335e−635% | [Perfect determinant and Farey neighbors](verifications/lattice/perfect_determinant_13/) |
-| 14 | 0.0216240 | 0.0339968796176<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.0339968524201** | 0.00008% | 0.00022% | [Reciprocal vectors](verifications/lattice/universal_refinements_20261122/#replay) |
-| 15 | 0.0168575 | 0.0251639157654<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.0251639092228** | 0.000026% | 0.000078766% | [Reciprocal vectors](verifications/lattice/universal_refinements_20261122/#replay) |
-| 16 | 0.0147081 | 0.01723143234159<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.01723143234154** | 2.8900e−10% | 1.9736e−9% | [Reciprocal vectors](verifications/lattice/universal_refinements_20261122/#replay) |
-| 17 | 0.00881131 | 0.0136262383932<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.0136262383853** | 5.7491e−8% | 1.6270e−7% | [Superlattice saturation](verifications/lattice/superlattice_saturation_20261122/) |
-| 18 | 0.00592836 | 0.0102098093967<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.0102097902194** | 0.000188% | 0.000448% | [Superlattice saturation](verifications/lattice/superlattice_saturation_20261122/) |
-| 19 | 0.00412080 | 0.00763128279574491<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.00763128279574428** | 8.3193e−12% | 1.8085e−11% | [Reciprocal planes](verifications/lattice/universal_refinements_20261122/#replay) |
-| 20 | 0.00322586 | 0.00581287464641<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.00581287464030** | 1.0512e−7% | 2.3619e−7% | [Superlattice saturation](verifications/lattice/superlattice_saturation_20261122/) |
-| 21 | 0.00246588 | 0.00440919341486<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.00440919341232** | 5.7810e−8% | 1.3117e−7% | [Superlattice saturation](verifications/lattice/superlattice_saturation_20261122/) |
-| 22 | 0.00212766 | 0.00333006729412<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.00333006729283** | 3.8670e−8% | 1.0710e−7% | [Superlattice saturation](verifications/lattice/superlattice_saturation_20261122/) |
-| 23 | 0.00190532 | 0.00252656520190481<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.00252656520190476** | 1.9131e−12% | 7.7807e−12% | [Reciprocal planes](verifications/lattice/universal_refinements_20261122/#replay) |
+| 13 | 0.0292084 | 0.0420235135626<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.04017146278516134** | 4.407177% | 14.452117% | [Cyclic kernels and Poisson summation](research/cyclic_lattice_20261229/PROOF.md) |
+| 14 | 0.0216240 | 0.0339968796176<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.02835323918213151** | 16.600466% | 45.613345% | [Cyclic kernels and Poisson summation](research/cyclic_lattice_20261229/PROOF.md) |
+| 15 | 0.0168575 | 0.0251639157654<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.02029585832862073** | 19.345389% | 58.606491% | [Cyclic kernels and Poisson summation](research/cyclic_lattice_20261229/PROOF.md) |
+| 16 | V₁₆/16 | 0.01723143234159<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **V₁₆/16** | 14.643402% | 100% | [Urban, Barnes–Wall optimum](https://github.com/JUrban/hl-bw16-optimality/blob/6ed79913de70222b8ecdb5f67316003f019eb290/papers/lattice.pdf) |
+| 17 | 0.00881131 | 0.0136262383932<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.01080354400246760** | 20.715140% | 58.623920% | [Cyclic kernels and Poisson summation](research/cyclic_lattice_20261229/PROOF.md) |
+| 18 | 0.00592836 | 0.0102098093967<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.00811713233425704** | 20.496730% | 48.877871% | [Cyclic kernels and Poisson summation](research/cyclic_lattice_20261229/PROOF.md) |
+| 19 | 0.00412080 | 0.00763128279574491<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.00618964935369609** | 18.891102% | 41.066603% | [Cyclic kernels and Poisson summation](research/cyclic_lattice_20261229/PROOF.md) |
+| 20 | 0.00322586 | 0.00581287464641<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.00488942714621154** | 15.886245% | 35.695508% | [Cyclic kernels and Poisson summation](research/cyclic_lattice_20261229/PROOF.md) |
+| 21 | 0.00246588 | 0.00440919341486<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.00386171602901514** | 12.416724% | 28.172435% | [Cyclic kernels and Poisson summation](research/cyclic_lattice_20261229/PROOF.md) |
+| 22 | 0.00212766 | 0.00333006729412<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.00294606457118747** | 11.531380% | 31.936164% | [Cyclic kernels and Poisson summation](research/cyclic_lattice_20261229/PROOF.md) |
+| 23 | 0.00190532 | 0.00252656520190481<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.00226492540743003** | 10.355553% | 42.115938% | [Cyclic kernels and Poisson summation](research/cyclic_lattice_20261229/PROOF.md) |
 | 24 | π¹²/12! | π¹²/12!<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **π¹²/12!** | 0% | — | [Leech lattice optimum](https://arxiv.org/abs/1603.06518) |
 | 25 | 0.000677212 | 0.00128655804669<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.00128654608375** | 0.00093% | 0.001963% | [Poisson counts for short vectors](verifications/lattice/poisson_anchor_windows_20261122/) |
 | 26 | 0.000269220 | 0.000869110293814<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤0.000869002438878** | 0.01241% | 0.017979% | [Angular counts](verifications/lattice/angular_kernel_followup_20261122/) |
@@ -325,7 +326,7 @@ Lower bounds round down and upper bounds round up. In 9–12D and 24D the bounds
 | 47 | 2.14660e-8 | 5.12725633320e-7<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤5.12725628087e-7** | 0.0000010206% | 0.0000010652% | [Reciprocal vectors and angular energy](verifications/lattice/dual_mass_angular_energy_38_48_20261122/) |
 | 48 | 2.31782e-8 | 3.45305642424e-7<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤3.45075302989e-7** | 0.066706% | 0.071506% | [Signed plane weights and radial moments](verifications/lattice/signed_plane_schur_48_20261130/) |
 
-[Longer decimals and earlier project bounds](LATTICE_RESULTS.md#current-lattice-upper-bounds-in-dimensions-948) · [Earlier project registry](LATTICE_RESULTS.json) · [Proofs and replay](verifications/lattice/replay.py)
+[Longer decimals and earlier project bounds](LATTICE_RESULTS.md#current-lattice-upper-bounds-in-dimensions-948) · [Earlier project registry](LATTICE_RESULTS.json) · [Previous lattice replay](verifications/lattice/replay.py) · [Cyclic replay](research/cyclic_lattice_20261229/verify.sh)
 <!-- lattice-upper-20261116:end -->
 
 ## Reproduce
@@ -338,6 +339,8 @@ python research/lower_bounds_1_96_20261122/verify_table.py
 python research/lattice_lower_bounds_1_48_20261122/verify_table.py
 python research/lattice_lower_49_96_20261122/verify_catalog.py
 ```
+
+For the [ten lattice bounds](research/cyclic_lattice_20261229/PROOF.md) and their supplementary checks, install the [NumPy and SymPy dependencies](research/cyclic_lattice_20261229/requirements.txt) and run `sh research/cyclic_lattice_20261229/verify.sh`. The [16D result](https://github.com/JUrban/hl-bw16-optimality/blob/6ed79913de70222b8ecdb5f67316003f019eb290/papers/lattice.pdf) is an external input.
 
 For the registered unrestricted upper-bound proofs, install the pinned dependencies and provide a C++20 compiler for the 4D proof.
 

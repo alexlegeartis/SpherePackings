@@ -1,0 +1,5 @@
+PASS G+  outside=118  positive=370  local=15  depth=36
+PASS G-  outside=3845  positive=3198  local=15  depth=36
+PASS J  outside=44  positive=92  local=3  depth=24
+PASS B  outside=0  positive=22  local=2  depth=12
+PASS 5 matrices, 3 scalars, q=552129151587, E=0 and the four sign and zero tests.

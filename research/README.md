@@ -1,5 +1,7 @@
 # Research index
 
+The [cyclic kernel proofs](cyclic_lattice_20261229/PROOF.md) lower ten lattice density upper bounds in 13–15D and 17–23D. [Exact tests](cyclic_lattice_20261229/verify.sh) · [Bounds](cyclic_lattice_20261229/results.csv) · [Additional hypotheses for equality in 23D](cyclic_lattice_20261229/DESIGN23.md).
+
 The [1–96D lower-bound table](../LOWER_BOUNDS_1_96.md) gives the current occupied-density floors.
 The [wide-star certificates](wide_stars_20261228/) improve 25 unrestricted upper bounds. The [combined 5–48D table](wide_stars_20261228/BOUNDS.md) covers 42 open dimensions. [Nine dual comparisons](wide_stars_20261228/#radial-controls) quantify the gains beyond refitting earlier radial coefficients.
 The [preceding 28 December certificates](variable_poles_20261228/) improve [42 unrestricted upper bounds through 48D](variable_poles_20261228/BOUNDS.md). They use a [signed dihedral estimate](variable_poles_20261228/EXTERIOR.md) and [variable pole vectors](variable_poles_20261228/PROOF.md) with an all-degree comparison in 26D.

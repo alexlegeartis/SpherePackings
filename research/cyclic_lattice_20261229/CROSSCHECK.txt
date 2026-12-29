@@ -1,0 +1,3 @@
+PASS integral 60 univariate sign intervals
+PASS rounding 120 univariate sign intervals
+PASS certificates 20 univariate sign intervals
