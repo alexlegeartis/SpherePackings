@@ -1,24 +1,24 @@
-# Что нужно для точного совпадения верхней и нижней границ
+# Closing the gap between upper and lower bounds
 
-На 29 декабря 2026 года в этом поиске **нет новой размерности, закрытой для всех решёток или для всех упаковок**. Самый близкий прямой результат для решёток — 23D. При дополнительном условии на моменты там удалось дойти до точного равенства, см. [DESIGN23.md](DESIGN23.md).
+As of 29 December 2026 this search has settled **no additional dimension for all lattices or for all packings**. The closest direct lattice bound is in 23D. An extra moment hypothesis gives [exact equality there](DESIGN23.md).
 
-## Две разные цели
+## Two different targets
 
-На [странице Генри Кона](https://cohn.mit.edu/sphere-packing/) первая таблица относится ко всем упаковкам, вторая — к решёткам. В диапазоне 1–48D верхняя и нижняя границы в первой таблице совпадают в 1–4, 8, 24D, во второй — в 1–12, 16, 24D. В 19 размерностях известные нижние границы для этих задач различаются. К примеру, в 23D уже есть нерешёточная конструкция с плотностью около 0.00190719454. Верхняя граница 0.00190532819… для всех упаковок там была бы ложной. В 15D у двух задач пока общий рекорд, но доказательство для решёток не ограничивает произвольные множества центров.
+The first of [Henry Cohn’s tables](https://cohn.mit.edu/sphere-packing/) covers unrestricted packings and the second covers lattices. Through 48D the first has matching bounds in 1–4D, 8D and 24D, and the second in 1–12D, 16D and 24D. In 19 dimensions the known lower bounds differ. For instance, a nonlattice construction in 23D already has density about 0.00190719454. An unrestricted upper bound of 0.00190532819… would therefore be false. In 15D the two problems currently share a record, but a lattice proof alone does not constrain arbitrary sets of centers.
 
-В [packing_targets.csv](packing_targets.csv) записан квадрат центральной плотности для первой таблицы. В 26D использовано опубликованное снизу десятичное приближение, уже достаточное для строгого сравнения. В [scope.csv](scope.csv) дан решёточный целевой определитель — обратная величина квадрата решёточной центральной плотности при радиусе 1. [check_targets.py](check_targets.py) сопоставляет цели и отдельно проверяет существование строгого разрыва у всех десяти сертификатов **до округления**. [Протокол](TARGETS.txt).
+[packing_targets.csv](packing_targets.csv) records squared center densities for the first table. In 26D the published decimal rounded down already suffices for a strict comparison. [scope.csv](scope.csv) records the target Gram determinant for lattices, the reciprocal of the squared lattice center density at radius 1. [check_targets.py](check_targets.py) compares the targets and separately verifies that all ten direct certificates leave a strict gap **before rounding**. [Log](TARGETS.txt)
 
-## Почему недостаточно наращивать степень
+## Why increasing the degree alone cannot give equality
 
-В [прямом критерии](PROOF.md) при суммировании по двойственной решётке оставлен только нулевой член. Для любого фиксированного ненулевого полинома $Q_z\ge0$ на положительной полуоси хотя бы один отброшенный член строго положителен. Достаточно взять кратные одного ненулевого двойственного вектора. Нулей у полинома конечное число, а длин у этих кратных бесконечно много. Значит полученная верхняя оценка строго больше плотности любой конкретной допустимой решётки, в том числе рекордной.
+The [direct criterion](PROOF.md) retains only the zero term in the sum over the dual lattice. For every fixed nonzero polynomial $Q_z\ge0$ on the positive half-line at least one omitted term is strictly positive. Consider the positive multiples of any nonzero dual vector. They have infinitely many distinct lengths, while a nonzero polynomial has only finitely many roots. Thus the resulting upper bound is strictly greater than the density of every individual feasible lattice, including the record holder.
 
-Это препятствие для **достижения равенства одной такой конечной оценкой**. Оно не запрещает доказать точное равенство с дополнительным шагом жёсткости, предельным переходом или иной функцией. В [решении 16D](https://github.com/JUrban/hl-bw16-optimality/blob/6ed79913de70222b8ecdb5f67316003f019eb290/papers/lattice.pdf) оценок с запасом хватает, чтобы округлить форму и далее работать с целыми числами.
+This rules out **equality in a single finite bound of this type**. A rigidity argument, a limit or a different auxiliary function may still give equality. In the [16D proof](https://github.com/JUrban/hl-bw16-optimality/blob/6ed79913de70222b8ecdb5f67316003f019eb290/papers/lattice.pdf) the estimates leave enough room to round the form and continue with integers.
 
-## Можно ли перенести структуру кратчайшего слоя 16D
+## Can the 16D minimal shell structure occur in other dimensions?
 
-Проверим, совместимы ли **одновременно** два свойства — целочисленные скалярные произведения кратчайших векторов при минимуме 4 и сферический 7-дизайн на них. Последнее означает, что средние всех многочленов степени до 7 после нормировки векторов совпадают со средними на единичной сфере. Такое условие сильнее совершенства.
+Consider two simultaneous properties of the shortest vectors at minimum squared length 4. Their inner products are integral and they form a spherical 7-design. The latter means that after normalization, their averages of all polynomials of degree at most 7 agree with the corresponding averages over the unit sphere. This is stronger than perfection.
 
-Пусть $M$ — число антиподальных пар. Фиксируем кратчайший вектор $x$. Обозначим через $a_i$ число остальных пар с $|x\cdot y|=i$ для $i=0,1,2$. Все значения исчерпаны, поскольку $|x\pm y|^2\ge4$ для разных пар. Из сферических моментов второй, четвёртой и шестой степени следует
+Let $M$ count antipodal pairs. Fix a shortest vector $x$ and let $a_i$ count the other pairs with $|x\cdot y|=i$, for $i=0,1,2$. These values exhaust the possibilities because $|x\pm y|^2\ge4$ for distinct pairs. The spherical moments of degrees two, four and six give
 
 $$
 16+a_1+4a_2=\frac{16M}n,\qquad
@@ -26,21 +26,21 @@ $$
 4096+a_1+64a_2=\frac{61440M}{n(n+2)(n+4)} .
 $$
 
-Вычитая пятикратное второе равенство из третьего и прибавляя четырёхкратное первое, получаем
+Subtracting five times the second equation from the third and adding four times the first gives
 
 $$
 M=\frac{45n(n+2)(n+4)}{(n-26)(n-28)}.
 $$
 
-Для 15D это $218025/143$, что исключает эту пару свойств. В 16D получаем 2160, в 23D — 46575. В [TARGETS.txt](TARGETS.txt) выписаны $M,a_0,a_1,a_2$ для всех рангов 13–23. Прохождение проверки даёт только необходимое условие. Более сильный результат о возможных размерностях 6-дизайнов для решёток, порождённых кратчайшим слоем, см. в [работе Небе и Венкова](https://www.math.rwth-aachen.de/~Gabriele.Nebe/papers/bannai.pdf).
+In 15D the result is $218025/143$, ruling out this combination of properties. In 16D it gives 2,160 and in 23D it gives 46,575. [TARGETS.txt](TARGETS.txt) lists $M,a_0,a_1,a_2$ for ranks 13 through 23. This is only a necessary condition. [Nebe and Venkov](https://www.math.rwth-aachen.de/~Gabriele.Nebe/papers/bannai.pdf) give a stronger restriction on dimensions for 6-designs in lattices generated by their minimal shells.
 
-Условие целочисленности всей решётки для точного результата в [DESIGN23.md](DESIGN23.md) удалось снять. Достаточно, чтобы среди кратчайших векторов имелся хотя бы один антиподальный 7-дизайн с нечётным числом пар. По моментам для двойственной решётки получаем ограничения на остатки квадратов длин, а из них чётную подрешётку индекса 4 в двойственной. Её определитель не больше 4, что даёт $D\ge4$ для исходной решётки. Решётка $\Lambda_{23}$ удовлетворяет условию и достигает равенства.
+The [exact conditional result in 23D](DESIGN23.md) dispenses with integrality of the whole lattice. It suffices that the shortest vectors contain an antipodal 7-design with an odd number of pairs. Moments on the dual lattice restrict the residues of squared lengths, giving an even sublattice of index 4 in the dual. Its Gram determinant is at most 4, yielding $D\ge4$ for the original lattice. The lattice $\Lambda_{23}$ satisfies the hypothesis and attains equality.
 
-Условие нечётности можно снять, если знаменатель $D$ в несократимом виде не делится на $3^{23}=94\,143\,178\,827$. Действительно, при любом антиподальном 7-дизайне в кратчайшем слое $M=575u$ с $1\le u\le96$. Если $u\ne81$, моменты вынуждают все скалярные произведения в двойственной решётке иметь вид $3a/2^j$ при целых $a,j$, $j\ge0$. В определителе её матрицы Грама получается множитель $3^{23}$, который переходит в знаменатель $D$. В оставшемся случае $u=81$ нечётно.
+We can drop the parity condition if the reduced denominator of $D$ is not a multiple of $3^{23}=94\,143\,178\,827$. For any antipodal 7-design in the minimal shell, $M=575u$ with $1\le u\le96$. If $u\ne81$, the moments force every dual inner product to have the form $3a/2^j$ for integers $a,j$ with $j\ge0$. The dual Gram determinant then has a factor of $3^{23}$, which passes to the denominator of $D$. The remaining case $u=81$ is odd.
 
-## Численный тест схемы округления
+## Numerical test of the rounding argument
 
-В [find_cyclic.py](find_cyclic.py) добавлены три поисковых режима. В предположении $D\le d_n$ они оптимизируют оценки следующих выражений по схеме предложения 4 Урбана. Здесь $s_x=|x|^2/4$, $W_x=\max(0,1-(s_x-1)/(3/16))$, сумма идёт по антиподальным парам.
+Three search modes in [find_cyclic.py](find_cyclic.py) optimize bounds on the following expressions under the assumption $D\le d_n$, following Proposition 4 of Urban’s paper. We use $s_x=|x|^2/4$ and $W_x=\max(0,1-(s_x-1)/(3/16))$, and sum over antipodal pairs.
 
 $$
 m=\sum_x W_x,\qquad
@@ -48,17 +48,17 @@ R=\sum_x W_x(s_x-1),\qquad
 E=\sum_{x\ne y}W_x W_y(1-\cos(2\pi x\cdot y)).
 $$
 
-Для $m$ ищется нижняя граница, для остальных — верхние. Цель для энергии берётся отдельно, без гармонической поправки из 16D. Ниже приведены **диагностические значения оптимизатора**. Некоторые ограничения на сетке ещё нарушены. Эти числа не участвуют ни в одном доказательстве.
+The search seeks a lower bound for $m$ and upper bounds for the other two expressions. The energy objective omits the 16D harmonic correction. The table gives **diagnostic solver values**. Some grid constraints are still violated. None of these numbers enter a proof.
 
-| n | Поиск нижней для $m$ | Поиск верхней для $R$ | Поиск верхней для $E$ |
+| n | Trial lower bound for $m$ | Trial upper bound for $R$ | Trial upper bound for $E$ |
 |---:|---:|---:|---:|
 | 15 | 844.2 | 61.68 | $1.71\cdot10^6$ |
 | 16 | 2145.6 | 3.14 | $1.80\cdot10^5$ |
 | 23 | 39827.7 | 2012.7 | $2.41\cdot10^9$ |
 
-В контрольном 16D отношения $R/m$ и $E/m^2$ по этим значениям около 0.0015 и 0.039. В 23D они около 0.051 и 1.52. Полученные ограничения в 23D допускают большой разброс длин и скалярных произведений. Этот эксперимент не дал требуемой жёсткости. Из него нельзя заключить, что другой набор ядер или иная постановка тоже не сработают.
+In the 16D control, $R/m$ and $E/m^2$ are about 0.0015 and 0.039. In 23D they are about 0.051 and 1.52. The 23D constraints still allow substantial variation in lengths and inner products. This experiment failed to establish the required rigidity. It leaves other choices of kernels or formulations open.
 
-Пример повторения для 23D с теми же зависимостями, что у поиска в [README.md](README.md)
+To repeat the 23D trial, use the [search dependencies](README.md) and run the following commands.
 
 ```sh
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 RAYON_NUM_THREADS=1 MKL_NUM_THREADS=1
@@ -70,8 +70,8 @@ do
 done
 ```
 
-Для 15D и 16D подставить в оба вызова соответствующие $n$ и $S=n$ вместо 23 и 18. Масштабировочные числа 1282, 2160, 46575 в этих режимах служат только для обусловленности задачи. В частности, 1282 не является предположением о числе минимальных пар решёточного оптимума 15D. Режимы `SHELL_PROBE` сохраняют только промежуточный `.npz` и не экспортируют сертификат.
+For 15D and 16D, replace 23 and 18 in both invocations with the corresponding $n$ and $S=n$. The scale factors 1,282, 2,160 and 46,575 only improve numerical conditioning. In particular, no count of 1,282 minimal pairs is assumed at the 15D lattice optimum. The `SHELL_PROBE` modes save only an intermediate `.npz` file and export no certificate.
 
-## Что именно осталось доказать в 23D
+## What remains open in 23D
 
-Строго лучший оптимум обязан одновременно избегать указанного 7-дизайна и иметь не менее 807701 короткой пары $\{\pm x\}$ с не менее чем 807701 нарушениями близости к целым у каждой по [ROUNDING.md](ROUNDING.md). Кроме того, среди пар $\{\pm x\}$ должны быть хотя бы 1 401 с $|x|^2\in (4.01,5.99)\cup(6.01,7.99)$ по [WINDOWS23.md](WINDOWS23.md). Это условие проверяет сами длины и не требует искать все пары скалярных произведений. Чтобы получить точное глобальное равенство, достаточно исключить решётки, удовлетворяющие всем трём необходимым условиям. Пока такого исключения нет. Для произвольных упаковок в 23D требуется ещё и другая целевая плотность.
+Any strictly better lattice optimum must avoid the 7-design described above. It must also have at least 807,701 short pairs $\{\pm x\}$ with at least 807,701 violations of near-integrality each, by [the rounding estimate](ROUNDING.md). Among the pairs $\{\pm x\}$ at least 1,401 must satisfy $|x|^2\in (4.01,5.99)\cup(6.01,7.99)$ by [the length estimates](WINDOWS23.md). This last condition tests lengths directly and avoids computing all pairwise inner products. Ruling out lattices satisfying all three necessary conditions would establish exact global optimality. Such an exclusion remains open. Unrestricted packings in 23D also require a different target density.
