@@ -1,0 +1,23 @@
+2737881 patterns per model
+Model 0, viable profiles after counting, gap 1 = 0, gap 3 = 4, gap 4 = 149
+Translated clique counts for sizes 4 through 8 6384 8064 5376 1152 144
+Gap 2 profiles 10, reduced to gap 4 2, eliminated on six coordinates 8
+Gap 3, mixed pair tests 46992960, survivors 0
+Gap 4, mixed pair tests 48508800, survivors 0
+Model 1, viable profiles after counting, gap 1 = 0, gap 3 = 94, gap 4 = 523
+Translated clique counts for sizes 4 through 8 26040 11088 5880 1152 144
+Gap 2 profiles 98, reduced to gap 4 2, eliminated on six coordinates 96
+Gap 3, mixed pair tests 47122992, survivors 0
+Gap 4, mixed pair tests 48745296, survivors 0
+Completed both searches
+Gap 1, at most 12 copies, upper ratio 0.976709868098
+Gap 2, at most 6 copies, upper ratio 0.745757781654
+Gap 2, at most 6 copies, upper ratio 0.930923592352
+Gap 3, at most 4 copies, upper ratio 0.797228820893
+Gap 4, at most 3 copies, upper ratio 0.901174021281
+Equal scales, upper ratio 0.930923592352
+First shell alone at t = 19/18 gives ratio 1.001394278900
+All six axial bounds checked for 109/20 <= mu <= 6
+Reference center density 18.359259484190
+Squared norm 10, 30,240 signed vectors
+708 plane tests, 28482051 nontrivial cases including ties, 0 uncovered

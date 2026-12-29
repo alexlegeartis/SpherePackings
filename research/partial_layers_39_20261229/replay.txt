@@ -1,0 +1,43 @@
+Vertical displacement tests 1, normalized pairs 16
+Forbidden differences including zero 2620176, syndromes allowing a collision 1764
+Distinct spaces 888101, collisions 888237
+Maximum number of compatible third cells 0
+Vertical displacement tests 79, normalized pairs 0
+Forbidden differences including zero 16533905, syndromes allowing a collision 1054
+Distinct spaces 48487, collisions 52203
+Maximum number of compatible third cells 0
+Refined spaces 33280, index 128 cases 33259, certified projections 33280
+Maximum center density 17.418593726458
+Density ratio 0.948763415074
+Minimum motif size for a strict gain at unit scales 5757
+Model 0, slopes (1, 14, 15, 22), horizontal depth counts [(0, 1), (2, 252), (4, 7623), (6, 8508)]
+  Eight short translates 0 8175 8029 7825 7365 7214 6983 1423
+  B up to 79/50, tests 421, size <= 3793, ratio 0.6589342590
+  B up to 53/25, tests 436, size <= 4120, ratio 0.4530012226
+  B up to 113/20, tests 460, size <= 8172, ratio 0.6696559657
+Model 1, slopes (0, 1, 14, 15), horizontal depth counts [(0, 1), (2, 252), (4, 7119), (6, 9012)]
+  Eight short translates 0 8175 8029 7825 7365 7214 6983 1423
+  B up to 79/50, tests 493, size <= 4802, ratio 0.8342215428
+  B up to 53/25, tests 510, size <= 5014, ratio 0.5512980899
+  B up to 113/20, tests 536, size <= 9454, ratio 0.7747096793
+Large B bounds
+  Per site 1, ratio 0.7556522775
+  Per site 16, ratio 0.6147491354
+  Per site 16, ratio 0.7205901897
+  Per site 8, ratio 0.6085806195
+  Per site 2048, ratio 0.5336794210
+  Per site 16384, ratio 0.0002605857
+Both models have density ratio < 0.8344 for all scales
+Model 0, independent half-radical shifts
+  Number of partners per label within a gap-two mask 36
+  Testing independent affine choices on the parity classes
+  Column lists 2950
+  Neighbors 1208, search nodes 84, at most 64 pieces of 64 sites
+Model 1, independent half-radical shifts
+  Number of partners per label within a gap-two mask 1
+  Maximum ordered scores by size [0, 38, 114, 228, 348, 522, 630, 840]
+  2145 normalized cycles, 3297 profile tests, size <= 5737
+  Unit-scale density ratio upper bound 0.9966532676
+  Testing independent affine choices on the parity classes
+  Column lists 2482
+  Neighbors 1123, search nodes 363, at most 64 pieces of 64 sites
