@@ -1,0 +1,32 @@
+22D rays=108 intervals=65 counts=16
+22D long boxes=438
+22D triangle boxes=564
+PASS n=22 density < 0.00294606457118747
+Both tolerances in thousandths. Each count is a number of lines.
+  a= 5 b= 5 scale level=391/1000 extra=3 k=5715 checks=222
+  a=10 b=10 scale level=391/1000 extra=4 k=5337 checks=215
+  a=15 b=15 scale level=391/1000 extra=4 k=4853 checks=204
+  a=20 b=20 scale level=391/1000 extra=5 k=4243 checks=180
+  a=25 b=25 scale level=391/1000 extra=5 k=3478 checks=201
+  a=30 b=30 scale level=391/1000 extra=6 k=2525 checks=194
+  a=35 b=35 scale level=391/1000 extra=7 k=1352 checks=199
+  a=38 b=38 scale level=391/1000 extra=8 k=525 checks=206
+  a=40 b=40 rank  level=218/1000 extra=0 k=1039 checks=192
+  a=40 b=40 span  level=391/1000 extra=0 k=384 checks=192
+  a=50 b=50 rank  level=211/1000 extra=0 k=207 checks=197
+  a=50 b=50 span  level=391/1000 extra=0 k=369 checks=195
+  a= 5 b=80 scale level=391/1000 extra=6 k=1482 checks=204
+  a=20 b=60 scale level=391/1000 extra=6 k=1161 checks=200
+PASS 12 strengthened window thresholds
+count short lines 8047050 windows 8000000
+  Class check: required 356969589 available 446330447
+  Angular check: exact pair totals, orders 2 through 160 and analytic tail
+  Fourier check: compact part > 0.000099, max subdivision depth 5 , tail > 0.8
+  Lattice obstruction: representations 60116262 exceed 4627725
+  Center coefficient > 313/625 orthogonal pairs 446330447 lattice limit 57315501
+density short lines 5053007 windows 5000000
+  Class check: required 571460361 available 630902257
+  Angular check: exact pair totals, orders 2 through 160 and analytic tail
+  Fourier check: compact part > 0.000099, max subdivision depth 6 , tail > 0.8
+  Lattice obstruction: representations 15102393 exceed 1271821
+  Center coefficient > 1129/2000 orthogonal pairs 630902257 lattice limit 652868328

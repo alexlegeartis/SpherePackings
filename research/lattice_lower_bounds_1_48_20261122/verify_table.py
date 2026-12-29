@@ -148,7 +148,8 @@ These are densities attained by **lattice packings**. A genuinely nonlattice
 union of translates does not qualify. The gain column uses the older named
 external construction, not the live Cohn table (which may now list our work).
 The [22 November source snapshot](research/lattice_lower_bounds_1_48_20261122/cohn_inputs.json)
-is retained unchanged for provenance. The [live 1–48D lattice table](research/cohn_listing_20261128/) was checked again on 28 November 2026 (Moscow time). The [unrestricted lower-bound catalog](LOWER_BOUNDS_1_96.md)
+is retained unchanged for provenance. The [25 December 2026 snapshot](research/cohn_listing_20261225/)
+supplies the reference numbers. The [unrestricted lower-bound catalog](LOWER_BOUNDS_1_96.md)
 is separate. This table does not claim optimality or exhaustive priority.
 
 ## Improvements over named historical lattice comparisons
@@ -210,8 +211,8 @@ construction references in the pinned Cohn table, as listed on the review date.
 | Dimension | Exact center density | Occupied density (lower bound) | Construction or source |
 |---:|---:|---:|---|
 """.rstrip())
-    # Keep reference numbers synchronized with the 28 November citation update.
-    refs = json.loads((HERE.parent / "cohn_listing_20261128/snapshot.json").read_text())["lattice_table"]
+    # Keep reference numbers synchronized with the 25 December citation update.
+    refs = json.loads((HERE.parent / "cohn_listing_20261225/snapshot.json").read_text())["lattice_table"]
     for n, factors, ref in rows:
         if n not in improvements and ref is not None:
             ref = int(refs[str(n)][1][0])

@@ -6,7 +6,8 @@ These are densities attained by **lattice packings**. A genuinely nonlattice
 union of translates does not qualify. The gain column uses the older named
 external construction, not the live Cohn table (which may now list our work).
 The [22 November source snapshot](research/lattice_lower_bounds_1_48_20261122/cohn_inputs.json)
-is retained unchanged for provenance. The [live 1–48D lattice table](research/cohn_listing_20261128/) was checked again on 28 November 2026 (Moscow time). The [unrestricted lower-bound catalog](LOWER_BOUNDS_1_96.md)
+is retained unchanged for provenance. The [25 December 2026 snapshot](research/cohn_listing_20261225/)
+supplies the reference numbers. The [unrestricted lower-bound catalog](LOWER_BOUNDS_1_96.md)
 is separate. This table does not claim optimality or exhaustive priority.
 
 ## Improvements over named historical lattice comparisons
@@ -49,29 +50,29 @@ construction references in the pinned Cohn table, as listed on the review date.
 | Dimension | Exact center density | Occupied density (lower bound) | Construction or source |
 |---:|---:|---:|---|
 | 1 | `2^-1` | 1 | Integer lattice |
-| 2 | `2^-1 * 3^(-1/2)` | 9.0689968211710e-1 | [Cohn, ref. 27](https://cohn.mit.edu/sphere-packing/#27) |
+| 2 | `2^-1 * 3^(-1/2)` | 9.0689968211710e-1 | [Cohn, ref. 31](https://cohn.mit.edu/sphere-packing/#31) |
 | 3 | `2^(-5/2)` | 7.4048048969306e-1 | [Cohn, ref. 19](https://cohn.mit.edu/sphere-packing/#19) |
-| 4 | `2^-3` | 6.1685027506808e-1 | [Cohn, ref. 23](https://cohn.mit.edu/sphere-packing/#23) |
-| 5 | `2^(-7/2)` | 4.6525761330925e-1 | [Cohn, ref. 24](https://cohn.mit.edu/sphere-packing/#24) |
-| 6 | `2^-3 * 3^(-1/2)` | 3.7294754558206e-1 | [Cohn, ref. 24](https://cohn.mit.edu/sphere-packing/#24) |
-| 7 | `2^-4` | 2.9529787314571e-1 | [Cohn, ref. 24](https://cohn.mit.edu/sphere-packing/#24) |
-| 8 | `2^-4` | 2.5366950790104e-1 | [Cohn, ref. 24](https://cohn.mit.edu/sphere-packing/#24) |
+| 4 | `2^-3` | 6.1685027506808e-1 | [Cohn, ref. 26](https://cohn.mit.edu/sphere-packing/#26) |
+| 5 | `2^(-7/2)` | 4.6525761330925e-1 | [Cohn, ref. 27](https://cohn.mit.edu/sphere-packing/#27) |
+| 6 | `2^-3 * 3^(-1/2)` | 3.7294754558206e-1 | [Cohn, ref. 27](https://cohn.mit.edu/sphere-packing/#27) |
+| 7 | `2^-4` | 2.9529787314571e-1 | [Cohn, ref. 27](https://cohn.mit.edu/sphere-packing/#27) |
+| 8 | `2^-4` | 2.5366950790104e-1 | [Cohn, ref. 27](https://cohn.mit.edu/sphere-packing/#27) |
 | 9 | `2^(-9/2)` | 1.4577487580817e-1 | [Cohn, ref. 7](https://cohn.mit.edu/sphere-packing/#7) |
 | 10 | `2^-4 * 3^(-1/2)` | 9.2021118431305e-2 | [Cohn, ref. 7](https://cohn.mit.edu/sphere-packing/#7) |
 | 11 | `2^-1 * 3^(-5/2)` | 6.0432660108165e-2 | [Cohn, ref. 2](https://cohn.mit.edu/sphere-packing/#2) |
 | 12 | `3^-3` | 4.9454176624244e-2 | [Cohn, ref. 15](https://cohn.mit.edu/sphere-packing/#15) |
-| 13 | `2^-1 * 3^(-5/2)` | 2.9208430928107e-2 | [Cohn, ref. 30](https://cohn.mit.edu/sphere-packing/#30) |
-| 14 | `2^-4 * 3^(-1/2)` | 2.1624096082447e-2 | [Cohn, ref. 28](https://cohn.mit.edu/sphere-packing/#28) |
+| 13 | `2^-1 * 3^(-5/2)` | 2.9208430928107e-2 | [Cohn, ref. 34](https://cohn.mit.edu/sphere-packing/#34) |
+| 14 | `2^-4 * 3^(-1/2)` | 2.1624096082447e-2 | [Cohn, ref. 32](https://cohn.mit.edu/sphere-packing/#32) |
 | 15 | `2^(-9/2)` | 1.6857570656762e-2 | [Cohn, ref. 3](https://cohn.mit.edu/sphere-packing/#3) |
 | 16 | `2^-4` | 1.4708164397430e-2 | [Cohn, ref. 3](https://cohn.mit.edu/sphere-packing/#3) |
-| 17 | `2^-4` | 8.8113191823211e-3 | [Cohn, ref. 28](https://cohn.mit.edu/sphere-packing/#28) |
-| 18 | `2^-3 * 3^(-1/2)` | 5.9283687184694e-3 | [Cohn, ref. 28](https://cohn.mit.edu/sphere-packing/#28) |
-| 19 | `2^(-7/2)` | 4.1208062797686e-3 | [Cohn, ref. 28](https://cohn.mit.edu/sphere-packing/#28) |
-| 20 | `2^-3` | 3.2258614237517e-3 | [Cohn, ref. 28](https://cohn.mit.edu/sphere-packing/#28) |
-| 21 | `2^(-5/2)` | 2.4658847115024e-3 | [Cohn, ref. 28](https://cohn.mit.edu/sphere-packing/#28) |
-| 22 | `2^-1 * 3^(-1/2)` | 2.1276601452758e-3 | [Cohn, ref. 29](https://cohn.mit.edu/sphere-packing/#29) |
-| 23 | `2^-1` | 1.9053281934260e-3 | [Cohn, ref. 29](https://cohn.mit.edu/sphere-packing/#29) |
-| 24 | `1` | 1.9295743094039e-3 | [Cohn, ref. 29](https://cohn.mit.edu/sphere-packing/#29) |
+| 17 | `2^-4` | 8.8113191823211e-3 | [Cohn, ref. 32](https://cohn.mit.edu/sphere-packing/#32) |
+| 18 | `2^-3 * 3^(-1/2)` | 5.9283687184694e-3 | [Cohn, ref. 32](https://cohn.mit.edu/sphere-packing/#32) |
+| 19 | `2^(-7/2)` | 4.1208062797686e-3 | [Cohn, ref. 32](https://cohn.mit.edu/sphere-packing/#32) |
+| 20 | `2^-3` | 3.2258614237517e-3 | [Cohn, ref. 32](https://cohn.mit.edu/sphere-packing/#32) |
+| 21 | `2^(-5/2)` | 2.4658847115024e-3 | [Cohn, ref. 32](https://cohn.mit.edu/sphere-packing/#32) |
+| 22 | `2^-1 * 3^(-1/2)` | 2.1276601452758e-3 | [Cohn, ref. 33](https://cohn.mit.edu/sphere-packing/#33) |
+| 23 | `2^-1` | 1.9053281934260e-3 | [Cohn, ref. 33](https://cohn.mit.edu/sphere-packing/#33) |
+| 24 | `1` | 1.9295743094039e-3 | [Cohn, ref. 33](https://cohn.mit.edu/sphere-packing/#33) |
 | 25 | `2^(-1/2)` | 6.7721200977318e-4 | [Cohn, ref. 12](https://cohn.mit.edu/sphere-packing/#12) |
 | 26 | `3^(-1/2)` | 2.6922005043380e-4 | [Cohn, ref. 12](https://cohn.mit.edu/sphere-packing/#12) |
 | 27 | `3^(-1/2)` | 1.2867528120269e-4 | [Cohn, ref. 1](https://cohn.mit.edu/sphere-packing/#1) |
@@ -79,7 +80,7 @@ construction references in the pinned Cohn table, as listed on the review date.
 | 29 | **`sqrt(2/3)`** | 3.9426842166770e-5 | [A3 layers over Bacher’s 26D lattice](research/bacher26_layers_20261212/) (improves the historical external comparison) |
 | 30 | **`1`** | 2.1915353447830e-5 | [Quaternary-code lattice](research/quaternary_29_30_20261122/) (improves the historical external comparison) |
 | 31 | **`sqrt(2)`** | 1.3841106049519e-5 | [Shortened Cheng–Sloane code with a parity-corrected weight-24 glue](research/cheng_sloane_lattice31_20261125/) (improves the historical external comparison) |
-| 32 | `2^-24 * 3^16` | 1.1040749308859e-5 | [Cohn, ref. 32](https://cohn.mit.edu/sphere-packing/#32) |
+| 32 | `2^-24 * 3^16` | 1.1040749308859e-5 | [Cohn, ref. 37](https://cohn.mit.edu/sphere-packing/#37) |
 | 33 | **`4/sqrt(3)`** | 4.3034929001366e-6 | [Primitive section of D6/E7 glue](research/e7_d6_lattice34_20261125/) (improves the historical external comparison) |
 | 34 | **`4`** | 3.1808216005902e-6 | [D6/E7 index-two lattice](research/e7_d6_lattice34_20261125/) (improves the historical external comparison) |
 | 35 | **`8/sqrt(3)`** | 1.5451224776965e-6 | [Nonradical D6/E7 lattice lift](research/e7_d6_nonradical_lift35_20261125/) (improves the historical external comparison) |
@@ -95,7 +96,7 @@ construction references in the pinned Cohn table, as listed on the review date.
 | 45 | `2^(-47/2) * 3^21` | 2.5231506774470e-8 | [Cohn, ref. 12](https://cohn.mit.edu/sphere-packing/#12) |
 | 46 | `2^-23 * 3^(43/2)` | 2.2717980357903e-8 | [Cohn, ref. 12](https://cohn.mit.edu/sphere-packing/#12) |
 | 47 | `2^-24 * 3^23` | 2.1466078267465e-8 | [Cohn, ref. 12](https://cohn.mit.edu/sphere-packing/#12) |
-| 48 | `2^-24 * 3^24` | 2.3178295310541e-8 | [Cohn, ref. 30](https://cohn.mit.edu/sphere-packing/#30) |
+| 48 | `2^-24 * 3^24` | 2.3178295310541e-8 | [Cohn, ref. 34](https://cohn.mit.edu/sphere-packing/#34) |
 
 ## Reproduce
 

@@ -1,0 +1,5 @@
+exterior lower bound 2.8254413271898957813295010448988931716354564679531823583286785E-7
+density upper bound 0.40034043713674443719607139221905195343655204057461492296307713
+outward decimal ceiling 0.400340437136745
+gap against published decimal 4.47186E-11
+PASS — exact arithmetic; Li pointwise crop is an explicit input

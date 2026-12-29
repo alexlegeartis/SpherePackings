@@ -1,0 +1,176 @@
+Gram and projection checks passed
+Exact upper bound 514419613829549337461178973/22937249999999976343878235200
+Fourier ray 50
+Tail ray 27
+Diagonal 1 2009/2000 4 4
+Diagonal 2009/2000 4549/3339 11 11
+Diagonal 4549/3339 321/200 5 5
+Base density ceiling 0.02242725757575777
+Positive Gram pivots including final pivot in (0,1]
+Exact upper bound 1543183633811422683262969223/68808478261977625539608815050
+Fourier ray 157
+Long-edge comparison 28
+Tail ray 74
+Diagonal 1 2009/2000 3 3
+Diagonal 2009/2000 4549/3339 38 38
+Diagonal 4549/3339 321/200 23 23
+Replacement density ceiling 0.0224272309574409
+PASS algebraic and one-variable checks. Triangle tests require replay.py.
+Matched 27 source and data digests
+Positive weights 156 residual [3.19011184684e-7 +/- 6.72e-20]
+PASS Urban comparison class through degree 155 has density quotient > 0.02242833
+Running universal/weights.py
+33/100 through 6/5 minimum 750419/75810000 greater than 547981281/80102584576
+2/5 through 435/373 minimum 138881/11190000 greater than 57289761/6146560000
+1/2 through 83/75 minimum 1591/90000 greater than 83521/6250000
+3/5 through 16/15 minimum 1991/90000 greater than 187388721/10485760000
+3/4 through 304/293 minimum 229121/8790000 greater than 6059221281/240100000000
+1 through 90/89 minimum 40733/1335000 greater than 981506241/51200000000
+5/4 through 134/135 minimum 14119/405000 greater than 418161601/16200000000
+3/2 through 53/54 minimum 15419/405000 greater than 15752961/488281250
+Running varying/check.py
+Projector bound 16469/26368
+At the cap 2029/2048
+b 33/100 D lower -1/5 angular margin 695221/265335000
+b 2/5 D lower -62/373 angular margin 438153097/109662000000
+b 1/2 D lower -8/75 angular margin 866783/112500000
+b 3/5 D lower -1/15 angular margin 12302527/1152000000
+b 3/4 D lower -11/293 angular margin 1694067457/134596875000
+b 1 D lower -1/89 angular margin 756065261/53400000000
+b 5/4 D lower 1/135 angular margin 4048183/253125000
+b 3/2 D lower 1/54 angular margin 431880623/25312500000
+All comparisons passed
+Running trace/check.py
+Projector bound 16469/26368
+At the cap 2029/2048
+b 33/100 D lower -1/5 angular margin 695221/265335000
+b 2/5 D lower -62/373 angular margin 438153097/109662000000
+b 1/2 D lower -8/75 angular margin 866783/112500000
+b 3/5 D lower -1/15 angular margin 12302527/1152000000
+b 3/4 D lower -11/293 angular margin 1694067457/134596875000
+b 1 D lower -1/89 angular margin 756065261/53400000000
+b 5/4 D lower 1/135 angular margin 4048183/253125000
+b 3/2 D lower 1/54 angular margin 431880623/25312500000
+All comparisons passed
+Maximum width in central interval 9/1000 kappa at most 5082349/9082268
+Maximum width in central interval 1/40 kappa at most 3743/5876
+Trace and tangent comparisons passed
+Running flat/check.py
+35 p through 2734/949 loss 0 upper -28069972070/7692033141
+31 p through 9111/5000 loss 2/125 upper -164545926227/3515625000000
+31 p through 1351/1000 loss 163/500 upper -3708290833/4500000000
+32 p through 4721/2500 loss 4/125 upper -564795360031/219726562500
+32 p through 701/500 loss 44/125 upper -230133701/70312500
+33 p through 9773/5000 loss 6/125 upper -2175629716821/390625000000
+33 p through 1453/1000 loss 189/500 upper -3088882599/500000000
+34 p through 1263/625 loss 8/125 upper -498419385992/54931640625
+34 p through 188/125 loss 101/250 upper -1345252991/140625000
+Weighted negative D bound passed
+Positive D through width 2/125 slope 233/10
+Positive D through width 1/40 slope 109/5
+PASS
+Running diamond/check.py
+PASS 1510 bins and tail via homogeneous coefficients
+Running diamond/table.py
+Knots 1511 peak 159457/2000 nonzero 1425
+Density quotient 1543183633811422683262969223/68808478261977625539608815050
+Spectral ray 170
+Comparison with weighted9 28
+Discarded tail 73
+Diagonal 1 2009/2000 2 2
+Diagonal 2009/2000 4549/3339 36 36
+Diagonal 4549/3339 321/200 22 22
+PASS  density < 0.0224272309574409
+Running universal/verify.py
+Input 82c991f56390dbe9083b9163a86c0c925a5df91d8416f0357606e2df7d346ae2
+Gram tests 17 upper ratio 514419613829549337461178973/22937249999999976343878235200 < 0.02242725757575777
+Rays 51 24
+  exact_rational_ldlt_pd=PASS (23 matrices: G_0..G_21 + b verified L*D*L^T==A; 42 a_k>=0; 0.038s)
+  3d_domain_T_le_0=PASS (exam=5545 neg=2297 out=37 mult=35 unsort=404 maxDep=37 pending=16 pending_bytes=5962880 splits=39/100/2619 maxErr=5.976e-13 ten256=0.059s b3d=0.267s)
+Projection 712694641031381/1125899906842624 degrees 42 21 rows 6
+Radial interval 0 9/1210 3 3
+Radial interval 9/1210 2000/3339 10 10
+Radial interval 2000/3339 1 5 5
+Cubic trace bound 3
+Linear taper with variable width 16000
+Knots 1511 peak 159457/2000 nonzero 1425
+Four-point price 364177384
+Long pieces (1, 4549/3339) (1, 4549/3339) degrees 19 42
+Long pieces (1, 4549/3339) (4549/3339, 321/200) degrees 19 16
+Long pieces (4549/3339, 321/200) (4549/3339, 321/200) degrees 19 16
+Long piece 0 Nodes 301 direct 151 constrained 0 charged 0 maxdepth 18 seconds 0.10
+Long piece 1 Nodes 740 direct 321 constrained 0 charged 50 maxdepth 24 seconds 0.25
+Long piece 2 Nodes 4961 direct 598 constrained 0 charged 1884 maxdepth 29 seconds 1.62
+Nodes 100000 direct 598 constrained 0 charged 49387 maxdepth 47 seconds 39.72
+Nodes 200000 direct 598 constrained 0 charged 99389 maxdepth 49 seconds 80.57
+Nodes 300000 direct 598 constrained 0 charged 149390 maxdepth 49 seconds 122.97
+Long piece 3 Nodes 378762 direct 6166 constrained 0 charged 183217 maxdepth 50 seconds 143.02
+Nodes 400000 direct 6166 constrained 0 charged 193814 maxdepth 54 seconds 149.26
+Nodes 500000 direct 6166 constrained 0 charged 243821 maxdepth 54 seconds 187.35
+Nodes 600000 direct 6166 constrained 0 charged 293823 maxdepth 54 seconds 229.08
+Long piece 4 Nodes 620079 direct 7036 constrained 0 charged 303006 maxdepth 54 seconds 234.46
+Long piece 5 Nodes 620142 direct 7066 constrained 2 charged 303006 maxdepth 54 seconds 234.47
+Long piece 6 Nodes 620241 direct 7116 constrained 2 charged 303006 maxdepth 54 seconds 234.48
+Long piece 7 Nodes 620358 direct 7175 constrained 2 charged 303006 maxdepth 54 seconds 234.49
+Long piece 8 Nodes 620423 direct 7208 constrained 2 charged 303006 maxdepth 54 seconds 234.49
+Long piece 9 Nodes 620468 direct 7231 constrained 2 charged 303006 maxdepth 54 seconds 234.50
+Long piece 10 Nodes 620541 direct 7268 constrained 2 charged 303006 maxdepth 54 seconds 234.50
+Long piece 11 Nodes 620794 direct 7320 constrained 77 charged 303006 maxdepth 54 seconds 234.53
+Long piece 12 Nodes 620837 direct 7342 constrained 77 charged 303006 maxdepth 54 seconds 234.53
+Long piece 13 Nodes 620906 direct 7377 constrained 77 charged 303006 maxdepth 54 seconds 234.53
+Long piece 14 Nodes 620927 direct 7388 constrained 77 charged 303006 maxdepth 54 seconds 234.53
+Long piece 15 Nodes 620938 direct 7394 constrained 77 charged 303006 maxdepth 54 seconds 234.53
+Long piece 16 Nodes 620963 direct 7407 constrained 77 charged 303006 maxdepth 54 seconds 234.54
+Long piece 17 Nodes 621094 direct 7465 constrained 85 charged 303006 maxdepth 54 seconds 234.55
+Certified long-edge domain
+Case 0 nodes 19244 direct 176 centered 9455 monotone 7 maxdepth 15 seconds 2.91
+Certified part 18 of 20 in domain 0
+Case 0 nodes 30916 direct 240 centered 15166 monotone 130 maxdepth 22 seconds 4.43
+Certified part 8 of 20 in domain 0
+Case 0 nodes 28850 direct 180 centered 14254 monotone 8 maxdepth 15 seconds 4.62
+Certified part 2 of 20 in domain 0
+Case 0 nodes 29358 direct 216 centered 14453 monotone 45 maxdepth 18 seconds 4.71
+Certified part 17 of 20 in domain 0
+Case 0 nodes 31968 direct 226 centered 15759 monotone 24 maxdepth 18 seconds 4.81
+Certified part 9 of 20 in domain 0
+Case 0 nodes 35800 direct 199 centered 17664 monotone 99 maxdepth 17 seconds 5.19
+Certified part 12 of 20 in domain 0
+Case 0 nodes 41039 direct 156 centered 20348 monotone 57 maxdepth 20 seconds 5.48
+Certified part 6 of 20 in domain 0
+Case 0 nodes 34045 direct 166 centered 16858 monotone 23 maxdepth 16 seconds 5.75
+Certified part 1 of 20 in domain 0
+Case 0 nodes 41344 direct 150 centered 20311 monotone 447 maxdepth 23 seconds 5.80
+Certified part 19 of 20 in domain 0
+Case 0 nodes 40396 direct 191 centered 19959 monotone 122 maxdepth 24 seconds 5.72
+Certified part 10 of 20 in domain 0
+Case 0 nodes 47438 direct 209 centered 23512 monotone 22 maxdepth 20 seconds 6.77
+Certified part 5 of 20 in domain 0
+Case 0 nodes 58615 direct 219 centered 29063 monotone 76 maxdepth 18 seconds 8.57
+Certified part 13 of 20 in domain 0
+Case 0 nodes 59766 direct 180 centered 29647 monotone 138 maxdepth 58 seconds 8.98
+Certified part 11 of 20 in domain 0
+Case 0 nodes 63850 direct 148 centered 31774 monotone 32 maxdepth 17 seconds 10.15
+Certified part 7 of 20 in domain 0
+Case 0 nodes 100000 direct 242 centered 49730 monotone 68 maxdepth 26 seconds 10.91
+Case 0 nodes 89995 direct 191 centered 44812 monotone 14 maxdepth 21 seconds 11.31
+Certified part 14 of 20 in domain 0
+Case 0 nodes 89712 direct 228 centered 44525 monotone 232 maxdepth 23 seconds 12.68
+Certified part 0 of 20 in domain 0
+Case 0 nodes 100000 direct 206 centered 49642 monotone 319 maxdepth 29 seconds 12.89
+Case 0 nodes 100000 direct 165 centered 49837 monotone 7 maxdepth 24 seconds 13.35
+Case 0 nodes 135913 direct 242 centered 67693 monotone 68 maxdepth 26 seconds 13.80
+Certified part 16 of 20 in domain 0
+Case 0 nodes 100000 direct 188 centered 49818 monotone 0 maxdepth 22 seconds 14.99
+Case 0 nodes 146096 direct 165 centered 72858 monotone 76 maxdepth 24 seconds 17.17
+Certified part 3 of 20 in domain 0
+Case 0 nodes 200000 direct 206 centered 99642 monotone 319 maxdepth 29 seconds 21.19
+Case 0 nodes 178389 direct 188 centered 89013 monotone 12 maxdepth 24 seconds 23.37
+Certified part 15 of 20 in domain 0
+Case 0 nodes 300000 direct 206 centered 149641 monotone 319 maxdepth 29 seconds 29.61
+Case 0 nodes 400000 direct 206 centered 199644 monotone 319 maxdepth 29 seconds 39.45
+Case 0 nodes 500000 direct 206 centered 249643 monotone 319 maxdepth 29 seconds 47.06
+Case 0 nodes 508851 direct 206 centered 254073 monotone 319 maxdepth 29 seconds 47.79
+Certified part 4 of 20 in domain 0
+Certified domain 0
+PASS 16D density < 0.02242725757575777
+PASS interval 16D unrestricted density <= 1543183633811422683262969223/68808478261977625539608815050 < 0.0224272309574409

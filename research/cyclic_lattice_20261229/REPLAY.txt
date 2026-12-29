@@ -1,0 +1,66 @@
+13D rays=102 intervals=16 counts=8
+13D long boxes=608
+13D triangle boxes=352
+PASS n=13 density < 0.04017146278516134
+14D rays=112 intervals=19 counts=8
+14D long boxes=837
+14D triangle boxes=427
+PASS n=14 density < 0.02835323918213151
+15D rays=120 intervals=15 counts=8
+15D long boxes=796
+15D triangle boxes=472
+PASS n=15 density < 0.02029141957074882
+17D rays=107 intervals=26 counts=9
+17D long boxes=654
+17D triangle boxes=537
+PASS n=17 density < 0.01076890078527797
+18D rays=96 intervals=24 counts=10
+18D long boxes=942
+18D triangle boxes=575
+PASS n=18 density < 0.00811713233425704
+19D rays=93 intervals=34 counts=11
+19D long boxes=959
+19D triangle boxes=773
+PASS n=19 density < 0.00618964935369609
+20D rays=128 intervals=32 counts=13
+20D long boxes=988
+20D triangle boxes=874
+PASS n=20 density < 0.00488942714621154
+21D rays=127 intervals=31 counts=16
+21D long boxes=963
+21D triangle boxes=704
+PASS n=21 density < 0.00386171602901514
+22D rays=108 intervals=65 counts=16
+22D long boxes=438
+22D triangle boxes=564
+PASS n=22 density < 0.00294606457118747
+23D rays=110 intervals=145 counts=35
+23D long boxes=415
+23D triangle boxes=659
+PASS n=23 density < 0.00226205713913730
+PASS odd 13D  rays=88  det <= 972 implies det > 1038
+PASS odd 14D  rays=79  det <= 768 implies det > 1132
+PASS odd 15D  rays=74  det <= 512 implies det > 1029
+PASS odd 16D  rays=80  det <= 256 implies det > 893
+PASS odd 17D  rays=76  det <= 256 implies det > 401
+PASS odd 18D  rays=80  det <= 192 implies det > 355
+PASS odd 19D  rays=81  det <= 128 implies det > 239
+PASS odd 20D  rays=73  det <= 64 implies det > 173
+PASS odd 21D  rays=74  det <= 32 implies det > 95
+PASS odd 22D  rays=73  det <= 12 implies det > 60
+PASS odd 23D  rays=69  det <= 4 implies det > 32
+PASS odd 25D  rays=78  det <= 1 implies det > 8
+PASS odd 26D  rays=71  det <= 2 implies det > 3
+PASS odd 27D  rays=154  det <= 2 implies det > 2
+PASS odd 28D  rays=86  det = 2 implies det > 2
+PASS 13D  character=433  projection=398  checks=350  k=398
+PASS 14D  character=279  projection=837  checks=358  k=279
+PASS 15D  character=3051  projection=1913  checks=365  k=1913
+PASS 17D  character=10838  projection=7769  checks=336  k=7769
+PASS 18D  character=13190  projection=14203  checks=371  k=13190
+PASS 19D  character=9845  projection=26897  checks=344  k=9845
+PASS 20D  character=37379  projection=58489  checks=372  k=37379
+PASS 21D  character=76419  projection=122956  checks=343  k=76419
+PASS 22D  character=415964  projection=305131  checks=358  k=305131
+PASS 23D  character=3661783  projection=807701  checks=382  k=807701
+PASS 10 density, 15 odd determinant, 10 character and 10 projection certificates.

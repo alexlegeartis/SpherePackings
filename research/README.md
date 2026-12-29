@@ -1,9 +1,37 @@
 # Research index
 
+## Current bounds
+
+The [29 December unrestricted table](deep_poles_20261229/BOUNDS.md) covers 42 open dimensions through 48D. The [new certificates](deep_poles_20261229/) improve 29 entries, including **Δ₁₆ < 0.0224267588047227**. [Methods](deep_poles_20261229/METHODS.md) · [Verification](deep_poles_20261229/#replay) · [CSV](deep_poles_20261229/bounds.csv) · [JSON](deep_poles_20261229/results.json)
+
+The [cyclic kernel proofs](cyclic_lattice_20261229/PROOF.md) lower ten lattice density upper bounds in 13–15D and 17–23D. [Exact tests](cyclic_lattice_20261229/verify.sh) · [Bounds](cyclic_lattice_20261229/results.csv) · [Additional hypotheses for equality in 23D](cyclic_lattice_20261229/DESIGN23.md).
+
 The [1–96D lower-bound table](../LOWER_BOUNDS_1_96.md) gives the current occupied-density floors.
-The current upper-bound leaderboard is [RESULTS.md](../RESULTS.md), generated
-from [RESULTS.json](../RESULTS.json). Each entry links to its certificate,
-normalization, dependencies and comparison sources.
+
+## Earlier unrestricted upper bounds
+
+The [first 29 December 16D proof](origin16_20261229/) gives **Δ₁₆ < 0.0224272309574409**. It includes a [degree-155 dual comparison](origin16_20261229/PROOF.md#3-a-limit-on-refitting-urbans-original-data) and supplies the [baseline for the latest results](origin16_20261229/results.json).
+
+The [wide-star certificates](wide_stars_20261228/) improve 25 unrestricted upper bounds. The [28 December table](wide_stars_20261228/BOUNDS.md) covers 42 open dimensions. [Nine dual comparisons](wide_stars_20261228/#radial-controls) quantify the gains beyond refitting earlier radial coefficients.
+
+The [preceding 28 December certificates](variable_poles_20261228/) improve [42 unrestricted upper bounds through 48D](variable_poles_20261228/BOUNDS.md). They use a [signed dihedral estimate](variable_poles_20261228/EXTERIOR.md) and [variable pole vectors](variable_poles_20261228/PROOF.md) with an all-degree comparison in 26D.
+
+The [weighted neighborhood proofs](weighted_stars_20261225/) lower the unrestricted upper bounds in [36 dimensions](weighted_stars_20261225/BOUNDS.md) and certify limits of the scalar count method in 37D and 44D.
+
+The [preceding unrestricted table](contact_layers_20261225/BOUNDS.md) covers 42 open dimensions through 48D. See [the vertex argument](vertex_transfer_20261225/) in 5–7D and [the angular and radial certificates](contact_layers_20261225/) in 9–23D and 25–48D.
+
+The [earlier 37D refinement](nested_counts_37_20261225/) uses nine near-contact counts and includes a dual bound on further radial gains.
+
+The [84 two-shell release certificates](two_shells_20261225/) include 37 bounds below the values in the earlier Cohn snapshot.
+
+See the [25 December comparison](cohn_listing_20261225/) for external bounds through 48D.
+
+The [project upper-bound table](../README.md#general-upper-bounds) includes the
+December 4–7D refinements. The [registry](../RESULTS.md) retains the earlier
+4–7D certificates and the [compact profiles](compact_profiles_20261212/) in
+9–23D and 25–48D.
+
+## Research and verification
 
 A successful experiment enters a leaderboard only after a complete certificate
 replay and a documented comparison with the registered result. An improvement
@@ -15,6 +43,20 @@ Discovery histories stay here even when a result succeeds. Proof inputs already
 linked from a leaderboard can also remain here: moving them would break their
 replay and provenance paths. Historical certificates remain available after a
 stronger result replaces their leaderboard entry.
+
+## Packing searches of 29 December 2026
+
+These experiments give restrictions and constructions at or below the current density records.
+
+- [Low-dimensional search](low_dimensional_search_20261229/), [oblique periods in 10D and 11D](oblique_periods_and_witt_20261229/), [Witt slabs and glides](witt_slabs_and_glides_20261229/) and [transverse changes in 11D](witt_transverse_20261229/).
+- In 39D, [the FCC lift](e7_fcc39_20261229/), [E7 and A11 blocks](e7_a11_39_20261229/), [partially occupied layers](partial_layers_39_20261229/) and [mixed neighbours](mixed_neighbors39_20261229/) test four routes to denser packings.
+- The [isometry study in 39D, 41D and 42D](nonisometric_packing_atlas/dim39_42_20261229/) classifies equal-density examples within the specified models.
+
+## Lower bounds of 25 December 2026
+
+- [Exact replay of Kummer’s eight translates in 26D](kummer26_20261225/), with the minimum checked over all translates and a [proof of strict local optimality in every fixed finite supercell](kummer26_20261225/RIGIDITY.md).
+- [Two MW92 triangles in 87D](mw92_triangles_20261225/), a six-translate packing improving the unrestricted bound by 0.745027283%.
+- [MW92 disphenoid section in 89D](mw92_disphenoid_20261225/), a 0.721684648% lattice gain. The unrestricted bound is unchanged.
 
 ## Lower bounds of 12 December 2026
 

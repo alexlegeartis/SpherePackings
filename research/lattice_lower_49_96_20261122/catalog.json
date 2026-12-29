@@ -807,11 +807,11 @@
       },
       "repository": {
         "kind": "audited lattice section",
-        "description": "Primitive MW92 section",
-        "link": "research/mw92_dual_20261212/README.md",
-        "center_density_squared": "47890485652059026823698344598447161988085597568237568/1140775397641302393207047",
+        "description": "MW92 disphenoid section",
+        "link": "research/mw92_disphenoid_20261225/README.md",
+        "center_density_squared": "11972621413014756705924586149611790497021399392059392/281121585143278459035645",
         "minimum_squared": "16",
-        "gram_determinant": "9126203181130419145656376"
+        "gram_determinant": "8995890724584910689140640"
       }
     },
     {

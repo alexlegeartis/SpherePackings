@@ -1,0 +1,48 @@
+Project replay results, 29 December 2026
+The following run checks all 41 dimensions outside 16D.
+See d16/integer.log and d16/interval.log for the two 16D runs.
+Index SHA-256 9d93f6616c7055d61ba5c0eed8995a8a2b5506193e0b8420a9e2e91a43dba87e
+
+PASS 42 unrestricted rows, 29 improvements over the preceding release
+PASS 5D  density < 0.5041593560254094  exterior=171/20 ppm, short=29451, other=184 (b76d405)
+PASS 6D  density < 0.4001728223184940  exterior=813/10 ppm, short=36853, other=300 (b76d405)
+PASS 7D  density < 0.3161419217797720  exterior=925 ppm, short=10805, other=5438 (b76d405)
+PASS 9D  density < 0.18744837561093391  angular=4836, star tests=131329, radial=98
+PASS 10D  density < 0.13870799782499693  angular=8895, star tests=125848, radial=186
+PASS 11D  density < 0.10350234616460792  angular=6170, star tests=70558, radial=119
+PASS 12D  density < 0.07685085419690607  angular=6275, star tests=116724, radial=119
+PASS 13D  density < 0.05713014806050366  angular=5659, star tests=324891, radial=115
+PASS 14D  density < 0.042454331704267795  angular=6311, star tests=70558, radial=74, center < 0.07084405905416367
+PASS 15D  density < 0.03138565371199509  angular=15551, star tests=285173, radial=118
+PASS 17D  density < 0.01679173787977562  angular=6741, star tests=120929, radial=143, center < 0.11910629904221764, refit floor > 0.01751879 (degree 135)
+PASS 18D  density < 0.012241406414753036  angular=9082, star tests=131823, radial=123, center < 0.14902032128161002, refit floor > 0.01270232 (degree 135)
+PASS 19D  density < 0.008902014661062855  angular=11914, star tests=154317, radial=161  previous refit floor > 0.00890753444
+PASS 20D  density < 0.0064258490341088026  angular=7122, star tests=154694, radial=119
+PASS 21D  density < 0.004668347045566807  angular=7013, star tests=192025, radial=138
+PASS 22D  density < 0.003438906300451565  angular=14860, star tests=117120, radial=183
+PASS 23D  density < 0.0025389839485126403  angular=7307, star tests=108614, radial=117
+PASS 25D  density < 0.001324838366960337  angular=6323, star tests=139650, radial=196
+PASS 26D  density < 0.0009185703338207607  angular=7650, star tests=191383, radial=186  previous refit floor > 0.000918797204
+PASS 27D  density < 0.0006442614964121234  angular=8210, star tests=135792, radial=221
+PASS 28D  density < 0.00045372736532995917  angular=16231, star tests=70694, radial=118
+PASS 29D  density < 0.00032036774455480676  angular=13429, star tests=256428, radial=232
+PASS 30D  density < 0.0002257885024067392  angular=15822, star tests=218795, radial=198
+PASS 31D  density < 0.00016117638720043975  angular=17664, star tests=140212, radial=155  previous refit floor > 0.00016120004
+PASS 32D  density < 0.000114039059580914  angular=15062, star tests=223419, radial=147
+PASS 33D  density < 8.04609108558966e-05  angular=15654, star tests=366825, radial=159  previous refit floor > 0.000080587109
+PASS 34D  density < 5.742896193928152e-05  angular=8313, star tests=218023, radial=153  previous refit floor > 0.000059078049
+PASS 35D  density < 4.083127214677401e-05  angular=8301, star tests=725513, radial=83  previous refit floor > 0.000041708234
+PASS 36D  density < 2.9573795674112998e-05  angular=10567, star tests=613138, radial=139  previous refit floor > 0.000029983373
+PASS 37D  density < 2.0526803336286137e-05  angular=10548, star tests=408295, radial=154
+PASS 38D  density < 0.00001424348911682374  angular=15373, star tests=6, radial=140, center < 620.6738212240259 (b76d405)
+PASS 39D  density < 0.00001001725856442233  angular=19241, star tests=9, radial=125, center < 1094.515528216904 (b76d405)
+PASS 40D  density < 7.173443334260202e-06  angular=19760, star tests=114864, radial=132
+PASS 41D  density < 5.0366596826466974e-06  angular=12534, star tests=118210, radial=127
+PASS 42D  density < 3.552311559879539e-06  angular=17290, star tests=118216, radial=140
+PASS 43D  density < 2.5619590118324507e-06  angular=14394, star tests=108873, radial=119
+PASS 44D  density < 0.000001797746879936255  angular=9153, star tests=21, radial=142, center < 23345.21816564485 (b76d405)
+PASS 45D  density < 0.000001244464801685802  angular=9062, star tests=15, radial=127, center < 43489.14626402844 (b76d405)
+PASS 46D  density < 0.0000008587299614480057  angular=14128, star tests=6, radial=111, center < 81640.18353214458 (b76d405)
+PASS 47D  density < 0.0000005824821387805991  angular=12447, star tests=9, radial=124, center < 152264.5722588966 (b76d405)
+PASS 48D  density < 0.0000004004279487472346  angular=21049, star tests=12, radial=130, center < 290825.9181843595 (b76d405)
+PASS 41 upper bounds for unrestricted packings

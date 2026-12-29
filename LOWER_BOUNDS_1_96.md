@@ -1,12 +1,11 @@
 # Sphere-packing lower bounds in dimensions 1–96
 
-[Cohn’s 1–48D unrestricted table](research/cohn_listing_20261128/) checked 28 November 2026 (Moscow time).
+[Cohn’s unrestricted table, 25 December 2026](research/cohn_listing_20261225/) · [Lattice catalog](LATTICE_LOWER_BOUNDS_1_48.md)
 
-The table gives occupied-volume density floors. It uses Cohn’s literature table for
-1–48D and replaces its bounds where this repository has verified improvements.
-For 49–96D it uses the strongest checked constructions in the repository’s audit
-and later certificates. The source coverage reflects the 22 November 2026 review.
-The bounds in 1–3D, 8D and 24D are exact optima. The 55D lattice exceeds
+These lower bounds measure the occupied fraction of space. Cohn lists exact
+optima in 1–4D, 8D and 24D. In 26D an [exact replay](research/kummer26_20261225/) bounds Kummer’s
+center density. The 49–96D entries use the November review
+and subsequent repository certificates. The 55D lattice exceeds
 the disputed Leterrier figure by 12.23%. Its proof gives the exact comparison.
 
 | Dimension | Occupied density at least | Construction or source |
@@ -36,7 +35,7 @@ the disputed Leterrier figure by 12.23%. Its proof gives the exact comparison.
 | 23 | 1.90719453884487e-3 | [Cohn’s literature table](https://cohn.mit.edu/sphere-packing/#data) |
 | 24 | 1.92957430940392e-3 | [Cohn’s literature table](https://cohn.mit.edu/sphere-packing/#data) |
 | 25 | 6.77212009773180e-4 | [Cohn’s literature table](https://cohn.mit.edu/sphere-packing/#data) |
-| 26 | 2.69220050433808e-4 | [Cohn’s literature table](https://cohn.mit.edu/sphere-packing/#data) |
+| 26 | 2.697477615603716753412e-4 | [Kummer (2026), eight translates](research/kummer26_20261225/README.md) |
 | 27 | 1.57594390727866e-4 | [Cohn’s literature table](https://cohn.mit.edu/sphere-packing/#data) |
 | 28 | 1.04638104924845e-4 | [Cohn’s literature table](https://cohn.mit.edu/sphere-packing/#data) |
 | 29 | 4.82878227389174e-5 | [Alternating Vardy-type layers](research/vardy28_stack29_20261122/README.md) |
@@ -97,7 +96,7 @@ the disputed Leterrier figure by 12.23%. Its proof gives the exact comparison.
 | 84 | 1.18808157306620e-18 | [Bachoc–Nebe parity extension](research/packing83_85_deep_verified_20261117/README_DEEP.md) |
 | 85 | 4.55474871517601e-19 | [Bachoc–Nebe parity extension](research/packing83_85_deep_verified_20261117/README_DEEP.md) |
 | 86 | 3.29986635671396336e-19 | [MW92 projection, 7 translates](research/mw92_dual_20261212/README.md) |
-| 87 | 2.83042893091907911e-19 | [MW92 projection, 6 translates](research/mw92_dual_20261212/README.md) |
+| 87 | 2.85151639870858336e-19 | [MW92 paired triangles, 6 translates](research/mw92_triangles_20261225/README.md) |
 | 88 | 2.42250297455694e-19 | [Correlated MW92 antipode](research/packing_release8590_20261117/README.md) |
 | 89 | 1.98839756239036865e-19 | [MW92 projection, 4 translates](research/mw92_dual_20261212/README.md) |
 | 90 | 1.61584267273781e-19 | [Correlated MW92 antipode](research/packing_release8590_20261117/README.md) |

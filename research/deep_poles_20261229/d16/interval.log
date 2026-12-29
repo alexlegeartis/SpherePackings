@@ -1,0 +1,108 @@
+Input 78102f28a2739d5b7e6726d5a29451c40c92b00ad8a76ee97ec77e4e6e67e956
+Gram tests 19 upper ratio 661382719871927045985028856/29490750000000048950943910875 < 0.02242678534360524
+Rays 51 25
+  exact_rational_ldlt_pd=PASS (23 matrices: G_0..G_21 + b verified L*D*L^T==A; 42 a_k>=0; 0.035s)
+  3d_domain_T_le_0=PASS (exam=5545 neg=2297 out=37 mult=35 unsort=404 maxDep=37 pending=16 pending_bytes=5962880 splits=39/100/2619 maxErr=5.976e-13 ten256=0.067s b3d=0.272s)
+Projection 712694641031381/1125899906842624 degrees 42 21 rows 6
+Radial interval 0 9/1210 3 3
+Radial interval 9/1210 2000/3339 8 8
+Radial interval 2000/3339 1 4 4
+Cubic trace bound 3
+Linear taper with variable width 25000
+Knots 1511 peak 159457/2000 nonzero 1425
+Four-point price 508211427
+Long pieces (1, 4549/3339) (1, 4549/3339) degrees 19 42
+Long pieces (1, 4549/3339) (4549/3339, 321/200) degrees 19 18
+Long pieces (4549/3339, 321/200) (4549/3339, 321/200) degrees 19 18
+Long piece 0 Nodes 361 direct 181 constrained 0 charged 0 maxdepth 17 seconds 0.20
+Long piece 1 Nodes 812 direct 345 constrained 0 charged 62 maxdepth 27 seconds 0.46
+Long piece 2 Nodes 6803 direct 841 constrained 0 charged 2562 maxdepth 31 seconds 3.68
+Nodes 100000 direct 841 constrained 0 charged 49146 maxdepth 46 seconds 45.54
+Nodes 200000 direct 841 constrained 0 charged 99144 maxdepth 46 seconds 81.50
+Nodes 300000 direct 1860 constrained 0 charged 148133 maxdepth 46 seconds 111.39
+Long piece 3 Nodes 388854 direct 6908 constrained 0 charged 187521 maxdepth 46 seconds 140.24
+Nodes 400000 direct 6908 constrained 0 charged 193071 maxdepth 53 seconds 143.50
+Nodes 500000 direct 6908 constrained 0 charged 243074 maxdepth 53 seconds 173.09
+Nodes 600000 direct 6908 constrained 0 charged 293074 maxdepth 53 seconds 206.59
+Nodes 700000 direct 6908 constrained 0 charged 343074 maxdepth 53 seconds 240.11
+Nodes 800000 direct 6908 constrained 0 charged 393073 maxdepth 53 seconds 276.79
+Nodes 900000 direct 6908 constrained 0 charged 443073 maxdepth 53 seconds 315.31
+Nodes 1000000 direct 6908 constrained 0 charged 493073 maxdepth 53 seconds 346.76
+Nodes 1100000 direct 6908 constrained 0 charged 543072 maxdepth 53 seconds 378.40
+Nodes 1200000 direct 6908 constrained 0 charged 593071 maxdepth 53 seconds 409.06
+Nodes 1300000 direct 6908 constrained 0 charged 643074 maxdepth 53 seconds 435.91
+Nodes 1400000 direct 6908 constrained 0 charged 693074 maxdepth 53 seconds 461.04
+Nodes 1500000 direct 6908 constrained 0 charged 743072 maxdepth 53 seconds 485.62
+Nodes 1600000 direct 6908 constrained 0 charged 793074 maxdepth 53 seconds 519.27
+Nodes 1700000 direct 6908 constrained 0 charged 843071 maxdepth 53 seconds 555.99
+Nodes 1800000 direct 6908 constrained 0 charged 893074 maxdepth 53 seconds 593.76
+Nodes 1900000 direct 6908 constrained 0 charged 943077 maxdepth 53 seconds 624.06
+Nodes 2000000 direct 6908 constrained 0 charged 993073 maxdepth 53 seconds 655.77
+Nodes 2100000 direct 6908 constrained 0 charged 1043075 maxdepth 53 seconds 680.26
+Nodes 2200000 direct 6908 constrained 0 charged 1093075 maxdepth 53 seconds 702.35
+Nodes 2300000 direct 6908 constrained 0 charged 1143077 maxdepth 53 seconds 726.02
+Nodes 2400000 direct 6908 constrained 0 charged 1193078 maxdepth 53 seconds 751.78
+Nodes 2500000 direct 6908 constrained 0 charged 1243072 maxdepth 53 seconds 776.86
+Nodes 2600000 direct 6908 constrained 0 charged 1293075 maxdepth 53 seconds 800.50
+Nodes 2700000 direct 6908 constrained 0 charged 1343074 maxdepth 53 seconds 825.32
+Nodes 2800000 direct 6908 constrained 0 charged 1393075 maxdepth 53 seconds 850.78
+Nodes 2900000 direct 6908 constrained 0 charged 1443077 maxdepth 53 seconds 878.30
+Nodes 3000000 direct 6908 constrained 0 charged 1493079 maxdepth 53 seconds 909.29
+Nodes 3100000 direct 6908 constrained 0 charged 1543078 maxdepth 53 seconds 934.35
+Long piece 4 Nodes 3172553 direct 7587 constrained 0 charged 1578692 maxdepth 53 seconds 952.82
+Long piece 5 Nodes 3172640 direct 7629 constrained 2 charged 1578692 maxdepth 53 seconds 952.84
+Long piece 6 Nodes 3172717 direct 7668 constrained 2 charged 1578692 maxdepth 53 seconds 952.85
+Long piece 7 Nodes 3172804 direct 7712 constrained 2 charged 1578692 maxdepth 53 seconds 952.86
+Long piece 8 Nodes 3172871 direct 7746 constrained 2 charged 1578692 maxdepth 53 seconds 952.86
+Long piece 9 Nodes 3172924 direct 7773 constrained 2 charged 1578692 maxdepth 53 seconds 952.86
+Long piece 10 Nodes 3172981 direct 7802 constrained 2 charged 1578692 maxdepth 53 seconds 952.87
+Long piece 11 Nodes 3173230 direct 7852 constrained 77 charged 1578692 maxdepth 53 seconds 952.89
+Long piece 12 Nodes 3173273 direct 7874 constrained 77 charged 1578692 maxdepth 53 seconds 952.89
+Long piece 13 Nodes 3173342 direct 7909 constrained 77 charged 1578692 maxdepth 53 seconds 952.90
+Long piece 14 Nodes 3173367 direct 7922 constrained 77 charged 1578692 maxdepth 53 seconds 952.90
+Long piece 15 Nodes 3173374 direct 7926 constrained 77 charged 1578692 maxdepth 53 seconds 952.90
+Long piece 16 Nodes 3173383 direct 7931 constrained 77 charged 1578692 maxdepth 53 seconds 952.90
+Long piece 17 Nodes 3173492 direct 7972 constrained 91 charged 1578692 maxdepth 53 seconds 952.91
+Certified long-edge domain
+Case 0 nodes 27700 direct 328 centered 13513 monotone 54 maxdepth 15 seconds 4.16
+Certified part 8 of 14 in domain 0
+Case 0 nodes 39816 direct 270 centered 19644 monotone 24 maxdepth 18 seconds 6.51
+Certified part 13 of 14 in domain 0
+Case 0 nodes 39736 direct 231 centered 19621 monotone 68 maxdepth 16 seconds 6.63
+Certified part 12 of 14 in domain 0
+Case 0 nodes 49723 direct 240 centered 24584 monotone 111 maxdepth 19 seconds 7.50
+Certified part 9 of 14 in domain 0
+Case 0 nodes 66669 direct 256 centered 33036 monotone 121 maxdepth 16 seconds 7.87
+Certified part 10 of 14 in domain 0
+Case 0 nodes 55734 direct 214 centered 27665 monotone 12 maxdepth 21 seconds 8.83
+Certified part 11 of 14 in domain 0
+Case 0 nodes 100000 direct 252 centered 49705 monotone 115 maxdepth 22 seconds 12.08
+Case 0 nodes 100000 direct 297 centered 49677 monotone 78 maxdepth 29 seconds 12.15
+Case 0 nodes 91198 direct 312 centered 45220 monotone 171 maxdepth 24 seconds 12.28
+Certified part 2 of 14 in domain 0
+Case 0 nodes 100000 direct 270 centered 49728 monotone 30 maxdepth 23 seconds 12.56
+Case 0 nodes 83827 direct 261 centered 41658 monotone 26 maxdepth 20 seconds 12.87
+Certified part 5 of 14 in domain 0
+Case 0 nodes 109102 direct 252 centered 54260 monotone 115 maxdepth 22 seconds 12.94
+Certified part 1 of 14 in domain 0
+Case 0 nodes 100000 direct 217 centered 49610 monotone 367 maxdepth 21 seconds 14.04
+Case 0 nodes 100000 direct 200 centered 49746 monotone 140 maxdepth 23 seconds 15.50
+Case 0 nodes 100000 direct 225 centered 49742 monotone 95 maxdepth 25 seconds 15.96
+Case 0 nodes 146337 direct 275 centered 72880 monotone 64 maxdepth 60 seconds 17.00
+Certified part 7 of 14 in domain 0
+Case 0 nodes 157225 direct 217 centered 78097 monotone 634 maxdepth 26 seconds 19.78
+Certified part 6 of 14 in domain 0
+Case 0 nodes 200000 direct 297 centered 99675 monotone 78 maxdepth 30 seconds 21.02
+Case 0 nodes 200000 direct 200 centered 99741 monotone 140 maxdepth 28 seconds 24.26
+Case 0 nodes 200000 direct 225 centered 99742 monotone 95 maxdepth 25 seconds 25.22
+Case 0 nodes 207131 direct 225 centered 103293 monotone 132 maxdepth 25 seconds 25.87
+Certified part 4 of 14 in domain 0
+Case 0 nodes 300000 direct 297 centered 149677 monotone 78 maxdepth 30 seconds 29.31
+Case 0 nodes 265905 direct 200 centered 132696 monotone 150 maxdepth 28 seconds 29.89
+Certified part 3 of 14 in domain 0
+Case 0 nodes 400000 direct 297 centered 199677 monotone 78 maxdepth 30 seconds 37.72
+Case 0 nodes 500000 direct 297 centered 249678 monotone 78 maxdepth 30 seconds 46.22
+Case 0 nodes 504207 direct 297 centered 251786 monotone 78 maxdepth 30 seconds 46.57
+Certified part 0 of 14 in domain 0
+Certified domain 0
+PASS 16D density < 0.02242678534360524

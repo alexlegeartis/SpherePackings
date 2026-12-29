@@ -1,0 +1,422 @@
+[
+  {
+    "n": 5,
+    "upper": "0.5041593560254094",
+    "cohn": "0.5041593560254094",
+    "reference": 27,
+    "package": "variable_poles_20261228",
+    "previous": "0.5041593560254094"
+  },
+  {
+    "n": 6,
+    "upper": "0.4001728223184940",
+    "cohn": "0.4001728223184940",
+    "reference": 27,
+    "package": "variable_poles_20261228",
+    "previous": "0.4001728223184940"
+  },
+  {
+    "n": 7,
+    "upper": "0.3161419217797720",
+    "cohn": "0.3161419217797720",
+    "reference": 27,
+    "package": "variable_poles_20261228",
+    "previous": "0.3161419217797720"
+  },
+  {
+    "n": 9,
+    "upper": "0.18744837561093391",
+    "cohn": "0.1874518896846312",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.18745188968463117",
+    "center_upper": "0.05682821575994477",
+    "sha256": "cf2a030b7bb5db6981c0b4567865489efc4790d7b975a20bc5f6b547c8e0b786"
+  },
+  {
+    "n": 10,
+    "upper": "0.13870799782499693",
+    "cohn": "0.1387083867853542",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.1387083867853542",
+    "center_upper": "0.054391794275190364",
+    "sha256": "002696b5e93633a0e33b01b7a53dcbf583e6965e8aee82544cf9dad944997dbc"
+  },
+  {
+    "n": 11,
+    "upper": "0.10350234616460792",
+    "cohn": "0.1035318800459015",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.10353188004590141",
+    "center_upper": "0.05493452208066334",
+    "sha256": "89aa9398fe69d953685ed02268158b94ebc698f8a1a82224dc8f6291729ba903"
+  },
+  {
+    "n": 12,
+    "upper": "0.07685085419690607",
+    "cohn": "0.0768515886058462",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.07685158860584616",
+    "center_upper": "0.05755485436235895",
+    "sha256": "e9efe4f91fd70f14f736f20b8dae9c11f416162681306d65db04b811a9744cfd"
+  },
+  {
+    "n": 13,
+    "upper": "0.05713014806050366",
+    "cohn": "0.0571307093127397",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.0571307093127397",
+    "center_upper": "0.0627370349996249",
+    "sha256": "8ddc9d413d4a737dcfcaf823f376d5c5bcb87becd157eef86a57355247f0554e"
+  },
+  {
+    "n": 14,
+    "upper": "0.042454331704267795",
+    "cohn": "0.0424543317042678",
+    "reference": 27,
+    "package": "wide_stars_20261228",
+    "previous": "0.042454331704267795"
+  },
+  {
+    "n": 15,
+    "upper": "0.03138565371199509",
+    "cohn": "0.0313857733035291",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.031385773303529096",
+    "center_upper": "0.08228131229432725",
+    "sha256": "e20305701b4b8ba14f8d40ad7a6063c372c9a03cc89694baad0efeda2101124f"
+  },
+  {
+    "n": 16,
+    "upper": "0.0224267588047227",
+    "cohn": "0.0224283516313014",
+    "reference": 38,
+    "package": "deep_poles_20261229",
+    "previous": "0.0224272309574409",
+    "ratio": "4629482676131528773389212503/206426738542202637066031378500",
+    "files": {
+      "claim.json": "78102f28a2739d5b7e6726d5a29451c40c92b00ad8a76ee97ec77e4e6e67e956",
+      "origin.json": "c0f797f1dc015f19ebd09660308e7a56c657ca9664250c018a430d81d9542178",
+      "samples.npz": "a6431d3e75392d517ef54a762655bfc2da9b7d8cd34db33f568094c5a5dd0383",
+      "nodes.json": "1034e319b598779b2ed5bf3ebd71ea7ee2ed8b1618c52f311c46a45bc6f7f598"
+    }
+  },
+  {
+    "n": 17,
+    "upper": "0.01679173787977562",
+    "cohn": "0.0167917378797757",
+    "reference": 27,
+    "package": "wide_stars_20261228",
+    "previous": "0.01679173787977562"
+  },
+  {
+    "n": 18,
+    "upper": "0.012241406414753036",
+    "cohn": "0.0122414064147531",
+    "reference": 27,
+    "package": "wide_stars_20261228",
+    "previous": "0.012241406414753036"
+  },
+  {
+    "n": 19,
+    "upper": "0.008902014661062855",
+    "cohn": "0.0089111261394426",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.00891112613944252",
+    "center_upper": "0.1909418480784839",
+    "sha256": "a1014125275a1985ea42bb75c87c56ca7dcf9caba5adb20e07cbcf88fec1e7bd",
+    "floor": "0.00890753444",
+    "nodes_sha256": "fea2bb44f07942d65d053f1df165c10eba9807f35e42ae86293438dda482b712",
+    "budget_price": "0.0003257832"
+  },
+  {
+    "n": 20,
+    "upper": "0.0064258490341088026",
+    "cohn": "0.0064258655743949",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.006425865574394826",
+    "center_upper": "0.2489974068165093",
+    "sha256": "ce39e83b231b9aa72e817964f29af230d905bba22c775b7cdb385a41715103ec"
+  },
+  {
+    "n": 21,
+    "upper": "0.004668347045566807",
+    "cohn": "0.0046683755604501",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.004668375560450084",
+    "center_upper": "0.3346689159325258",
+    "sha256": "2719832315f8057e30ae3d03c04a648ec15164afb38835306950330582263afe"
+  },
+  {
+    "n": 22,
+    "upper": "0.003438906300451565",
+    "cohn": "0.0034394250153067",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.0034394250153066542",
+    "center_upper": "0.46658144222233966",
+    "sha256": "28d5f799420c76ccadf413cf2eafc2e4b1058966d31eb380555053201cd4e956"
+  },
+  {
+    "n": 23,
+    "upper": "0.0025389839485126403",
+    "cohn": "0.0025390145429819",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.0025390145429818136",
+    "center_upper": "0.6662851988630816",
+    "sha256": "953fa7017d1a59d634fdfc7cab0509bfbffcf68e16db6adbdfc23d4da2b91655"
+  },
+  {
+    "n": 25,
+    "upper": "0.001324838366960337",
+    "cohn": "0.0013274077879743",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.0013274077879742495",
+    "center_upper": "1.3833218840397268",
+    "sha256": "18d76755c430a522bba2fd6b4528bd1e6adf50c770706ed00825f4113736984a"
+  },
+  {
+    "n": 26,
+    "upper": "0.0009185703338207607",
+    "cohn": "0.0009194780679742",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.0009194780679741729",
+    "center_upper": "1.9699009365998559",
+    "sha256": "2077b42e1d60ed2a827f00141dd04edc3bcbe7cc74e50c3fa5092b301b4f0c73",
+    "floor": "0.000918797204",
+    "nodes_sha256": "f7ef719099250f34f8efb50df577f322a45c7a85058fe20dc85e29e1c964b3bc",
+    "budget_price": "0.0004421417"
+  },
+  {
+    "n": 27,
+    "upper": "0.0006442614964121234",
+    "cohn": "0.0006443254103364",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.0006443254103363216",
+    "center_upper": "2.890722638453968",
+    "sha256": "9eb0c2b566eacf9b7cd4db143ae9a9765152ba95f2782954882f7f6829c12ad6"
+  },
+  {
+    "n": 28,
+    "upper": "0.00045372736532995917",
+    "cohn": "0.0004537455416948",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.00045374554169476264",
+    "center_upper": "4.336158091317118",
+    "sha256": "52aa869ab8d69b3105b3b46b4072c37be230d93a5c37569eb0455821a720514f"
+  },
+  {
+    "n": 29,
+    "upper": "0.00032036774455480676",
+    "cohn": "0.0003204325259477",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.0003204325259476493",
+    "center_upper": "6.634545241084296",
+    "sha256": "ce1c128f76113d73ddc980137ddd0a958dd802cd3e20d266dc23f56d2b807f9b"
+  },
+  {
+    "n": 30,
+    "upper": "0.0002257885024067392",
+    "cohn": "0.0002258119891050",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.00022581198910495684",
+    "center_upper": "10.30275431989868",
+    "sha256": "719c796a721840087de99c373d6c0acf86bc5dc3c229007cd48184e90136ef3c"
+  },
+  {
+    "n": 31,
+    "upper": "0.00016117638720043975",
+    "cohn": "0.0001613147559976",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.00016131475599756606",
+    "center_upper": "16.46818049783475",
+    "sha256": "dddefd2712a4673b2b840d211d60c22b75001a5d1f5d938d9cf28c83a2a2ad05",
+    "floor": "0.00016120004",
+    "nodes_sha256": "0b606b759d23a5b73d3e402992a4546ca67ca586dc786cf8da6d824fb1d20ea0",
+    "budget_price": "0"
+  },
+  {
+    "n": 32,
+    "upper": "0.000114039059580914",
+    "cohn": "0.0001141362598536",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.0001141362598535908",
+    "center_upper": "26.501793028066327",
+    "sha256": "f70e9cc97831cea0c07f9901b0174651b332fc8932628d647eab5d976ef73dd9"
+  },
+  {
+    "n": 33,
+    "upper": "8.04609108558966e-05",
+    "cohn": "0.0000812241891981",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.00008122418919806597",
+    "center_upper": "43.178069182286464",
+    "sha256": "d34dce2d13db94f67517a83038577730758970eeadc62051d88d4ecb7564f871",
+    "floor": "0.000080587109",
+    "nodes_sha256": "29b48fe5321927c50a943ea37f42f1ea43c6614b73bc97a5facb9eae021f5eca",
+    "budget_price": "0.0443732901"
+  },
+  {
+    "n": 34,
+    "upper": "5.742896193928152e-05",
+    "cohn": "0.0000590803701699",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.00005908037016986775",
+    "center_upper": "72.21902910697729",
+    "sha256": "e48e6437f77d539e85588bb8d018bbee916639b762d6d484b4455b1ef6267194",
+    "floor": "0.000059078049",
+    "nodes_sha256": "db16b04d88ca4fc9074fe0dba7a5ad2d63800b26240508a9a3972097d89065f8",
+    "budget_price": "0"
+  },
+  {
+    "n": 35,
+    "upper": "4.083127214677401e-05",
+    "cohn": "0.0000422822033444",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.000042282203344323706",
+    "center_upper": "122.05606380376115",
+    "sha256": "edcd87d31fb9d517fd607e3e18648668490e5960eff9d12c83df1516f8c99047",
+    "floor": "0.000041708234",
+    "nodes_sha256": "8e7a01f01a857b77cc5d900ab78a37123e5d376df011bcd7345ef1a32a3c3372",
+    "budget_price": "0.0067051480"
+  },
+  {
+    "n": 36,
+    "upper": "2.9573795674112998e-05",
+    "cohn": "0.0000299916608416",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.00002999166084159271",
+    "center_upper": "213.08377382680226",
+    "sha256": "21110c5e2b9247d5b50a39c6fabcd8cc3a87846f2a7df59396bc52d10e2beb74",
+    "floor": "0.000029983373",
+    "nodes_sha256": "dda9e0323c74be65fc39a7fe7062bfcc45c196609c0fde4279b1c71286a2fde0",
+    "budget_price": "0"
+  },
+  {
+    "n": 37,
+    "upper": "2.0526803336286137e-05",
+    "cohn": "0.0000205392953617",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.00002053929536160968",
+    "center_upper": "361.3346635509223",
+    "sha256": "bb4189064154dfc26b87e1e592baa28f0a847ab850c4c9f9d9e318de9d2a7250"
+  },
+  {
+    "n": 38,
+    "upper": "0.00001424348911682374",
+    "cohn": "0.0000142434891169",
+    "reference": 27,
+    "package": "variable_poles_20261228",
+    "previous": "0.00001424348911682374"
+  },
+  {
+    "n": 39,
+    "upper": "0.00001001725856442233",
+    "cohn": "0.0000100172585645",
+    "reference": 27,
+    "package": "variable_poles_20261228",
+    "previous": "0.00001001725856442233"
+  },
+  {
+    "n": 40,
+    "upper": "7.173443334260202e-06",
+    "cohn": "0.0000071737056824",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.000007173705682390543",
+    "center_upper": "1990.0080581079303",
+    "sha256": "7c5a7c3a90c0ff21b3d7ace84bf497a1656826d409bc772ff4491d665a290936"
+  },
+  {
+    "n": 41,
+    "upper": "5.0366596826466974e-06",
+    "cohn": "0.0000050370858631",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.000005037085863004593",
+    "center_upper": "3591.035010813131",
+    "sha256": "333ce9cdbbe521de9e493995c58754d1355fd9c4a03d0596123e40c17f7499dd"
+  },
+  {
+    "n": 42,
+    "upper": "3.552311559879539e-06",
+    "cohn": "0.0000035523373847",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.000003552337384603808",
+    "center_upper": "6587.302905205098",
+    "sha256": "52e6bbcec610e0e9cf074ea8d4ee1ccba236f4d9e7a7c398177740d4fb61c5ce"
+  },
+  {
+    "n": 43,
+    "upper": "2.5619590118324507e-06",
+    "cohn": "0.0000025619704135",
+    "reference": 27,
+    "package": "deep_poles_20261229",
+    "previous": "0.000002561970413455653",
+    "center_upper": "12500.799696010143",
+    "sha256": "39a2059adf910ee586d83daefdeab6492c93cbf7426cd06c20009b8f35bb88b3"
+  },
+  {
+    "n": 44,
+    "upper": "0.000001797746879936255",
+    "cohn": "0.0000017977468800",
+    "reference": 27,
+    "package": "variable_poles_20261228",
+    "previous": "0.000001797746879936255"
+  },
+  {
+    "n": 45,
+    "upper": "0.000001244464801685802",
+    "cohn": "0.0000012444648017",
+    "reference": 27,
+    "package": "variable_poles_20261228",
+    "previous": "0.000001244464801685802"
+  },
+  {
+    "n": 46,
+    "upper": "0.0000008587299614480057",
+    "cohn": "0.0000008587299615",
+    "reference": 27,
+    "package": "variable_poles_20261228",
+    "previous": "0.0000008587299614480057"
+  },
+  {
+    "n": 47,
+    "upper": "0.0000005824821387805991",
+    "cohn": "0.0000005824821388",
+    "reference": 27,
+    "package": "variable_poles_20261228",
+    "previous": "0.0000005824821387805991"
+  },
+  {
+    "n": 48,
+    "upper": "0.0000004004279487472346",
+    "cohn": "0.0000004004279488",
+    "reference": 27,
+    "package": "variable_poles_20261228",
+    "previous": "0.0000004004279487472346"
+  }
+]

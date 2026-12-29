@@ -1,0 +1,11 @@
+{
+  "dimension": 89,
+  "kind": "audited lattice section",
+  "minimum_squared": 16,
+  "gram_determinant": "8995890724584910689140640",
+  "center_density_squared": "11972621413014756705924586149611790497021399392059392/281121585143278459035645",
+  "preceding_lattice_density_floor": "1.53001125924152924e-19",
+  "occupied_density_floor": "1.54105311561974259e-19",
+  "lattice_gain_floor": "0.721684648%",
+  "unrestricted_density_floor": "1.98839756239036865e-19"
+}

@@ -1,0 +1,81 @@
+n13.json degree 117 n 13
+rays and scalar checks (74, 7, 1)
+long boxes 1466
+triangle boxes 857
+PASS 13D density < 0.03901594730502210
+n14.json degree 117 n 14
+rays and scalar checks (70, 7, 1)
+long boxes 1791
+triangle boxes 1062
+PASS 14D density < 0.02781820207340788
+n15.json degree 117 n 15
+rays and scalar checks (82, 7, 1)
+long boxes 1085
+triangle boxes 874
+PASS 15D density < 0.02011817275081022
+n17.json degree 105 n 17
+rays and scalar checks (68, 10, 2)
+long boxes 1401
+triangle boxes 815
+PASS 17D density < 0.01044989720605097
+n18.json degree 105 n 18
+rays and scalar checks (59, 9, 1)
+long boxes 1635
+triangle boxes 592
+PASS 18D density < 0.00763832266598294
+n19.json degree 105 n 19
+rays and scalar checks (61, 18, 1)
+long boxes 1711
+triangle boxes 919
+PASS 19D density < 0.00577196462784263
+n20.json degree 105 n 20
+rays and scalar checks (57, 9, 2)
+long boxes 1267
+triangle boxes 800
+PASS 20D density < 0.00450321931630677
+n21.json degree 105 n 21
+rays and scalar checks (62, 11, 2)
+long boxes 1225
+triangle boxes 968
+PASS 21D density < 0.00356334859319333
+n22.json degree 105 n 22
+rays and scalar checks (54, 7, 5)
+long boxes 1353
+triangle boxes 841
+PASS 22D density < 0.00283682461887777
+n23.json degree 125 n 23
+rays and scalar checks (42, 7, 6)
+long boxes 1209
+triangle boxes 846
+PASS 23D density < 0.00223789998585768
+occupied23.json degree 125 n 23
+rays and scalar checks (43, 7, 6)
+long boxes 1201
+triangle boxes 842
+PASS 23D density < 0.00223793288454741
+radial23.json degree 125 n 23
+rays and scalar checks (70, 6, 5)
+long boxes 1109
+triangle boxes 773
+PASS 23D density < 0.00225518825401636
+PASS ten strict improvements and two controls
+PASS count class order 0, quadratic value < -27349688 < 0
+PASS count class order 2, quadratic value < -16922500 < 0
+PASS density class order 0, quadratic value < -5927106 < 0
+PASS density class order 2, quadratic value < -177 < 0
+PASS class and occupancy matrices
+PASS exact pair totals, global and class angular matrices through order 160 and tail
+  Fourier check: compact part > 0.000099, max subdivision depth 4 , tail > 0.8
+q=9 companion pairs 288977242 integer lower bound 289089600
+PASS center density coefficient > 512746 / 1000000, window mass = 1509081
+PASS class and occupancy matrices
+PASS exact pair totals, global and class angular matrices through order 160 and tail
+  Fourier check: compact part > 0.000099, max subdivision depth 4 , tail > 0.8
+q=9 companion pairs 287653476 integer lower bound 287643460
+PASS center density coefficient > 512782 / 1000000, window mass = 1509081
+PASS class and occupancy matrices
+PASS exact pair totals, global and class angular matrices through order 160 and tail
+  Fourier check: compact part > 0.000099, max subdivision depth 4 , tail > 0.8
+q=9 companion pairs 289021926 integer lower bound 288739380
+PASS integer class distribution, 84 types, 8388607 classes
+PASS center density coefficient > 512482 / 1000000, window mass = 1509081

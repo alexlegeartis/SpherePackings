@@ -1,0 +1,36 @@
+PASS 12D unrestricted density < 0.078455106391018  center density < 0.05875630491691  decrease 0.034617%  caps 4  angular boxes 8420  radial boxes 95  triangle budget used 0.30372
+PASS 13D unrestricted density < 0.059287313054665  center density < 0.065105909233861  decrease 0.075108%  caps 3  angular boxes 12583  radial boxes 106  triangle budget used 0.33981
+PASS 14D unrestricted density < 0.044617491034291  center density < 0.074453749306437  decrease 0.115407%  caps 3  angular boxes 139680  radial boxes 117  triangle budget used 0.60173
+PASS 15D unrestricted density < 0.03342540666095  center density < 0.087628772982459  decrease 0.279334%  caps 4  angular boxes 13108  radial boxes 149  triangle budget used 0.90962
+PASS 16D unrestricted density < 0.024777733677955  center density < 0.10528902948234  decrease 0.184104%  caps 9  angular boxes 11290  radial boxes 138  triangle budget used 0.97081
+PASS 17D unrestricted density < 0.017857218589094  center density < 0.12666391248857  decrease 0.125548%  caps 2  angular boxes 14557  radial boxes 109  triangle budget used 0.46266
+PASS 18D unrestricted density < 0.012802052297991  center density < 0.15584532380294  decrease 0.076846%  caps 2  angular boxes 14285  radial boxes 111  triangle budget used 0.46777
+PASS 19D unrestricted density < 0.0091055894433995  center density < 0.19530838157023  decrease 0.028272%  caps 1  angular boxes 14576  radial boxes 91  triangle budget used 0.97051
+PASS 20D unrestricted density < 0.0065380111696348  center density < 0.25334361550283  decrease 0.019224%  caps 1  angular boxes 14899  radial boxes 106  triangle budget used 0.97036
+PASS 21D unrestricted density < 0.004780656947051  center density < 0.34272029527758  decrease 0.019626%  caps 1  angular boxes 15225  radial boxes 107  triangle budget used 0.97020
+PASS 22D unrestricted density < 0.0035498243344088  center density < 0.48163049902434  decrease 0.072734%  caps 2  angular boxes 16413  radial boxes 98  triangle budget used 0.55444
+PASS 23D unrestricted density < 0.0025772852685321  center density < 0.67633630715812  decrease 0.009413%  caps 1  angular boxes 15538  radial boxes 85  triangle budget used 0.97015
+PASS 25D unrestricted density < 0.0013482342629177  center density < 1.4077505658183  decrease 0.054569%  caps 2  angular boxes 16056  radial boxes 110  triangle budget used 0.58017
+PASS 26D unrestricted density < 0.00094694112264328  center density < 2.0307429226905  decrease 0.151301%  caps 2  angular boxes 16273  radial boxes 95  triangle budget used 0.61056
+PASS 27D unrestricted density < 0.00066145465380962  center density < 2.9678662355683  decrease 0.036179%  caps 2  angular boxes 16733  radial boxes 101  triangle budget used 0.60837
+PASS 28D unrestricted density < 0.00046105932637594  center density < 4.4062277953819  decrease 0.023389%  caps 1  angular boxes 16955  radial boxes 90  triangle budget used 0.97054
+PASS 29D unrestricted density < 0.00032525199062241  center density < 6.7356938493786  decrease 0.035580%  caps 1  angular boxes 17070  radial boxes 92  triangle budget used 0.97015
+PASS 30D unrestricted density < 0.00023395607036801  center density < 10.675441348685  decrease 0.048335%  caps 2  angular boxes 17283  radial boxes 99  triangle budget used 0.66375
+PASS 31D unrestricted density < 0.00016950601727267  center density < 17.319259578911  decrease 0.143468%  caps 2  angular boxes 17296  radial boxes 116  triangle budget used 0.71633
+PASS 32D unrestricted density < 0.00012067644979913  center density < 28.044271039161  decrease 0.202593%  caps 2  angular boxes 29842  radial boxes 110  triangle budget used 0.66418
+PASS 33D unrestricted density < 0.000087694948418758  center density < 47.06010048213  decrease 0.286674%  caps 3  angular boxes 17974  radial boxes 105  triangle budget used 0.72184
+PASS 34D unrestricted density < 0.000062394433812924  center density < 78.463292378733  decrease 0.249123%  caps 3  angular boxes 38592  radial boxes 106  triangle budget used 0.74913
+PASS 35D unrestricted density < 0.000043248906301944  center density < 129.28304677987  decrease 0.207358%  caps 3  angular boxes 33343  radial boxes 126  triangle budget used 0.74358
+PASS 36D unrestricted density < 0.000030032204246368  center density < 216.3866785201  decrease 0.171833%  caps 2  angular boxes 19845  radial boxes 100  triangle budget used 0.74677
+PASS 37D unrestricted density < 0.000020565830858465  center density < 362.02166757998  decrease 0.087732%  caps 10  angular boxes 20104  radial boxes 175  triangle budget used 0.96967  fixed scalar program > 0.00002058388288234
+PASS 38D unrestricted density < 0.000014271450828633  center density < 621.89227987375  decrease 0.060463%  caps 1  angular boxes 20520  radial boxes 115  triangle budget used 0.97064
+PASS 39D unrestricted density < 0.00001003926430294  center density < 1096.9199407977  decrease 0.141046%  caps 2  angular boxes 21420  radial boxes 104  triangle budget used 0.76549
+PASS 40D unrestricted density < 0.0000071863133383327  center density < 1993.5783674586  decrease 0.191587%  caps 3  angular boxes 33673  radial boxes 108  triangle budget used 0.79680
+PASS 41D unrestricted density < 0.0000050441439833076  center density < 3596.3711636204  decrease 0.217979%  caps 3  angular boxes 20177  radial boxes 108  triangle budget used 0.83001
+PASS 42D unrestricted density < 0.0000035587525191872  center density < 6599.246832207  decrease 0.458694%  caps 7  angular boxes 19385  radial boxes 149  triangle budget used 0.97632
+PASS 43D unrestricted density < 0.0000025641713245759  center density < 12511.594434858  decrease 0.625679%  caps 4  angular boxes 37937  radial boxes 115  triangle budget used 0.96965
+PASS 44D unrestricted density < 0.0000017987593325276  center density < 23358.365693193  decrease 0.875157%  caps 6  angular boxes 16167  radial boxes 129  triangle budget used 0.63290  fixed scalar program > 0.0000018081277320523
+PASS 45D unrestricted density < 0.0000012454657220579  center density < 43524.124491136  decrease 0.495726%  caps 4  angular boxes 22378  radial boxes 131  triangle budget used 0.97003
+PASS 46D unrestricted density < 8.5979800635856E-7  center density < 81741.723464874  decrease 0.087477%  caps 1  angular boxes 19683  radial boxes 90  triangle budget used 0.97092
+PASS 47D unrestricted density < 5.8403584726432E-7  center density < 152670.72163574  decrease 0.069644%  caps 1  angular boxes 19746  radial boxes 92  triangle budget used 0.97160
+PASS 48D unrestricted density < 4.0127412251366E-7  center density < 291440.48383427  decrease 0.149297%  caps 3  angular boxes 20065  radial boxes 109  triangle budget used 0.34355

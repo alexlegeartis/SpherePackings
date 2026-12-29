@@ -1,0 +1,674 @@
+[
+  {
+    "dimension": 10,
+    "density_upper": "0.14302032081054",
+    "center_upper": "0.056082792547502",
+    "reference": "0.1430208453022719",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "e8f43ee81cef070b033cd0830dc5bc00912a9259b220abb71e0c5bcc1f625c6b"
+  },
+  {
+    "dimension": 11,
+    "density_upper": "0.10561206745997",
+    "center_upper": "0.056054269945117",
+    "reference": "0.1056137215472722",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "302dcb08c1a1360bc6714c7432c6445eec64c4764de3e8df608f5ebfd46be8bc"
+  },
+  {
+    "dimension": 12,
+    "density_upper": "0.078490677498893",
+    "center_upper": "0.058782944698012",
+    "reference": "0.0784909532310062",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "4ffd64f4cb85db9e4bf1f122c1f771f6707954144a7275e5d120d22cde2c872e"
+  },
+  {
+    "dimension": 13,
+    "density_upper": "0.059372896184626",
+    "center_upper": "0.065199891693246",
+    "reference": "0.0593729883579519",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "5bc3a7d00e7d1f7a692a7ecc44d4b2c7ef23dfcfaa5a8aa721a5829c1b59e7f4"
+  },
+  {
+    "dimension": 14,
+    "density_upper": "0.044712837799444",
+    "center_upper": "0.074612855611730",
+    "reference": "0.0447130655693415",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "052f257e09b6692a4bc3dceb9e264d93075a42247434157907e25e845ab2b55f"
+  },
+  {
+    "dimension": 15,
+    "density_upper": "0.033563113304715",
+    "center_upper": "0.087989787714367",
+    "reference": "0.0335636222522763",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "9df34c49d15ac6c257cfa82ea452b11f406bd3583c9363a23395f7a66342219e"
+  },
+  {
+    "dimension": 17,
+    "density_upper": "0.017904210556946",
+    "center_upper": "0.12699723351916",
+    "reference": "0.0179044158270535",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "1988094ee4bffe9f27c5e2ec14d81cc77c70d40536f12746600f9533d1afd391"
+  },
+  {
+    "dimension": 18,
+    "density_upper": "0.012824668600422",
+    "center_upper": "0.15612064254821",
+    "reference": "0.0128256679334108",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "883f506cf317127ec47338cb5784f7861f8a2e30c0e20352526d0d6f5a0ffcbc"
+  },
+  {
+    "dimension": 19,
+    "density_upper": "0.0091123239363646",
+    "center_upper": "0.19545283162807",
+    "reference": "0.0091134747277497",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "62799e458d3e93b34c2300cc37852d68fad3b88e959b715f65e53b41ab34d30c"
+  },
+  {
+    "dimension": 20,
+    "density_upper": "0.0065412374738680",
+    "center_upper": "0.25346863266140",
+    "reference": "0.0065421408478048",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "7f25f42982a18b733a9925fc82d19c90d1342e5da07f237dbc6865b69af77036"
+  },
+  {
+    "dimension": 21,
+    "density_upper": "0.0047840212324075",
+    "center_upper": "0.34296147737526",
+    "reference": "0.0047843948200308",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "d374dae80e9dcd58d1b9c96dc4c128fb47ef6f99b4cc9c9f137ba529572023f6"
+  },
+  {
+    "dimension": 22,
+    "density_upper": "0.0035548423733578",
+    "center_upper": "0.48231133288411",
+    "reference": "0.0035550010334378",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "310395faa62f356f0a594ae5bbb885c02b412a07d4e83be4a9204def5c5df1ab"
+  },
+  {
+    "dimension": 23,
+    "density_upper": "0.0025783641353966",
+    "center_upper": "0.67661942553851",
+    "reference": "0.0025784010942145",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "11f2b7c90031b02988820445b7fe2cb441600bb8a458126a6e91091af48aa87a"
+  },
+  {
+    "dimension": 25,
+    "density_upper": "0.0013495210233864",
+    "center_upper": "1.4090941288976",
+    "reference": "0.0013495853735080",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "bbe7311d1ed9d1e05754fcdfdfb5e4a3b691b1c40acd0816447b346c08d84f5b"
+  },
+  {
+    "dimension": 26,
+    "density_upper": "0.00094930111767525",
+    "center_upper": "2.0358040010344",
+    "reference": "0.0009493112866898",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "9a748b1bde0abcb304bc970fb4c3892f84514ebdd45b75072da2aa33a2258c7e"
+  },
+  {
+    "dimension": 27,
+    "density_upper": "0.00066225435013888",
+    "center_upper": "2.9714543753155",
+    "reference": "0.0006623498229394",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "0bb435a0f22a65d1913ae47312bf53a081dde2958e715fbd29b89b46d9ec3661"
+  },
+  {
+    "dimension": 28,
+    "density_upper": "0.00046135767289499",
+    "center_upper": "4.4090790178812",
+    "reference": "0.0004614340089666",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "cb0aeca8b7a5169b47c3567660b6e39fcb81a7eba19fe3c0ba53ea7b9143ec2b"
+  },
+  {
+    "dimension": 29,
+    "density_upper": "0.00032543385591127",
+    "center_upper": "6.7394601258131",
+    "reference": "0.0003254931495314",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "90070cedf2abe7e910a75f3da383acd8714aa35cc2276594f945570aadd2bd94"
+  },
+  {
+    "dimension": 30,
+    "density_upper": "0.00023426339295284",
+    "center_upper": "10.689464512198",
+    "reference": "0.0002342872634659",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "bfa3e09421ccd16fd9e95a3f5e9ae5ef925dc43c035f3e4dd2f04144b3015221"
+  },
+  {
+    "dimension": 31,
+    "density_upper": "0.00017000408615702",
+    "center_upper": "17.370149715055",
+    "reference": "0.0001700206684918",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "cdf038ac853a7c96ff5bb371ee55b73206100975926b7eaddf1e53aa2acc3ccc"
+  },
+  {
+    "dimension": 32,
+    "density_upper": "0.00012115156639695",
+    "center_upper": "28.154684451777",
+    "reference": "0.0001211622761787",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "e31e3b09ccf9b69f40d2b08db15ef0e8d90781cbdefe9fa3e2ae7f4d075d9d86"
+  },
+  {
+    "dimension": 33,
+    "density_upper": "0.000088282953174019",
+    "center_upper": "47.375643889881",
+    "reference": "0.0000882848437828",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "08062997ac73a0e49613f63b41058c62518f7e536d79110307a4b1dfbe382bc3"
+  },
+  {
+    "dimension": 34,
+    "density_upper": "0.000062813070666176",
+    "center_upper": "78.989743598976",
+    "reference": "0.0000628169112170",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "38960685b62d5e76af7a8a100576a30d4228d137efe32041c1e3d77a92605f9a"
+  },
+  {
+    "dimension": 35,
+    "density_upper": "0.000043495474841074",
+    "center_upper": "130.02010893252",
+    "reference": "0.0000434987298520",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "dd8aed465ad8f53ac2c69248f2952ae8cd7a559dabebbb4f19cb1d3404abb31a"
+  },
+  {
+    "dimension": 36,
+    "density_upper": "0.000030160748296316",
+    "center_upper": "217.31285828977",
+    "reference": "0.0000301665529687",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "15c1c809764687e93f25c993c8daa612de04c5c831d8600cf4db31bd5308eb13"
+  },
+  {
+    "dimension": 37,
+    "density_upper": "0.000020649963325255",
+    "center_upper": "363.50265690322",
+    "reference": "0.0000206552844072",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "44097ae5de1f4d82a77cadd35d3fddc51d21d3ba6a1a850ad223fb7bcdef2aa7"
+  },
+  {
+    "dimension": 38,
+    "density_upper": "0.000014292440418013",
+    "center_upper": "622.80692154191",
+    "reference": "0.0000142960956618",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "2cc618038b9068ee2a13cf6f5f3da214482159340b4364f57df3fb6daacf91b9"
+  },
+  {
+    "dimension": 39,
+    "density_upper": "0.000010063081734714",
+    "center_upper": "1099.5223043836",
+    "reference": "0.0000100649232055",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "dcd038e9b74e7f59332b531523380c715e8e6aef18e1a5cbd7b553ca3b62fdc9"
+  },
+  {
+    "dimension": 40,
+    "density_upper": "0.0000072117275704649",
+    "center_upper": "2000.6286115850",
+    "reference": "0.0000072130951749",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "a6e9a754654facd07fa808283b0cafc1f6141b051c4978170196a8cb9663623f"
+  },
+  {
+    "dimension": 41,
+    "density_upper": "0.0000050643932356437",
+    "center_upper": "3610.8084650590",
+    "reference": "0.0000050653250958",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "a5958c5b56a618e7dc6757f742c4b18a512f7c69dc1d868596d44943fab1e019"
+  },
+  {
+    "dimension": 42,
+    "density_upper": "0.0000035751542101370",
+    "center_upper": "6629.6616493263",
+    "reference": "0.0000035756373140",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "ad7e394b972e771732dd3cf630509cf92ec0bdc011a39a57ca59cf7d0f9895dd"
+  },
+  {
+    "dimension": 43,
+    "density_upper": "0.0000025803177919447",
+    "center_upper": "12590.379362112",
+    "reference": "0.0000025804450186",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "753b0d47f63d30533753ce979f3030547e153a8900dce651ac50aa9ef9befb10"
+  },
+  {
+    "dimension": 44,
+    "density_upper": "0.0000018146418892315",
+    "center_upper": "23564.613722555",
+    "reference": "0.0000018147418753",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "a869ad06cb5a30f2734d5f3c5d6d9b9bf2c0197c19d47361e3f2761d587fc6b6"
+  },
+  {
+    "dimension": 45,
+    "density_upper": "0.0000012516714731979",
+    "center_upper": "43740.991065937",
+    "reference": "0.0000012518291111",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "68877294bba07c94d56711529c4a915bc2d0b4c1eb3e0483f3542922d6478b8f"
+  },
+  {
+    "dimension": 46,
+    "density_upper": "8.6055159302857e-7",
+    "center_upper": "81813.367586786",
+    "reference": "0.0000008607525539",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "5261b318f8f6e55b21729aa895408fdc46500702e6385f0ca075cc38209b7705"
+  },
+  {
+    "dimension": 47,
+    "density_upper": "5.8444330336989e-7",
+    "center_upper": "152777.23327876",
+    "reference": "0.0000005845928504",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "62b8edbd2bea652c221a2c4305e0e69a8f829139bfbe96b8a0adf8d4b05b15a1"
+  },
+  {
+    "dimension": 48,
+    "density_upper": "4.0187441985795e-7",
+    "center_upper": "291876.47244816",
+    "reference": "0.0000004019703773",
+    "reference_type": "Cohn 2026-12-25",
+    "sha256": "c334b310208be9670ad68a0765d792d0995962e65e714f998eee085b33893a9d"
+  },
+  {
+    "dimension": 49,
+    "density_upper": "2.8167811780730e-7",
+    "center_upper": "574229.60053979",
+    "reference": "2.85041752e-7",
+    "reference_type": "Prior certificate",
+    "sha256": "64a197f116cc771c99bd9abac7d6566ae2632bd48fd7127ce0f567f0b28a810f"
+  },
+  {
+    "dimension": 50,
+    "density_upper": "1.9869811059559e-7",
+    "center_upper": "1148398.4533970",
+    "reference": "1.99548924e-7",
+    "reference_type": "Prior certificate",
+    "sha256": "9cd0de02efdaecf0712169022f587f1a475c8e9c66231277bd49d258e46dd8d8"
+  },
+  {
+    "dimension": 52,
+    "density_upper": "9.5755869716741e-8",
+    "center_upper": "4580234.7978285",
+    "reference": "9.6610185e-8",
+    "reference_type": "Prior certificate",
+    "sha256": "d570ffa3c0085954593b0e5f56eb8152afb665adfa50478104ce6f9a19653b85"
+  },
+  {
+    "dimension": 53,
+    "density_upper": "6.7809740227016e-8",
+    "center_upper": "9464787.2300332",
+    "reference": "6.8841195e-8",
+    "reference_type": "Prior certificate",
+    "sha256": "3f9474670e4bf759834ac5c2a9a9021bfaecb3f1c46d605695936fa377f58110"
+  },
+  {
+    "dimension": 54,
+    "density_upper": "4.8105291428909e-8",
+    "center_upper": "19775573.097422",
+    "reference": "4.8695034e-8",
+    "reference_type": "Prior certificate",
+    "sha256": "bf2c6cfde2fd741a244134cc09a47c6b9370cc29ddcf1281791266e3209693ad"
+  },
+  {
+    "dimension": 55,
+    "density_upper": "3.3132940774938e-8",
+    "center_upper": "40481964.537453",
+    "reference": "3.63329064e-8",
+    "reference_type": "Prior certificate",
+    "sha256": "c3ab3e92290b221a55c6309a7c0af54215892cc167ce5905193a53c418fde15c"
+  },
+  {
+    "dimension": 56,
+    "density_upper": "2.2871937743489e-8",
+    "center_upper": "83800642.250927",
+    "reference": "2.36711274e-8",
+    "reference_type": "Prior certificate",
+    "sha256": "0fd4e677547e5faa96a3be9a1a480dfd607a057f642016d5011e74ced6949dda"
+  },
+  {
+    "dimension": 57,
+    "density_upper": "1.5479966955530e-8",
+    "center_upper": "171579979.85030",
+    "reference": "1.5718326e-8",
+    "reference_type": "Prior certificate",
+    "sha256": "4933e8370ee0295857853a89c76241cd9b2386534817505dbc3b025af5bb095d"
+  },
+  {
+    "dimension": 58,
+    "density_upper": "1.0552813363469e-8",
+    "center_upper": "356911687.24726",
+    "reference": "1.073633e-8",
+    "reference_type": "Prior certificate",
+    "sha256": "3733647631c080c4fc92372de82d9ee3452ad0164445ae7a05507d32ae4d9759"
+  },
+  {
+    "dimension": 59,
+    "density_upper": "7.3282765499189e-9",
+    "center_upper": "762729557.47815",
+    "reference": "8.2794955140058e-9",
+    "reference_type": "Numerical 2020",
+    "sha256": "b685074236fe214f08bc261bd75bbefb5124805041e6522c560100f0360f67d2"
+  },
+  {
+    "dimension": 60,
+    "density_upper": "5.1221588630566e-9",
+    "center_upper": "1654310163.9612",
+    "reference": "5.734447036655e-9",
+    "reference_type": "Numerical 2020",
+    "sha256": "1fbfbb7605d89802929fda43418f057bba5814a3788c61505a99983140cf3afa"
+  },
+  {
+    "dimension": 61,
+    "density_upper": "3.5077141131131e-9",
+    "center_upper": "3544401268.1490",
+    "reference": "3.9696833663941e-9",
+    "reference_type": "Numerical 2020",
+    "sha256": "10bb530815aed46eb2d5c3ec5089a45b5a9852f678ff80b1ad6b14ecdcb01167"
+  },
+  {
+    "dimension": 62,
+    "density_upper": "2.4068726355220e-9",
+    "center_upper": "7670590964.9213",
+    "reference": "2.7466447157762e-9",
+    "reference_type": "Numerical 2020",
+    "sha256": "8fa34724c6e59ae2b4b7fcc12d3047b0725a2685601d13fe6394b92ab40aeaff"
+  },
+  {
+    "dimension": 63,
+    "density_upper": "1.6740856081035e-9",
+    "center_upper": "16961218038.146",
+    "reference": "1.8994891623302e-9",
+    "reference_type": "Numerical 2020",
+    "sha256": "a8d340019848d12527d464c39d5f4622320d76cb1e9a8f489352bea0fa41c293"
+  },
+  {
+    "dimension": 64,
+    "density_upper": "1.1770843135336e-9",
+    "center_upper": "38210559152.542",
+    "reference": "1.3129980220119e-9",
+    "reference_type": "Numerical 2020",
+    "sha256": "9c2340f2d709f3b320a038f53c43f44c6be930578eae3d75deae507fb26aacd1"
+  },
+  {
+    "dimension": 65,
+    "density_upper": "8.2353017175882e-10",
+    "center_upper": "86316212914.828",
+    "reference": "9.071711718055e-10",
+    "reference_type": "Numerical 2020",
+    "sha256": "b2bb1b6b48c3cfb4fffcf4ec886ea35ba06ba5b14289823e8a63ec445ed14e01"
+  },
+  {
+    "dimension": 66,
+    "density_upper": "5.6705233648556e-10",
+    "center_upper": "193358394916.88",
+    "reference": "6.2649431263453e-10",
+    "reference_type": "Numerical 2020",
+    "sha256": "d8b224dbfe8dc4a05caa98fbfcaf93c120730efffc6de766b001a62b3dfb5232"
+  },
+  {
+    "dimension": 67,
+    "density_upper": "3.9084919072707e-10",
+    "center_upper": "436834583977.59",
+    "reference": "4.3246640051436e-10",
+    "reference_type": "Numerical 2020",
+    "sha256": "927852cb98dc092a091ba9a574a392cdfb6e293bafc34ee05bc0e6b50981dde0"
+  },
+  {
+    "dimension": 68,
+    "density_upper": "2.6389406820265e-10",
+    "center_upper": "973864557783.75",
+    "reference": "2.9840040445823e-10",
+    "reference_type": "Numerical 2020",
+    "sha256": "dc6d03cc29962e466a9f2f740d0e016b87b9cb9023394f2c6f2bb4c351591601"
+  },
+  {
+    "dimension": 69,
+    "density_upper": "1.8101813549241e-10",
+    "center_upper": "2221770042181.1",
+    "reference": "2.0580812987163e-10",
+    "reference_type": "Numerical 2020",
+    "sha256": "4fa47532da1d9d3a84a9bda6efb38df58fdc0d81eb677fbb657effdc8b93a4ae"
+  },
+  {
+    "dimension": 70,
+    "density_upper": "1.2617081281937e-10",
+    "center_upper": "5187355414554.7",
+    "reference": "1.4188806244807e-10",
+    "reference_type": "Numerical 2020",
+    "sha256": "849f4da472bda95973b54cd5d330e4c6eec335da0b32ccae7f32777cc54b1f84"
+  },
+  {
+    "dimension": 71,
+    "density_upper": "8.6048451344950e-11",
+    "center_upper": "11934344169962",
+    "reference": "9.7780754670973e-11",
+    "reference_type": "Numerical 2020",
+    "sha256": "1f4afd16f2e4c45ea55e5a0fe52e4f98ce2c10d393d5441072da8432b7adf4fe"
+  },
+  {
+    "dimension": 72,
+    "density_upper": "5.8342525222756e-11",
+    "center_upper": "27486848881498",
+    "reference": "6.7357963275328e-11",
+    "reference_type": "Numerical 2020",
+    "sha256": "80175550492f8f9b971eb95f5558d1d2820c0b837b4162f8e9cf3e92dfd9bd52"
+  },
+  {
+    "dimension": 73,
+    "density_upper": "3.9821525254572e-11",
+    "center_upper": "64167686546307",
+    "reference": "4.6382724003958e-11",
+    "reference_type": "Numerical 2020",
+    "sha256": "9bfd3f00336c00c6120f91e53827b835381387f208ed6267cae28e2a846aeb2c"
+  },
+  {
+    "dimension": 74,
+    "density_upper": "2.7548643649822e-11",
+    "center_upper": "1.5285927831348e+14",
+    "reference": "3.1927056089977e-11",
+    "reference_type": "Numerical 2020",
+    "sha256": "a8fa556c4c209c648a6eedef7c31f3a561d82f813e9ea137199bf1cb1619949c"
+  },
+  {
+    "dimension": 75,
+    "density_upper": "1.9313711792017e-11",
+    "center_upper": "3.7148872131934e+14",
+    "reference": "2.1968493577489e-11",
+    "reference_type": "Numerical 2020",
+    "sha256": "27b60ae780719fe786422fc84cf6aa3a6ad2ef702a30792a975687f6c6e18002"
+  },
+  {
+    "dimension": 76,
+    "density_upper": "1.3465304140596e-11",
+    "center_upper": "9.0373577545585e+14",
+    "reference": "1.5110672690196e-11",
+    "reference_type": "Numerical 2020",
+    "sha256": "0305f9869ede81b3d0d071b17b6311f4d65f725bd4ed1e263ad6101107ad9928"
+  },
+  {
+    "dimension": 77,
+    "density_upper": "9.2521712602236e-12",
+    "center_upper": "2.1808932398540e+15",
+    "reference": "1.0389931119345e-11",
+    "reference_type": "Numerical 2020",
+    "sha256": "67448334f8ee2eb15722b73c5849c4560b636dde1230d1dc50e4a986d93e3d9a"
+  },
+  {
+    "dimension": 78,
+    "density_upper": "6.3789296469212e-12",
+    "center_upper": "5.3148113539376e+15",
+    "reference": "7.1415093921072e-12",
+    "reference_type": "Numerical 2020",
+    "sha256": "0fe5a6dc0088faebac22116c44479ce2cd7d60f3c9b2fe5cc18989a73863c20d"
+  },
+  {
+    "dimension": 79,
+    "density_upper": "4.3177877844347e-12",
+    "center_upper": "1.2796737445080e+16",
+    "reference": "4.907031568306e-12",
+    "reference_type": "Numerical 2020",
+    "sha256": "f5c44d726814c519e1c3d3290887b08e204135e93350d8242493b78b5397bb0b"
+  },
+  {
+    "dimension": 80,
+    "density_upper": "2.9815745203495e-12",
+    "center_upper": "3.1629755062687e+16",
+    "reference": "3.3705604159378e-12",
+    "reference_type": "Numerical 2020",
+    "sha256": "c75bfada0719e9488636f5932d43fce2d524583ff6d13cf49cf9242d6bfb09c3"
+  },
+  {
+    "dimension": 81,
+    "density_upper": "2.0456876553047e-12",
+    "center_upper": "7.8159620333840e+16",
+    "reference": "2.3144224796372e-12",
+    "reference_type": "Numerical 2020",
+    "sha256": "1a7813b600e8ec8d82898a689d3f0ab3322bf2e21b2f66f6ca7b0c580623c485"
+  },
+  {
+    "dimension": 82,
+    "density_upper": "1.3808625186824e-12",
+    "center_upper": "1.9117653501413e+17",
+    "reference": "1.5887046500543e-12",
+    "reference_type": "Numerical 2020",
+    "sha256": "5c15c91e9c9ebc11b681b9936ba12bda262828d1b0768299628c7ce5c8459d72"
+  },
+  {
+    "dimension": 83,
+    "density_upper": "9.2878321138787e-13",
+    "center_upper": "4.6876556050091e+17",
+    "reference": "1.0902004609935e-12",
+    "reference_type": "Numerical 2020",
+    "sha256": "0f4a282304dde04edf786832b55bd0a8462e57f60856d9c164af4a5e69b6d2ce"
+  },
+  {
+    "dimension": 84,
+    "density_upper": "6.3180021886094e-13",
+    "center_upper": "1.1694006587043e+18",
+    "reference": "7.4788496688616e-13",
+    "reference_type": "Numerical 2020",
+    "sha256": "f887a412555e0610058d711caf40dc034f1bbfa0d3d9aa7f64419d2545101f98"
+  },
+  {
+    "dimension": 85,
+    "density_upper": "4.3556674301570e-13",
+    "center_upper": "2.9739599152635e+18",
+    "reference": "5.1289798963799e-13",
+    "reference_type": "Numerical 2020",
+    "sha256": "eb35ecd2cb16fadc680e4de7d8c15ffb56c3fd691b367257b93f38aa023d17ff"
+  },
+  {
+    "dimension": 86,
+    "density_upper": "3.0523472274526e-13",
+    "center_upper": "7.7327875997229e+18",
+    "reference": "3.5163926988721e-13",
+    "reference_type": "Numerical 2020",
+    "sha256": "241c01b3d297584ebbc77fada0f556e5d3c35df7f4e6be043bcd67b1cc26b7c9"
+  },
+  {
+    "dimension": 87,
+    "density_upper": "2.1260651875426e-13",
+    "center_upper": "2.0100013941793e+19",
+    "reference": "2.4101067529564e-13",
+    "reference_type": "Numerical 2020",
+    "sha256": "7d8e4de915cf103e9f3f88e0302c17398d4c06ff7aff92f293482edb56ef77ff"
+  },
+  {
+    "dimension": 88,
+    "density_upper": "1.4547814466889e-13",
+    "center_upper": "5.1618181756608e+19",
+    "reference": "1.6513913882455e-13",
+    "reference_type": "Numerical 2020",
+    "sha256": "433ef401f97bdd597cb3dbe67c67a3db26be51e85bddd0dc5a018ffc7b125acc"
+  },
+  {
+    "dimension": 89,
+    "density_upper": "1.0045440785919e-13",
+    "center_upper": "1.3452373554621e+20",
+    "reference": "1.1312036569892e-13",
+    "reference_type": "Numerical 2020",
+    "sha256": "ffd39150500bae1d6b4f292a9bfd6cd4f6b962655547e8153a201b74236ba1c5"
+  },
+  {
+    "dimension": 90,
+    "density_upper": "6.8314247343082e-14",
+    "center_upper": "3.4719932941749e+20",
+    "reference": "7.7465939867258e-14",
+    "reference_type": "Numerical 2020",
+    "sha256": "a2c44dde6333455561b220ed032379ee8b47eac6f3b373eef64eff4bfe3210ef"
+  },
+  {
+    "dimension": 91,
+    "density_upper": "4.7314100472493e-14",
+    "center_upper": "9.1766048753909e+20",
+    "reference": "5.3034941781127e-14",
+    "reference_type": "Numerical 2020",
+    "sha256": "047afed5579b96173bd9e70190601bc80fa8c5f85a3fe3492c447521c5562a5a"
+  },
+  {
+    "dimension": 92,
+    "density_upper": "3.1999699014867e-14",
+    "center_upper": "2.3813401935413e+21",
+    "reference": "3.6299174396606e-14",
+    "reference_type": "Numerical 2020",
+    "sha256": "a8a75da6d2e61e7be77f877799f79cab84144a4cbfe2189365db2cbd175a7aa1"
+  },
+  {
+    "dimension": 93,
+    "density_upper": "2.1490208408667e-14",
+    "center_upper": "6.1692895222581e+21",
+    "reference": "2.4838006235112e-14",
+    "reference_type": "Numerical 2020",
+    "sha256": "4ab689403c04fd3e4aa8e62d77c8d8e03211e4aeece9eca50adcc648a085f47b"
+  },
+  {
+    "dimension": 94,
+    "density_upper": "1.4358250208428e-14",
+    "center_upper": "1.5985456802229e+22",
+    "reference": "1.6991197192395e-14",
+    "reference_type": "Numerical 2020",
+    "sha256": "1a96d5e89b637819df65bddf7c9504350624cf80a4d5fdd5fcbd545e4f756205"
+  },
+  {
+    "dimension": 95,
+    "density_upper": "9.7306590869864e-15",
+    "center_upper": "4.2235779999338e+22",
+    "reference": "1.1620381091102e-14",
+    "reference_type": "Numerical 2020",
+    "sha256": "232b4791851b13eec62c2c3fa14e8e8a09fb67ea4b6511c55aa2256e53a159e4"
+  },
+  {
+    "dimension": 96,
+    "density_upper": "6.6967238232496e-15",
+    "center_upper": "1.1391404865747e+23",
+    "reference": "7.9452530317283e-15",
+    "reference_type": "Numerical 2020",
+    "sha256": "b95a564f5510aba402ae284edff3eb75600b2a5b2d57a72096f0f1c7d8963fb7"
+  }
+]
