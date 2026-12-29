@@ -1,0 +1,4 @@
+PASS 23D tolerance 5/1000, at least 1753 lines, 215 sign subdivisions
+PASS 23D tolerance 10/1000, at least 1401 lines, 201 sign subdivisions
+PASS 23D tolerance 15/1000, at least 974 lines, 198 sign subdivisions
+PASS 23D tolerance 20/1000, at least 452 lines, 199 sign subdivisions

@@ -16,3 +16,4 @@ fi
 "$PYTHON" -B check_kissing16.py
 "$PYTHON" -B check_targets.py
 "$PYTHON" -B check_design23.py
+"$PYTHON" -B check_windows.py

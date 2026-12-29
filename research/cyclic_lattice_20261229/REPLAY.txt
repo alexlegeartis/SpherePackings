@@ -6,14 +6,14 @@ PASS n=13 density < 0.04017146278516134
 14D long boxes=837
 14D triangle boxes=427
 PASS n=14 density < 0.02835323918213151
-15D rays=113 intervals=20 counts=8
-15D long boxes=783
-15D triangle boxes=422
-PASS n=15 density < 0.02029585832862073
-17D rays=117 intervals=16 counts=9
-17D long boxes=907
-17D triangle boxes=747
-PASS n=17 density < 0.01080354400246760
+15D rays=120 intervals=15 counts=8
+15D long boxes=796
+15D triangle boxes=472
+PASS n=15 density < 0.02029141957074882
+17D rays=107 intervals=26 counts=9
+17D long boxes=654
+17D triangle boxes=537
+PASS n=17 density < 0.01076890078527797
 18D rays=96 intervals=24 counts=10
 18D long boxes=942
 18D triangle boxes=575
@@ -34,10 +34,10 @@ PASS n=21 density < 0.00386171602901514
 22D long boxes=438
 22D triangle boxes=564
 PASS n=22 density < 0.00294606457118747
-23D rays=107 intervals=60 counts=18
-23D long boxes=427
-23D triangle boxes=522
-PASS n=23 density < 0.00226492540743003
+23D rays=110 intervals=145 counts=35
+23D long boxes=415
+23D triangle boxes=659
+PASS n=23 density < 0.00226205713913730
 PASS odd 13D  rays=88  det <= 972 implies det > 1038
 PASS odd 14D  rays=79  det <= 768 implies det > 1132
 PASS odd 15D  rays=74  det <= 512 implies det > 1029

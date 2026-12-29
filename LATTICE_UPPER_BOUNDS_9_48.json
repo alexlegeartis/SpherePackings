@@ -88,15 +88,15 @@
     },
     {
       "dimension": 15,
-      "density_upper": "0.02029585832862073",
-      "proof_upper_rational": "2029585832862073/100000000000000000",
+      "density_upper": "0.02029141957074882",
+      "proof_upper_rational": "1014570978537441/50000000000000000",
       "exact_value": null,
       "proof_label": "Cyclic kernels and Poisson summation",
       "proof": "research/cyclic_lattice_20261229/PROOF.md",
       "benchmark_upper_rational": "1006556630612739000177/40000000000000000000000",
       "previous_project_upper": "25511135431/1000000000000",
-      "reduction_vs_benchmark_percent": "19.345389%",
-      "reduction_vs_previous_project_percent": "20.443140%"
+      "reduction_vs_benchmark_percent": "19.363029%",
+      "reduction_vs_previous_project_percent": "20.460539%"
     },
     {
       "dimension": 16,
@@ -112,15 +112,15 @@
     },
     {
       "dimension": 17,
-      "density_upper": "0.01080354400246760",
-      "proof_upper_rational": "27008860006169/2500000000000000",
+      "density_upper": "0.01076890078527797",
+      "proof_upper_rational": "1076890078527797/100000000000000000",
       "exact_value": null,
       "proof_label": "Cyclic kernels and Poisson summation",
       "proof": "research/cyclic_lattice_20261229/PROOF.md",
       "benchmark_upper_rational": "2725247678620912140311/200000000000000000000000",
       "previous_project_upper": "1729052173/125000000000",
-      "reduction_vs_benchmark_percent": "20.715140%",
-      "reduction_vs_previous_project_percent": "21.896920%"
+      "reduction_vs_benchmark_percent": "20.969379%",
+      "reduction_vs_previous_project_percent": "22.147370%"
     },
     {
       "dimension": 18,
@@ -184,15 +184,15 @@
     },
     {
       "dimension": 23,
-      "density_upper": "0.00226492540743003",
-      "proof_upper_rational": "226492540743003/100000000000000000",
+      "density_upper": "0.00226205713913730",
+      "proof_upper_rational": "22620571391373/10000000000000000",
       "exact_value": null,
       "proof_label": "Cyclic kernels and Poisson summation",
       "proof": "research/cyclic_lattice_20261229/PROOF.md",
       "benchmark_upper_rational": "22968774562790877353124593519630912902436267/9090909090916991603246905395844000000000000000",
       "previous_project_upper": "2608401581/1000000000000",
-      "reduction_vs_benchmark_percent": "10.355553%",
-      "reduction_vs_previous_project_percent": "13.168071%"
+      "reduction_vs_benchmark_percent": "10.469077%",
+      "reduction_vs_previous_project_percent": "13.278034%"
     },
     {
       "dimension": 24,
