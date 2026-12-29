@@ -2,9 +2,25 @@
 
 [Current tables](README.md) · [December](#december-2026) · [November](#november-2026) · [Limits of construction methods](#limits-of-construction-methods) · [Earlier certificates](#earlier-certificates)
 
-Each entry describes the results and comparisons available at the time. Later constructions can supersede both the project value and the cited benchmark. For the latest comparison through 48D see the [25 December snapshot](research/cohn_listing_20261225/).
+Each entry describes the results and comparisons available at the time. Later constructions can supersede both the project value and the cited benchmark. See the [29 December unrestricted comparison](research/deep_poles_20261229/BOUNDS.md) and the [25 December snapshot for both packing classes](research/cohn_listing_20261225/).
 
 ## December 2026
+
+### 29 December · weighted stars and a wider 16D taper
+
+The [new certificates](research/deep_poles_20261229/) lower 29 unrestricted bounds relative to the preceding release. The 35D reduction is 3.43154% and the 34D reduction is 2.79519%. Both of Urban’s verification programs checked the new 16D local data. The joint origin and radial replacement gives **<0.0224267588047227**. [Full table](research/deep_poles_20261229/BOUNDS.md) · [Eight dual comparisons](research/deep_poles_20261229/METHODS.md)
+
+### 29 December · first unrestricted 16D certificate
+
+The [16D certificate](research/origin16_20261229/) gives **<0.0224272309574409**. It improves on J. Urban’s **0.0224283516313014** in [Cohn’s table](https://cohn.mit.edu/sphere-packing/#data) and the [28 December project bound](research/wide_stars_20261228/BOUNDS.md) of **0.02299401389997333**. A finite dual certificate bounds the effect of changing the radial polynomial and the center vector alone in Urban’s comparison through degree 155.
+
+### 29 December · lattice bounds in 13–23D
+
+The [cyclic kernel certificates](research/cyclic_lattice_20261229/) lower ten lattice upper bounds in 13–15D and 17–23D. The [comparison with lower bounds](research/cyclic_lattice_20261229/MATCH.md) separates the unconditional results from the [conditional equality in 23D](research/cyclic_lattice_20261229/DESIGN23.md). [Urban’s exact 16D result](research/cyclic_lattice_20261229/URBAN.md) concerns lattice packings.
+
+### 28 December · variable poles and wide stars
+
+The [first set of 42 certificates](research/variable_poles_20261228/BOUNDS.md) improved all open unrestricted upper bounds through 48D in the 28 December comparison. Cohn’s table then credited 31 of those bounds to Urban and 11 to this project. The [wide-star refinement](research/wide_stars_20261228/BOUNDS.md) improved 25 of the 42 project bounds, with the largest reduction of **7.316821% in 33D**. [Nine dual comparisons](research/wide_stars_20261228/PROOF.md) quantify the scope of refitting the earlier coefficients.
 
 ### 25 December · 42 unrestricted upper bounds
 

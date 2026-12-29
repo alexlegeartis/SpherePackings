@@ -34,14 +34,14 @@ GAINS = {
 }
 
 
-def dual(n, w):
+def dual(n, w, *, directory=HERE):
     """Solve for positive point weights with an exact Laguerre moment identity."""
     ctx.prec = 768
     d = len(w["laguerre"]) - 1
     assert d % 2 == 1 and n == w["n"]
     s, a = Q(w["s0"]), Q(n, 2)
     assert s > 0
-    data = json.loads((HERE / f"nodes{n}.json").read_bytes())
+    data = json.loads((directory / f"nodes{n}.json").read_bytes())
     columns = []
     rhs = [arb(-1)] * d
     final = arb(1)
@@ -83,8 +83,10 @@ def dual(n, w):
     ]
 
 
-def check(n, w):
-    floor, points = dual(n, w)
+def check(n, w, *, directory=HERE, price=Q(0)):
+    """Charge the shared budget at a fixed nonnegative price, optionally zero."""
+    assert price >= 0
+    floor, points = dual(n, w, directory=directory)
     X, Y = [list(map(Q, w[k])) for k in ("knots", "phi")]
     B = sum(map(Q, w["gegenbauer"]))
     outer = Q(w["between"][0]), sum(map(Q, w["long"])) / B
@@ -99,7 +101,7 @@ def check(n, w):
         a, b = outer if r > X[w["split"]] else (1, 1)
         first += y * a * g / B
         second += y * b * g * g / B
-    assert first**2 < second
+    assert first**2 + price < second
     for star in w["stars"]:
         assert "slope" not in star and "square" not in star
         h = old.gram_input(n, star)
@@ -113,5 +115,7 @@ def check(n, w):
             r = 1 - q
             first += y * q
             second += y * q * (N - r * (H - r * L))
-        assert first**2 < second
+        # The full charge has an extra squared factor of at least one.
+        assert Q(star["credit"]) >= 0
+        assert first**2 < second + price * Q(star["credit"]) * B**2
     return floor

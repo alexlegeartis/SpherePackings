@@ -1,19 +1,37 @@
 # Research index
 
+## Current bounds
+
+The [29 December unrestricted table](deep_poles_20261229/BOUNDS.md) covers 42 open dimensions through 48D. The [new certificates](deep_poles_20261229/) improve 29 entries, including **Δ₁₆ < 0.0224267588047227**. [Methods](deep_poles_20261229/METHODS.md) · [Verification](deep_poles_20261229/#replay) · [CSV](deep_poles_20261229/bounds.csv) · [JSON](deep_poles_20261229/results.json)
+
 The [cyclic kernel proofs](cyclic_lattice_20261229/PROOF.md) lower ten lattice density upper bounds in 13–15D and 17–23D. [Exact tests](cyclic_lattice_20261229/verify.sh) · [Bounds](cyclic_lattice_20261229/results.csv) · [Additional hypotheses for equality in 23D](cyclic_lattice_20261229/DESIGN23.md).
 
 The [1–96D lower-bound table](../LOWER_BOUNDS_1_96.md) gives the current occupied-density floors.
-The [wide-star certificates](wide_stars_20261228/) improve 25 unrestricted upper bounds. The [combined 5–48D table](wide_stars_20261228/BOUNDS.md) covers 42 open dimensions. [Nine dual comparisons](wide_stars_20261228/#radial-controls) quantify the gains beyond refitting earlier radial coefficients.
+
+## Earlier unrestricted upper bounds
+
+The [first 29 December 16D proof](origin16_20261229/) gives **Δ₁₆ < 0.0224272309574409**. It includes a [degree-155 dual comparison](origin16_20261229/PROOF.md#3-a-limit-on-refitting-urbans-original-data) and supplies the [baseline for the latest results](origin16_20261229/results.json).
+
+The [wide-star certificates](wide_stars_20261228/) improve 25 unrestricted upper bounds. The [28 December table](wide_stars_20261228/BOUNDS.md) covers 42 open dimensions. [Nine dual comparisons](wide_stars_20261228/#radial-controls) quantify the gains beyond refitting earlier radial coefficients.
+
 The [preceding 28 December certificates](variable_poles_20261228/) improve [42 unrestricted upper bounds through 48D](variable_poles_20261228/BOUNDS.md). They use a [signed dihedral estimate](variable_poles_20261228/EXTERIOR.md) and [variable pole vectors](variable_poles_20261228/PROOF.md) with an all-degree comparison in 26D.
+
 The [weighted neighborhood proofs](weighted_stars_20261225/) lower the unrestricted upper bounds in [36 dimensions](weighted_stars_20261225/BOUNDS.md) and certify limits of the scalar count method in 37D and 44D.
+
 The [preceding unrestricted table](contact_layers_20261225/BOUNDS.md) covers 42 open dimensions through 48D. See [the vertex argument](vertex_transfer_20261225/) in 5–7D and [the angular and radial certificates](contact_layers_20261225/) in 9–23D and 25–48D.
+
 The [earlier 37D refinement](nested_counts_37_20261225/) uses nine near-contact counts and includes a dual bound on further radial gains.
+
 The [84 two-shell release certificates](two_shells_20261225/) include 37 bounds below the values in the earlier Cohn snapshot.
+
 See the [25 December comparison](cohn_listing_20261225/) for external bounds through 48D.
+
 The [project upper-bound table](../README.md#general-upper-bounds) includes the
 December 4–7D refinements. The [registry](../RESULTS.md) retains the earlier
 4–7D certificates and the [compact profiles](compact_profiles_20261212/) in
 9–23D and 25–48D.
+
+## Research and verification
 
 A successful experiment enters a leaderboard only after a complete certificate
 replay and a documented comparison with the registered result. An improvement
