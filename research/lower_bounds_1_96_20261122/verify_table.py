@@ -24,7 +24,8 @@ def source_link(evidence):
     return evidence
 
 
-def build_table():
+def build_candidates():
+    """Return the exact squared center-density bounds before display rounding."""
     candidates = defaultdict(list)
 
     def add(n, squared_density, label, evidence, digits=None):
@@ -389,6 +390,11 @@ def build_table():
         tri["occupied_density_floor"])
 
     assert set(candidates) == set(range(1, 97))
+    return candidates
+
+
+def build_table():
+    candidates = build_candidates()
     pi_lower, _ = pi_interval()
     lines = [
         "# Sphere-packing lower bounds in dimensions 1–96", "",

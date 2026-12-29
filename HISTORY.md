@@ -1,5 +1,7 @@
 # Sphere-packing research history
 
+[Lower bounds by dimension, 1–96D](records/README.md#by-dimension) · [Historical sources](records/REFERENCES.md) · [Contributor totals](records/README.md#contributors)
+
 [Current tables](README.md) · [December](#december-2026) · [November](#november-2026) · [Limits of construction methods](#limits-of-construction-methods) · [Earlier certificates](#earlier-certificates)
 
 Each entry describes the results and comparisons available at the time. Later constructions can supersede both the project value and the cited benchmark. See the [29 December unrestricted comparison](research/deep_poles_20261229/BOUNDS.md) and the [25 December snapshot for both packing classes](research/cohn_listing_20261225/).

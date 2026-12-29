@@ -4,7 +4,7 @@ This repository collects sphere packings, density bounds and reproducible proofs
 
 | Packing class | Lower bounds and constructions | Upper bounds and proofs |
 | --- | --- | --- |
-| Unrestricted | [1–96D catalog](LOWER_BOUNDS_1_96.md) · [Project gains](#general-lower-bounds) | [4–7, 9–23 and 25–48D](#general-upper-bounds) · [49–96D certificates](research/two_shells_20261225/BOUNDS.md#4958d-compared-with-earlier-certificates) |
+| Unrestricted | [1–96D catalog](LOWER_BOUNDS_1_96.md) · [History by dimension](records/README.md#by-dimension) · [Project gains](#general-lower-bounds) | [4–7, 9–23 and 25–48D](#general-upper-bounds) · [49–96D certificates](research/two_shells_20261225/BOUNDS.md#4958d-compared-with-earlier-certificates) |
 | Lattice only | [1–48D](LATTICE_LOWER_BOUNDS_1_48.md) · [49–96D](LATTICE_LOWER_BOUNDS_49_96.md) · [Project gains](#lattice-only-lower-bounds) | [9–48D catalog](LATTICE_RESULTS.md) · [Benchmark comparison](#lattice-only-upper-bounds) |
 
 [Recent updates](#recent-updates) · [Reproduce](#reproduce) · [History](HISTORY.md) · [Research index](research/README.md) · [Citation](#citation)
@@ -64,13 +64,19 @@ Densities are fractions of occupied volume unless labeled **center density**. Mu
 
 The [1–96D catalog](LOWER_BOUNDS_1_96.md) includes published bounds and project constructions. In 11D, [Cohn’s alternating slabs](https://cohn.mit.edu/sphere-packing/#9) improved on our earlier construction.
 
+[![Sphere packing lower bounds and percentage gains in dimensions 1–96](records/lower-bounds.svg)](records/README.md)
+
+The [history by dimension](records/README.md#by-dimension) follows each bound from elementary packings to the latest construction. The race counts only strict increases in unrestricted density. In [76D](records/73-96.md#76d) the occupied fraction grew by a factor of **16** from the opening comparison. Older bounds derived from published ingredients are marked separately.
+
+[Contributors](records/README.md#contributors) · [Dated references](records/REFERENCES.md) · [Full history (CSV)](records/chronology.csv) · [Counting rules and verification](records/SOURCES.md)
+
 <a id="packing-11d"></a>
 
 ### Project constructions and gains over historical lower bounds
 
 | n | Comparison density / method | Our density / method | Increase |
 | ---: | --- | --- | ---: |
-| 11 | ≈6.6238027009801180e-2<br>[P11a — Leech–Sloane (1971), §2.6](https://neilsloane.com/doc/Me14.pdf) | **≥6.6238027009816747e-2**<br>[Periodic nonlattice Witt-derived phase-slip packing](research/witt11_phase_slip_20261127/PHASE_SLIP_11D.md)<br>**Superseded:** [Cohn, 2026](https://cohn.mit.edu/sphere-packing/#9), **0.0663530235844709…** | **>2.350 × 10⁻¹¹%** |
+| 11 | ≈6.6238027009801180e-2<br>[P11a — Leech–Sloane (1970), Table 1](https://neilsloane.com/doc/Me7.pdf#page=3) | **≥6.6238027009816747e-2**<br>[Periodic nonlattice Witt-derived phase-slip packing](research/witt11_phase_slip_20261127/PHASE_SLIP_11D.md)<br>**Superseded:** [Cohn, 2026](https://cohn.mit.edu/sphere-packing/#9), **0.0663530235844709…** | **>2.350 × 10⁻¹¹%** |
 | 14 | ≈2.16240960824471e-2<br>[Λ14 — Leech (1964), §2.4 & Table II](https://doi.org/10.4153/CJM-1964-065-1) · [Nebe–Sloane catalogue](https://www.math.rwth-aachen.de/~Gabriele.Nebe/LATTICES/LAMBDA14.html) | **≥2.25251000858823e-2**<br>[Periodic nonlattice Hamming–Witt triangular stack; exact center density `25/(384 sqrt(3))`](constructions/dim14/) | **4.166667%** |
 | 29 | ≈3.41446469074224e-5<br>[B29* — Vardy (1999)](https://doi.org/10.1090/S0002-9947-99-02169-8) | **≥4.82878227389174e-5**<br>[Alternating Vardy-type layers, exact center density `1`](research/vardy28_stack29_20261122/) | **41.421356%** |
 | 31 | ≈1.18377651859338e-5<br>[Q31 — Quebbemann (1984), section of Q32](https://doi.org/10.1112/S0025579300010731) | **≥1.38411060495194e-5**<br>[Order-four shear of Vardy-type stocks, exact center density `sqrt(2)`](research/vardy30_shear31_20261123/) | **16.923303%** |
@@ -84,7 +90,7 @@ The [1–96D catalog](LOWER_BOUNDS_1_96.md) includes published bounds and projec
 | 50 | ≈8.408155459659e-10 (**derived**)<br>P48q × A2 — [Bos–Conway–Sloane (1982), §5](https://neilsloane.com/doc/Me103.pdf); [exact comparison](research/covering_and_deep_cosets_20261115/literature_comparisons.json) | ≈2.522446637898e-9<br>[Deep plane + fitted metric; explicit minimum-6 lattice](research/adaptive_layers_20261115/P48_PROOF.md) | **200.000000%** |
 | 51 | ≈1.798425511734e-10 (**derived**)<br>P48q × A3 — [Bos–Conway–Sloane (1982), §5](https://neilsloane.com/doc/Me103.pdf); [exact comparison](research/covering_and_deep_cosets_20261115/literature_comparisons.json) | **≥9.34489307985541e-10**<br>[Explicit P48n quaternionic lattice](research/p48n_hurwitz_20261122/) | **419.615242%** |
 | 52 | ≈1.094979637686e-10 (**derived**)<br>Two Blichfeldt sections of Leterrier54 — [Leterrier (2022), Corollary 1.4](https://doi.org/10.1007/s40993-022-00321-0); [derivation](research/range48_96_20261115/verify_range.py) | **≥3.95931817049999e-10**<br>[Explicit P48n quaternionic lattice](research/p48n_hurwitz_20261122/) | **261.588292%** |
-| 53 | ≈1.256125809644e-10 (**derived**)<br>One Blichfeldt section of Leterrier54 — [Leterrier (2022), Corollary 1.4](https://doi.org/10.1007/s40993-022-00321-0); [comparison derivation](research/range48_96_20261115/verify_range.py) | **≥2.3476381600086499831016e-10**<br>[Barnes–Wall section](research/bw64_layers_20261212/SECTIONS.md) | **86.89514%** |
+| 53 | ≈1.262705337364e-10 (**derived**)<br>[Rogers section estimate](research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) from [Leterrier (2022), Corollary 1.4](https://doi.org/10.1007/s40993-022-00321-0) | **≥2.3476381600086499831016e-10**<br>[Barnes–Wall section](research/bw64_layers_20261212/SECTIONS.md) | **85.92129%** |
 | 54 | ≈1.46699394710872e-10<br>[Leterrier (2022), Corollary 1.4](https://doi.org/10.1007/s40993-022-00321-0) | **≥1.5942032949204673137582e-10**<br>[Barnes–Wall section](research/bw64_layers_20261212/SECTIONS.md) | **8.67142963%** |
 | 55 | ≈7.403792068182e-11 (**derived**)<br>[Repaired Leterrier lamination](research/tilted55_20261116/PROOF.md#external-source-correction) | **≥1.0727742249847613551259e-10**<br>[Barnes–Wall section](research/bw64_layers_20261212/SECTIONS.md) | **44.89%** |
 | 56 | ≈5.35530073542807e-11<br>[Shioda MW56](https://link.springer.com/book/10.1007/978-981-32-9301-4) | **≥7.154767656643975223297e-11**<br>[MW64 parity section](research/mw64_parity_20261212/README.md) | **33.6016%** |

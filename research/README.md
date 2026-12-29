@@ -6,7 +6,7 @@ The [29 December unrestricted table](deep_poles_20261229/BOUNDS.md) covers 42 op
 
 The [cyclic kernel proofs](cyclic_lattice_20261229/PROOF.md) lower ten lattice density upper bounds in 13–15D and 17–23D. [Exact tests](cyclic_lattice_20261229/verify.sh) · [Bounds](cyclic_lattice_20261229/results.csv) · [Additional hypotheses for equality in 23D](cyclic_lattice_20261229/DESIGN23.md).
 
-The [1–96D lower-bound table](../LOWER_BOUNDS_1_96.md) gives the current occupied-density floors.
+The [1–96D lower-bound table](../LOWER_BOUNDS_1_96.md) gives the current occupied-density floors. The [history for each dimension](../records/README.md#by-dimension) links past improvements to their [literature sources](../records/REFERENCES.md) and [dated evidence](../records/reports.csv).
 
 ## Earlier unrestricted upper bounds
 
