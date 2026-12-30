@@ -86,11 +86,61 @@ class SeriesTests(unittest.TestCase):
         files = overview.outputs(self.generic, self.all, self.lower, self.lat)
         for name, contents in files.items():
             self.assertEqual((history.HERE / name).read_text(), contents)
-        ElementTree.fromstring(files["density-bounds.svg"])
         block = files["../README.md"].split(overview.BEGIN)[1].split(overview.END_MARK)[0]
-        self.assertLess(block.index("density-bounds.svg"), block.index("| History |"))
-        self.assertEqual(block.count("<details"), 4)
-        self.assertEqual(block.count("</details>"), 4)
+        self.assertEqual(block.count("!["), 4)
+        self.assertEqual(block.count("| Previous "), 4)
+        for spec, count in zip(overview.SERIES, [55, 91, 49, 35], strict=True):
+            figure = spec.name+"-comparison.svg"
+            ElementTree.fromstring(files[figure])
+            heading = "## "+spec.title
+            body = block.split(heading+"\n")[1].split("\n## ")[0]
+            self.assertIn(f"(records/{figure})\n\n| n", body)
+            rows = [line for line in body.splitlines() if line.startswith("| [")]
+            self.assertEqual(len(rows), count)
+            for line in rows:
+                cells = line.split(" | ")
+                self.assertEqual(len(cells), 4 if spec.higher else 5)
+                self.assertRegex(cells[1], r"\]\(.+\) · .*?(19|20)\d\d")
+                self.assertIn("2026", cells[2])
+                self.assertIn("%", cells[3])
+        for url in re.findall(r"\]\(([^)]+)\)", block):
+            if url.startswith("https://"):
+                continue
+            path, _, fragment = url.partition("#")
+            dest = history.ROOT / path
+            self.assertTrue(dest.exists(), url)
+            if re.fullmatch(r"\d+d", fragment):
+                self.assertIn("## "+fragment.upper()+"\n", dest.read_text())
+
+    def test_external_comparisons(self):
+        lower, general_upper, lattice_lower, lattice_upper = [
+            overview.comparisons(spec, archive, low)
+            for spec, archive, low in zip(overview.SERIES,
+                [self.generic, self.all, self.lower, self.lat],
+                [self.generic, self.generic, self.lower, self.lower], strict=True)]
+        self.assertEqual(lower[29].previous.credit, "Alexander Vardy")
+        self.assertEqual(lattice_lower[29].previous.credit, "Roland Bacher")
+        self.assertEqual(lower[11].latest.credit, "Henry Cohn")
+        self.assertNotIn(30, lower)
+        self.assertIn(30, lattice_lower)
+        self.assertGreater(lower[60].prior_high, lower[60].previous.q)
+        self.assertEqual(lower[76].percent, 1500)
+        self.assertIn("Nebe", lower[76].author)
+        self.assertEqual(general_upper[16].previous.credit, "Josef Urban")
+        self.assertEqual(general_upper[49].latest.credit, "Josef Urban")
+        self.assertEqual(lattice_upper[23].previous.credit, "Nina Zubrilina")
+        self.assertEqual(lattice_upper[23].result.q, Q("0.00223789998585768"))
+        self.assertNotIn(49, lattice_upper)
+        for group in (lower, general_upper, lattice_lower, lattice_upper):
+            for row in group.values():
+                self.assertNotEqual(row.previous.credit, overview.PROJECT)
+                self.assertEqual(row.result.credit, overview.PROJECT)
+                self.assertGreater(row.percent, 0)
+                if row.gap is not None:
+                    self.assertLessEqual(row.gap, 100)
+
+    def test_catalog(self):
+        block = (history.ROOT / "BOUNDS.md").read_text()
         rows = [line for line in block.splitlines() if re.match(r"^\| \d+ \|", line)]
         self.assertEqual(len(rows), len(DIMS))
         for d, line in zip(DIMS, rows, strict=True):

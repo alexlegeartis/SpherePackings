@@ -214,7 +214,7 @@ if __name__=='__main__':
     args=p.parse_args()
     output=build(json.loads((HERE/'catalog.json').read_text()))
     dest=ROOT/'LATTICE_LOWER_BOUNDS_49_96.md'
-    readme=ROOT/'README.md'
+    readme=ROOT/'HISTORICAL_COMPARISONS.md'
     rows=readme_high_rows(json.loads((HERE/'catalog.json').read_text()))
     original=readme.read_text()
     rendered=write_readme(original,rows)
@@ -224,4 +224,4 @@ if __name__=='__main__':
     else:
         assert dest.read_text()==output
         assert original==rendered
-    print('Verified 48 lattice-only rows, the README summary, and exact comparison arithmetic.')
+    print('Verified 48 lattice-only rows, the historical summary, and exact comparison arithmetic.')

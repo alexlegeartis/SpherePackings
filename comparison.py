@@ -136,14 +136,14 @@ comparison_note='**Recorded upper U** is the historical comparison used for the 
 display_note="The 4D comparison uses the pinned Felpix-Studios certificate. The 5–7D comparisons use pinned paper values. The [compact profiles](research/compact_profiles_20261212/) compare 37 rows with Kremer’s replay endpoints and 9D and 16D with the preceding repository certificates. The 9D proof uses a published average degree bound. The 16D count is replayed locally. Percentages use the full [registered values](RESULTS.json)."
 text='# Density bounds and pinned comparisons\n\n'+comparison_note+'\n\n'+table+'\n'+display_note+' See [sources and conventions](COMPARISONS.md).\n'
 outputs={'RESULTS.json':json.dumps(rows,indent=2)+'\n','RESULTS.md':text}
-readme=(R/'README.md').read_text()
+readme=(R/'HISTORICAL_COMPARISONS.md').read_text()
 a=readme.index('| 9<br>',readme.index('## General upper bounds'))
 b=readme.index('\n\n',a)
 compact_header='| Dimension / lower L | Recorded upper U / source | Our upper N / method | Upper decrease | Gap decrease |\n|---|---|---|---:|---:|\n'
 compact_table=compact_header+''.join(f"| {x['dimension']}<br>**L:** [{display_lower(x)}]({lower_sources[x['dimension']]}) | {display_upper(x,'previous_upper_density')}<br>[{x['previous_upper_method']} — {x['previous_upper_source_label']}]({x['previous_upper_source']}) | {display_upper(x,'strict_density_upper_bound')}<br>[{proof_ideas[x['dimension']]}]({x['package']}/) · [Sources & formulas](COMPARISONS.md) | {display_percent(x['upper_decrease_percent'],x['dimension'])} | {display_percent(x['gap_decrease_percent'],x['dimension'])} |\n" for x in rows)
 # The hand-maintained 4–7D Voronoi updates predate the current registry.
 # Preserve those rows and the introductory text when regenerating 9–48D.
-outputs['README.md']=readme[:a]+compact_table[compact_table.index('| 9<br>'):].rstrip()+readme[b:]
+outputs['HISTORICAL_COMPARISONS.md']=readme[:a]+compact_table[compact_table.index('| 9<br>'):].rstrip()+readme[b:]
 for name,content in outputs.items():
  if '--write' in sys.argv:(R/name).write_text(content)
  else:assert (R/name).read_text()==content,name+' needs regeneration: python comparison.py --write'
