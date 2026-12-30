@@ -1,39 +1,33 @@
-# Поиск улучшений в 39D и 86–89D
+# Alternative layers in 39D and mixed normals in 86–89D
 
-30 декабря 2026 года. Сравнение с [общей хронологией](../../records/chronology.csv) и [решёточной таблицей](../../records/lattice-lower.csv) на версии 4c89a2f. Новой нижней оценки в этом проходе нет. Доказанные верхние границы относятся только к указанным семействам.
+30 December 2026 · [Original research log](https://github.com/alexlegeartis/SpherePackings/blob/9eb9ca66d7c6a0ad017e519c9a32eb2ab6613f1c/research/packing_alternatives_20261230/README.md) · [Research catalog](../CATALOG.md) · [Current bounds](../../BOUNDS.md)
+
+These searches leave the [general](../../records/chronology.csv) and [lattice](../../records/lattice-lower.csv) lower bounds at revision 4c89a2f unchanged.
 
 ## 39D
 
-Для фиксированной конструкции $E_7^4+A_{11}$ нужно 5757 занятых мест для любого улучшения и 5814 для прироста больше 1%. При исходных масштабах, периоде $H\oplus2A_{11}$ и всех 131072 горизонтальных метках получены [целочисленные сертификаты](LEVELS.md).
+With four E₇ blocks and A₁₁, the original scales, period H ⊕ 2A₁₁ and all 131,072 labels, a strict gain requires 5,757 sites. A gain above 1% requires 5,814. The [level tests](LEVELS.md) give the following bounds.
 
-| Ограничение на занятые уровни | Не более мест |
-|---|---:|
-| Любые три | 5677 |
-| Любые четыре | 5746 |
-| Любое подмножество двенадцати | 6977, прежде 7080 |
+| Allowed levels | Occupied sites at most |
+|:--|--:|
+| Any three | 5,677 |
+| Any four | 5,746 |
+| Any of the twelve | 6,977 |
 
-Для прироста больше 1% минимум 68 мест должны лежать вне любых четырёх уровней. Из 38 типов расположения пяти уровней 16 проходят все использованные тесты на численности. Самый высокий предел 6473 соответствует уровням $0,1,3,6,9$. [Журнал](levels.txt) содержит формальные числа мест для направленного поиска. Их совместная геометрическая реализуемость не установлена.
+A gain over 1% requires at least 68 sites outside any four levels. Of the 38 five-level types, 16 pass the count tests. The largest remaining ceiling of 6,473 is for levels 0, 1, 3, 6, 9. The [log](levels.txt) gives formal populations. Their geometric feasibility remains open.
 
-[Отдельная проверка](ROOTS.md) охватывает все $2^{41}$ полуцелых сдвигов четырёх блоков $E_7$ для локальной задачи. У девяти и более соседей в одном корневом симплексе совпадают удвоения меток. Для полной аддитивной склейки на $A_{11}$ увеличение периода до $4A_{11}$ не даёт новых возможностей. В отдельном эксперименте с 122 разбиениями на группы мест получено не более 1024 мест для каждого разбиения.
-
-В [ранней записке](../mixed_neighbors39_20261229/A11.md) уточнено условие на противоположную сторону при шести соседях. Две противоположные позиции могут иметь индексы вне шестёрки. Приведён пример с проверенными расстояниями.
+The [root simplex check](ROOTS.md) covers all 2⁴¹ half-integral shifts locally. Nine or more neighbors in a root simplex have identical doubled labels. The [preceding study](../mixed_neighbors39_20261229/A11.md) explains why the restriction opposite a six-clique needs at least three sites on the opposite side.
 
 ## 86–89D
 
-[Проверка MW92](MW.md) расширила набор с 8 до 300 орбит. В 88D и 89D гарантия по диаметру симплекса в этом наборе не даёт улучшения. В 87D и 86D проверены ограниченные диапазоны скалярных произведений с одной новой нормалью. У всех 176 прошедших отбор пятёрок в 88D и 24 шестёрок в 87D найдены контакты на каждом ребре. Для этих кандидатов уточнение минимального расстояния не увеличит плотность.
+The [MW92 search](MW.md) extends eight orbits to 300. In 88D and 89D the simplex diameter guarantee gives no improvement in this set. The 86D and 87D computations restrict pairwise inner products and use one new normal.
 
-## Воспроизведение
+## Replay
 
-Нужны Python 3.10 или новее с NumPy, SciPy и SymPy, Node.js, G++ с C++17 и OpenMP, Bash и diff. Данные и общие процедуры берутся из соседних папок проекта. Внешняя сеть и решатель линейных программ для проверки не нужны. Из этой папки можно запустить все проверки со сравнением журналов.
+Run here with Bash, Python 3.10+, NumPy, SciPy, SymPy, Node.js, G++ with C++17 and OpenMP, and diff. Adjacent project directories supply data and routines.
 
-```sh
+~~~sh
 OMP_NUM_THREADS=12 bash replay.sh
-```
+~~~
 
-Для одной только основной оценки в 39D достаточно Python и NumPy.
-
-```sh
-python -B levels.py
-```
-
-[Коэффициенты](weights.json) и [представители орбит](orbits.json) служат входом проверок. Поиск этих данных заново при воспроизведении не выполняется.
+For the 39D level bound alone, run `python -B levels.py` with NumPy. The checks use the stored [coefficients](weights.json) and [orbit representatives](orbits.json). They do not repeat the search for these inputs.

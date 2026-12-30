@@ -1,6 +1,8 @@
 # Sphere-packing density bounds and constructions
 
-[General lower](#general-lower-bounds) &emsp; [General upper](#general-upper-bounds) &emsp; [Lattice lower](#lattice-only-lower-bounds) &emsp; [Lattice upper](#lattice-only-upper-bounds) &emsp; [All 96 dimensions](BOUNDS.md)
+[Bounds in 1–96D](BOUNDS.md) &emsp; [Research catalog](research/CATALOG.md) &emsp; [Reproduce a result](REPRODUCIBILITY.md) &emsp; [Archive](archive/README.md)
+
+[General lower](#general-lower-bounds) &emsp; [General upper](#general-upper-bounds) &emsp; [Lattice lower](#lattice-only-lower-bounds) &emsp; [Lattice upper](#lattice-only-upper-bounds)
 
 **Bold values** mark the current registered record in the reviewed sources. Each row starts immediately before the first project improvement in that dimension. Select a dimension to follow every change of leader.
 

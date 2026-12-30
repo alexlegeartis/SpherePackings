@@ -1,45 +1,30 @@
-# MW92 и проверка потерь на рёбрах
+# MW92 normals and the loss on projection
 
-## Какие нормали добавлены
+[Study overview](README.md) · [Original derivation](https://github.com/alexlegeartis/SpherePackings/blob/9eb9ca66d7c6a0ad017e519c9a32eb2ab6613f1c/research/packing_alternatives_20261230/MW.md) · [Research catalog](../CATALOG.md)
 
-Используется [родитель MW92](../mw92_sections_20261115/PROOF.md) с матрицей Грама $G$, минимумом 16 и определителем $47^{14}$. Нормы целых строк и скалярные произведения нормалей приводятся для $D=47G^{-1}$. За исходные взяты [восемь прежних орбит](../packing_search_20261230/normals.json) под действием трёх изометрий и смены знака.
+## Orbit set
 
-В поиске брались суммы трёх исходных нормалей, затем суммы пар из расширяющегося набора. Применялся порог 222 для квадрата нормы результата. Стадии поиска дали 8, 28, 58, 114, 226 и 300 представителей. Выбор этого порога эвристический. Проверяем непосредственно [300 сохранённых строк](orbits.json). Полноты перечисления всех нормалей MW92 до какой-либо нормы не предполагаем.
+Use the [MW92 parent](../mw92_sections_20261115/PROOF.md) with Gram matrix $G$, squared minimum 16 and determinant $47^{14}$. The search enlarged eight orbits to 300 by sums of three initial normals and then pairs from the expanding set. The cutoff on squared norm was 222. This is a finite list, with no completeness claim for all short normals.
 
-[Программа](mw.py) проверяет, что первые восемь строк взяты из прежнего набора. По одной линейной комбинации строятся 155664 слова из образующих с точностью до знака, включая пустое слово. Для каждой образующей проверяется, что правое умножение переставляет эти слова с указанными знаками. Равенства проверяются на 92 независимых целых строках. Определитель выбранных строк проверяется точно. Поэтому перестановки верны на всех строках, и для каждого представителя перечислена вся орбита со знаками.
+All normal products use $47G^{-1}$. The [verifier](mw.py) checks the [initial eight](../packing_search_20261230/normals.json) among the [300 representatives](orbits.json). It constructs 155,664 words **up to sign**, including the identity. Right multiplication by each generator permutes the words with signs. These identities are checked on 92 independent integer rows with exact determinant verification, so they hold on every row.
 
-Для поиска совпадений используется линейная целочисленная функция. Все совпадения внутри одной орбиты перепроверяются покоординатно с учётом знака. В каждой орбите среди ключей представителей найден только её собственный, что исключает пересечения. Для проходов по орбитам с одинарной точностью заранее проверяются границы на абсолютные значения целочисленных частичных сумм, меньшие $2^{24}$. Проверка размеров даёт [67 377 132 нормали со знаками](mw.txt). У 292 добавленных орбит квадраты норм лежат между 204 и 222.
+Integer keys accelerate lookups. Coincidences within each orbit are checked coordinate by coordinate up to sign. Each orbit meets only its own representative key. For single-precision passes the absolute integer partial sums stay below $2^{24}$. The [log](mw.txt) counts 67,377,132 signed normals. The 292 additional orbits have squared norms from 204 to 222.
 
-## 89D и 88D
+## 89D and 88D
 
-Используем [формулы (1) и (2)](../packing_search_20261230/PROJECTIONS.md) при пороге отношения плотностей $g=1$. Они относятся к общей гарантии по диаметру симплекса из $k+1$ полных слоёв в коразмерности $k$. Индекс от двух исключён по объёму. Для $k+1$ нормалей барицентрических координат с нулевой суммой берём матрицу $B$ из первых $k$ строк и пишем $H=BDB^T$. Если $\beta$ есть максимальный квадрат ребра между $0,e_1,\ldots,e_k$ в метрике $47H^{-1}$, то сравниваем с каталогом величину
+Use the [simplex projection test](../packing_search_20261230/PROJECTIONS.md) with gain threshold one. For codimension $k$, scaled normal Gram matrix $H$ and squared normal diameter $\beta$, the squared center density guaranteed by the minimum $16-\beta$ is
 
-$$
- \frac{(k+1)^2}{47^{14-k}\det H}\left(\frac{16-\beta}{4}\right)^{92-k}.
-$$
+$$\frac{(k+1)^2}{47^{14-k}\det H}\left(\frac{16-\beta}{4}\right)^{92-k}.$$
 
-Это квадрат центральной плотности при использовании квадрата расстояния $16-\beta$.
+* In 89D each normal would need squared norm below 203.154237. This excludes every added orbit.
+* In 88D the positive determinant must be at most 36,603. In a five-tuple using a new normal, fix a longest normal up to symmetry. Filter potential partners by the necessary pair condition with that representative. The [four-row search](../packing_search_20261230/join.cpp) matches their sum to its negative and verifies all 92 coordinates. Testing pairs only with the representative can admit extra cases.
 
-* В 89D необходим квадрат нормы каждой нормали меньше $203{,}154237$. Уже на этом шаге исключены все добавленные орбиты. Для прироста больше 1% порог ещё ниже, $199{,}151296$ с округлением вверх.
-* В 88D необходим положительный определитель каждой пары не более 36603. Среди пятёрок с новой нормалью можно перенести одну из нормалей максимальной длины в нового представителя. Для него сохраняем все потенциальные остальные нормали из 300 орбит, проходящие парный тест с этим представителем. Затем [перебираем все суммы четырёх строк](../packing_search_20261230/join.cpp), равные минус представителю, и проверяем по 92 координатам. Отбор по определителю применяется только к парам с представителем. Это сохраняет все улучшения по формуле, хотя некоторые оставшиеся пятёрки могут нарушать условие на других парах.
-* После проверки ранга имеется 176 результатов с возможным повторением при разных фиксированных вершинах. Наибольшее отношение плотностей среди них равно приблизительно **0,9729756505**. Ранее при отсечении только по порогу 1% граница определителя составляла 35881. Более широкий проход сохраняет и близкие к действующему значению варианты. Отношение 0,9729756505 относится к прошедшим отбор пятёркам с добавленной нормалью. Формула исключает улучшение для остальных пятёрок из этого набора, но указанная десятичная оценка на них не переносится.
+The rank test leaves 176 cases, possibly repeated under different anchors. Their best ratio is approximately 0.9729756505. Combined with the preceding eight-orbit calculation, this excludes an improvement by the stated diameter guarantee in 88–89D.
 
-Случаи из одних прежних орбит проверены [ранее](../packing_search_20261230/PROJECTIONS.md). Гарантия по диаметру для 88–89D в расширенном наборе не превосходит действующего результата.
+## 87D and 86D
 
-## 87D и 86D
+The [band search](bands.py) takes one normal from twenty new orbits of squared norm 204, 206 or 208. The rest come from six old orbits of squared norm 182, 184 or 192. Inner products lie in $[-101,-15]$ for six-tuples in 87D and $[-55,-22]$ for seven-tuples in 86D. The [results](bands.txt) give 24 full-rank six-tuples with best ratio 0.9844952855 and no full-rank seven-tuples. Other bands and orbit compositions remain open.
 
-В [дополнительном переборе](bands.py) одна нормаль выбирается из двадцати добавленных орбит с квадратами норм 204, 206, 208. Остальные принадлежат первым шести старым орбитам с квадратами норм 182, 184, 192. Все попарные произведения ограничены интервалом $[-101,-15]$ для шестёрок в 87D и $[-55,-22]$ для семёрок в 86D. Сортировка и разбиение сумм описаны в [прежней проверке](../packing_search_20261230/PROJECTIONS.md).
+## Actual distances
 
-[Результат](bands.txt) даёт 24 полноранговые шестёрки с лучшим отношением 0,9844952855 и ни одной полноранговой семёрки. При других произведениях или составе орбит вопрос остаётся открытым.
-
-## Достижение расстояний
-
-Для каждого оставленного полнорангового набора в 87–88D проверены все рёбра. Берём орбиту первой строки $G$ и умножаем справа на $D/47$. Получаются 12972 целых вектора $x$ родителя с проверенным равенством $xGx^T=16$. Обозначим через $\widehat B$ полную матрицу из $k+1$ нормалей. Для всех пар различных индексов есть вектор из этой орбиты с
-
-$$
-\widehat Bx^T=e_i-e_j .
-$$
-
-Знаки обоих направлений доступны. В частности, беря последнюю вершину за начало, получаем прообразы базиса целых меток. На каждом ребре потеря при проекции достигается на векторе исходного квадрата нормы 16. Следовательно, на самом длинном ребре квадрат расстояния в упаковке действительно равен $16-\beta$. Число реализаций одного направления каждого ребра в проверенной орбите не меньше 48 для 88D и 117 для 87D.
-
-Проверка фактических контактов проведена для прошедших фильтр наборов. Для пропущенных при отсечении по диаметру она ничего не утверждает. Также остаются открытыми другие числа слоёв, смещения слоёв и перестройки, меняющие состав точек внутри слоя.
+For each retained full-rank set in 87–88D the check uses 12,972 parent vectors of squared norm 16. For every edge it finds vectors with $\widehat Bx^T=e_i-e_j$, in either orientation. Taking the last vertex as origin also gives preimages of the integral basis. The contacts witness the projection loss on those edges. This check covers the filtered tuples only. It makes no claim for discarded tuples, shifted layers or other numbers of layers.

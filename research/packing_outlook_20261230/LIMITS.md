@@ -1,91 +1,77 @@
-# Границы конкретных семейств
+# Bounds for specific packing families
 
-Здесь $d_L(t)=\min_{x\in L}\|x+t\|^2$. Во всех сравнениях размерность фиксирована, поэтому отношения центральных и объёмных плотностей совпадают.
+[Study overview](README.md) · [Original derivation](https://github.com/alexlegeartis/SpherePackings/blob/9eb9ca66d7c6a0ad017e519c9a32eb2ab6613f1c/research/packing_outlook_20261230/LIMITS.md) · [Research catalog](../CATALOG.md)
 
-## Два сдвинутых слоя D₅ и D₇ в 33D и 35D
+Depth means $d_L(t)=\min_{x\in L}\|x+t\|^2$. Comparisons within one dimension give the same ratio for center density and occupied fraction.
 
-Берём горизонтальное ядро $H\subset E_7^4$ из [описания синдромов](../e7_a11_39_20261229/README.md#construction-and-normalization), с коволюмом $2^{15}$ и квадратом минимума 8. Первому варианту соответствуют наклоны $(1,14,15,22)$, второму — $(0,1,14,15)$. Над каждой занятой точкой вертикальной части стоит один полный сдвиг $H$ с общей ориентацией. Любые точки разрешается пропускать. Сдвиги выбираются независимо из $(\tfrac12 E_7^*)^4$ с точностью до общей трансляции. Требуем квадрат минимума хотя бы 8. Множители квадратов длин горизонтально и вертикально $h,s\ge1$. Ограничение на $s$ входит в постановку.
+## Two shifted copies of D₅ or D₇ in 33D and 35D
 
-Вертикальные точки лежат в двух копиях $D_k$ с $k=5,7$. В 33D смещение копий произвольное, в 35D оно равно $(1/2)^7$. Для 33D подходят оба варианта $H$, для 35D ниже берётся только первый. **Во всех этих постановках плотность составляет не более $\sqrt{24/25}=0{,}979795897\ldots$ от текущей.**
+Use the [horizontal kernel](../e7_a11_39_20261229/README.md#construction-and-normalization) $H\subset E_7^4$ of covolume $2^{15}$ and squared minimum eight. At each occupied vertical point place a full translate of $H$ with common orientation. Allow arbitrary omissions and independent shifts in $(\tfrac12 E_7^*)^4$ up to common translation. Require squared minimum at least eight and squared length multipliers $h,s\ge1$ horizontally and vertically.
 
-Одна целиком заполненная копия имеет при единичных масштабах центральную плотность $2^{(28+k)/2}/2^{16}$, обе вместе дали бы в $\sqrt{3/2}$ раз больше текущих $4/\sqrt3$ и $8/\sqrt3$ соответственно. Достаточно рассмотреть $h^{14}s^{k/2}\le5/4$, иначе утверждение следует из одного объёма. Тогда $h<1{,}017$, а $s<1{,}094$ при $k=5$ и $s<1{,}067$ при $k=7$. Все оценки относятся к радиусу $\sqrt2$. При большем минимуме можно нормировать радиус, если нормированные масштабы остаются в указанных пределах.
+* In 33D take two copies of $D_5$ at arbitrary relative shift with slopes $(1,14,15,22)$ or $(0,1,14,15)$.
+* In 35D take two copies of $D_7$ at relative shift $(1/2)^7$ with the first slopes only.
 
-### Конечная проверка
+At radius $\sqrt2$ the density is at most $\sqrt{24/25}$ times the reference. One full copy at unit scale has center density $2^{(28+k)/2}/2^{16}$ for $k=5,7$. Both would give $\sqrt{3/2}$ times $4/\sqrt3$ or $8/\sqrt3$ respectively. Volume settles the case $h^{14}s^{k/2}>5/4$. Otherwise $h<1.017$, with $s<1.094$ for $k=5$ and $s<1.067$ for $k=7$. Rescaling a larger minimum is valid only if these hypotheses still hold.
 
-[depth.cpp](depth.cpp) повторно использует [точные локальные таблицы и проверку симметрий](../e7_a11_39_20261229/verify.cpp). Для каждого из 2737881 представителей масок в каждой модели вычислены минимумы по всем 8192 синдромам путём свёртки четырёх таблиц минимума. Хранятся восьмикратные квадраты расстояний. Симметрии сохраняют синдромные таблицы с точностью до перестановки и сдвига, а для чётного типа фиксируют нулевую и радикальную маски. Оба максимума равны $13/2$. Для первого варианта всё, что глубже 6, имеет вид
-$$
-\tfrac12 (m_1r,m_2r,m_3r,m_4r)+y,
-\quad |m|=3,\quad y\in E_7^4/H,
-$$
-где $r$ — вектор с маской 82 в координатах простых корней. У каждой из четырёх масок 72 таких синдрома.
+### Finite checks
 
-[banks.py](banks.py) независимо вычисляет для 16 радикальных масок удвоенные квадраты глубин $d(m,y)$, используя [целочисленный перебор](../mixed_neighbors39_20261229/neighbors.py). При ненулевой маске возможный перенос 4096 не влияет на расстояние. Для масок 7, 11, 13, 14 все 72 глубоких синдрома лежат соответственно на прямых
-$$
-\ell_a=\{(x,ax,e): x\in\mathbb F_{64},\ e\in\mathbb F_2\},
-\qquad a=0,25,24,23.
-$$
-Любые две из этих прямых пересекаются в двух метках. Разность двух разных масок веса три имеет максимальную глубину 5.
+[depth.cpp](depth.cpp) uses the [local tables and symmetries](../e7_a11_39_20261229/verify.cpp) to convolve four minimum tables at each of 2,737,881 mask representatives per model, for all 8,192 syndromes. Distances are stored as eight times their squares. Both maximum depths are $13/2$. In the first model every depth above six has form
 
-На каждой прямой вводим отношения $A(x,y)$ при $d(0,x+y)\ge12$ и $B(x,y)$ при $d(m,x+y)=13$. Четыре пары матриц совпадают после нумерации по $(x,e)$. У каждой из 10080 пятёрок, содержащих ноль и попарно связанных по $A$, есть ровно один возможный шестой элемент, одновременно связанный с пятёркой по $A$ и имеющий вместе с ней общего соседа по $B$. Скрипт проверяет это непосредственно.
+$$\tfrac12(m_1r,m_2r,m_3r,m_4r)+y,\quad |m|=3,\quad y\in E_7^4/H,$$
+
+where $r$ has simple-root mask 82. Each of four masks has 72 such syndromes. [banks.py](banks.py) recomputes twice the depths $d(m,y)$ for the sixteen radical masks using [neighbors.py](../mixed_neighbors39_20261229/neighbors.py). For a nonzero mask the possible carry 4096 has no effect. Deep syndromes lie on the respective lines
+
+$$\ell_a=\{(x,ax,e):x\in\mathbb F_{64},e\in\mathbb F_2\},\quad a=0,25,24,23.$$
+
+Two lines share two labels. Distinct weight-three masks differ at depth at most five. On each line set $A(x,y)$ if $d(0,x+y)\ge12$ and $B(x,y)$ if $d(m,x+y)=13$. Indexing by $(x,e)$ gives identical matrices. Each of the 10,080 five-cliques through zero for $A$ has exactly one sixth vertex forming an $A$-clique with a common $B$-neighbor.
 
 ### 33D
 
-Для всякого сдвига $D_5$ найдётся вектор смещения квадрата длины не более $5/4$. Действительно, округлим координаты и пусть наибольшая абсолютная ошибка равна $a\le1/2$. Исправление чётности при необходимости обойдётся в $1-2a$. Выпуклая функция $5a^2+1-2a$ не превышает $5/4$ на всём отрезке. Одно смещение задаёт сплошное попарное соответствие двух копий. Одновременное занятие пары запрещено, так как $(13/2)h+(5/4)s<8$. Сумма долей не превосходит единицы, что даже сильнее требуемого.
+Round the coordinates of the shift. If the largest absolute error is $a\le1/2$, parity correction costs at most $1-2a$. Convexity gives $5a^2+1-2a\le5/4$. The resulting displacement matches both copies bijectively. Since $(13/2)h+(5/4)s<8$, at most one site per pair is occupied.
 
 ### 35D
 
-Рассмотрим целочисленный центр нечётной суммы $c$. Ему соответствуют 14 мест $X=c\pm e_i$ первой копии и 64 места $Y=c+(\pm1/2)^7$ второй копии с заданной чётностью знаков. Пусть занято $t$ и $u$ мест соответственно. Назовём совпадением пары $X,Y$ совпадение знака на оси $X$. Тогда квадрат вертикального расстояния до масштабирования равен $7/4$.
+At an odd-sum integral center $c$ consider the fourteen sites $X=c\pm e_i$ and 64 sites $Y=c+(\pm1/2)^7$ of prescribed sign parity. Let $t,u$ be their occupancies. A match means agreement on the sign of the axis of $X$, giving vertical square $7/4$ before scaling.
 
-* При совпадении обязательно горизонтальное расстояние в квадрате больше 6, поскольку $6h+7s/4<8$.
-* Два совпадения с одним $Y$ лежат на разных осях. У них не могут различаться дробные маски относительно $Y$, поскольку $5h+2s<8$. Их целая разность имеет глубину не меньше 6, так как глубины целых синдромов целочисленны. После вычитания метки одного $X$ все метки совпадений лежат на одной из четырёх прямых.
-* Метки всех занятых $X$ различны, поскольку $4s<8$. Поэтому пять общих совпадений определяют прямую однозначно. Из проверки $A,B$ следует, что ни у одного занятого $Y$ нет семи совпадений. Два занятых $Y$ с шестью совпадениями, из которых пять общие, обязаны иметь одинаковое шестое место.
+A match needs horizontal depth above six since $6h+7s/4<8$. Two matches to one $Y$ use different axes with identical fractional masks since $5h+2s<8$. Their integral difference has depth at least six. After translation their labels lie on a common line. All occupied $X$ labels are distinct since $4s<8$. Five common matches determine the line. The clique test excludes seven matches and forces a common sixth whenever two sixes agree on five.
 
-Этого хватает для оценки $32t+3u\le512$. При $t\le10$ достаточно $u\le64$. Для остальных случаев программа перебирает число пар занятых противоположных мест и одиночных мест, а также обе чётности знаков. Получаются следующие пределы.
+Enumerate opposite pairs and singles for both sign parities. For five pairs and one single or six pairs without singles, flip the signs of the first pair and the empty axis to group six-match patterns. For four pairs with three singles or five pairs with two singles fix the signs of the full pairs. Distinct sixes in a group share five matches. The resulting bounds imply $32t+3u\le512$, immediate for $t\le10$.
 
 | $t$ | 10 | 11 | 12 | 13 | 14 |
 |---:|---:|---:|---:|---:|---:|
-| $u$ не более | 64 | 48 | 32 | 32 | 0 |
+| Maximum allowed $u$ | 64 | 48 | 32 | 32 | 0 |
 
-При пяти полных парах и одном одиночном месте, как и при шести парах без одиночных мест, шесть совпадений группируются попарно сменой знака первой пары и пустой оси. При четырёх парах и трёх одиночных или пяти парах и двух одиночных достаточно фиксировать знаки полных пар. Два разных набора из шести совпадений в одной группе имеют ровно пять общих. В прочих случаях достаточно запрета семи совпадений.
+Averaging gives $448p+192q\le512$ and, by exchanging copies, $192p+448q\le512$. Thus $p+q\le8/5$. For nonperiodic sets sum in the same large cube with inverse-side boundary error before taking the upper limit. The ratio is at most $(4/5)\sqrt{3/2}$.
 
-Усреднение по нечётным центрам даёт $448p+192q\le512$ для долей занятых мест в двух копиях. Обмен ролями даёт $192p+448q\le512$, так что $p+q\le8/5$. Для непериодической конфигурации те же неравенства верны в больших кубах с погрешностью порядка обратной стороны. Применяем их к сумме в одном кубе перед переходом к верхнему пределу. Отношение плотностей ограничено $(4/5)\sqrt{3/2}$.
+## The MW92 plane in 93–96D
 
-## Плоскость MW92 для 93–96D
+The [two-block model](../mw92_cyclic_93_96_20261128/README.md#the-cyclic-model-and-its-torsion-label) has squared minimum 16 and covolume $47^7$. Every nonzero class of $L_1/L\cong\mathbb F_{47}^2$ has two orbits of vectors of square twelve spanning 92 dimensions. Hence depth is **at most** twelve on the plane.
 
-Используем [проверенную двухблочную модель](../mw92_cyclic_93_96_20261128/README.md#the-cyclic-model-and-its-torsion-label) родительской решётки $L$ квадрата минимума 16 и коволюма $47^7$. В $L_1/L\cong\mathbb F_{47}^2$ для **каждого** ненулевого класса есть две орбиты векторов квадрата 12, в совокупности порождающие вещественное пространство размерности 92. Отсюда $d_L(t)\le12$ на всей плоскости классов. Нижняя оценка 12 для всех классов здесь не требуется и не утверждается.
+[contacts.json](contacts.json) stores pairs $a,b$ and $c,d$ of length 47 for lines $(i,1)$ followed by $(1,0)$. Subtract four from each digit and divide by two for the physical vectors. [mw92.py](mw92.py) reconstructs all nonzero multiples by permutations and signs. It checks sums, moments through degree three, both binary codes, divisibility of $Pa-2b$ by four and membership of the quotient in the second code. Simultaneous cyclic shifts preserve each class.
 
-[contacts.json](contacts.json) хранит по две пары $a,b$ и $c,d$ длины 47 для каждой из 48 прямых, в порядке $(i,1)$, затем $(1,0)$. Каждая цифра кодирует целое после вычитания 4. Физические векторы равны $(a,b)/2$ и $(c,d)/2$. [mw92.py](mw92.py) восстанавливает все ненулевые кратные перестановками и выбором знака, проверяет каждый класс заново. Проверены суммы координат, первые три момента, принадлежность двум бинарным кодам, делимость $Pa-2b$ на 4 и принадлежность частного второму коду. У частного нулевая сумма и первые два момента, что следует из циркулянтности $P$ и обратимости 4 по модулю 47. Одновременный циклический сдвиг двух блоков сохраняет класс.
+In the ring modulo $X^{47}-1$, $ad-bc$ is nonzero. Each block sums to zero. A zero at any nontrivial root of unity would imply divisibility by both $\Phi_{47}$ and $X-1$. Thus both blocks are spanned at every nonzero frequency. The orbit sums vanish, so in any unit direction some vector has negative projection, uniformly bounded away from zero by compactness. Moving distance $r$ gives depth at most $12-2\varepsilon r+r^2$ locally.
 
-Считаем блоки многочленами по модулю $X^{47}-1$. Для каждой пары орбит проверяется $ad-bc\ne0$ в этом кольце. У каждого блока сумма коэффициентов нулевая. Если определитель исчезал бы хотя бы на одном нетривиальном корне из единицы, он делился бы на неприводимый $\Phi_{47}$ и на $X-1$, что невозможно. Значит, в каждой ненулевой частоте оба блока порождены. В совокупности это 92 измерения.
+For full parallel translates over points in $\mathbb R^k$, $1\le k\le4$, require every difference modulo $L$ to lie in that neighborhood of the plane. Squared minimum 16 forces normal distance at least two. The optimum densities give the values of $A_1,A_2,D_3,D_4$. For arbitrary normal points in 4D use the [project's exact-value convention](../../records/METHODS.md#exact-values). A lattice arrangement needs only the classical lattice bound.
 
-Сумма векторов каждой орбиты равна нулю. Поэтому для любого единичного направления $u$ у какого-то из 94 векторов $v$ выполнено $\langle u,v\rangle<0$. По компактности можно взять равномерное $-\varepsilon<0$ для минимума по $v$. После сдвига на $ru$ имеем $d_L(t+ru)\le12-2r\varepsilon+r^2<12$ при малом $r>0$. Классов конечное число, а около нулевого класса оценка очевидна. Так получаем открытую окрестность всей плоскости с той же верхней границей.
+At squared minimum $13\le\mu\le16$ the squared density ratio is at most
 
-Если над произвольными точками $\mathbb R^k$, $1\le k\le4$, помещены полные параллельные сдвиги $L$ и все их попарные разности по модулю $L$ лежат в указанной окрестности, при квадрате минимума 16 нормальные точки обязаны иметь расстояние не меньше 2. Оптимальные плотности в размерностях 1–4 дают именно достигнутые значения для $A_1,A_2,D_3,D_4$ с нормальным квадратом минимума 4. Для произвольных нормальных точек в 4D используем статус оптимума из [таблицы проекта и ссылок в ней](../../records/METHODS.md#exact-values). Вывод для решёточного расположения нормальных точек в 4D требует только классической решёточной оценки.
+$$(\mu/16)^{92+k}(4/(\mu-12))^k.$$
 
-Можно также разрешить общий квадрат минимума $13\le\mu\le16$ в исходных единицах $L$. Квадрат отношения плотностей не превосходит
-$$
-(\mu/16)^{92+k}\left(4/(\mu-12)\right)^k .
-$$
-Производная логарифма меняет знак не более одного раза, с минуса на плюс. На концах получаем значение меньше 1 при 13 и ровно 1 при 16. Это ограничение оставляет открытыми существенно другие фазы, неполные слои и деформации самой решётки.
+The logarithmic derivative can change sign only from negative to positive. The endpoint values are below one at 13 and one at 16. Other phases, partial layers and parent deformations remain open.
 
-## Проекции MW92 в 86–89D
+## MW92 projections in 86–89D
 
-Для $k=92-n$ берём $k$ строк $B$ и дописываем отрицательную сумму как строку номер $k+1$. Из [формулы проекции](../mw92_dual_20261212/README.md) для $H=47BG^{-1}B^T$ и $U=\{0,e_1,\ldots,e_k\}$ следует гарантированная оценка
-$$
-\delta^2\ge\frac{(k+1)^2((16-\beta)/4)^n}{47^{14-k}\det H},
-\quad\beta=\max_{x,y\in U}47(x-y)^TH^{-1}(x-y),
-$$
-если $B$ отображает целочисленную решётку на $\mathbb Z^k$ и $\beta<16$.
+For $k=92-n$ append the negative sum to $k$ rows $B$. With $H=47BG^{-1}B^T$ and $U=\{0,e_1,\ldots,e_k\}$, the [projection formula](../mw92_dual_20261212/README.md) for a surjective integer map and $\beta<16$ gives
 
-Формально можно взять все диагональные элементы полной матрицы равными 182 и распределить сумму $-182$ в каждой строке по остальным местам максимально равномерно. [targets.py](targets.py) вычисляет следующие числа для таких **формальных матриц**. Они не дают новых упаковок.
+$$\delta^2\ge\frac{(k+1)^2((16-\beta)/4)^n}{47^{14-k}\det H},\qquad \beta=\max_{x,y\in U}47(x-y)^TH^{-1}(x-y).$$
 
-| $n$ | Формальный выигрыш | Проверенный интервал скалярных произведений | Кандидатов у каждой из двух начальных строк |
+[targets.py](targets.py) tests formal matrices of diagonal 182 with off-diagonal row sum −182 distributed as evenly as possible. Realization is a separate condition.
+
+| $n$ | Formal gain | Inner products tested | Neighbors per starting row |
 |---:|---:|---:|---:|
-| 86 | 9,587% | от −33 до −28 | 3410 |
-| 87 | 9,006% | от −39 до −34 | 2020 |
-| 88 | 6,980% | от −48 до −43 | 768 |
-| 89 | 4,812% | от −63 до −58 | 114 |
+| 86 | 9.587% | −33 to −28 | 3410 |
+| 87 | 9.006% | −39 to −34 | 2020 |
+| 88 | 6.980% | −48 to −43 | 768 |
+| 89 | 4.812% | −63 to −58 | 114 |
 
-[normals.py](normals.py) получает из существующего сертификата три изометрии $A,W,J$. На строках двойственной решётки используем транспонированные матрицы и дополнительно минус единицу. Первая и четвёртая строки конструкции 86D с семью сдвигами дают две непересекающиеся орбиты по 51888 элементов с учётом знаков. У всех квадрат нормы 182 в метрике $47G^{-1}$. Для каждой из двух начальных строк оставляем соседей из обеих орбит в указанном интервале и соединяем их при том же условии. Ни в одном случае нет клики размера $k$. По симметрии во всём наборе нет даже $k+1$ строк с такими попарными скалярными произведениями. Условие нулевой суммы здесь не понадобилось.
-
-Эти 103776 строк не объявляются полным списком векторов нормы 182. Поиск с различными нормами и с более широким диапазоном скалярных произведений остаётся открытым.
+[normals.py](normals.py) uses transposes of isometries $A,W,J$ and negation. Rows one and four of the seven-shift 86D construction give disjoint signed orbits of size 51,888 each in metric $47G^{-1}$. Neither starting row has a neighborhood containing a $k$-clique in the stated interval. Symmetry excludes $k+1$ such rows even without the zero-sum condition. Other norm-182 vectors, mixed norms and wider intervals remain outside the test.

@@ -38,7 +38,7 @@ The same argument uses β=0 if actual radial sign inequality is required. This w
 ## Exact four radial rays and proof over all λ≥1
 
 Use the standard Euclidean radial Fourier convention exp(−2πi<x,ξ>). A radial m-dimensional f(r) satisfies
-  Fourier_{m+2}[-f'(r)/(2πr)](ρ)=Fourier_m[f](ρ),
+  `Fourier_{m+2}[-f'(r)/(2πr)](ρ)=Fourier_m[f](ρ)`,
 from the unit-mass radial Bessel derivative (or check Gaussian monomials). Thus for x=A·r² and f=P(x)e^−x, the raised spatial polynomial in common Gaussian scale is L=P−P' and the raised nonnegative Fourier polynomial is exactly the old Q, with the new Gaussian prefactor (π/A)^22 instead of (π/A)^21. Cyclic files use variable 2x, so use P(x)=p(2x) and derive after that substitution. The 44D scalars are kept at their correct dimension and not differentiated. A=22 (native compact44),18 (native cyclic44),17 (both raised 42). For each P after its designated conversion and Fourier origin coefficient q0, the normalized scalar ray is
   F_λ(t)=(Aλ/22)^22 · P(Aλt)e^(−Aλt)/q0.
 All four have exact nonnegative Fourier transforms by their source theorems and the dimension-walk identity; no angular claim is transported upward from 42. In particular angular positivity is from 44D packets at all times.

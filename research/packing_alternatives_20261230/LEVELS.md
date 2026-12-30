@@ -1,122 +1,79 @@
-# Почему четырёх уровней недостаточно в размерности 39
+# Four levels do not suffice in dimension 39
 
-**Утверждение.** В [модели на $A_{11}^*/2A_{11}$](../mixed_neighbors39_20261229/A11.md) при неизменных масштабах, горизонтальном ядре $H$ с наклонами $(1,14,15,22)$ и всех $2^{17}$ метках каждое множество из четырёх уровней содержит не более 5746 занятых мест. На всех двенадцати уровнях вместе занято не более 6977 мест. Эти оценки допускают произвольные пропуски и независимое назначение меток. Они не требуют аддитивности.
+[Study overview](README.md) · [Original derivation](https://github.com/alexlegeartis/SpherePackings/blob/9eb9ca66d7c6a0ad017e519c9a32eb2ab6613f1c/research/packing_alternatives_20261230/LEVELS.md) · [Research catalog](../CATALOG.md)
 
-## Расстояние и порог
+Fix the [A₁₁ model](../mixed_neighbors39_20261229/A11.md), scales and horizontal kernel $H$ with slopes $(1,14,15,22)$. All $2^{17}$ labels are available. With arbitrary omissions and independent labels, any four levels contain at most **5,746** occupied sites. All twelve together contain at most **6,977**.
 
-Место задано уровнем $k$ и 12-битным словом $b$ той же чётности, причём $(k+12,\bar b)$ задаёт то же место. На уровне 2048 мест. Для вертикальной разности выбираем знак и представителя с $0\le k\le6$. При $k=6$ можно брать $w=|b|\le6$. Для горизонтальной разности из маски и синдрома обозначим через $d$ удвоенный минимум квадрата расстояния. Тест имеет вид
+## Distance and target
 
-$$
-6d+12(w+2\max(k-w,0))-k^2\ge96.
-$$
+Level $k$ has 2,048 words $b$ of the same parity as $k$, with $(k+12,\bar b)\sim(k,b)$. Reduce differences to $0\le k\le6$, taking $w=|b|\le6$ at $k=6$. Write $d$ for twice the minimum squared horizontal distance. The radical translation invariance of the horizontal table permits XOR. The test is
 
-Горизонтальные разности вычисляются по XOR благодаря инвариантности таблицы при радикальном переносе. Таблица, представление сетки и коволюм выведены в [предыдущем расчёте](../mixed_neighbors39_20261229/A11.md). Для $M$ мест центральная плотность равна $2^{39/2}M/(2^{26}\sqrt{12})$. Первое превышение $3^{16}/(2^{20}\sqrt5)$ получается при $M=5757$. Для роста более чем на 1% нужно 5814.
+$$6d+12(w+2\max(k-w,0))-k^2\ge96.$$
 
-## Локальные ограничения
+The center density $2^{39/2}M/(2^{26}\sqrt{12})$ first exceeds $3^{16}/(2^{20}\sqrt5)$ at $M=5757$. A gain above 1% takes 5,814 sites.
 
-Обозначим через $e_i$ проекции единичных векторов на плоскость нулевой суммы. Вокруг вертикального центра берём два множества занятых индексов в направлениях $+e_i$ и $-e_i$. Пусть их размеры $x\ge y$, пересечение имеет размер $a$, $n=x+y$. Для суммы по всем центрам используем вектор
+## Opposite neighborhoods
 
-$$
-(n,P_0,P_3,P_4,xy-a,D_3,a-D_3).
-$$
+Project the coordinate vectors to the zero-sum plane. At a vertical center count occupied indices on the positive and negative sides of these directions, with sizes $x\ge y$, overlap $a$ and $n=x+y$. Let $P_j$ count unordered pairs on the same side with mask difference of weight $j$. Let $D_3$ count opposite pairs on a common index with mask difference of weight three. We retain
 
-Здесь $P_j$ считает неупорядоченные пары внутри сторон с весом разности масок $j$. Число $D_3$ считает совпадающие индексы противоположных сторон с весом разности 3. На одной стороне нужны $d\ge12$, допустимы только веса 0, 3, 4. Между разными индексами противоположных сторон нужно $d=13$, возможен только вес 3. На совпавшем индексе достаточно $d\ge9$.
+$$(n,P_0,P_3,P_4,xy-a,D_3,a-D_3).$$
 
-Для проверки [функция opposite_profiles](levels.py) использует следующие необходимые условия. Для фактов о кликах заново запускается [neighborhoods](../mixed_neighbors39_20261229/neighbors.py).
+On a side $d\ge12$ allows weights 0, 3 and 4. Opposite distinct indices require $d=13$ and weight 3, while equal indices need only $d\ge9$. The function `opposite_profiles` in [levels.py](levels.py) uses the [clique checks](../mixed_neighbors39_20261229/neighbors.py).
 
-* При $y=0$ на стороне максимум две маски. После вычитания одной маски разные тройки дали бы запрещённый вес 2, а тройка с четвёркой дали бы вес 1. В одной маске максимум восемь индексов. При разности 3 каждая группа имеет размер не более шести. Их сумма не больше восьми, поскольку при большей сумме одна группа содержала бы пятёрку, а для неё остаётся не более двух общих столбцов в противоположной группе.
-* При $y>0$ удаление одного совпадающего индекса со стороны $x$ оставляет не более шести мест. Они имеют общую маску и принадлежат графу на 72 вершинах. Отсюда $x\le7$, а при $x=7$ каждый индекс второй стороны есть на первой.
-* При $y=1$ все несовпадающие индексы первой стороны имеют одну маску. Если совпавший индекс имеет другую маску, его разность с общей маской имеет вес 3 или 4, а с единственным противоположным индексом вес отличается от 3. При $x=y=2$ разрешаем все формальные распределения пар.
-* При $x\ge3,\ y\ge2$ на каждой стороне одна маска. У двух индексов меньшей стороны есть общий противоположный сосед, а разные тройки относительно него несовместимы. Теперь каждый из $x$ индексов имеет хотя бы одного соседа с этой общей маской. Все поперечные разности масок одинаковы. Граф поперечных рёбер без совпадающих индексов связен, поэтому синдромы идут из одного смежного класса соответствующей линии $L_\alpha$.
-* При $y\ge3$ проверка на линии исключает $x=7$, при $x=6$ требует $a=y$, при $x=5$ требует $a\ge y-2$. Важно ограничение на $y$. Из 8064 шестёрок через ноль у 2016 есть по два общих столбца без единого нарушения. При $x=6,\ y\le2$ программа допускает и несовпадающие индексы. Это уточняет формулировку про шестёрки в прежней записке.
+* For $y=0$ at most two masks occur. Different triples relative to one mask give weight two, and a triple and a quadruple give weight one. Each mask occurs at most eight times. At separation three each group has at most six indices and together at most eight. Otherwise a five-clique would need more than two common columns.
+* For $y>0$ remove the index of one opposite site. The remaining sites have one mask and form a clique of size at most six on the 72-vertex graph. Thus $x\le7$, with $a=y$ if $x=7$. For $y=1$ the matched index may have a different mask, at weight 3 or 4 from the common mask and weight other than 3 from the opposite site. At $x=y=2$ allow all formal pair distributions.
+* For $x\ge3,y\ge2$ two indices of the smaller side have a common opposite neighbor. This forces a single mask on that side and then on the other. The connected graph across distinct indices puts all syndromes on one coset of $L_\alpha$.
+* For $y\ge3$ the line test excludes $x=7$, forces $a=y$ at $x=6$ and $a\ge y-2$ at $x=5$. The qualifier matters. Of 8,064 sixes through zero, 2,016 have two columns with no exceptions. At $x=6,y\le2$ disjoint indices are allowed.
 
-Получаются 154 различных вектора с возможным избытком. Во всех случаях $n\le12$. Для двух уровней с разрывом 2 берём центры промежуточного уровня. Каждая занятая позиция учтена 12 раз. Деление на 12 даёт совместный предел **2048**. При разрыве 1 тот же предел следует из запрещённого совершенного паросочетания по переключению одного бита.
+All 154 resulting vectors have $n\le12$. For two levels at gap two, sum over the intermediate level and divide by twelve to get at most 2,048 sites. At gap one a forbidden perfect matching gives the same bound.
 
-Для общей оценки по всем уровням каждое место учтено в $n$ 24 раза. Делим на 24 и переходим к упорядоченным парам. Коэффициенты при $P_j$ делятся на 12 и относятся к типу $(0,2)$, коэффициент при $xy-a$ делится на 24 и относится к $(2,2)$, последние два делятся на 4 и относятся к $(2,0)$. Действительно, на внутренней паре есть две стороны и две перестановки индексов, на несовпадающей поперечной два порядка индексов, на совпадающей двенадцать выборов индекса. В расчёте для одной пары уровней с разрывом 2 число центров на позицию вдвое меньше. Множитель для внутренней пары остаётся прежним, для поперечных удваивается.
+For all levels, each site occurs 24 times. After normalization the coefficients on ordered pairs divide those of $P_j,xy-a,(D_3,a-D_3)$ by 12, 24 and 4 respectively, for types $(0,2),(2,2),(2,0)$. For a single pair of levels at gap two double the cross terms. For a single level use
 
-Для произвольного отдельного уровня применяем также два следствия из случая $y=0$,
+$$11n\ge2(P_0+2P_3+P_4),\qquad 14n\ge4(P_0+P_3)+P_4.$$
 
-$$
-11n\ge 2(P_0+2P_3+P_4),\qquad 14n\ge4(P_0+P_3)+P_4.
-$$
+## Integer verification
 
-После суммирования по центрам у первой функции диагональ 66, по типу $(0,2)$ значение $-1-\mathbf1_{j=3}$. У второй диагональ 14, по этому же типу значения $-1/12$ для веса 4 и $-1/3$ для остальных.
+[Weights](weights.json) come from numerical LP. Run `python -B levels.py` for the integer checks, including cosine enclosures. Rebuild the 113 horizontal character classes by the [Walsh transform](../mixed_neighbors39_20261229/unrestricted.py). Average the sign products on subsets of $i$ bits to obtain
 
-## Как проверяются числа
+$$K_i(w)=\binom{12}{i}^{-1}\sum_j(-1)^j\binom wj\binom{12-w}{i-j}.$$
 
-[Коэффициенты](weights.json) найдены численным линейным программированием. [Проверка](levels.py) работает с целыми числами, включая интервальные оценки для косинусов. Заново строятся 113 классов горизонтальных характеров по [преобразованию Уолша](../mixed_neighbors39_20261229/unrestricted.py). Вертикальный множитель для степени $i$ содержит
+Cyclic families use a further factor $\cos(\pi r k/12)$ with $r\equiv i\bmod 2$. For levels 0,3 or 0,3,7 use independent level signs with the first fixed positive. Complement the word when reducing gap seven for the distance test only. Each character product sums over ordered pairs to an average of squared moduli.
 
-$$
-K_i(w)=\binom{12}{i}^{-1}\sum_j(-1)^j\binom wj\binom{12-w}{i-j}.
-$$
+Add a nonnegative integer combination of these functions and the certified local functions to $C=9\,999\,990\,000$. Nonpositivity on allowed off-diagonal pairs and diagonal $B$ give $CM^2\le BM$ before vacancy corrections.
 
-Это среднее произведений знаков по всем подмножествам $i$ битов. Для циклических семейств добавляется $\cos(\pi r k/12)$ при $i\equiv r\bmod 2$. На выбранных двух или трёх уровнях можно вместо косинуса умножать знак каждого слова на свой множитель уровня. У пары $0,3$ берём знаки $(1,\pm1)$, у тройки $0,3,7$ знаки $(1,\pm1,\pm1)$. При приведении разрыва 7 к 5 для теста расстояния слово дополняется, а для этих знаков сохраняется исходное слово. Сумма произведений горизонтальных и вертикальных функций по всем упорядоченным парам неотрицательна как среднее квадратов модулей сумм.
-
-К константе $C=9\,999\,990\,000$ прибавляем неотрицательную целую комбинацию этих функций и указанные в сертификатах локальные функции. На каждой разрешённой недиагональной паре проверяется неположительность. Если суммарная диагональ равна $B$, то $CM^2\le BM$. У двух сертификатов есть поправка за незанятые места, описанная ниже.
-
-| Поле | Выбор уровней с точностью до переноса и отражения | Проверено профилей | Верхняя граница |
+| Field | Levels up to translation and reflection | Profiles | Upper bound |
 |---|---|---:|---:|
-| `gap3` | $0,3$ | 1055 | 3698 |
-| `mixed` | $0,3,7$ | 2280 | 5433 |
-| `step4` | $0,4,8$ | 1213 | 4554 |
-| `step3` | $0,3,6,9$ | 1433 | 5677 |
-| `special` | $0,2,5,9$ | 3410 | 5649 |
-| `all` | Любой выбор | 3701 | 6977 |
+| `gap3` | 0,3 | 1055 | 3698 |
+| `mixed` | 0,3,7 | 2280 | 5433 |
+| `step4` | 0,4,8 | 1213 | 4554 |
+| `step3` | 0,3,6,9 | 1433 | 5677 |
+| `special` | 0,2,5,9 | 3410 | 5649 |
+| `all` | unrestricted | 3701 | 6977 |
 
-Для `all` проверяем линейную форму на 154 векторах выше и функцию [12-цикла](../mixed_neighbors39_20261229/A11.md) на 2145 вариантах. Для `step3` используем только каждую третью вершину такого пути. Перебираем все пропуски и допустимые маски на четырёх вершинах с первой занятой вершиной и её маской в нуле. Усреднение по перестановкам координат даёт коэффициент на паре типа $(k,k)$, делённый на $\binom{12}k$.
+For `all` check the 154 profiles and 2,145 cases of the [12-cycle](../mixed_neighbors39_20261229/A11.md). For `step3` take every third vertex, enumerate omissions and masks with the first occupied vertex and mask at zero, and divide the coefficient of type $(k,k)$ by $\binom{12}k$ after permutation averaging.
 
-### Поправка за незанятые места
+In a regular graph of degree $d$ on $T$ sites at least $d(2M-T)$ ordered edges join occupied sites, since at most $d(T-M)$ end in vacancies. For `step3` type $(3,3)$ has $T=8192,d=440$. Weight $z$ changes the right side to $(B-880z)M+8192\cdot440z$.
 
-В регулярном графе степени $d$ на $T$ вершинах среди $M$ занятых вершин есть не менее $d(2M-T)$ упорядоченных смежных пар. Достаточно из $dM$ исходящих рёбер вычесть максимум $d(T-M)$ рёбер в пустые места. В `step3` для разности $(3,3)$ имеем $T=8192$, $d=440$. При добавлении веса $z$ на такую пару правая часть становится $(B-880z)M+8192\cdot440z$. Положительный корень квадратного неравенства округляем вниз.
+For `special` group the levels into $A=\{0,2\}$ and $B=\{5,9\}$ with counts $a,b$. Use multipliers $(u,su,v,s(-1)^iv)$ with $s=\pm1$ and $(u,v)$ in $\{(1,0),(0,1),(1,1),(1,-1)\}$. Complementation gives $K_i(12-w)=(-1)^iK_i(w)$. Apply vacancy corrections on 4,096 vertices within each group and 8,192 across groups, with degree $\binom{12}w$. Use the opposite-neighborhood form on $A$, add $t(2048-a)$ for $t\ge0$, and bound both linear coefficients by their maximum. Check $CM^2\le DM+E$ in integers.
 
-### Четыре уровня $0,2,5,9$
+## Subsets and counts
 
-Разбиваем их на $A=\{0,2\}$ и $B=\{5,9\}$. Пусть $a,b$ обозначают числа занятых позиций. Применяем для степени $i$ множители уровней в указанном порядке
+For all 4,096 subsets combine disjoint bounds and average bounds after deleting one level. A level incident with two gaps of size one or two can be counted twice by combining the two pair bounds, the remaining levels and the set without that level, then dividing by two.
 
-$$
-(u,su,v,s(-1)^iv),\qquad
-s\in\{-1,1\},\quad (u,v)\in\{(1,0),(0,1),(1,1),(1,-1)\}.
-$$
+For $m$ words of one parity let $f_d(m)$ lower-bound their cube neighborhood. Start with $f_1(0)=0,f_1(1)=1$. Split on the last bit and minimize over feasible half sizes.
 
-Тогда для пар внутри одного уровня из $A$, внутри одного уровня из $B$, между уровнями $A$, между уровнями $B$, поперёк с приведённым разрывом 3 и поперёк с разрывом 5 множители у $K_i$ равны соответственно
+$$f_d(m)=\min_{p+q=m}\{\max(f_{d-1}(p),q)+\max(f_{d-1}(q),p)\}.$$
 
-$$
-u^2,\quad v^2,\quad su^2,\quad s(-1)^iv^2,\quad suv,\quad uv .
-$$
+An adjacent level has at most $2048-f_{12}(m)$ sites. Combine both directions with the bounds omitting one or both levels. For each subset $S$ of the chosen levels require
 
-При приведении разрывов 7 и 9 соответствующий знак компенсируется равенством $K_i(12-w)=(-1)^i K_i(w)$. Для каждой из шести категорий степень равна $\binom{12}w$. Поправка за пустые места применяется на 4096 вершинах для первых четырёх категорий и на 8192 для двух последних. Для $A$ применяется локальная форма на противоположных окрестностях. В полученную оценку можно добавить $t(2048-a)$ при $t\ge0$. Коэффициенты при $a,b$ заменяем большим из них. После этого остаётся целочисленная проверка $CM^2\le D M+E$.
+$$5814-U(S^c)\le\sum_{i\in S}m_i\le U(S).$$
 
-## Перебор выборов уровней
+The `population` routine checks monotonicity of $f_{12}$, tightens integer intervals and bisects unresolved intervals. All 495 four-level sets fail even the strict improvement test. At 5,814 the survivors are 16 of 38 five-level types and 40 of 50 six-level types, or 336 of 792 and 782 of 924 placements. The [log](levels.txt) gives the largest five-level ceilings.
 
-Программа перебирает все 4096 подмножеств. К оценкам подмножеств применяется сложение при разбиении, а также суммирование оценок по всем удалениям одного уровня с делением на число оставшихся уровней. Если у уровня $i$ есть два других на расстоянии 1 или 2, сумма двух соответствующих парных ограничений учитывает $i$ дважды. Прибавляем оценки на остальные уровни и на всё множество без $i$, затем делим на два.
-
-Для соседних уровней есть более сильная связь. Пусть $f_d(m)$ ограничивает снизу число соседей по рёбрам двоичного куба у $m$ слов одной чётности. Берём $f_1(0)=0,\ f_1(1)=1$ и
-
-$$
- f_d(m)=\min_{p+q=m}
- \{\max(f_{d-1}(p),q)+\max(f_{d-1}(q),p)\}.
-$$
-
-Минимум по допустимым размерам половин даёт верную границу, поскольку в каждой половине куба учитываются внутренние соседи и соседи по последнему биту. При $m$ занятых местах на первом уровне второй имеет не более $2048-f_{12}(m)$. Перебираем $m$ и сочетаем это с оценками без одного или обоих уровней.
-
-[Итоговый журнал](levels.txt) исключает любое улучшение для всех 495 четвёрок. Для пяти уровней 288 из 792 выборов исключены при пороге 1%, для шести уровней исключены 42 из 924. Неисключённые наборы могут оказаться нереализуемыми.
-
-## Целочисленные размеры уровней
-
-После этих оценок совместно проверяем все необходимые условия на числа $m_i$ мест для пяти и шести непустых уровней. Если существует решение на 5814 местах или больше, то можно оставить ровно 5814, сохранив по месту на каждом непустом уровне. Для каждого подмножества уровней $S$ с вычисленной границей $U(S)$ имеем
-
-$$
-5814-U(S^c)\le\sum_{i\in S}m_i\le U(S).
-$$
-
-Дополнение берётся в выбранном наборе. Для соседей дополнительно требуется $m_j+f_{12}(m_i)\le2048$ в обоих направлениях. Функция `population` сокращает целые интервалы по этим неравенствам. Монотонность таблицы $f_{12}$ проверяется. Если ещё остаётся неопределённость, один интервал делится на две непересекающиеся половины, пока не найдена совместимая строка или не исключены все варианты.
-
-При пороге 5814 остаются **16 из 38** типов для пяти уровней и **40 из 50** для шести с точностью до переноса и отражения. С учётом всех положений это 336 из 792 и 782 из 924 соответственно. Для пяти уровней тем же способом проверены более высокие пороги. В журнале приведены предельные размеры для системы необходимых условий. Три наибольшие границы приведены в таблице.
-
-| Уровни | Верхняя граница | Один формальный набор чисел мест |
+| Levels | Ceiling | Formal populations |
 |---|---:|---|
-| $0,1,3,6,9$ | 6473 | 727, 796, 1252, 1650, 2048 |
-| $0,1,2,5,8$ | 6308 | 1024, 562, 1024, 1650, 2048 |
-| $0,1,2,5,9$ | 6303 | 873, 654, 876, 1852, 2048 |
+| 0,1,3,6,9 | 6473 | 727, 796, 1252, 1650, 2048 |
+| 0,1,2,5,8 | 6308 | 1024, 562, 1024, 1650, 2048 |
+| 0,1,2,5,9 | 6303 | 873, 654, 876, 1852, 2048 |
 
-Эти строки задают только числа мест. Не найдены ни совместимые множества слов, ни метки для таких плотностей.
+Realizing these counts by compatible words and labels remains open.

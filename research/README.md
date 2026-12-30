@@ -1,5 +1,9 @@
 # Research index
 
+[Browse every research directory by method, dimension or status](CATALOG.md) · [Current bounds](../BOUNDS.md) · [Reproduction guide](../REPRODUCIBILITY.md)
+
+This page highlights selected studies. Each dated comparison uses the evidence available at the time.
+
 ## Current bounds
 
 The [common-neighbor study on 30 December](common_neighbors_20261230/) lowers 48 unrestricted and 54 lattice upper bounds relative to the shared-edge snapshot. The largest decreases are **0.027563% in unrestricted 72D** and **0.407030% in lattice 95D**. A fixed-kernel comparison separates the first lifted moment from the count formula in 24 cases and the tetrahedral correction from the first moment in 23 cases. [Current 1–96D table](common_neighbors_20261230/appendix.pdf) · [CSV](common_neighbors_20261230/bounds-1-96.csv) · [Research note](common_neighbors_20261230/note.pdf) · [Controlled comparisons](common_neighbors_20261230/matched.csv) · [Replay](common_neighbors_20261230/#replay)

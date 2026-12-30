@@ -1,8 +1,10 @@
 # Comparison sources and conventions
 
+**Historical comparison.** See the [current bounds in 1–96D](BOUNDS.md) and [dated research history](HISTORY.md). Dates below refer to individual releases.
+
 ## December 2026
 
-The [25 December comparison](research/cohn_listing_20261225/) records both tables. See [42 current unrestricted upper bounds](research/contact_layers_20261225/BOUNDS.md) for separate comparisons with this snapshot and the previous project results. The unrestricted bounds below and the [registry](RESULTS.md) retain their original comparison dates. Historical gap calculations use fixed lower bounds.
+The [25 December comparison](research/cohn_listing_20261225/) records both tables. See [42 unrestricted upper bounds from 25 December](research/contact_layers_20261225/BOUNDS.md) for separate comparisons with this snapshot and the previous project results. The unrestricted bounds below and the [registry](RESULTS.md) retain their original comparison dates. Historical gap calculations use fixed lower bounds.
 
 ## November 2026
 

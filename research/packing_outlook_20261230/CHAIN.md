@@ -1,23 +1,22 @@
-# Одна вложенная конструкция в размерностях 53–67
+# One nested construction in dimensions 53–67
 
-В [chain.py](chain.py) заданы 15 упаковок. Каждая получается сечением следующей. Все достигают действующей общей нижней оценки в своей размерности. Этим можно заменить в изложении несколько разных построений. Совпадение плотностей само по себе ничего не говорит об изометрии с прежними примерами.
+[Study overview](README.md) · [Original derivation](https://github.com/alexlegeartis/SpherePackings/blob/9eb9ca66d7c6a0ad017e519c9a32eb2ab6613f1c/research/packing_outlook_20261230/CHAIN.md) · [Research catalog](../CATALOG.md)
 
-## Геометрия и минимум
+[chain.py](chain.py) describes fifteen packings, each a section of the next. Their densities match the respective general lower bounds at the survey date. This equality does not classify the packings up to isometry.
 
-Используем [базис Барнса — Уолла и доказательство оценок расстояний](../bw64_layers_20261212/README.md#horizontal-coordinates). Для подмножеств шестиэлементного множества с целочисленными масками $I,x$ положим
+## Geometry and minimum
 
-$$
- b_I(x)=2^{-\lfloor |I|/2\rfloor} [x\subseteq I],\qquad
- B=\sum_I\mathbb Z b_I.
-$$
+Use the [Barnes–Wall basis](../bw64_layers_20261212/README.md#horizontal-coordinates) on subsets of a six-element set,
 
-Длина в этих координатах задаётся формой $8\sum_x b(x)^2$. Метка элемента $B$ состоит из чётностей базисных коэффициентов при чётных по мощности $I$. Нумерация по возрастанию маски, начиная с нулевого бита. Пишем $w=8b$, так что скалярное произведение равно $w\cdot w'/8$. У нулевой метки прообраз $K$ коволюма $2^{48}$. Берём десять генераторов из [section-55.json](../bw64_layers_20261212/section-55.json), обозначим их линейную оболочку через $S$. Они дают 1024 метки. Прообраз $L$ имеет коволюм $2^{38}$.
+$$b_I(x)=2^{-\lfloor |I|/2\rfloor}[x\subseteq I],\quad B=\sum_I\mathbb Z b_I.$$
 
-Для каждой ненулевой разности в $S$ выполнено $q(v)=\sum_{j=0}^{15} v_jv_{31-j}=0$ в $\mathbb F_2$. В 1010 случаях для проверки ранга 6 достаточно преобразования Уолша, в 13 случаях перед ним используется перемена знаков. По [оценке минимальной длины](../bw64_layers_20261212/README.md#short-vector-tests) прообраз $S$ имеет квадрат минимума не менее 16. В $K$ есть $w=8(e_{16}+e_{17})$, разность удвоенного базисного вектора с маской 17 и базисного вектора с маской 1 в координатах $w$. Это даёт равенство и сохраняется во всех сечениях ниже.
+The norm form is $8\sum_x b(x)^2$. Write $w=8b$, with inner product $w\cdot w'/8$. Record the parity of the coefficients at even-cardinality $I$, ordered by increasing integer mask starting at bit zero. The zero fiber $K$ has covolume $2^{48}$. The ten generators in [section-55.json](../bw64_layers_20261212/section-55.json) span a set $S$ of 1,024 labels whose preimage $L$ has covolume $2^{38}$.
 
-## Двенадцать размерностей от одного кода
+All nonzero differences satisfy $q(v)=\sum_{j=0}^{15}v_jv_{31-j}=0$ over $\mathbb F_2$. The Walsh transform gives rank six directly in 1,010 cases and after a sign change in thirteen. The [short-vector tests](../bw64_layers_20261212/README.md#short-vector-tests) give squared minimum at least 16. The vector $w=8(e_{16}+e_{17})$ in $K$ realizes equality in every section.
 
-Первые восемь последовательных уравнений имеют вид $r_i\cdot(w_0,\ldots,w_7)=0$, где в указанном порядке берутся строки
+## Twelve dimensions from one code
+
+Impose the rows of the following matrix on the first eight coordinates of $w$, in order, with right side zero.
 
 $$
 \begin{pmatrix}
@@ -32,60 +31,50 @@ $$
 \end{pmatrix}.
 $$
 
-Их матрица Грама при делении обычного произведения на 8 есть матрица простых корней $E_8$. После восьми сечений первые восемь координат исчезают. Следующие три уравнения суть $w_8+w_9=0$, $w_8-w_9=0$, $w_{10}+w_{11}=0$. Получаются в точности [указанные ранее сечения 55–53D](../bw64_layers_20261212/SECTIONS.md). Для $k=0,\ldots,11$ обозначим подпространство после $k$ уравнений через $V_k$. Последовательность множителей равна
+Their Gram matrix in the scaled metric is the simple-root matrix of $E_8$. Next impose $w_8+w_9=0$, $w_8-w_9=0$ and $w_{10}+w_{11}=0$, giving the [earlier sections](../bw64_layers_20261212/SECTIONS.md). Let $V_k$ denote the space after $k$ equations and put
 
-$$
-(D_0,\ldots,D_{11})=(1,2,3,4,4,4,3,2,1,1,1,1).
-$$
+$$(D_0,\ldots,D_{11})=(1,2,3,4,4,4,3,2,1,1,1,1).$$
 
-Целочисленное исключение с помощью алгоритма Евклида даёт базисы полных ядер. Проверка вычисляет по этим базисам все 24 определителя Грама. Для $K\cap V_k$ это $2^{96}D_k$, для $L\cap V_k$ это $2^{76}D_k$. Поэтому при $n=64-k$ квадрат центральной плотности равен $4^n/(2^{76}D_k)$.
+Integer Euclidean elimination gives full kernel bases. The 24 Gram determinants are $2^{96}D_k$ for $K\cap V_k$ and $2^{76}D_k$ for $L\cap V_k$. Thus $\delta_n^2=4^n/(2^{76}D_k)$ at $n=64-k$.
 
-**Перенос на нелинейный код.** Пусть $W$ состоит из всех 27-битных меток, то есть верхние пять битов нулевые. Любая метка из $W$ представима в каждом $V_k$. Для доказательства увеличиваем $K$ до прообраза подпространства, порождённого одним из 27 единичных битов. У всех 27 расширений и у $K$ положительные НОД значений последовательных целочисленных функционалов на текущих ядрах равны $8,8,8,8,8,8,8,8,4,4,4$. Поэтому оба образа в $\mathbb Z$ совпадают на каждом шаге и индекс два сохраняется в ядре. Сложение представителей даёт утверждение для любой метки.
+Let $W$ be the labels with the high five bits zero. Extend $K$ separately by each of the 27 unit labels. For $K$ and every extension the successive positive gcds of the integer functionals on the current kernels are eight copies of 8 followed by three copies of 4. Thus at each step a kernel vector cancels the functional value of a representative without changing its label. Every label in $W$ survives every section.
 
-Для произвольного непустого $C\subset W$ с допустимыми разностями сечение даёт $|C|$ классов по $K\cap V_k$. Достаточно, чтобы каждая ненулевая разность прошла указанный выше тест $q=0$ и ранга 6. Тогда во всех двенадцати размерностях одновременно
+For a nonempty $C\subset W$ passing the distance test on all nonzero differences, the section contains $|C|$ cosets of $K\cap V_k$. Simultaneously in all twelve dimensions,
 
-$$
-\frac{\delta_{64-k}(C)}{\delta_{64-k}(S)}=\frac{|C|}{1024}.
-$$
+$$\delta_{64-k}(C)/\delta_{64-k}(S)=|C|/1024.$$
 
-Именно поэтому первая цель равна 1035. Например, 17 классов по шестимерному подпространству дадут 1088 меток и прирост 6,25%. Найти такие классы пока не удалось.
+The first target above 1% is 1,035. Seventeen cosets of a six-dimensional space would give 1,088 labels and a gain of 6.25%. Such a choice remains open.
 
-## Ещё три размерности вверх
+## Three extensions
 
-Последовательно берём первые $k=1,2,3$ строк $(1,-1,0),(0,1,-1),(0,1,1)$, их целочисленная оболочка $T_k$ имеет определитель Грама $k+1$. Над точкой $z\in T_k$ с остатками $(a,b,c)$ по модулю 3 в трёх координатах ставим класс $L$ со сдвигом, заданным меткой с индексом $9a+3b+c$ в списке COLORS из [chain.py](chain.py). Нумерация с нуля. Это другая раскраска, подобранная для кода из 55D. При поиске брались представители $S^\perp/S$ для полярной формы $q$. Вершины перебирались лексикографически с выбором допустимого цвета. Для воспроизведения достаточен список.
+Let $T_k$ be the integer span of the first $k$ rows of $(1,-1,0),(0,1,-1),(0,1,1)$. Its Gram determinant is $k+1$. Over a point of residues $(a,b,c)$ modulo three, take the translate of $L$ specified by zero-based entry $9a+3b+c$ of `COLORS` in [chain.py](chain.py). The colors were selected from representatives of $S^\perp/S$ for this code.
 
-Пары, отличающиеся ровно в двух остатках, проверяются на $q=1$ для всех 1024 поправок из $S$. Все пары разных остатков проверяются на ранг хотя бы 4 после преобразования Уолша. Всего участвуют 323 различные разности цветов и 330752 проверки ранга. Следовательно, при вертикальном квадрате 2 горизонтальный квадрат не меньше 14, при вертикальном квадрате от 4 и разных цветах он не меньше 12. Период $3T_k$ имеет квадрат минимума 18. Получаем квадрат минимума 16 и
+For pairs differing in exactly two residues check $q=1$ after each of 1,024 corrections from $S$. For all distinct residue triples check Walsh rank at least four, giving 323 distinct color differences and 330,752 rank checks. Vertical square two forces horizontal square at least fourteen. For different colors and vertical square at least four the horizontal square is at least twelve. The period $3T_k$ has squared minimum 18. Hence the squared minimum is 16 and
 
-$$
-\delta_{64+k}^2=\frac{4^{64+k}}{2^{76}(k+1)}.
-$$
+$$\delta_{64+k}^2=4^{64+k}/(2^{76}(k+1)).$$
 
-При нулевой вертикальной координате цвет нулевой. Совместимость сечений следует из линейной независимости трёх нормальных строк и единого правила раскраски. Таким образом, все 15 упаковок можно описать одним примером в 67D и последовательностью сечений. При замене $S$ новым кодом перенос на 65–67D потребует отдельной проверки цветов.
+The zero layer has color zero and the three rows are independent, so the sections agree. A replacement code requires a fresh coloring check for 65–67D.
 
-## Какую часть кода придётся заменить
+## How many labels must change?
 
-Здесь ограничения относятся к **конкретному достаточному тесту** из [bw.py](bw.py). Допустимая разность имеет $q=0$ и ранг 6 в одной из проверяемых карт Уолша с нулём или одной предварительной переменой знаков для пары индексов. Неудача этого теста сама по себе не доказывает наличия короткого вектора.
+This part uses the sufficient criterion in [bw.py](bw.py), requiring $q=0$ and rank six in a tested Walsh chart with at most one preliminary pair sign change. Failure alone does not establish a short vector. See also the [subsequent exact tests](../bw_nonlinear_20261230/README.md).
 
-[switches.py](switches.py) проверяет следующее утверждение. Всякое $C\subset W$ с $|C|\ge1035$, у которого все ненулевые разности допустимы, теряет **не менее 164** из исходных 1024 меток $S$. То же верно с точностью до общего сдвига.
+[switches.py](switches.py) proves that any such code in $W$ of size at least 1,035 loses **at least 164** of the original labels, even after translation. If more than 512 remain, translate one to zero. The survivors span $S$, and polarization makes the code span totally singular. Adjoin the radical $R$ generated by labels 1,2,4,8,16. The space $S+R$ has dimension fifteen. Its orthogonal quotient in $W$ has just two nonzero singular elements, represented by 23350 and 177561. In the first extension every nonzero difference in $R+\langle23350\rangle$ fails, allowing at most one label in each of 1,024 cosets.
 
-При сохранении более 512 старых меток сдвинем одну из них в ноль. Сохранённые метки порождают $S$. Полярное тождество и $q=0$ на разностях означают, что весь код порождает вполне сингулярное подпространство. Радикал $R$ формы на $W$ порождён метками $1,2,4,8,16$. Можно добавить $R$ к оболочке. Пространство $S+R$ имеет размерность 15. В его ортогональном дополнении внутри $W$ по модулю $S+R$ есть ровно два ненулевых сингулярных элемента с представителями 23350 и 177561. Код лежит в одном из двух 16-мерных расширений. В первом все ненулевые разности из $R+\langle23350\rangle$ не проходят тест. Значит, допустимо не более одной метки на каждый из 1024 смежных классов.
+In $U=S+R+\langle177561\rangle$ there are 65,536 labels and [1,919 forbidden differences](graph.json), checked by two rank implementations. Let $F_x$ be the old labels incompatible with a new label $x$, and $v_x=1_{F_x}/|F_x|$. Each set has at least 26 elements. If $d$ old labels are deleted, choose $m=d+11$ new ones. The sum of their vectors has mass $m$ supported on those deletions, so
 
-Остаётся $U=S+R+\langle177561\rangle$. На его 65536 метках есть 1919 запрещённых ненулевых разностей. Их [список](graph.json) проверен двумя реализациями критерия ранга. Для $x\in U\setminus S$ пусть $F_x$ — множество несовместимых с ним исходных меток из $S$ и $v_x=1_{F_x}/|F_x|$. У каждого $F_x$ не меньше 26 элементов. Если удалено $d$ старых меток, выберем из новых ровно $m=d+11$. Сумма векторов $v_x$ поддержана на удалённых метках, а сумма её координат равна $m$. По Коши
+$$m^2\le d\left\|\sum_xv_x\right\|^2\le dmB_m.$$
 
-$$
-m^2\le d\left\|\sum_x v_x\right\|^2\le dm B_m .
-$$
+For each $x$ add its self product to the largest $m-1$ products with compatible new labels. Maximize over 63 representatives modulo $S$. Rounding every term upwards to a multiple of $10^{-8}$ still gives $dB_{d+11}<d+11$ for $0\le d\le163$.
 
-Для оценки $B_m$ к $\langle v_x,v_x\rangle$ добавляем $m-1$ наибольших значений $\langle v_x,v_y\rangle$ по совместимым с $x$ новым меткам $y$. Берём максимум по $x$. Сдвигами на $S$ достаточно оставить 63 представителя $x$. Скрипт округляет каждое слагаемое вверх до кратного $10^{-8}$. При $0\le d\le163$ во всех случаях $dB_{d+11}<d+11$. Значение 164 лишь первое, которое этот расчёт не исключает.
+For unions of cosets of the first $r$ generators, fix one coset at zero. Enumerate orthogonal representatives, joining two if every difference in their difference coset passes. Exact clique search gives the following exclusions.
 
-Отдельно проверены объединения классов по первым $r$ генераторам $S$. Перенесём один класс в ноль. Представители остальных должны быть ортогональны общему подпространству относительно полярной формы. Между двумя кандидатами проводим ребро, если все разности из разностного класса проходят тест. Точный перебор клик даёт следующие результаты.
+| Bits | $r$ | Candidates | Extra cosets needed | Found |
+|---:|---:|---:|---:|---|
+| 27 | 8 | 3 | 4 | No |
+| 27 | 7 | 88 | 8 | No |
+| 27 | 6 | 2737 | 16 | No |
+| 32 | 8 | 70 | 4 | No |
+| 32 | 7 | 7328 | 8 | No |
 
-| Разрешено битов | $r$ | Кандидатов после фиксации нуля | Нужно дополнительных классов | Найдено решение |
-|---:|---:|---:|---:|:---|
-| 27 | 8 | 3 | 4 | нет |
-| 27 | 7 | 88 | 8 | нет |
-| 27 | 6 | 2737 | 16 | нет |
-| 32 | 8 | 70 | 4 | нет |
-| 32 | 7 | 7328 | 8 | нет |
-
-В последних двух строках проверяется только 64D. Следующий конечный эксперимент для общей конструкции — искать независимое множество из 1035 вершин в указанном графе на $U$. При поиске через 17 классов надо менять само шестимерное подпространство. Можно также менять критерий расстояний, проверяя сомнительные разности непосредственно в решётке.
+The final two tests apply only in 64D. Varying the common subspace or testing distances directly gives different search problems.

@@ -1,45 +1,47 @@
-# Поиск более плотной упаковки в размерности 39
+# Mixed neighbors in dimension 39
 
-Цель — превзойти центральную плотность из [таблицы 1 Дорофеева, Суня и Вана](https://arxiv.org/html/2607.20359v4).
+29 December 2026 · [Original research log](https://github.com/alexlegeartis/SpherePackings/blob/9eb9ca66d7c6a0ad017e519c9a32eb2ab6613f1c/research/mixed_neighbors39_20261229/README.md) · [Research catalog](../CATALOG.md)
+
+We test two families against the center density from [Dorofeev, Sun and Wang, Table 1](https://arxiv.org/html/2607.20359v4),
 
 $$
-\delta_0=\frac{3^{16}}{2^{20}\sqrt5}=18{,}35925948419\ldots
+\delta_0=\frac{3^{16}}{2^{20}\sqrt5}=18.35925948419\ldots
 $$
 
-Новой нижней оценки нет. Здесь приведены воспроизводимые ограничения для двух семейств конструкций. Все плотности центральные, их отношения совпадают с отношениями объёмных плотностей в фиксированной размерности.
+The tests give restrictions within these families. The lower bound stays unchanged. All densities below are center densities.
 
-## Основные результаты
-
-| Проверенная конструкция | Результат |
+| Family | Verified conclusion |
 |---|---|
-| [28 + 11, все 16 масок и произвольные синдромы](A11.md) | Нужно 5 757 мест. Общая верхняя граница 7 080 оставляет вопрос открытым |
-| [Та же сетка, равномерно заполненные окрестности](A11.md#почему-равномерное-заполнение-не-проходит) | В каждой паре уровней через один хотя бы у одного центра с одной стороны занято максимум четыре места |
-| [Та же сетка, ограничения на близкие пары](A11.md#два-сертификата-для-произвольных-подмножеств) | При сохранении близких меток проекцией и не более двух разностях масок веса три на коротких парах занято максимум 5 709 мест. В одной фиксированной линии $L_0$ максимум 3 415 |
-| [34 + 5, две копии $A_5$ со сдвигом](A5.md) | При единичном масштабе полное заполнение дало бы $32/\sqrt3=18{,}4752\ldots$. На проверенной сетке сдвигов в каждых 51 позициях указанной формы есть пропуск. Плотность не превышает $18{,}11295$ |
-| [34 + 5, изменение масштаба](A5.md#изменение-масштаба) | При множителе вертикальных квадратов длин от $1/2$ та же верхняя оценка сохраняется, для $D_5$ получается $17{,}30098$ с округлением вверх |
+| [28 + 11, all 16 masks and arbitrary syndromes](A11.md) | The target is 5,757 sites. The original bound of 7,080 and the [later bound of 6,977](../packing_alternatives_20261230/LEVELS.md) leave it open. |
+| [Uniform local occupancy](A11.md) | For levels two apart, some center on one side has at most four occupied sites in its neighborhood. |
+| [Restrictions on close pairs](A11.md) | If the projection preserves close labels and short pairs realize at most two weight-three mask differences, the bound is 5,709. On a fixed line $L_0$ it is 3,415. |
+| [34 + 5, two shifted copies of A₅](A5.md) | Full occupancy at unit scale would give $32/\sqrt3=18.4752\ldots$. On the tested grid every specified 51-site patch has a vacancy. The upper bound is 18.11295. |
+| [Variable scales](A5.md) | The same bound holds for squared vertical scale at least 1/2. For D₅ the upper bound rounded up is 17.30098. |
 
-Первая конструкция продолжает поиск на склейках с наклонами $(1,14,15,22)$. В каждом из четырёх графов на 72 метках найдено 672 шестёрки, пример совместимых противоположных шестёрок дан в [разборе окрестностей](A11.md). Для строгого улучшения нужно обеспечить неравномерное заполнение и обойти хотя бы одно из двух условий проекции. Достижимость верхних оценок не установлена.
+The first family uses slopes $(1,14,15,22)$. Each of four graphs on 72 labels has 672 six-cliques. The [analysis](A11.md) includes compatible opposite cliques. Any improvement needs nonuniform occupancy and must violate at least one of the two projection conditions. Attainability of the upper bounds is open.
 
-Во второй конструкции допускаются пропуски и независимое назначение сдвигов в каждой занятой точке, включая непериодическое. Существенное ограничение — в каждой занятой точке ставится целый перенос одной фиксированной 34-мерной решётки, а сдвиги принадлежат конкретной группе порядка $2^{57}$. Эти результаты оставляют открытыми другие основания, произвольные вещественные сдвиги и другие пятимерные сетки.
+In the second family, vacancies and independent shifts at occupied sites are allowed, even without periodicity. Each occupied site carries a complete translate of one fixed 34D lattice. Shifts belong to a group of order $2^{57}$. Other bases, arbitrary real shifts and other five-dimensional grids remain open.
 
-## Проверка
+## Verification
 
-Нужны Bash, Python 3.10 или новее с NumPy, G++ с C++17 и OpenMP. Запуск из этой папки
+Run here with Bash, Python 3.10+, NumPy and G++ with C++17 and OpenMP.
 
-```sh
+~~~sh
 OMP_NUM_THREADS=8 bash replay.sh
-```
+~~~
 
-Скрипт строит таблицы заново без сети, оптимизатора и внешних данных. Он запускает [проверку по характерам](unrestricted.py) с [локальными тестами](neighbors.py), затем собирает и запускает [перебор 34 + 5](patch.cpp) во временной папке. Ожидаемые результаты приведены в [журнале](replay.txt). Повторная сборка с флагом `-U__AVX2__` для выключения ветви с AVX2 дала побайтно совпадающий журнал C++. Все решения о допустимости основаны на целых числах или рациональных границах. Десятичные значения выводятся для удобства.
+The script rebuilds the tables offline without an optimizer. It runs the [character check](unrestricted.py) and [finite-field check](neighbors.py), then builds and runs the [34 + 5 patch check](patch.cpp) in a temporary directory. See the [log](replay.txt). Disabling AVX2 with `-U__AVX2__` gave identical C++ output. Feasibility decisions use integers or rational bounds.
 
-## Общие координаты
+## Common coordinates
 
-В обоих расчётах используется $E_7$ в базисе простых корней. В матрице Грама $G$ диагональ равна двум, рёбрам $01,02,04,23,45,56$ соответствуют элементы $-1$, остальные элементы нулевые. Нумерация координат начинается с нуля. Обе программы проверяют тождество $60G=F^\mathsf{T}\operatorname{diag}(w)F$ с явными целочисленными треугольной матрицей $F$ и положительными весами $w$. Определитель $G$ равен 2. Для точных минимумов в классах вычетов перечисляются целые векторы от последней координаты к первой, с отсечением по сумме квадратов уже определённых строк $F$.
+Use simple roots of E₇ with diagonal 2 and off-diagonal −1 on edges 01, 02, 04, 23, 45, 56, numbering from zero. All other entries vanish. The programs verify $\det G=2$ and $60G=F^\mathsf{T}\operatorname{diag}(w)F$ for integral triangular $F$ and positive $w$. They enumerate residue classes from the last coordinate to the first, pruning by the accumulated weighted squares of completed rows of $F$.
 
-Целая фаза блока — пара $(x,e)$ из $\mathbb F_{64}\times\mathbb F_2$, записываемая как $x+64e$. Её семь координат по модулю два получаются как XOR столбцов $1,7,8,27,38,44,82$, выбранных битами фазы. Вектор $r$ соответствует фазе 64, то есть координатной маске 82. Поле задано полиномом $X^6+X+1$. Синдром четырёх блоков с наклонами $\alpha=(1,14,15,22)$ равен
+An integral block phase $(x,e)\in\mathbb F_{64}\times\mathbb F_2$ is encoded as $x+64e$. XOR the selected columns 1, 7, 8, 27, 38, 44, 82 to obtain its coordinates modulo two. The vector $r$ corresponds to phase 64 and coordinate mask 82. The field polynomial is $X^6+X+1$. For the four blocks,
+
 $$
 S=\left(\sum_i x_i,\sum_i\alpha_i x_i,\sum_i e_i\right).
 $$
-Три поля занимают 6, 6 и 1 бит начиная с младших. Обозначаем слой с синдромом $p$ через $H_p$. Два различных наклона обеспечивают сюръективность, откуда коволюм $H=H_0$ равен $4\cdot8192=2^{15}$.
 
-У $H$ квадрат минимума равен 8. При нулевых фазах он достигается удвоенным корнем. Ненулевые исключительно радикальные фазы требуют минимум двух блоков по 6. Ненулевые полевые фазы требуют хотя бы трёх блоков. Чтобы получить квадрат длины меньше 8, все три должны быть корнями. Проверка `scan` в [patch.cpp](patch.cpp) исключает такие тройки точным перебором.
+Store the fields in 6, 6 and 1 bits from low to high. Write $H_p$ for the layer of syndrome $p$. Two distinct slopes give surjectivity, hence $H=H_0$ has covolume $4\cdot8192=2^{15}$.
+
+The squared minimum of $H$ is 8, attained by a doubled root at phase zero. A nonzero binary component with all field components zero requires at least two blocks of squared norm 6. Nonzero field components require at least three blocks. A squared norm below 8 would require three roots. The scan in [patch.cpp](patch.cpp) rules out every such triple.

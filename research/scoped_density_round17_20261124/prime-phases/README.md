@@ -210,5 +210,5 @@ For the level-three forms see
 [Choie, Park and Zagier, Periods of modular forms on Γ0(N)](https://doi.org/10.4171/JEMS/864),
 §6; for lattice harmonic theta machinery see
 [Nebe, Boris Venkov's theory of lattices and spherical designs](https://www.math.rwth-aachen.de/~Gabriele.Nebe/papers/venklat.pdf).
-See the [prior half and fourth-torsion proof](../scoped_density_obstructions_round15_20261123/48-72-quarter-torus/README.md)
-and [prior real covering argument](../sphere16_two_level/COVER.md).
+See the [prior half and fourth-torsion proof](../../scoped_density_obstructions_round15_20261123/48-72-quarter-torus/README.md)
+and [prior real covering argument](../../sphere16_two_level/COVER.md).

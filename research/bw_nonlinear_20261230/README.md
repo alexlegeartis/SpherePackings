@@ -1,96 +1,80 @@
-# Нелинейная замена кода Барнса — Уолла в 53–64D
+# Nonlinear replacements for the Barnes–Wall code in 53–64D
 
-**Улучшения плотности пока нет.** Для единого нелинейного кода, который переносится на все двенадцать размерностей от 53 до 64, максимум лежит между 1024 и 1184 метками. Цель для прироста свыше 1% равна 1035.
+30 December 2026 · [Original research log](https://github.com/alexlegeartis/SpherePackings/blob/9eb9ca66d7c6a0ad017e519c9a32eb2ab6613f1c/research/bw_nonlinear_20261230/README.md) · [Research catalog](../CATALOG.md) · [Current bounds](../../BOUNDS.md)
 
-**Зато удалось доказать оптимальность в классе промежуточных решёток.** В каждой из двенадцати размерностей при квадрате минимума не меньше 16 исходная решётка достигает максимальной плотности среди всех решёток между фиксированным периодом и соответствующим сечением решётки Барнса — Уолла. Это следует из [верхних границ для полных пространств меток](#все-метки-в-каждой-размерности). Доказательство использует конечный компьютерный перебор.
+For one code shared by all twelve dimensions the maximum size lies between **1,024 and 1,184**. The first target for a gain above 1% is 1,035. No density improvement was found. In each dimension the original lattice is optimal among intermediate lattices for the fixed period, parent section, scale and squared minimum at least sixteen.
 
-Для замены исходного кода $S$ в общем 27-битном пространстве $W$ установлены дополнительные ограничения.
+Within the common 27-bit space $W$, a gain of one label requires replacing at least 214 original labels. A code of size 1,035 must lose at least 216 relative to every translate of $S$. Even one affine block of 256 labels directed inside $S$ limits the entire code to 1,024. The exhaustive tests below also exclude unions of cosets of seven-dimensional subspaces of $S$ in $W$, and of six-dimensional subspaces of $S$ in the smaller space $U$. The six-dimensional search throughout $W$ was sampled.
 
-* Любой код мощности хотя бы 1035 теряет не менее **216** меток относительно любого сдвига $S$. Чтобы добавить хотя бы одну метку к общему числу, потребуется убрать как минимум 214.
-* Если в коде остался хотя бы один аффинный блок из 256 меток с направлением внутри $S$, то код содержит не более 1024 меток. Вне этого блока выбор меток произволен.
-* Полностью исключены улучшения объединениями классов по подпространствам $S$ размерности 7 в $W$ и размерности 6 в $U$. Здесь $U$ обозначает 16-мерное пространство ранее построенного графа на 65 536 вершинах. Для размерности 6 во всём $W$ выполнен выборочный поиск.
+## Reproduction
 
-Это ограничения для фиксированной решётки, периода, масштаба и сечений. Открыты и общая задача об упаковках, и вопрос о 1035 метках в этой модели.
+Use Python 3.10+, G++ with C++17 and OpenMP, several GB of RAM and `OMP_NUM_THREADS` to set the thread count. Builds use a temporary directory.
 
-## Воспроизведение
-
-Нужны Python 3.10+, g++ с C++17 и OpenMP, несколько гигабайт оперативной памяти. Все файлы сборки создаются во временном каталоге. Число потоков задаётся через `OMP_NUM_THREADS`.
-
-```bash
+~~~bash
 python3 -B verify.py
 python3 -B verify.py --search
 python3 -B verify.py --candidate labels.json
-```
+~~~
 
-Первая команда проверяет геометрию, начальные данные, оценку размера замены и полные переборы. Вторая дополнительно повторяет выборочные эксперименты. [Протокол проверок и экспериментов](replay.txt) включает повторную проверку прежней цепочки сечений. Третья команда принимает JSON-массив физических меток от 0 до $2^{27}-1$ в описанной ниже нумерации. Например, `[0,1584128]` даёт допустимую пару с $q=1$, а `[0,1]` отвергается. Команда для кандидата использует проверку всех разностей и выводит отношение плотностей к исходным.
+The first command checks geometry, inputs, replacement bounds and exhaustive searches. The second adds sampled experiments. The [log](replay.txt) includes the earlier section check. The third accepts a JSON array of physical labels from zero to $2^{27}-1$, checks every difference and reports the density ratio. For example, `[0,1584128]` passes with $q=1$ and `[0,1]` fails.
 
-## Модель и полнота пространства меток в 53D
+## The common label space
 
-Используем [определения и проверку сечений](../packing_outlook_20261230/CHAIN.md). В решётке $B$ с базисом
-$$
- b_I(x)=2^{-\lfloor |I|/2\rfloor}[x\subseteq I],\qquad
- \|b\|^2=8\sum_x b(x)^2
-$$
-индексы $I,x$ суть шестибитные маски. Для $b=\sum_I c_I b_I$ метку составляют $c_I\bmod 2$ при чётных $|I|$ в порядке возрастания маски. Младший бит соответствует пустому множеству. Индекс у $v$ в формулах с подмножествами обозначает их маску, а в сумме по номерам битов используется порядковый номер от нуля. Обозначим ядро отображения через $K$. Во всех двенадцати размерностях квадрат минимума ядра равен 16.
+Use the [section normalization](../packing_outlook_20261230/CHAIN.md) with six-bit masks $I,x$,
 
-Пространство $W$ состоит из меток с нулями при $I=54,57,58,60,63$. [Целочисленная проверка](../packing_outlook_20261230/chain.py) показывает, что в каждом сечении представлены все 27 единичных меток, а значит и всё $W$. Любое множество $C\subseteq W$ даёт объединение полных классов по соответствующему сечению $K$. При квадрате минимума 16 отношение центральных и объёмных плотностей к [исходной конструкции](../bw64_layers_20261212/section-55.json) равно $|C|/1024$ одновременно в размерностях от 53 до 64. Для 65–67D потребовалась бы дополнительная проверка слоёв.
+$$b_I(x)=2^{-\lfloor |I|/2\rfloor}[x\subseteq I],\qquad \|b\|^2=8\sum_x b(x)^2.$$
 
-В 53D достижимы **ровно** метки из $W$. Действительно, $b(0)=0$ влечёт чётность $c_{63}$ по формуле для $8b(0)$. Тогда $z=4b$ целочислен, и $z\bmod 2$ есть булев многочлен степени не выше двух. Коэффициент при $x_i x_j$ равен биту при $I=63\mathbin{\mathrm{xor}}(2^i+2^j)$. В сечении равны нулю координаты с масками $0,\ldots,9$. Из значений при $0,1,2,4,8$ исчезают константа и четыре линейных члена. Значения при $3,5,6,9$ зануляют четыре квадратичных члена с дополнительными масками $60,58,57,54$. Это все пять необходимых ограничений. В старших размерностях для общей цепочки мы по-прежнему используем $W$.
+For $b=\sum_I c_I b_I\in B$, record $c_I\bmod2$ for even $|I|$ in increasing mask order. Bit zero denotes the empty set. Write $K$ for the zero fiber and $S$ for the [original ten-dimensional code](../bw64_layers_20261212/section-55.json). The space $W$ imposes zeros at masks 54,57,58,60,63. The [integer check](../packing_outlook_20261230/chain.py) realizes all 27 unit labels in every section. A compatible $C\subseteq W$ thus gives $|C|$ full cosets of the section of $K$ and density ratio $|C|/1024$ in each dimension. Extensions to 65–67D need a separate check.
 
-## Точная таблица разностей
+In 53D these are exactly the available labels. The equation $b(0)=0$ forces $c_{63}$ even by expanding $8b(0)$. Thus $z=4b$ is integral and $z\bmod2$ is a Boolean polynomial of degree at most two with coefficient of $x_ix_j$ given by mask $63\mathbin{\mathrm{xor}}(2^i+2^j)$. The first ten coordinates vanish. Values at 0,1,2,4,8 remove the constant and four linear terms. Values at 3,5,6,9 remove the quadratic terms with complementary masks 60,58,57,54.
 
-Для двух разных меток совместимость определяется отсутствием в их разностном классе вектора квадрата длины меньше 16. [geometry.cpp](geometry.cpp) перебирает возможные короткие векторы в 64D с группировкой по носителям и независимо проверяет наличие короткого свидетеля уже в 53D. Множества запрещённых разностей совпали. Вложенность сечений даёт точность критерия во всех промежуточных размерностях.
+## Exact difference table
 
-| $F(v)$ | $q(v)$ | Число ненулевых разностей | Совместимость |
+[geometry.cpp](geometry.cpp) enumerates short vectors in 64D and checks for witnesses already in 53D. A difference is compatible when its class has no vector of square below sixteen. The independently defined $F$ below has $F(0)=75735$. The quadratic form $q$ pairs complementary label bits.
+
+| $F(v)$ | $q(v)$ | Nonzero differences in $W$ | Compatible |
 |---:|---:|---:|:---|
-| $-41$ | 0 | 64 921 472 | да |
-| $-297$ | 1 | 25 804 800 | да |
-| 215 | 1 | 41 271 296 | нет |
-| 2007 | 0 | 2 209 960 | нет |
-| 10199 | 0 | 10 199 | нет |
+| −41 | 0 | 64,921,472 | Yes |
+| −297 | 1 | 25,804,800 | Yes |
+| 215 | 1 | 41,271,296 | No |
+| 2007 | 0 | 2,209,960 | No |
+| 10199 | 0 | 10,199 | No |
 
-Функция $F$ определяется ниже независимо от геометрического перебора. Для нулевой разности $F(0)=75735$. Ровно 43 491 455 ненулевых разностей имеют короткие свидетели. Прежнее достаточное условие требовало $q=0$ и поэтому исключало всю вторую строку. По [формуле для нормы](../bw64_layers_20261212/README.md#horizontal-coordinates) $\|b\|^2/2\equiv q(v)=\sum_{j=0}^{15} v_jv_{31-j}\pmod 2$. Во второй строке квадрат длины не меньше 18.
+Exactly 43,491,455 nonzero differences have short witnesses. The earlier sufficient condition requiring $q=0$ omitted the entire second compatible type.
 
-### Как проверены короткие векторы
+### Short vectors
 
-Положим $h_x=(-1)^{|x|}z_x$. Достаточно проверить $0<\sum h_x^2\le28$, так как $\|b\|^2=\sum h_x^2/2$ чётно. В 53D имеем $h_0=\cdots=h_9=0$ и $h_{10}=h_{11}$. По обращению Мёбиуса
-$$
- (-1)^{|I|}\sum_{x\supseteq I} h_x=2^{2-\lfloor |I|/2\rfloor} c_I .
-$$
-Значит, для пустого множества нужна сумма $4v_0\bmod 8$, для одноэлементных множеств ноль по модулю 4, для пар $2v_I\bmod 4$, для троек ноль по модулю 2, для четвёрок $v_I\bmod 2$. На пятёрках ограничения отсутствуют, коэффициент при полном множестве автоматически чётен.
+Set $h_x=(-1)^{|x|}z_x$. Since $\|b\|^2=\sum h_x^2/2$ is even, enumerate $0<\sum h_x^2\le28$. In 53D require $h_0=\cdots=h_9=0$ and $h_{10}=h_{11}$. Möbius inversion gives
 
-Носитель $P$ нечётных координат определяется квадратичной частью из 11 битов метки и произвольной аффинной частью. Это следует разложением индикаторов $[x\subseteq I]$ над $\mathbb F_2$. Для каждой квадратичной части перебираются все 128 аффинных добавок. В 64D одинаковые с точностью до переноса $x\mapsto x\oplus a$ носители можно объединить, поскольку [такие перестановки сохраняют метки](../bw64_layers_20261212/README.md#short-vector-tests). В 53D перебираются все подходящие носители без этого сокращения.
+$$(-1)^{|I|}\sum_{x\supseteq I}h_x=2^{2-\lfloor |I|/2\rfloor}c_I.$$
 
-* При пустом $P$ возможны один элемент $\pm4$ либо четыре или шесть элементов $\pm2$ с нулевой XOR-суммой индексов. Число элементов $\pm2$ чётно, а два различных индекса имеют ненулевую XOR-сумму. Тем самым исключён и случай смешивания $\pm4$ с ненулевым числом $\pm2$. На четырёх и шести позициях смена знака даёт оба значения $v_0$. В 53D для подтверждения достаточно свидетелей на позициях от 12.
-* При непустом $P$ перебор проверяет, что возможные веса не выше 28 равны 16, 24 и 28. Начинаем с $\pm1$ на $P$ и $\pm2$ на непересекающемся $E$ размера не больше $\lfloor(28-|P|)/4\rfloor$. Единственное дополнительное изменение модуля нечётной координаты есть замена $h_x$ на $-3h_x$ при весе 16. Она меняет только $v_0$ и расходует 8 единиц квадрата. При непустом $E$ с независимым знаком этот бит и так свободен. При пустом $E$ и весе 16 можно изменить любую несвязанную нечётную координату. Если $E=\{10,11\}$ при связанных знаках, бюджета на дополнительное изменение уже нет.
-* Чтобы найти знаки, используем 22-битный столбец $p(x)=(1,x_i,x_i x_j)_{i<j}$ с шестью линейными и пятнадцатью квадратичными координатами. Пусть $t$ есть половина целочисленной суммы столбцов $P$, редуцированная по модулю 2, а $a$ содержит биты метки только в 15 позициях пар. У нечётных координат со знаком минус XOR-сумма столбцов должна равняться $t\oplus a\oplus\bigoplus_{x\in E}p(x)$. В сечении знаки 10 и 11 связаны, их столбцы складываются. Варианты $E$ группируются по остатку после исключения Гаусса. Если $v_0$ ещё не свободен, перебирается ядро системы для вычисления суммы $h_x$ по модулю 8.
+For the empty set require sum $4v_0\bmod8$, for singletons zero modulo four, for pairs $2v_I\bmod4$, for triples zero modulo two and for quadruples $v_I\bmod2$. Five-element sets have no further constraint and the full coefficient is automatically even.
 
-Сравниваются все $2^{11}\cdot 2^{16}$ сочетаний старших по степени и остальных коэффициентов. Для нулевой метки отдельно проверяется отсутствие ненулевого короткого вектора.
+The odd support $P$ is determined by eleven quadratic bits and an arbitrary affine part. Enumerate all 128 affine additions.
 
-## Оценка мощности по характерам
+* If $P$ is empty, the possibilities are a single $\pm4$ or four or six entries $\pm2$ with index XOR zero. An even number of twos is necessary and two distinct indices cannot have zero XOR. The budget then excludes mixtures with a four. For four or six positions both values of $v_0$ occur by sign changes. Positions from twelve onward suffice for 53D witnesses.
+* Otherwise the only weights at most 28 are 16, 24 and 28. Start with $\pm1$ on $P$ and $\pm2$ on disjoint $E$ of size at most $\lfloor(28-|P|)/4\rfloor$. At weight sixteen changing $h_x$ to $-3h_x$ costs eight and changes only $v_0$. An independent sign on $E$ already frees this bit. With $E$ empty use any unlinked odd coordinate. For linked $E=\{10,11\}$ the budget precludes another change.
+* Use the 22-bit columns $p(x)=(1,x_i,x_ix_j)_{i<j}$. Let $t$ be half the integral sum of the columns on $P$, reduced modulo two, and $a$ the label bits in the fifteen pair positions only. The columns on negative odd entries must XOR to $t\oplus a\oplus\bigoplus_{x\in E}p(x)$. Combine linked columns 10 and 11. Group $E$ by residual after elimination. If necessary enumerate the kernel to determine $\sum h_x\bmod8$.
 
-В [spectral.hpp](spectral.hpp) определено мультимножество двоичных характеров. Для каждой из $2^{15}$ знакопеременных матриц $A$ размера 6 над $\mathbb F_2$ берём главные пфаффианы $p_I$, включая $p_{\varnothing}=1$. По каждому чётному подмножеству $J$ образуем слово $u_I=p_{I\mathbin{\triangle}J}$. Оставляем его, если первая единица соответствует $J$. Обозначим через $\operatorname{rev}$ обращение порядка 32 бит. Тогда
-$$
- F(v)=\sum_u (-1)^{u\cdot\operatorname{rev}(v)}.
-$$
-Код проверяет число слагаемых 75 735 и число тривиальных на $W$ характеров 23. Целочисленное преобразование Уолша вычисляет всю таблицу. Для доказательства достаточно именно этого явного мультимножества и проверенного совпадения таблиц.
+Compare all $2^{11}2^{16}$ combinations, checking the absence of a nonzero short vector separately at label zero.
 
-Для допустимого $C$ размера $M$ пусть $P_1$ есть число **упорядоченных** пар с $q(x+y)=1$. Суммирование квадратов сумм характеров даёт
-$$
- 23M^2\le\sum_{x,y\in C} F(x+y)
- =75776M-41M^2-256P_1 .
-$$
-Отсюда
-$$
- M\le1184,\qquad 4P_1\le M(1184-M).
-$$
-При $M=1035$ на одну метку в среднем приходится не более 37,25 партнёра второго типа. При $M=1088$ их не более 24 в среднем. Для любого множества большего размера те же оценки можно применять к выбранным подмножествам.
+## Character bound
 
-## Все метки в каждой размерности
+For each of $2^{15}$ alternating six-by-six binary matrices form its principal Pfaffians $p_I$, including $p_\varnothing=1$. For each even subset $J$ take $u_I=p_{I\triangle J}$ when its first one is at $J$. [spectral.hpp](spectral.hpp) uses this multiset with 32-bit reversal to define
 
-Можно снять условие $v\in W$ и рассматривать все промежуточные решётки для каждого сечения отдельно. Обозначим сечение размерности $n$ через $V$, а образ $B\cap V$ в пространстве меток через $W_n$. В этой таблице $c$ есть число характеров из мультимножества, тривиальных на $W_n$.
+$$F(v)=\sum_u(-1)^{u\cdot\operatorname{rev}(v)}.$$
 
-| $n$ | $\dim W_n$ | $c$ | Верхняя граница $\lfloor 75776/(41+c)\rfloor$ |
+The verifier counts 75,735 terms, 23 trivial on $W$, and computes the table by integer Walsh transform. For a compatible code of size $M$ let $P_1$ count ordered pairs with $q(x+y)=1$. Sum the squares of the character sums to get
+
+$$23M^2\le\sum_{x,y\in C}F(x+y)=75776M-41M^2-256P_1.$$
+
+Thus $M\le1184$ and $4P_1\le M(1184-M)$. At 1,035 and 1,088 labels the average numbers of second-type partners are at most 37.25 and 24 respectively.
+
+## All labels in each section
+
+Let $W_n$ be the image of $B\cap V$ in the label space of the section $V$, and $c$ the number of characters trivial on $W_n$.
+
+| $n$ | $\dim W_n$ | $c$ | $\lfloor75776/(41+c)\rfloor$ |
 |---|---:|---:|---:|
 | 53–55 | 27 | 23 | 1184 |
 | 56–58 | 28 | 15 | 1353 |
@@ -99,116 +83,90 @@ $$
 | 63 | 31 | 1 | 1804 |
 | 64 | 32 | 0 | 1848 |
 
-**Следствие.** В каждой из этих размерностей любая решётка $K\cap V\subseteq L'\subseteq B\cap V$ с квадратом минимума хотя бы 16 имеет индекс $[L':K\cap V]\le1024$. Действительно, индекс есть мощность линейного кода, и каждая верхняя граница в таблице строго меньше 2048. Исходная решётка достигает 1024. Для объединений классов без линейности применима только соответствующая граница из таблицы.
+For every lattice $K\cap V\subseteq L'\subseteq B\cap V$ of squared minimum at least sixteen, the index $[L':K\cap V]$ is a power of two. Each bound is below 2,048, hence the maximum index is 1,024, attained by $S$.
 
-### Почему тот же тест работает в 64D
+### Transport to 64D
 
-[symmetry.cpp](symmetry.cpp) использует два вида [изометрий решётки](../bw64_layers_20261212/README.md#short-vector-tests). На метках это сдвиг индексов на пару $D$ симметрической разностью и прибавление битов $I\supseteq D$ к битам $I\setminus D$. Для всех 30 отображений проверяется, что транспонированное отображение переставляет маски характеров с учётом кратностей. Следовательно, $F$ инвариантна.
+[symmetry.cpp](symmetry.cpp) uses two [lattice isometries](../bw64_layers_20261212/README.md#short-vector-tests) per pair $D$. Translate indices by symmetric difference with $D$, or add bits at $I\supseteq D$ into $I\setminus D$. Each of the thirty transposes permutes the character masks with multiplicity, preserving $F$.
 
-Если есть нулевой бит, его можно перенести на полное множество сдвигами на пары. Если все биты единичные, второе отображение создаёт нулевой бит. Далее сопрягаем второе отображение сдвигом на пару, имеющую ровно один общий элемент с его парой. Проверяется, что полученные отображения сохраняют группы битов по мощности индексов. Их действие на $2^{15}$ наборах битов четвёрок имеет четыре орбиты, каждая пересекает $W$ при нулевом бите полного множества. Таким образом, **любая отдельная разность** приводится в $W$ с сохранением минимальной нормы класса и значения $F$. Использовать одну общую изометрию для всего кода не требуется.
+Move a zero bit to the full set by pair translations. For the all-ones label first create a zero by the second operation. Conjugate the second operation by a pair translation sharing exactly one index with its pair. The resulting maps preserve index sizes. They have four orbits on the $2^{15}$ configurations of quadruple bits, each meeting $W$ when the full bit is zero. Each difference can therefore be treated separately in $W$.
 
-### Почему короткие свидетели не теряются в сечениях
+### Witnesses in sections
 
-В 55D уже выполнены $z_0=\cdots=z_7=0$ и $z_8+z_9=0$. Как и в 53D, это обнуляет бит полного множества и биты с масками $60,58,57$. Равенство чётностей при 8 и 9 вместе с нулями при 0 и 1 обнуляет бит 54. Поэтому $W_{53}=W_{54}=W_{55}=W$.
+In 55D the first eight $z$ entries vanish and $z_8+z_9=0$. As in 53D this kills bits 63,60,58,57. Parity agreement at 8 and 9 with zeros at 0 and 1 kills bit 54. Thus $W_{53}=W_{54}=W_{55}=W$.
 
-В 56–63D первое уравнение даёт $z_0=0$ и целочисленность $z$. На первых восьми позициях паритеты образуют многочлен степени не выше двух на трёх переменных с нулевой константой. XOR индексов нечётных позиций равен
-$$
- \sigma=4v_{60}\oplus 2v_{58}\oplus v_{57},
-$$
-где нижние индексы здесь обозначают маски множеств. Действительно, каждый линейный член даёт нулевую сумму индексов, а квадратичные члены дают соответственно 4, 2 и 1. Вес маски чётен.
+For 56–63D the first equation forces $z_0=0$ and integrality. The parities on the first eight entries form a quadratic polynomial on three variables of zero constant. Their support has even weight and index XOR
 
-Строки первых восьми уравнений из [chain.py](../packing_outlook_20261230/chain.py) имеют чётные коэффициенты. Поэтому уравнения по модулю 4 налагают необходимые условия уже на паритеты. Перебор масок чётного веса с нулём при 0 даёт для $\sigma$ все восемь значений в 63D, значения $0,1,2,3$ в 60–62D, значения $0,2$ в 59D и только 0 в 56–58D. Для $\sigma$ от 0 до 7 программа проверяет соответственно маски $0,192,160,96,136,72,40,24$. Вектор с единицами на указанных позициях и нулями на остальных из первых восьми удовлетворяет всем нужным уравнениям над целыми числами.
+$$\sigma=4v_{60}\oplus2v_{58}\oplus v_{57}.$$
 
-Такая маска согласуется с квадратичной частью. Её можно дополнить до всего многочлена, что проверяется перебором восьми подходящих линейных добавок для каждой квадратичной части. Для произвольных младших по степени битов можно менять значения $h_x$ при $x\ge8$ на кратные двум. Столбцы $p(x)$ этих позиций порождают всё 22-мерное пространство, так как ненулевой многочлен степени не выше двух на шести переменных имеет вес хотя бы 16 и не может быть сосредоточен на первых восьми позициях. Значит, можно выполнить все условия по модулю 4, а добавлением 4 в одной свободной позиции исправить $v_0$. Это доказывает достижимость всего указанного пространства.
+Linear terms contribute zero. Reduce the even rows of [chain.py](../packing_outlook_20261230/chain.py) modulo four. The allowed $\sigma$ are 0–7 in 63D, 0–3 in 60–62D, 0 and 2 in 59D, and zero in 56–58D. For $\sigma=0,\ldots,7$ the masks 0,192,160,96,136,72,40,24 give integral solutions on these positions.
 
-Чтобы сохранить **короткие** векторы, используется [тот же перебор носителей](supports.hpp) с предписанной маской на первых восьми позициях. Для ненулевой маски обе ненулевые координаты $z$ имеют одинаковый знак, что задаёт равные или противоположные знаки $h$ согласно чётности веса $\sigma$. Для каждой из $2^{31}$ меток с нулём при полном множестве сверены наличие такого свидетеля и условие $v\ne0$, $F(v)>0$. Для вычисления $F$ используется записанный при обходе орбиты путь в $W$. Все проверки совпали. Поэтому в каждой размерности можно применять оценку по характерам, заменяя 23 числом $c$ из таблицы.
+Eight linear additions per quadratic part verify extendibility. For $x\ge8$ the columns $p(x)$ span all 22 dimensions, since a nonzero quadratic of degree at most two in six variables has weight at least sixteen. Adjust $h_x$ by multiples of two to meet the congruences modulo four, then by four on one free position to correct $v_0$.
 
-## Сколько старых меток придётся удалить
+For short witnesses use the [support enumeration](supports.hpp) with prescribed initial mask. For a nonzero mask both nonzero $z$ entries have the same sign, hence the signs of $h$ agree or differ according to the parity of the weight of $\sigma$. For all $2^{31}$ labels with full bit zero the witness test agrees with $v\ne0$ and $F(v)>0$, using the recorded path into $W$ to evaluate $F$.
 
-Далее возвращаемся к единому коду в $W$. Во внутренних индексах [spectral.hpp](spectral.hpp) координаты имеют вид $(a,r,t,b)$ длины $(10,5,2,10)$, от младших битов к старшим. Линейное преобразование в физические метки и обратное к нему проверяются в коде. Первая группа задаёт $S$, вторая задаёт радикал $R$ полярной формы, а биты $t$ соответствуют меткам 23350 и 177561. Имеем
-$$
- q(a,r,t,b)=a\cdot b+t_0t_1.
-$$
-Пусть $U$ задано $b=0$, $t_0=0$. Экспортированный ранее [граф на 65 536 вершинах](../packing_outlook_20261230/graph.json) сверен с полной таблицей $F$. В нём ровно 1919 запрещённых ненулевых разностей.
+## Replacement bounds
 
-[subspaces.cpp](subspaces.cpp) проверяет, что всякая точка вне объединения двух ветвей $b=0,\ t\ne3$ совместима не более чем с 731 меткой $S$. Во всех случаях, исключаемых далее, сохранено больше 731 метки. Поэтому достаточно рассмотреть две ветви вместе, включая полную проверку пар между ними. Для более узкой задачи в $U$ оставляем одну ветвь.
+In [internal coordinates](spectral.hpp) write $(a,r,t,b)$ with bit lengths $(10,5,2,10)$ in increasing order. The first group gives $S$, the second the radical, and $t$ corresponds to 23350 and 177561. Both conversion directions are checked. Then
 
-Пусть исключено $d$ меток $S$ и нужен прирост хотя бы $e$. Выберем $m=d+e$ новых меток $Y$. Для каждой новой метки $x$ множество $A_x$ несовместимых с ней меток в $S$ непусто и содержится в удалённом множестве. Положим $v_x=1_{A_x}/|A_x|$, $w_{xy}=\lceil 10^6\langle v_x,v_y\rangle\rceil$, $s_x=\sum_{y\in Y} w_{xy}$. Неравенство Коши даёт
-$$
- \frac1m\sum_{x\in Y}s_x\ge10^6 m/d.
-$$
-Случай $d=0$ исключён непустотой $A_x$. Для различных совместимых $x,y$ имеем
-$$
- s_x+s_y\le (m-2)T+B_{xy},
-$$
-$$
- B_{xy}= w_{xx}+w_{yy}+2w_{xy}
-   +\sum_z\max(0,w_{xz}+w_{yz}-T),
-$$
-где $z$ пробегает все возможные новые метки, отличные от $x,y$ и совместимые с ними обеими. Сумма ограничивает превышения порога $T$ для оставшихся $m-2$ слагаемых.
+$$q(a,r,t,b)=a\cdot b+t_0t_1.$$
 
-Для каждого $x$ берём среднее $m-1$ наибольших $B_{xy}$ по совместимым $y\ne x$ и округляем вверх. Пусть максимум этих средних равен $B_m$. Усреднение по всем различным упорядоченным парам $Y$ даёт необходимое условие
-$$
- 2\cdot10^6 m\le d\big((m-2)T+B_m\big).
-$$
-[overlap.cpp](overlap.cpp) проверяет его на целых числах. По сдвигам на $S$ достаточно 95 представителей $x$ для двух ветвей и 63 для $U$. Для ускорения перебираются только положительные превышения, у которых хотя бы одно слагаемое больше $T/2$. Получены первые значения $d$, которые эта оценка ещё не исключает.
+Set $U=\{b=0,t_0=0\}$. The [earlier graph](../packing_outlook_20261230/graph.json) agrees with the full table and has 1,919 forbidden nonzero differences. [subspaces.cpp](subspaces.cpp) checks that outside the union $b=0,t\ne3$ a label is compatible with at most 731 old labels. All exclusions below keep more than 731, so only those two branches are needed.
 
-| Область | $T$ | 1025 меток | 1035 меток | 1088 меток |
+Delete $d$ old labels and select $m=d+e$ new ones $Y$ for gain $e$. For $x\in Y$ its nonempty incompatibility set $A_x$ in $S$ lies among deletions. Put $v_x=1_{A_x}/|A_x|$, $w_{xy}=\lceil10^6\langle v_x,v_y\rangle\rceil$ and $s_x=\sum_{y\in Y}w_{xy}$. For $d>0$ Cauchy gives $\sum s_x/m\ge10^6m/d$. Nonemptiness excludes $d=0$. For distinct compatible $x,y$,
+
+$$s_x+s_y\le(m-2)T+B_{xy},$$
+
+$$B_{xy}=w_{xx}+w_{yy}+2w_{xy}+\sum_z\max(0,w_{xz}+w_{yz}-T),$$
+
+where $z$ runs over other new candidates compatible with both. For each $x$ average the largest $m-1$ values of $B_{xy}$ and round upward. With $B_m$ the maximum of these averages, averaging ordered pairs requires
+
+$$2\cdot10^6m\le d((m-2)T+B_m).$$
+
+[overlap.cpp](overlap.cpp) checks integers using 95 representatives modulo $S$ for both branches and 63 for $U$. Positive excess needs one term above $T/2$. These are the first deletion counts left open.
+
+| Space | $T$ | 1025 labels | 1035 labels | 1088 labels |
 |---|---:|---:|---:|---:|
 | $W$ | 7960 | 214 | 216 | 224 |
 | $U$ | 7400 | 222 | 225 | 234 |
 
-Общий сдвиг никак не влияет на совместимость. В частности, любой кандидат на 1035 меток имеет не более 808 общих меток с любым аффинным сдвигом $S$.
+Translation preserves compatibility. A 1,035-label candidate therefore meets any translate of $S$ in at most 808 labels.
 
-## Полные переборы подпространств
+## Exhaustive subspace searches
 
-Пусть $H\subset S$ имеет размерность $r$. Сдвигом можно поместить один целый класс в ноль. Если $H\subseteq C$, то любой дополнительный элемент $x$ должен быть совместим с каждым элементом $H$. Это условие постоянно на $x+H$. Даже при выборе одной точки из такого класса весь класс можно включить в список кандидатов.
+Let $H\subset S$ have dimension $r$. Translate a full coset to zero. Compatibility with every element of $H$ is constant on $x+H$ even if only one element of that coset is selected.
 
-### Отсечение разностей второго типа при $r\ge7$ в $W$
+For fixed $(r',t,b)$ on the remaining coordinates, form $f(a)=[F(a,r',t,b)=-297]$. On an affine subspace of codimension $d$ the sum is at most the zero Walsh coefficient plus the largest $2^d-1$ absolute nonzero-frequency coefficients, divided by $2^d$. For $b=0,t=3$ this gives $760/8=95<128$ in dimension seven. For $b\ne0$ it gives $960/16=60<64$ in dimension six. The restriction of $q$ to $x+H$ is affine. If it takes value one for $r\ge7$, the ones contain a seven-dimensional flat for $b=0$ or at least a six-dimensional flat otherwise. Both contradict the bounds.
 
-Для фиксированных $(r',t,b)$ рассмотрим на $S$ индикатор $f(a)=[F(a,r',t,b)=-297]$. Для любой аффинной плоскости коразмерности $d$ сумма индикатора на ней ограничена сверху нулевым коэффициентом Уолша плюс $2^d-1$ наибольших абсолютных значений остальных коэффициентов, всё делённое на $2^d$. Это следует разложением индикатора плоскости по характерам её аннулятора.
+[subspaces.cpp](subspaces.cpp) enumerates reduced echelon matrices $A$ of rank $10-r$ with kernel $H$. For the preceding restriction $b$ belongs to the row space of $A$. Encode cosets by $Aa$ and $(r',t,b)$.
 
-При $b=0$, $t=3$ для размерности 7 максимум такой оценки равен $760/8=95<128$. При $b\ne0$ для размерности 6 максимум равен $960/16=60<64$. Ограничение $q$ на $x+H$ аффинно. Если оно принимает единицу, множество единиц содержит целую 7-плоскость при $b=0$ или хотя бы 6-плоскость при $b\ne0$. Следовательно, на допустимом классе разностей $q$ тождественно равна нулю. Это верно и для разностей между двумя полными классами. При частичном выборе точек из разных классов проверяется непосредственно $F$.
-
-### Результаты для общего кода
-
-В [subspaces.cpp](subspaces.cpp) перебираются приведённые ступенчатые матрицы $A$ ранга $10-r$ с ядром $H$. В силу условия на $q$ вектор $b$ должен принадлежать пространству строк $A$. Класс кодируется значением $Aa$ и координатами $(r',t,b)$. Проверка зануляет все классы, в которых есть запрещённая разность с $H$.
-
-| Область | $r$ | Число направлений $H$ | Условие на $C$ | Максимум |
+| Space | $r$ | Directions | Condition | Maximum |
 |---|---:|---:|---|---:|
-| $W$ | 8 | 174 251 | содержит хотя бы один сдвиг $H$ | 1024 |
-| $W$ | 7 | 6 347 715 | объединение полных классов по $H$ | 1024 |
-| $U$ | 6 | 53 743 987 | объединение полных классов по $H$ | 1024 |
+| $W$ | 8 | 174,251 | Contains one translate of $H$ | 1024 |
+| $W$ | 7 | 6,347,715 | Union of full cosets | 1024 |
+| $U$ | 6 | 53,743,987 | Union of full cosets | 1024 |
 
-При $r=8$ кроме трёх оставшихся классов из $S$ найдено не больше шести дополнительных классов. Для каждого $H$ подпрограмма `cover` распределяет все эти классы по трём группам, по одному исходному классу на группу. В каждой группе выбраны по одному представителю из каждого класса так, что они попарно несовместимы. Одновременный сдвиг представителей на каждый элемент $H$ разбивает группу на 256 множеств попарно несовместимых точек. Из всей группы можно взять не более 256 точек. Вместе с $H$ это даёт $4\cdot256=1024$ даже без требования инвариантности по $H$.
+For $r=8$ there are at most six extra cosets beyond the three remaining old ones. The `cover` routine forms three groups each containing one old coset and chooses mutually incompatible representatives in each group. Translating them simultaneously by $H$ partitions each group into 256 incompatible sets. Together with $H$ this gives $4\cdot256=1024$ even without invariance. The other rows use a graph of compatible cosets, requiring the whole difference coset to pass. Exact recursion excludes the $2^{10-r}$-clique needed outside zero.
 
-В остальных двух строках строится граф на классах, совместимых с нулевым. Ребро требует допустимости всего класса разностей. Для строгого улучшения нужна клика размера $2^{10-r}$ вне нулевого класса. Рекурсивный перебор исключает её во всех случаях. В $U$ условие $q=0$ выполнено на всём пространстве по определению.
+### All 32 bits in 64D
 
-### Дополнительный перебор во всех 32 битах
+[full.cpp](full.cpp) tests five cosets with $r=8$ inside $S$ and arbitrary 32-bit representatives. For $M=1280$ the character inequality gives $P_1/M\le91$. Distinct polar functionals on $H$ would force at least four unordered pairs of cosets with half their differences of type two, averaging at least $4\cdot256/5$ partners. Equal functionals give constant $q$ on each difference coset. Even one pair at value one gives $2\cdot256/5>91$. Thus only $q=0$ differences need testing.
 
-В [full.cpp](full.cpp) проверяется возможность взять пять классов по $H$ размерности 8 внутри $S$ с произвольными 32-битными представителями в 64D. При успехе получилось бы 1280 меток. Весь поиск сводится к кодам с $q=0$ на разностях.
+Split the transform into 32 parts of 27 bits. The counts for nonzero differences are
 
-Действительно, при $M=1280$ имеем $P_1/M\le(75776-41M)/256=91$. Если полярные функционалы представителей на $H$ различны, то хотя бы четыре неупорядоченные пары классов имеют разные функционалы. У каждой такой пары половина разностей имеет $q=1$. Это даёт не менее $4\cdot256/5$ партнёров на метку в среднем. Если же все функционалы одинаковы, то $q$ постоянно на каждом классе разностей. Даже одна неупорядоченная пара классов со значением 1 дала бы $2\cdot256/5>91$ партнёров в среднем.
-
-Программа вычисляет $F$ для всех $2^{32}$ меток, разделяя преобразование Уолша на 32 части по 27 бит. Для ненулевых разностей получены следующие количества.
-
-| $F$ | $-41$ | $-297$ | $215$ | $2007$ | $10199$ |
+| $F$ | −41 | −297 | 215 | 2007 | 10199 |
 |---|---:|---:|---:|---:|---:|
-| Число | 2 103 615 360 | 906 608 640 | 1 240 842 240 | 43 825 320 | 75 735 |
+| Count | 2,103,615,360 | 906,608,640 | 1,240,842,240 | 43,825,320 | 75,735 |
 
-Аннулятор $H$ в $S^*$ перебирается по трём ненулевым словам в возрастающем порядке. Для всех 174 251 направлений рассмотрено суммарно 16 457 599 ненулевых классов-кандидатов, не более 142 для одного направления. Совместимой четвёрки дополнительно к нулевому классу нет. Тем самым в 64D исключено улучшение любым объединением полных классов по таким $H$. Доказательство для частично заполненных классов выше относится к $W$.
+Enumerate the annihilator of $H$ in $S^*$ by its three nonzero words in increasing order. Across 174,251 directions there are 16,457,599 nonzero candidate cosets, at most 142 per direction. No compatible four extend the zero coset.
 
-## Выборочные поиски
+## Sampled searches
 
-Эта часть описывает эксперименты. Отрицательный исход отдельной серии не ограничивает максимум по неисследованным кодам.
+* [moves.cpp](moves.cpp) removes conflicts and greedily refills $U$. For caps of 860, 768, 600, 512 and 256 labels per translate of $S$, 100 runs of 8,000 moves each gave best sizes 868, 782, 628, 550 and 512.
+* [mixed.cpp](mixed.cpp) fixes a seven-dimensional $H\subset S$ and a compatible pair at $q=1$. In 1,000 runs of 3,000 moves the best size was 968. All final pairs were checked.
+* [five.cpp](five.cpp) tested 131,072 five-dimensional kernels of $[I_5\mid A]$ inside $S$ in $U$. No 33 cosets including zero passed the clique search with coloring.
+* [fresh.cpp](fresh.cpp) sampled six compatible independent generators in $W$, requiring the first 0, 2, 4 or 5 from $S$ in four series of 50,000 trials. Each chosen space was checked exhaustively for seventeen cosets. Among 358,912,762 additional candidates with repeats there was no full coset at $q=1$ and no compatible set of seventeen.
 
-* [moves.cpp](moves.cpp) меняет отдельные метки в $U$, выбрасывает конфликты и жадно дополняет множество. По 100 запусков с 8000 ходов для лимитов 860, 768, 600, 512 и 256 меток в каждом сдвиге $S$. Лучшие размеры соответственно 868, 782, 628, 550 и 512. Ограничения введены, чтобы уходить от исходного решения.
-* [mixed.cpp](mixed.cpp) фиксирует семимерное $H$ в $S$ и пару с допустимой разностью $q=1$. Для каждого $H$ доступны все индивидуально совместимые с ним метки из $W$. Затем идёт поиск отдельными заменами с сохранением пары. За 1000 запусков по 3000 ходов лучший размер составил 968. Каждый итоговый код проверяется по всем парам.
-* [five.cpp](five.cpp) проводит 131 072 опыта с пятимерными $H\subset S$ в $U$. Берутся ядра матриц $[I_5\mid A]$. На факторе проверяется возможность взять 33 класса, включая нулевой, с отсечением по правильной раскраске. Успехов нет.
-* [fresh.cpp](fresh.cpp) заново набирает шесть независимых совместимых генераторов в $W$. В четырёх сериях по 50 000 опытов из $S$ принудительно взяты первые 0, 2, 4 или 5 генераторов. Для каждого выбранного подпространства полностью проверена достижимость 17 классов. Дополнительно к нулевому классу рассмотрены суммарно 358 912 762 кандидата с учётом повторов. Среди них не оказалось ни одного полного класса с $q=1$. Совместимых наборов из 17 классов не найдено.
+For seventeen cosets of size 64 the average second-type count is at most 24. A nonzero polar form on $H$ makes at least a quarter of every translate have $q=1$, by partition into planes with odd sum of values. If the polar form vanishes but $q$ is nonzero on $H$, each point has 32 such partners within its coset. Distinct polar functionals on $H$ force at least sixteen unordered coset pairs with half their differences of the second type, averaging $16\cdot64/17>24$. Thus after translation $H$ is totally singular and representatives lie in $H^\perp$. This justifies the restriction for each sampled space.
 
-Для последнего поиска ограничение на выбор подпространства имеет обоснование. При 17 классах по 64 точки имеем $M=1088$ и $P_1/M\le24$. Если полярная форма на $H$ ненулевая, то на любом сдвиге $H$ доля единиц $q$ не менее четверти. Для этого достаточно разбить сдвиг на плоскости по паре направлений с ненулевым полярным произведением. На каждой плоскости сумма четырёх значений равна единице по модулю 2. Если полярная форма нулевая, но $q$ на $H$ ненулевая, внутри одного класса каждая точка имеет 32 партнёра второго типа. Оба случая исключены. Наконец, разные полярные функционалы представителей на $H$ дали бы хотя бы 16 неупорядоченных пар классов с половиной разностей второго типа, то есть $16\cdot64/17>24$ партнёров в среднем. После сдвига остаются вполне сингулярные $H$ и представители в $H^\perp$. Это обосновывает пространство поиска, но сами $H$ выбраны выборочно.
-
-### Где продолжать
-
-Для общего улучшения 53–64D стоит искать блоки с разными направлениями, разрешая неполные классы. Кандидат на 1035 меток должен пересекать каждый сдвиг $S$ не более чем по 808 меткам и избегать всех указанных восьмимерных блоков. Ветвь с $q=1$ разрешена при соблюдении ограничения на $P_1$. Сохранение семимерного блока без инвариантности остаётся открытой возможностью. Если отдельно интересна 64D, в полном пространстве доступны ещё пять битов. Даже там для объединений классов с направлением внутри $S$ придётся опуститься как минимум до размерности 7.
+Incomplete blocks in different directions remain open, including a seven-dimensional block without invariance. A 64D-only search can use five more bits. For unions of classes with direction in $S$ even there the direction must have dimension at most seven for an improvement.

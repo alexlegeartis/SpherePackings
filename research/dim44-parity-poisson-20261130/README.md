@@ -78,7 +78,7 @@ which is impossible. This even rules out a strict improvement by this low-degree
 
 Now work strictly with the accessible, unconditioned true 48D scalar restricted to rank 44, not the offline modern rank-44 scalar. Source `verifications/lattice/joint_fourier_plane_20261122/certificates.json` Git blob `44879553832570a7361404829978e92574b838ff`, key 48, \(\tau=40,\ \mathrm{gap}=\mathrm{target}=0\), in the user's canonical repository. Its nonnegative Fourier profile in units \((2\pi/40)^{22}\) is \(F(w)=q(w)e^{-w/2}\) with
 \[
-q(w)=\sum_k\frac{(-1)^k d_k}{\binom{k+23}{23}}[z^k](1-z)^{-22}(1+z)^{-2}\exp[-wz/(1-z)].
+q(w)=\sum_k\frac{(-1)^k d_k}{\binom{k+23}{23}}[z^k] (1-z)^{-22}(1+z)^{-2}\exp[-wz/(1-z)].
 \]
 The spatial refit uses \(g(t)=(t-40)(t-55)^2e^{-t/2}\) and changes even/odd spatial means to \(f_0=f\) and \(f_1=f-2\eta g\), \(\eta>0\). Every lattice point in the odd class has \(t\ge40\), so \(g\ge0\) there. All old primal angular/cyclic and spatial sign conditions thus remain valid and **the origin numerator is unchanged**. In rank 44, \(g\) has Fourier marginal
 \[

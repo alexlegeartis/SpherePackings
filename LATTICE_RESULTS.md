@@ -1,6 +1,8 @@
 # Lattice-only results
 
-[History in 1–96D](records/LATTICE-UPPER.md) · [Latest ten improvements in 13–15D and 17–23D](research/cyclic_lattice_20261229/joint_classes/). These supersede the cyclic bounds in the comparison below.
+**Historical comparison.** See the [current bounds in 1–96D](BOUNDS.md) and [dated research history](HISTORY.md). Dates below refer to individual releases.
+
+[History in 1–96D](records/LATTICE-UPPER.md) · [Ten improvements on 29 December in 13–15D and 17–23D](research/cyclic_lattice_20261229/joint_classes/). These supersede the cyclic bounds in the comparison below.
 
 ## Lattice upper bounds in dimensions 9–48 before the joint class update
 

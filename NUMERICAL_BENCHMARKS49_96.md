@@ -1,6 +1,6 @@
 # Numerical spinless-bootstrap comparison benchmarks: dimensions 49–96
 
-For current certified upper bounds, see the [25 December tables](research/two_shells_20261225/BOUNDS.md) and the [51D proof](verifications/general51_jointp6_20261117/). The November certificates below provide the historical comparisons.
+See [current certified bounds](BOUNDS.md). Earlier comparisons use the [25 December tables](research/two_shells_20261225/BOUNDS.md) and the [51D proof](verifications/general51_jointp6_20261117/). The November certificates below provide the historical comparisons.
 
 Comparison method: **Afkhami-Jeddi, Cohn, Hartman, de Laat and Tajdini (2020), numerical spinless modular bootstrap**. [Primary paper, JHEP 12 (2020) 066](https://doi.org/10.1007/JHEP12%282020%29066) · [Original MIT dataset](https://hdl.handle.net/1721.1/125646).
 

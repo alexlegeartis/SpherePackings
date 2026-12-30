@@ -1,0 +1,350 @@
+directory,dimensions,method,role,subject,entry
+2026-11-26-12d-ternary-phase,12,Geometry and rigidity,Exploratory,Ternary glue between E7 and D5 in dimension 12,README.md
+2026-11-26-13d-obk-planar,13,Geometry and rigidity,Negative result,13D — exact limits of integral planar OBK fibers and real glides of their unit rows,README.md
+2026-11-26-27d-bacher-glue,26-27,Geometry and rigidity,Exploratory,A 22-dimensional carrier inside Bacher's 26-dimensional lattice and its exact phase costs,README.md
+2026-11-26-39d-color-budget,39,Codes and cosets,Exploratory,A 39-dimensional colour budget and a finite 64-colour target,README.md
+2026-11-26-39d-integral-double-obstruction,39,Codes and cosets,Negative result,Exact obstruction to the integral-double 39D 64-colour family,README.md
+2026-11-26-46d-torus-normal,46,Sections and projections,Negative result,"46D — sharp scope for full discriminant-colour fibres, not a new packing record",README.md
+2026-11-26-47d-arbitrary-fibres,47,Sections and projections,Exploratory,Unrestricted relayering of 46D sections in dimension 47,README.md
+2026-11-26-sphere74-e7-occupancy,19,Layers and gluing,Negative result,Occupancy obstruction for four packets over the E7 exterior,README.md
+2026-11-26-sphere75-leech-parity,18-19,Layers and gluing,Exploratory,Projected Leech banks and parity restrictions in dimensions 18 and 19,README.md
+2026-11-26-sphere76-contact-transition,19,Geometry and rigidity,Exploratory,A continuous chamber and a contact transition in a 19-dimensional antipode packing,README.md
+2026-11-26-sphere77-rigidity-all-supercells,19,Geometry and rigidity,Negative result,The 19D CHLWW sliding family is locally density-maximal in every fixed finite supercell,README.md
+2026-11-26-sphere78-obk-trades-and-stacks,11,Geometry and rigidity,Negative result,Exact continuous obstructions around the 11D OBK code packings,README.md
+2026-11-26-sphere79-triality-off-grid,11,Layers and gluing,Exploratory,"A primitive 144-site 11D packing matching the lower bound, with an exact 68-coset cubic backbone and a genuinely off-grid deformation",README.md
+2026-11-26-sphere80-single-coordinate-plane-barrier,11,Geometry and rigidity,Negative result,A complete single-plane barrier in a fixed 11D binary-period construction,README.md
+2026-11-26-sphere81-double-triality,11,Layers and gluing,Exploratory,A primitive 288-site 11D double-triality witness,README.md
+2026-11-26-sphere82-exact-mixed-charts,11,Geometry and rigidity,Exploratory,11D mixed triality carriers — exact charts and maximal scopes,README.md
+2026-11-26-sphere83-fcc-scale-reduction,11,Layers and gluing,Exploratory,A single exact 204-site target for the three-scale FCC × D4 × D4 family,README.md
+2026-11-26-sphere84-bw-cut-fcc-obstruction,19,Layers and gluing,Exploratory,"Classifying the integral BW cuts, their regular FCC half-layers and all cubic equality lifts",README.md
+2026-11-26-sphere85-leech-primitive-period-rigidity,20-21,Geometry and rigidity,Negative result,Strict primitive-period local density maxima in two explicit Leech antipode packings,README.md
+2026-11-26-sphere86-qr17-two-source-obstruction,17,Layers and gluing,Negative result,Exact obstruction to mixing two periodic QR17 sources,README.md
+2026-11-26-sphere87-43d-axial-certificate,43,Sections and projections,Exploratory,Axial recoupling in dimension 43,README.md
+2026-11-26-sphere88-25d-complete-fiber-limit,25,Layers and gluing,Negative result,"25D — a sharp obstruction for 16 complete Leech-section colors, and for two translated palettes on the FCC torus",README.md
+20261130-sphere4-21-root-doorway,4,Voronoi geometry,Exploratory,Two short additions close the exceptional 21-root doorway at M≥25 in dimension four,README.md
+20261130-sphere4-unanchored-signed-shell,4,Voronoi geometry,Exploratory,4D — an unanchored 24-site shell gate from a signed quartic angular surplus,README.md
+20261130-sphere44-integer-latitude,44,Linear and semidefinite bounds,Exploratory,"One reciprocal axis gives a real conditional angular credit, but not 1% in 44D lattice packing",README.md
+BW16_DEEP_FIBERS_17_19_20261127,16-19,Layers and gluing,Exploratory,Barnes–Wall deep phases and complete fibers in 16–19 dimensions,README.md
+K12_E8_ternary20_20261127,20,Layers and gluing,Exploratory,A full ternary Coxeter–Todd palette and two 20D stacking bounds,README.md
+P48_ATLAS_TRANSFER_43_44_20261127,39 43-44,Sections and projections,Exploratory,Move one exact phase atlas through a different section — 43D and 39D,README.md
+P48_ternary_section47_20261127,47,Sections and projections,Exploratory,Ternary lifts of short primitive sections of extremal 48D lattices,README.md
+a2_10d_local_rigidity_20261124,10,Geometry and rigidity,Negative result,Strict local maximality of the 10D 18-site packing,README.md
+a2_11d_independent_motif_depth_gate_20261125,11,Geometry and rigidity,Exploratory,A two-palette A2^5 stack in 11D — exact design gate,README.md
+adaptive_layers_20261115,Various,Multi-method searches,Exploratory,Adaptive layers and thirteen lower-bound improvements,README.md
+ambitious_profiles_20261114,Various,Linear and semidefinite bounds,Superseded,"Ambitious profile campaign, 14 November 2026",README.md
+angular_border_release,46-47,Linear and semidefinite bounds,Superseded,Angular replacements in dimensions 46 and 47,README.md
+angular_radial_refit_release,46-47,Linear and semidefinite bounds,Superseded,46D/47D joint angular and radial refits,README.md
+annular_three_point,Various,Linear and semidefinite bounds,Exploratory,Annular three-point discovery across dimensions,README.md
+antipode44_five_sheet_20261126,44,Layers and gluing,Negative result,Sharp 44D antipode certificate for at most five projected cosets,README.md
+antipode44_six_sheet_20261126,44,Layers and gluing,Negative result,44D normal-diameter antipode certificates — six sheets cannot improve the five-sheet record,README.md
+b18_two_coordinate17_20261127,17,Layers and gluing,Exploratory,Two-coordinate shadows of the Bierbrauer–Edel packing in 17D,README.md
+bacher22_normal_26d_exact_20261127,26,Geometry and rigidity,Negative result,Exact 26D lattice optimum for the Bacher-22 carrier with any normal metric,README.md
+bacher26_layers_20261212,29,Layers and gluing,Exploratory,A 29-dimensional lattice of center density √(2/3),README.md
+bacher_local_rigidity_20261126,26-27,Geometry and rigidity,Negative result,Bacher26 local rigidity and the 27D half-hole contact rank,README.md
+bacher_oblique_and_a5_20261126,26-27,Layers and gluing,Exploratory,A 27D A5 glue and a flag bound for Bacher slip sections,README.md
+bacher_slip_29_30_20261122,29-30,Layers and gluing,Exploratory,Shifted half-phase lattice packings in 29D and 30D,README.md
+bachoc40_level3_gluing_20261127,40,Geometry and rigidity,Negative result,Even 3-primary gluing in 40 dimensions — exact density ceiling,README.md
+bcs83_comparator_20261117,83,Tables and source checks,Reference,Independent 83D comparator audit (2026-11-17),README.md
+beat_felpix_20261115,4,Linear and semidefinite bounds,Superseded,Discovery behind the 4D improvement,README.md
+best10_rotated_layers_20261126,11-13,Geometry and rigidity,Exploratory,"11–13D — independently rotated Best fibers, and the sharp 32-point partial interface",README.md
+binary_fiber_15_20261126,15,Geometry and rigidity,Negative result,Exact bounds for binary-fibre and two-weight constructions in 15D,README.md
+bn84_local_rigidity_20261124,84,Geometry and rigidity,Negative result,Exact local rigidity of the BN80 + D4 84D incumbent,README.md
+branch_integration_20261116,Various,Tables and source checks,Reference,Research branch reconciliation — 16 November 2026,README.md
+broad_profiles_20261118,Various,Linear and semidefinite bounds,Superseded,"Broader-profile upper bounds, 18 November 2026",README.md
+bw64_layers_20261212,66-67,Codes and cosets,Exploratory,Triangular and face-centered cubic layers in 66D and 67D,README.md
+bw_nonlinear_20261230,53-64,Codes and cosets,Negative result,Nonlinear replacements for the Barnes–Wall code and limits on intermediate lattices,README.md
+char3_80_20261122,80,Layers and gluing,Exploratory,An 80D Mordell–Weil lattice and a small-index obstruction,README.md
+cheng_sloane_lattice31_20261125,31,Layers and gluing,Exploratory,A 31-dimensional lattice of center density √2,README.md
+chlww19_supercells_local_20261126,19,Geometry and rigidity,Negative result,Exact 19D CHLWW supercell ceiling and off-grid slides,README.md
+cm58_20261116,58,Codes and cosets,Exploratory,A new explicit best-known lower bound in 58 dimensions,README.md
+cohn_bootstrap_baseline_20261117,49-96,Tables and source checks,Reference,Numerical spinless bootstrap comparisons for dimensions 49–96,README.md
+cohn_listing_20261117,1-96,Tables and source checks,Reference,"Cohn table citation check, 17 November 2026",README.md
+cohn_listing_20261128,1-96,Tables and source checks,Reference,"Cohn sphere-packing table check, 28 November 2026",README.md
+cohn_listing_20261225,1-96,Tables and source checks,Reference,Cohn’s sphere-packing tables · 25 December 2026,README.md
+combined_branches_20261115,Various,Linear and semidefinite bounds,Superseded,"Combined branch results, 15 November 2026",README.md
+common_neighbors_20261230,1-96,Linear and semidefinite bounds,Exploratory,Common-neighbor inequalities and the four-study comparison,README.md
+compact_profiles_20261212,Various,Linear and semidefinite bounds,Superseded,Compact cyclic profiles for sphere-packing upper bounds,README.md
+contact_layers_20261225,Various,Linear and semidefinite bounds,Superseded,Independent angular blocks and counts near contact,README.md
+continuous_dn_layers_9_12_20261127,9-12,Geometry and rigidity,Negative result,Sharp packings by arbitrary real translates of D8–D11 in one extra dimension,README.md
+covering_and_deep_cosets_20261115,Various,Codes and cosets,Exploratory,Stronger bounds from covering geometry and deeper compatible cosets,README.md
+coxeter_todd_7d_exterior_optimum_20261126,19,Layers and gluing,Negative result,A sharp seven-dimensional exterior theorem for Coxeter–Todd fiber packings in 19D,README.md
+coxeter_todd_pair_ternary_layers_20261125,25-28,Layers and gluing,Exploratory,Two Coxeter–Todd blocks with ternary transverse layers,README.md
+creative_sections_20261116,57 78-79,Codes and cosets,Exploratory,"Stronger explicit bounds in 57D, 78D and 79D",PROOF.md
+cross_coset55_20261116,54-56,Codes and cosets,Exploratory,"A further certified 55D improvement, and new attacks on 54D and 56D",PROOF.md
+cross_dimension_lower_20261115,Various,Multi-method searches,Exploratory,"Lower-bound research across dimensions, 15 November 2026",README.md
+curved11_14_release,11-14,Linear and semidefinite bounds,Superseded,Curved-profile certificates in dimensions 11–14,README.md
+curved15_release,15,Linear and semidefinite bounds,Superseded,15D curved-profile cyclic proof,README.md
+cyclic_lattice_20261229,1-48,Tables and source checks,Reference,Cyclic kernels and joint class constraints for lattice upper bounds,README.md
+d2_leech_23_layer_ceiling_20261127,23,Layers and gluing,Negative result,A sharp 23D layer ceiling for the $\sqrt2D_2$ Leech section,README.md
+d4-adaptive-exterior-20261130,4,Voronoi geometry,Superseded,Adaptive exterior cones in dimension 4,README.md
+d4-d5-coupled-flag-exterior-20261214,4-5,Voronoi geometry,Superseded,Full and coupled Voronoi flag bounds in dimensions four and five,README.md
+d4-full-width-exterior-20261130,4,Voronoi geometry,Superseded,Full-width exterior Voronoi volume in dimension 4,README.md
+d4-ridge-weighted-flags-20261202,4,Voronoi geometry,Superseded,4D — all actual Voronoi ridges carry a fixed volume fraction of long flags,README.md
+d4-sign-graph-credit-20261130,4,Voronoi geometry,Superseded,A sign-graph credit strengthens the unrestricted 4D bound,README.md
+d4_a3_ternary_periods_20261125,12,Layers and gluing,Exploratory,One-third-grid product lattices in dimension 12,README.md
+d4_d5_four_block_17_20261126,17,Layers and gluing,Exploratory,Four dyadic checkerboard blocks in 17D (26 November 2026),README.md
+d5-sharp-square-hinge-20261202,5,Voronoi geometry,Superseded,Sharp-square Voronoi hinges — positive 5D transfer and superexponential high-D obstruction,README.md
+d6-coupled-hinge-exterior-20261214,6,Voronoi geometry,Superseded,Coupling Voronoi hinges and full flag volume in dimension six,README.md
+d6-full-flag-exterior-20261214,6,Voronoi geometry,Superseded,A full Voronoi flag exterior bound in dimension six,README.md
+d7-sliced-flag-exterior-20261214,7,Voronoi geometry,Superseded,Sliced penultimate Voronoi flags in dimension seven,README.md
+deep_half_planar49_20261126,49,Sections and projections,Negative result,Sharp all-radii bounds for additive planar recoupling over deep 47D fibres,README.md
+deep_poles_20261229,5-7 9-23 25-48,Linear and semidefinite bounds,Exploratory,Weighted stars and the 16D taper,README.md
+degree47_release,Various,Linear and semidefinite bounds,Superseded,Degree47 radial correction release,README.md
+delaunay-hinge-5-7-20261130,5-7,Voronoi geometry,Exploratory,A Delaunay hinge bound and unrestricted packing ceilings in dimensions 5–7,README.md
+density_breakthroughs_20261113,Various,Multi-method searches,Exploratory,Search for further sphere-packing density records,README.md
+dim13_two_binary_stocks_exact_20261127,13,Layers and gluing,Negative result,Exact limit for two arbitrary translated binary stocks in 13D,README.md
+dim21_gaussian_discovery,21,Linear and semidefinite bounds,Superseded,Cyclic Gaussian profiles and deterministic export in 21D,README.md
+dim25_gaussian_discovery,25,Linear and semidefinite bounds,Superseded,Gaussian profile search and deterministic export in 25D,README.md
+dim26_gaussian_discovery,26,Linear and semidefinite bounds,Superseded,Gaussian profile search and deterministic export in 26D,README.md
+dim27_gaussian_discovery,27,Linear and semidefinite bounds,Superseded,Gaussian profile search and deterministic export in 27D,README.md
+dim28_gaussian_discovery,28,Linear and semidefinite bounds,Superseded,Gaussian profile search and deterministic export in 28D,README.md
+dim29_gaussian_discovery,29,Linear and semidefinite bounds,Superseded,Gaussian profile search and deterministic export in 29D,README.md
+dim30_gaussian_discovery,30,Linear and semidefinite bounds,Superseded,Gaussian profile search and deterministic export in 30D,README.md
+dim31_gaussian_discovery,31,Linear and semidefinite bounds,Superseded,Gaussian profile search and deterministic export in 31D,README.md
+dim32_gaussian_discovery,32,Linear and semidefinite bounds,Superseded,Gaussian profile search and deterministic export in 32D,README.md
+dim33_gaussian_discovery,33,Linear and semidefinite bounds,Superseded,Gaussian profile search and deterministic export in 33D,README.md
+dim34_gaussian_discovery,34,Linear and semidefinite bounds,Superseded,Gaussian profile search and deterministic export in 34D,README.md
+dim35_gaussian_discovery,35,Linear and semidefinite bounds,Superseded,Gaussian profile search and deterministic export in 35D,README.md
+dim36_gaussian_discovery,36,Linear and semidefinite bounds,Superseded,Gaussian profile search and deterministic export in 36D,README.md
+dim37_gaussian_discovery,37,Linear and semidefinite bounds,Superseded,Gaussian profile search and deterministic export in 37D,README.md
+dim38_gaussian_discovery,38,Linear and semidefinite bounds,Superseded,Gaussian profile search and deterministic export in 38D,README.md
+dim39_gaussian_discovery,39,Linear and semidefinite bounds,Superseded,Gaussian profile search and deterministic export in 39D,README.md
+dim4-crowding-angle-gap-20261130,4,Voronoi geometry,Exploratory,A 25th neighbour forces a substantial angular separation from the 24-cell,README.md
+dim4-opposition-volume-eight-common-20261130,4,Voronoi geometry,Exploratory,"Unrestricted 4D — orientation-free opposition volume, and a real eight-common-neighbor pressure test",README.md
+dim4-projective-parity-shape-20261130,4,Voronoi geometry,Exploratory,Extracting D4 shape from rough opposite pairing in an arbitrary 4D packing,README.md
+dim4-ridge-bridge-shear-20261130,4,Voronoi geometry,Exploratory,"Unrestricted 4D — the conditional middle-volume bridge, and eight deformed guards",README.md
+dim4-six-seed-antipodality-20261130,4,Voronoi geometry,Exploratory,Three approximate axial pairs force the near-D4 volume branch in an actual 24-neighbor core,README.md
+dim4-three-layer-volume-transfer-20261130,4,Voronoi geometry,Exploratory,Exact volume and antisymmetric transfer for a finite three-layer collar in 4D,README.md
+dim40_gaussian_discovery,40,Linear and semidefinite bounds,Superseded,Gaussian profile search and deterministic export in 40D,README.md
+dim41_gaussian_discovery,41,Linear and semidefinite bounds,Superseded,Gaussian profile search and deterministic export in 41D,README.md
+dim42_gaussian_discovery,42,Linear and semidefinite bounds,Superseded,Gaussian profile search and deterministic export in 42D,README.md
+dim43_gaussian_discovery,43,Linear and semidefinite bounds,Superseded,Gaussian profile search and deterministic export in 43D,README.md
+dim44-inverse-walk-a2-gate-20261130,44,Linear and semidefinite bounds,Negative result,44D lattice — inverse-walk scalar candidates and an exact contact-plane sign obstruction,README.md
+dim44-joint-reciprocal-plane-obstruction,44,Linear and semidefinite bounds,Negative result,44D lattice-only — exact joint reciprocal plane does not release the needed 1%,README.md
+dim44-native-forward-bank-obstruction-20261130,44,Linear and semidefinite bounds,Negative result,44D lattice — a common three-radius obstruction to forward transport and a joint native-bank refit,README.md
+dim44-parity-poisson-20261130,44,Linear and semidefinite bounds,Negative result,"44D lattice only — parity Poisson, exact moment bottleneck, and a jointly refit line test",README.md
+dim48-reciprocal-rank-debit-20261202,48,Linear and semidefinite bounds,Exploratory,48D unrestricted — explicit reciprocal-rank debit without changing the audited certificate,README.md
+dim5-d5-donor-discharge-20261130,5,Voronoi geometry,Exploratory,Exact two-cell compensation beside a completely plugged $D_5$ root star,README.md
+dim5-d5-local-voronoi-20261130,5,Voronoi geometry,Exploratory,5D exact D5-star lower-volume cell and cross-cell isolation,README.md
+dim5_guarded_discovery,5,Linear and semidefinite bounds,Superseded,5D discovery and exact export companion,README.md
+dim5_lens_discovery,5,Linear and semidefinite bounds,Superseded,Five-dimensional lens discovery companion,README.md
+dim5_spherical_lens_discovery,5,Linear and semidefinite bounds,Superseded,Five-dimensional spherical-lens discovery companion,README.md
+dim6_discovery,6,Linear and semidefinite bounds,Superseded,Six-dimensional discovery and export,README.md
+dim6_patch5_discovery,6,Linear and semidefinite bounds,Superseded,Search and export of the fifth 6D patch,README.md
+dim6_refinement_discovery,6,Linear and semidefinite bounds,Superseded,Discovery and exact provenance for the improved 6D certificate,README.md
+dim7_discovery,7,Linear and semidefinite bounds,Superseded,7D discovery and exact export companion,README.md
+e6_mixed_discriminant_18_20261127,18,Geometry and rigidity,Exploratory,A mixed-discriminant alphabet in dimension 18,README.md
+e7_37_section_20261123,37,Sections and projections,Exploratory,A 37D hyperplane section of the coupled E7 lattice,README.md
+e7_9_planar_bravais_20261127,9,Geometry and rigidity,Negative result,A sharp 9D bound for complete E7 fibers on a planar lattice,README.md
+e7_a11_39_20261229,39,Codes and cosets,Exploratory,Two searches for a strict density gain in dimension 39,README.md
+e7_a5_twobank33_20261125,33,Layers and gluing,Exploratory,33 dimensions — two A5 banks over four E7 factors,README.md
+e7_a6_twobank34_20261125,34,Layers and gluing,Exploratory,34-dimensional two-bank A6/E7 periodic packing,README.md
+e7_d4_39_odd_girth_20261126,39,Layers and gluing,Exploratory,39D E7–D4 extension — two exact odd-cycle gates,README.md
+e7_d6_lattice34_20261125,33-34,Layers and gluing,Exploratory,34D lattice from D6 and four E7 blocks. primitive 33D section,README.md
+e7_d6_nonradical_lift35_20261125,35,Layers and gluing,Exploratory,35-dimensional nonradical D6/E7 lift,README.md
+e7_double14_halfphase_20261126,14,Geometry and rigidity,Negative result,A sharp half-period motif bound for two scaled E7 blocks in dimension 14,README.md
+e7_fcc39_20261229,39,Layers and gluing,Exploratory,A face-centered cubic lift of five E7 blocks in dimension 39,README.md
+e7_four_block_root_barrier_20261205,35-39,Geometry and rigidity,Negative result,A run at 35–39D — a root-clique barrier for four E7 blocks,README.md
+e7_half_radical39_20261123,39,Layers and gluing,Negative result,A quantitative 39D obstruction for the five-E7 carrier,README.md
+e7_halfdual_palette21_20261127,21,Layers and gluing,Exploratory,21D — all half-dual phases over the isotropic E7³ period,README.md
+e7_hermitian35_20261123,35,Layers and gluing,Exploratory,Four sphere-packing constructions from five-block E7 Hermitian glue,README.md
+e7_lattice38_20261123,38,Sections and projections,Exploratory,A 38-dimensional lattice packing of center density $8\sqrt2$,README.md
+e7_periodic38_20261123,38,Layers and gluing,Exploratory,A 38-dimensional periodic packing from the E7 Hermitian glue,README.md
+e7_radical_normal_geometries_3638_20261127,36-38,Sections and projections,Exploratory,Full radical E7 layers in dimensions 36–38 — exact sharp cap and alternate phase geometries,README.md
+e7_triangular38_20261212,38,Layers and gluing,Exploratory,A triangular lift in 38 dimensions,README.md
+e8_checksums_and_harmonic_normals_20261127,40,Geometry and rigidity,Negative result,"Five E8 periods in 40D — sharp checksum fibres, and small-normal harmonic obstructions in 46–47D",README.md
+edge_triangles_20261230,46-93,Linear and semidefinite bounds,Superseded,Triangles sharing an edge in arbitrary sphere packings,README.md
+exceptional40_actual_dual_distances_20261127,40,Sections and projections,Negative result,Actual-distance optimum of all dual-coset motifs on the exceptional 40D carrier,README.md
+exceptional_torus_40_42_20261126,40-42,Sections and projections,Exploratory,Wrapped antipode anticodes on the exceptional normal sections in 40–42D,README.md
+extended_pair46_release,46,Linear and semidefinite bounds,Superseded,46D extended-pair release,README.md
+external_comparison85_90_20261117,85-90,Tables and source checks,Reference,External comparisons for the 85–90D packing improvements,README.md
+fcc_four_optical_colors_15_20261127,15,Geometry and rigidity,Exploratory,Four optical colors over FCC in dimension 15,README.md
+gamma72_68d_actual_contacts_20261127,68,Codes and cosets,Negative result,Actual Leech contacts rule out densifying the benchmark 68D motif by adding canonical phases,README.md
+gamma72_71_local_optimality_20261126,71,Codes and cosets,Negative result,An actual local optimality certificate for the 71-dimensional two-coset packing of Γ72,README.md
+gamma72_depth6_20261122,73-78,Codes and cosets,Exploratory,Six explicit Γ72 lattice density improvements (73–78D),README.md
+gamma72_leech_layers_20261122,73-78,Codes and cosets,Exploratory,Explicit lattices from Γ72 in dimensions 73–78,README.md
+gamma72_phase_graph_20261126,77-78,Codes and cosets,Negative result,Integral Γ72 phases — a sharp obstruction in 77–78D and new equidense lattices,README.md
+gamma72_root_tilt_20261122,77-79,Codes and cosets,Exploratory,Half-root tilts of Γ72–D4 in dimensions 77–79,README.md
+gamma72_tilted_d4_20261122,77-78,Codes and cosets,Exploratory,Tilted 77D and 78D lattice packings,README.md
+gamma96_fourleech_motif96_20261123,96,Codes and cosets,Negative result,Exact global exclusion for arbitrary integral four-Leech motifs retaining Γ72,README.md
+gaussian21_release,21,Linear and semidefinite bounds,Superseded,21D Gaussian refinement release checks,README.md
+gaussian22_23_discovery,22-23,Linear and semidefinite bounds,Superseded,Portable discovery and exact export for dimensions 22 and 23,README.md
+gaussian_22_27_release,22-23 26-27,Linear and semidefinite bounds,Superseded,"Release verification — 22D, 23D, 26D and 27D",README.md
+gaussian_midrange_release,Various,Linear and semidefinite bounds,Superseded,Frozen evidence for the midrange Gaussian profiles,README.md
+gaussian_remaining_release,29-31 33 35 37,Linear and semidefinite bounds,Superseded,"Remaining midrange release — 29, 30, 31, 33, 35 and 37D",README.md
+hamming_d4_17_deep_hole_20261126,17,Geometry and rigidity,Exploratory,17D — the Hamming–$D_4$ deep-hole stagger gate,README.md
+harada51_shadow_fixed_slice_20261126,51,Sections and projections,Exploratory,Harada's 51D lattice — a different density tie and exact barriers for arbitrary sheets,README.md
+highrange_search,Various,Linear and semidefinite bounds,Exploratory,High-dimensional search diagnostics,README.md
+julin13_rigidity_20261126,13,Geometry and rigidity,Negative result,Local rigidity of a specified 13D Julin packing,README.md
+julin_halfgrid11_20261125,11,Geometry and rigidity,Exploratory,A half-grid extension test for the 11D Steiner packing,README.md
+k12_e7_nonperiodic_20261212,19,Layers and gluing,Negative result,A local obstruction for 19D Coxeter–Todd layers on E7,README.md
+k12_e7_period2_19_20261127,19,Layers and gluing,Negative result,A spectral bound for 19D Coxeter–Todd / E7 colored stacks,README.md
+kummer26_20261225,26,Tables and source checks,Reference,Exact check of Kummer’s eight translates in dimension 26,README.md
+l80_a2_section_20261122,81-83,Sections and projections,Exploratory,An A2 restriction of the 83D Bachoc–Nebe extension,README.md
+larger_decreases_20261115,Various,Linear and semidefinite bounds,Superseded,"Larger decreases, 15 November 2026",README.md
+lattice50_independent_20261117,50,Linear and semidefinite bounds,Superseded,Independent check of the November lattice certificate in dimension 50,README.md
+lattice_lower_49_96_20261122,49-96,Tables and source checks,Reference,Source notes for the 49–96D lattice catalog,SOURCE_NOTES.md
+lattice_lower_bounds_1_48_20261122,1-48,Tables and source checks,Reference,Lattice constructions and comparison arithmetic through dimension 48,.
+lattice_registry_reconciliation_20261117,Various,Tables and source checks,Reference,Machine-readable lattice registry reconciliation,README.md
+leech22_anticode_20261126,22,Layers and gluing,Exploratory,The 22-dimensional Conway–Sloane projection — scope and exact limits,README.md
+leech_18d_motifs_20261126,18,Layers and gluing,Exploratory,18D — two exact Leech-section motifs and the missing seventh layer,README.md
+leech_23d_index_two_carriers_20261125,23,Layers and gluing,Negative result,23D Leech carrier synthesis and strict local rigidity,README.md
+leech_23d_projection_optimality_20261125,23,Layers and gluing,Negative result,"23D sphere packing, round 68 — optimality and periodic equality in the single norm-six Leech projection",README.md
+leech_23d_three_site_motif_20261125,23,Layers and gluing,Exploratory,A three-site nonlattice motif in 23 dimensions,README.md
+leech_23d_twist_word_20261126,23,Layers and gluing,Exploratory,Continuous 23-dimensional layer packings on the 72 glue classes,README.md
+leech_fixed35_phases18_20261127,18,Layers and gluing,Exploratory,Exact 18D antipode stock from the rank-six Leech fixed lattice,README.md
+leech_index2_binary_layers27_20261125,27,Layers and gluing,Exploratory,Index-two Leech layers with binary shifts in dimension 27 — a family ceiling,README.md
+leech_mixed_half_period48_20261123,48,Layers and gluing,Negative result,A density gap for mixed 24D half-period factors in 48D,README.md
+leech_norm6_interface27_20261125,27,Layers and gluing,Exploratory,Deep ternary phases of a norm-six Leech interface in dimension 27,README.md
+leech_order3_equality48_20261123,48,Layers and gluing,Negative result,Ternary phases cannot attain the 48D one-Leech-period optimum,README.md
+leech_product_periods_48_72_20261123,48 72,Layers and gluing,Negative result,Exact 48D and 72D optima for Leech product periods,README.md
+leech_scalar_shear48_20261123,48,Layers and gluing,Negative result,Exact optimum for scalar-sheared Leech product periods in 48 dimensions,README.md
+leech_single_period_20261123,Various,Layers and gluing,Exploratory,Exact projected packing bounds with one Leech period,README.md
+leech_ternary_interfaces27_20261125,27,Layers and gluing,Exploratory,"Two ternary Leech interfaces in dimension 27, and a different interface with a deep triangle",README.md
+leterrier54_dual_normal_20261126,54,Codes and cosets,Negative result,The scaled dual of Leterrier’s 54-dimensional lattice and consequences for 53-dimensional sections,README.md
+leterrier54_four_cusps_20261127,54,Codes and cosets,Negative result,Four cusps constrain 54D Mordell–Weil glue beyond integral lattices,README.md
+leterrier55_quarter_slip_20261127,55,Codes and cosets,Negative result,55D — a noncollinear shear gate and exact blockers on four root orbits,README.md
+literature57_58_20261117,57-58,Tables and source checks,Reference,57D/58D numerical literature comparator extraction,README.md
+log_count16_discovery,16,Linear and semidefinite bounds,Superseded,Portable 16D discovery and exact-export companion,README.md
+log_count16_release,16,Linear and semidefinite bounds,Superseded,Dimension 16 log-hinge and positive-width count release,README.md
+log_hinge10_reconstruction_20261112,10,Linear and semidefinite bounds,Superseded,10D reconstruction discovery and exact export,README.md
+low_dimensional_search_20261229,Various,Multi-method searches,Exploratory,"Low-dimensional sphere packings, 29 December 2026",README.md
+lower_bound_followup_20261122,19-32,Multi-method searches,Exploratory,Lower-bound search follow-up in dimensions 19–32,README.md
+lower_bound_return_20261115,Various,Multi-method searches,Exploratory,"Lower-bound return, 15 November 2026",README.md
+lower_bound_search_20261114,Various,Multi-method searches,Exploratory,Search inputs for the November lower-bound campaign,.
+lower_bounds_1_96_20261122,1-96,Tables and source checks,Reference,Source catalog and verifier for occupied fractions in dimensions 1–96,.
+mixed_eisenstein_qr_lifts_12_19_20261127,12 19,Geometry and rigidity,Exploratory,Mixed Eisenstein phases in 12D and a real rounding barrier for QR layers in 19D,README.md
+mixed_neighbors39_20261229,39,Layers and gluing,Exploratory,Mixed neighbors and the limits of A5 and A11 layer designs,README.md
+mw104_section_search_20261205,92-96,Sections and projections,Exploratory,Explicit MW104 parent and a five-dimension section search,README.md
+mw56_depth8_split_20261128,57-59,Codes and cosets,Exploratory,Three explicit MW56 cyclic-phase lattices in 57–59 dimensions,README.md
+mw56_projection55_20261116,55,Sections and projections,Exploratory,MW56 projections against the full Leterrier55 target,PROOF.md
+mw56_single_cusp_20261126,57-58,Codes and cosets,Negative result,MW56 — full one-cusp fibers cannot improve 57D or 58D,README.md
+mw64_height14_tilt_20261205,65-66,Codes and cosets,Exploratory,Stronger MW64 lattice packings in dimensions 65 and 66,README.md
+mw64_jet_parity_20261204,64,Codes and cosets,Exploratory,MW64 — an exact 64-dimensional lattice packing with centre density 2^26,README.md
+mw64_parity_20261212,Various,Sections and projections,Exploratory,Six lattice sections and a square grid over MW64,README.md
+mw64_rhombus66_20261205,66,Codes and cosets,Exploratory,A denser 66D sphere packing from MW64 rhombus clusters,README.md
+mw80_half_coset_81_20261123,81,Codes and cosets,Exploratory,81-dimensional Mordell–Weil half-phase lattice,README.md
+mw80_tilt_20261212,81-82,Codes and cosets,Exploratory,A displaced Mordell–Weil layer in 81 and 82 dimensions,README.md
+mw92_87d_six_bank_20261129,87,Sections and projections,Exploratory,Six translated MW92 sections in 87 dimensions,README.md
+mw92_96_9sheet_20261127,96,Codes and cosets,Exploratory,Nine colours over an optimal D4 period — conditional 96D gain and unconditional tie,README.md
+mw92_96_equal_cover_20261122,96,Codes and cosets,Exploratory,"Refined 96D lattice bound from 3, 7, and 17 covering centres",README.md
+mw92_96_periodic12_20261124,96,Codes and cosets,Exploratory,96D periodic packing from an MW92 half phase and twelve colors,README.md
+mw92_96_refined_tail_20261125,96,Codes and cosets,Exploratory,An exact metric/color refinement of the 96D twelve-color MW92 packing,README.md
+mw92_cfr_taylor13_20261123,96,Codes and cosets,Exploratory,Exact higher-order covering refinements for MW92,README.md
+mw92_cross_phase_cover95_20261128,95,Codes and cosets,Exploratory,95D — merging unequal-radius balls across MW92 phases,README.md
+mw92_cusp_d4_20261122,96,Codes and cosets,Exploratory,A 96D lattice from MW92 additive reduction and D4,README.md
+mw92_cusp_d4_family_optimum_20261124,93-96,Codes and cosets,Exploratory,Optimal fixed-MW92 cusp graph lattices. nonlinear cusp graphs reduce to 4D packing,README.md
+mw92_cyclic_93_96_20261128,93-96,Codes and cosets,Exploratory,Four explicit Mordell–Weil lattice packings in 93–96 dimensions,README.md
+mw92_derivative_lines_96d_20261124,96,Codes and cosets,Negative result,Five cusp polynomials rule out the proposed 96D second-jet lift,README.md
+mw92_disphenoid_20261225,89,Sections and projections,Exploratory,A disphenoid of MW92 dual vectors gives a denser 89D lattice section,README.md
+mw92_dual_20261212,86-89,Sections and projections,Exploratory,Sections and projections of MW92 in 86–89 dimensions,README.md
+mw92_e8_tube94_20261128,94,Codes and cosets,Exploratory,An eight-dimensional tube cover improves the 94D MW92 lattice packing,README.md
+mw92_eisenstein96_20261128,96,Codes and cosets,Exploratory,A coupled Eisenstein tail improves the 96D lattice packing,README.md
+mw92_eisenstein_repair95_20261126,95,Codes and cosets,Exploratory,A repaired Eisenstein shear in dimension 95,README.md
+mw92_extensions_20261122,93-96,Codes and cosets,Exploratory,MW92 extensions in dimensions 93–96,README.md
+mw92_five_cluster95_20261128,95,Codes and cosets,Exploratory,A five-site parent cluster improves the 95D MW92 lattice bound,README.md
+mw92_flags9495_verified_20261117,94-95,Codes and cosets,Exploratory,94–95D — anisotropic torus-offset flags with parity-weighted root chains,README.md
+mw92_nine_cluster95_20261128,95,Codes and cosets,Exploratory,A nine-site MW92 simplex improves the 95D lattice packing,README.md
+mw92_order3_dichotomy_20261122,93-96,Codes and cosets,Exploratory,MW92 order-three dichotomy — lattice lower bounds in 94–96D,README.md
+mw92_paired_cover_9495_20261126,94-95,Codes and cosets,Exploratory,Equal-ball covering repairs for MW92 lattice packings in 94D and 95D,README.md
+mw92_sections_20261115,Various,Sections and projections,Exploratory,New best-known lower bounds in six previously missing dimensions,README.md
+mw92_sharper_e8_cover_9495_20261128,94-95,Codes and cosets,Exploratory,A sharper certified rank-eight cover improves the 94D and 95D MW92 lattices,README.md
+mw92_small_simplexes_20261122,86-87,Sections and projections,Exploratory,MW92 projected-simplex packings in 86D and 87D,README.md
+mw92_triangles_20261225,87,Sections and projections,Exploratory,Two triangles of MW92 dual vectors give a denser 87D packing,README.md
+mw92_two_cusp_96d_20261124,96,Codes and cosets,Exploratory,Two-cusp full-fibre MW92 lifts in 96 dimensions,README.md
+mw92_weighted_shears96_20261128,96,Codes and cosets,Exploratory,A weighted shear selection improves the 96D lattice bound,README.md
+natural_upper_20261230,1-96,Linear and semidefinite bounds,Exploratory,"Exterior volume, profiles, lines and joint classes in two packing classes",README.md
+ne64_59_effective_resistance_20261127,59,Layers and gluing,Exploratory,Effective-resistance formulation of six Ne64 sheets in 59D,README.md
+ne64_dual_matching59_20261123,59,Layers and gluing,Exploratory,A six-translate 59-dimensional sphere packing from a matched Ne64 normal,README.md
+nested_counts_37_20261225,37,Linear and semidefinite bounds,Superseded,A 37D upper bound from nine neighbor counts,README.md
+nonisometric_packing_atlas,Various,Multi-method searches,Reference,Non-isometric packings at established densities,README.md
+nonminimal_sections_20261116,Various,Sections and projections,Exploratory,Non-minimum-basis section screen — 16 November 2026,README.md
+novel_routes_20261113,Various,Multi-method searches,Exploratory,Certified sphere-packing constructions beyond 36 dimensions,README.md
+oblique_periods_and_witt_20261229,10-11,Geometry and rigidity,Exploratory,Oblique periods in 10D and alternative Witt runs in 11D,README.md
+odd_leech_product48_20261123,48,Layers and gluing,Negative result,Exact 48D optimum for orthogonal odd-Leech half-period products,README.md
+order_three_tori_48_72_20261123,48 72,Layers and gluing,Exploratory,Ternary phase depth bounds for extremal even unimodular 48D and 72D lattices,README.md
+origin16_20261229,16,Linear and semidefinite bounds,Superseded,A stronger unrestricted sphere-packing bound in 16D,README.md
+origin_slack,Various,Linear and semidefinite bounds,Exploratory,Origin-coordinate slack research,README.md
+p48_dual_phase_ceilings_45_47_20261127,45-47,Sections and projections,Exploratory,Actual phase distances for three small normals of extremal 48D lattices,README.md
+p48_gamma72_metric_and_equality_20261123,48 72,Geometry and rigidity,Exploratory,Quantitative shape rigidity and a half-period equality classification,README.md
+p48_quarter_depth_20261127,48,Sections and projections,Exploratory,The quarter-period depth bound for extremal 48-dimensional lattices,README.md
+p48_rank1_neighbors47_20261127,47,Sections and projections,Negative result,47D — complete projection-phase ceilings for five further normal lengths,README.md
+p48n_hurwitz_20261122,51-52,Sections and projections,Exploratory,Explicit quaternionic lattice packings in dimensions 51–53,README.md
+p48n_radical_clique_20261127,44,Sections and projections,Negative result,A forbidden six-clique in one 44D radical enlargement of P48n,README.md
+p48p_k9_actual_39_20261126,39,Sections and projections,Exploratory,The runner-up over the 39-dimensional section,README.md
+p48p_k9_section_sweep_20261205,40-42 44-45 47,Sections and projections,Exploratory,"Actual-distance search in 40–42D, 44–45D and 47D",README.md
+packing78_verified_20261117,78,Codes and cosets,Exploratory,Three-fiber Mordell–Weil packing in dimension 78,README.md
+packing81_verified_20261117,81,Codes and cosets,Exploratory,Verified 81-dimensional binary-coset extension of a Bachoc-Nebe lattice,README.md
+packing82_verified_20261117,82,Codes and cosets,Exploratory,Verified 82D mixed-depth binary-coset gluing,README.md
+packing83_85_deep_verified_20261117,82-85,Codes and cosets,Exploratory,Verified 82D all-deep binary-plane A2 gluing,README.md
+packing83_verified_20261117,83,Codes and cosets,Exploratory,Verified 83D mixed-depth binary-coset gluing,README.md
+packing_alternatives_20261230,39 86-89,Multi-method searches,Exploratory,Alternative level sets in 39D and mixed normals in 86–89D,README.md
+packing_binary57_58_20261117,57-58,Codes and cosets,Exploratory,Verified binary complex-multiplication extensions in dimensions 57 and 58,README.md
+packing_outlook_20261230,1-96,Tables and source checks,Reference,"Construction priorities, nested sections and exact limits on layer changes",README.md
+packing_release8590_20261117,85-90,Codes and cosets,Exploratory,"Six audited packing improvements, 85–90 dimensions",README.md
+packing_search_20261230,20-21 44-46 49-52 68-71 78 83 86-89,Multi-method searches,Exploratory,"Projection bounds, shift searches and the 78D phase graph",README.md
+paley11_joint_reconstruction_20261124,11,Layers and gluing,Exploratory,11D packing ties — coordinated reconstruction and free slides,README.md
+paley11_nonbinary_tie_20261124,11,Layers and gluing,Exploratory,An 11D 72-site packing with a nonbinary phase,README.md
+paley11_primitive_supercells_20261124,11,Layers and gluing,Exploratory,Two 11-dimensional packings tying the known center density with larger primitive cells,README.md
+partial_layers_39_20261229,39,Layers and gluing,Exploratory,Partial layers over E7 blocks in dimension 39,README.md
+pentacode_fixed_stack_20261125,11,Layers and gluing,Negative result,Exact limit for translated whole $P_{10c}$ layers in 11D,README.md
+priority_resolution_20261115,Various,Tables and source checks,Reference,"Resolved comparisons and further lower bounds, 15 November 2026",README.md
+qr18_independent_bank_motion_20261126,18,Layers and gluing,Exploratory,Continuous independent motion of both QR18 banks at squared minimum 24,README.md
+qr18_layer_cover_20261126,18,Layers and gluing,Negative result,The 18D quadratic-residue stock cannot be promoted by merely translating its complete layers,README.md
+quartic84_borel_obstructions_20261124,84,Layers and gluing,Negative result,Exact low-norm obstructions for the quartic p43 84D glues,README.md
+quaternary_29_30_20261122,29-30,Layers and gluing,Exploratory,Quaternary-code lattice packings in 29 and 30 dimensions,README.md
+quaternary_extensions_20261122,29-31,Layers and gluing,Exploratory,Lattice and periodic packing searches in 29–31 dimensions,README.md
+radial_degree31_saturation,Various,Linear and semidefinite bounds,Exploratory,Rigorous radial and joint saturation bounds in dimensions 46 and 47,README.md
+radial_enrichment_20261114,Various,Linear and semidefinite bounds,Superseded,Radial enrichment — 14 November 2026,README.md
+radical_twins44_norm12_55_20261127,44 55,Sections and projections,Exploratory,Two quantified construction routes — 44D radical twins and 55D norm-12 slips,README.md
+range48_96_20261115,48-96,Sections and projections,Exploratory,Lower bounds in every dimension 48D–96D,README.md
+range_applicability,Various,Tables and source checks,Reference,"Range applicability — verified, noncompetitive diagnostics",README.md
+recover51_power6_20261117,51,Linear and semidefinite bounds,Superseded,Fresh 51D compact-kernel reconstruction,README.md
+recover52_power6_20261117,52,Linear and semidefinite bounds,Superseded,Fresh 52D compact-profile research,README.md
+remaining_gaps_20261116,Various,Multi-method searches,Exploratory,Continuation on the nine dimensions without a new lower-bound record,PROOF.md
+scoped_density_obstructions_20261123,Various,Multi-method searches,Exploratory,Layer obstructions and exact density comparisons,README.md
+scoped_density_obstructions_round14_20261123,Various,Multi-method searches,Exploratory,"Binary layers, continuous translations and exceptional sections · Round 14",README.md
+scoped_density_obstructions_round15_20261123,Various,Multi-method searches,Exploratory,"Quarter periods, ternary E6 layers and Craig lattices · Round 15",README.md
+scoped_density_obstructions_round16_20261124,Various,Multi-method searches,Exploratory,"Vertical radicals, golden layers and Mordell–Weil phases · Round 16",README.md
+scoped_density_round17_20261124,Various,Multi-method searches,Exploratory,Prime phases and real covering · Round 17,.
+scoped_density_round18_20261124,Various,Multi-method searches,Exploratory,Exact improvements within fixed families · Round 18,README.md
+scoped_density_round19_20261124,Various,Multi-method searches,Exploratory,Exact limits for restricted packing families · Round 19,README.md
+scoped_density_round20_20261124,Various,Multi-method searches,Exploratory,"Weighted packets, torsion and determinant bounds · Round 20",README.md
+scoped_density_round21_20261124,Various,Multi-method searches,Exploratory,Marked packets and cyclic torsion · Round 21,README.md
+scoped_density_round22_20261124,Various,Multi-method searches,Exploratory,Period caps and paired E8 layers · Round 22,README.md
+scoped_density_round23_20261124,Various,Multi-method searches,Exploratory,Aperiodic constructions · Round 23,README.md
+scoped_density_round24_20261124,Various,Multi-method searches,Exploratory,Five A2 blocks and layer constructions · Round 24,README.md
+shortened_golay_h18_cover_20261126,18,Geometry and rigidity,Negative result,Exact covering radius of the shortened Golay–D18 carrier,README.md
+signed_profile9_reconstruction,9,Multi-method searches,Exploratory,Signed-profile 9D discovery checkpoint,README.md
+simplex_normals_20261116,86-89,Sections and projections,Exploratory,Correlated dual normals improve 86D–89D,PROOF.md
+solid_cyclic,Various,Linear and semidefinite bounds,Exploratory,Solid-harmonic cyclic packing-density certificates,README.md
+sphere151_gamma72_covering_and_79_tail_20261127,79,Codes and cosets,Exploratory,Γ72 covering and the 79D two-level normal-lattice gate,README.md
+sphere152_kt_rounding_best_d4_20261127,16 22,Geometry and rigidity,Exploratory,"Quantitative rounding of Coxeter–Todd deep shifts, with applications in 22D and 16D",README.md
+sphere153_e6dual_nonlinear78_20261127,78,Codes and cosets,Negative result,The 78D scaled dual-$E_6$ carrier — nonlinear full-stock and period-two obstructions,README.md
+sphere153_gamma72_d4_rank3_template_20261127,79,Codes and cosets,Negative result,"A 79D obstruction for the full scaled-D4, index-four, rank-three normal template",README.md
+sphere154_vardy28_planar_sharp_20261127,30,Layers and gluing,Negative result,Sharp 30D planar extension of the fixed Vardy 28D two-bank carrier,README.md
+sphere155_barnes_fixed_plane_nonadditive_77d_20261127,77,Codes and cosets,Negative result,The new 64-phase Barnes plane cannot beat the 77D density with complete D4 layers,README.md
+sphere156_witt_weighted_normal_and_saturated_20261127,14,Geometry and rigidity,Negative result,Sharp 14D two-bank bound with arbitrary planar normals,README.md
+sphere157_quaternionic_sections_rankin_20261127,51 53,Sections and projections,Negative result,Bare cross-sections cannot improve by keeping a mixed quaternionic tail,README.md
+sphere158_ct24_palette_rigidity_20261127,Various,Geometry and rigidity,Negative result,Rigidity of large ternary Coxeter–Todd layers,README.md
+sphere159_39d_even_normal_optimality_20261127,39,Sections and projections,Negative result,Addendum — exact determinant floor for every rank-nine even integral normal,README.md
+sphere16_two_level,Various,Geometry and rigidity,Exploratory,Large exact metric chambers around extremal Type II lattices,README.md
+ternary_sum_hyperplane_18_26_20261127,18 26,Layers and gluing,Exploratory,Ternary sum-hyperplane periods in 18D and 26D,README.md
+tetrahedral_aggregate,22,Linear and semidefinite bounds,Exploratory,Verified tetrahedral aggregate inequalities in dimension 22,README.md
+tilted55_20261116,55,Codes and cosets,Exploratory,A certified tilted 55D lattice and a correction to the previous audit,PROOF.md
+two_shells_20261225,9-23 25-96,Linear and semidefinite bounds,Superseded,Unrestricted upper bounds in 84 dimensions,README.md
+uneven_layers55_20261122,55,Codes and cosets,Exploratory,A three-layer packing in dimension 55,README.md
+vardy27_puncture_planar_20261127,27,Layers and gluing,Negative result,A 27-dimensional obstruction to flattening the Vardy binary stocks,README.md
+vardy28_stack29_20261122,29,Layers and gluing,Exploratory,A 29-dimensional nonlattice packing of center density 1,README.md
+vardy30_shear31_20261123,31,Layers and gluing,Exploratory,An order-four shear packing in 31 dimensions,README.md
+variable_poles_20261228,5-7 9-23 25-48,Linear and semidefinite bounds,Exploratory,Unrestricted upper bounds through 48D,README.md
+vertex_transfer_20261225,Various,Voronoi geometry,Exploratory,Transferring Voronoi flag volume across a Delaunay simplex,README.md
+voronoi_exterior_4_7_20261130,4-7,Voronoi geometry,Exploratory,Sphere-packing upper bounds in dimensions 4–7 — recovering exterior Voronoi volume,README.md
+voronoi_flags_6_7_20261202,6-7,Voronoi geometry,Exploratory,Voronoi flag exterior fractions in dimensions 6 and 7,README.md
+weighted_lines_20261230,1-96,Linear and semidefinite bounds,Exploratory,Matrix harmonic coefficients and joint class constraints,README.md
+weighted_stars_20261225,Various,Linear and semidefinite bounds,Superseded,Weighted near neighbors and unrestricted sphere packing,README.md
+wide_stars_20261228,5-7 9-23 25-48,Linear and semidefinite bounds,Exploratory,Wider weighted neighborhoods for unrestricted sphere packings,README.md
+witt11_phase_slip_20261127,9-11 21-22,Geometry and rigidity,Exploratory,"Two exact tests of real, not just quantized, packing constructions",README.md
+witt_and_perfect_banks_20261127,14 16-18,Geometry and rigidity,Exploratory,What whole horizontal stocks can do in dimensions 16–18,README.md
+witt_slabs_and_glides_20261229,11-16,Geometry and rigidity,Exploratory,Equal-density variants and limits of layered sphere packings in 11–16D,README.md
+witt_transverse_20261229,11,Geometry and rigidity,Exploratory,Transverse changes to the 11D Witt packing,README.md

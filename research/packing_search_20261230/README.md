@@ -1,52 +1,48 @@
-# Поиск прироста плотности больше 1% в 1–96D
+# Searching for gains above 1% in dimensions 1–96
 
-30 декабря 2026 года. **Новой более плотной упаковки в этом поиске нет.** Сравнения сделаны с [общей хронологией](../../records/chronology.csv) и [решёточной таблицей](../../records/lattice-lower.csv) на версии 6d671bb. Выигрыш измеряется отношением плотностей в одной размерности. В вычислениях по их квадратам порог равен $10201/10000$.
+30 December 2026 · [Original research log](https://github.com/alexlegeartis/SpherePackings/blob/9eb9ca66d7c6a0ad017e519c9a32eb2ab6613f1c/research/packing_search_20261230/README.md) · [Research catalog](../CATALOG.md) · [Current bounds](../../BOUNDS.md)
 
-| Где искали | Итог | Область вывода |
-|---|---|---|
-| 78D | [Доля занятых мест не превосходит 9/13](E6.md), плотность не выше 12/13 действующей | Полные слои $\Gamma_{72}$ на масштабированной $E_6^*$, целые фазы и их малые возмущения, любые пропуски и периоды |
-| 1–96D | [1005 из 4560 переходов](screen.csv) отпадают по одной оценке объёма | Гарантия по диаметру симплекса из $k+1$ слоёв в коразмерности $k$ |
-| 20–21D, 44–46D, 68–71D | [Достигнут потолок формулы](PROJECTIONS.md) при проекциях из 24D, 48D и 72D соответственно | Указанные чётные унимодулярные родители, аффинно независимые метки |
-| 86–89D | [Лучшие отношения равны 1](replay.txt) | Восемь орбит MW92, для 86–87D с дополнительными ограничениями на произведения |
-| 86–87D из 90–91D | [Нет пятёрок на +1%](sections.txt) | Проекции тех же восьми орбит на сечения |
-| 83D | [30 наборов сдвигов и их окрестности](layers.txt) исключены при указанных ниже ограничениях на нормальные рёбра | Тетраэдры над MW80 |
-| 49–52D | [5048 наборов коэффициентов](layers.txt) не проходят первое условие | Одна общая дробная комбинация пяти известных сдвигов $P_{48n}$ и её окрестность |
+This search found no denser packing. The benchmarks are the [general chronology](../../records/chronology.csv) and [lattice table](../../records/lattice-lower.csv) at 6d671bb. The target ratio of squared densities in one dimension is above $10201/10000$.
 
-**Для статьи** наиболее содержателен [результат в 78D](E6.md). Он закрывает вопрос о периоде три и всех более длинных периодах в этой модели. Для включения в статью полезно отдельно проверить доказательство и исходные леммы о графе фаз. Здесь не устанавливаются мировой приоритет или оптимальность какой-либо из упаковок среди произвольных упаковок.
+| Dimensions | Result and scope |
+|---|---|
+| 78 | [Occupancy at most 9/13](E6.md) and density at most 12/13 of the reference for full $\Gamma_{72}$ layers on scaled $E_6^*$ with integral phases or small perturbations, for arbitrary omissions and periods |
+| 1–96 | [Volume screen](screen.csv) excludes 1,005 of 4,560 transitions for the simplex diameter guarantee in codimension $k$ with $k+1$ layers |
+| 20–21, 44–46, 68–71 | [Formula ceiling](PROJECTIONS.md) reached from the specified even unimodular parents of dimensions 24, 48 and 72 with affinely independent labels |
+| 86–89 | [Best ratio one](replay.txt) within eight MW92 orbits, with extra product restrictions in 86–87D |
+| 86–87 from 90–91 | [No 1% gain](sections.txt) from the tested projections of those orbits onto sections |
+| 83 | [Thirty shift triples](layers.txt) and neighborhoods excluded under the edge restrictions below |
+| 49–52 | [5,048 coefficient tuples](layers.txt) fail the first test for a common shift formed from five known shifts |
 
-**Для продолжения поиска** я бы перенёс основной расчёт в 39D. В [первой схеме с $E_7^4+A_{11}$](../mixed_neighbors39_20261229/A11.md) цель для прироста больше 1% составляет 5814 мест при прежних масштабах. Верхняя оценка 7080 пока допускает такой результат. Нужен одновременный выбор занятых мест и раскраски. В 86–89D имеет смысл искать новые орбиты в [указанных границах](PROJECTIONS.md) или проверять фактические расстояния между слоями. Увеличение периода на прежней $E_6^*$ в 78D можно снять с очереди.
+The [39D model](../mixed_neighbors39_20261229/A11.md) needs 5,814 occupied sites at the given scales. The later [level test](../packing_alternatives_20261230/LEVELS.md) tightens its ceiling from 7,080 to 6,977. See the [expanded orbit search](../packing_alternatives_20261230/MW.md) for 86–89D.
 
-## 83D. Что дали свободные сдвиги
+## Free shifts in 83D
 
-В [конечной модели из обзора](../packing_outlook_20261230/targets.py) у фиксированного ребра есть десять продолжений до четвёрки. Для каждой попробованы три старта численной оптимизации. Менялись 240 горизонтальных координат сдвигов, на каждом шаге использовалась линейная аппроксимация расстояний для шести рёбер и определителя нормальной матрицы. В [t83.npz](t83.npz) записаны рационализированные результаты и по одной конкретной точке MW80 на каждое ребро. Численный поиск служит только источником примеров. Точные оценки ниже используют сохранённые точки напрямую.
+For ten extensions of one edge in the [finite model](../packing_outlook_20261230/targets.py), try three starts each. Linearize six distances and the normal determinant in 240 horizontal coordinates. [t83.npz](t83.npz) contains rationalized shifts and one MW80 point per edge. Exact exclusions use only those witnesses.
 
-Пусть $G$ — матрица Грама MW80, $c_0=0$ и $c_i=(10^9\,\mathrm{phase}_i+\mathrm{tilt}_i)/(41\cdot10^9)$. Для ребра $ij$ берём целочисленную строку $p_{ij}$ из **points** в лексикографическом порядке пар. Условие квадрата минимума 14 даёт необходимое ограничение на нормальный квадрат ребра
-$$
- q_{ij}\ge h_{ij}=14-\|c_j-c_i-p_{ij}\|_G^2.
-$$
-Ближайшей точкой $p_{ij}$ быть не обязана. Обозначим через $M(q)$ матрицу Грама с элементами $(q_{0i}+q_{0j}-q_{ij})/2$, полагая $q_{ii}=0$. Для повторения записи требуется $\det M(q)\le26{,}35188894955\ldots$, а для прироста больше 1% требуется
-$$
- \det M(q)<\frac{(7/2)^{83}}{41^{12}R_{83}(101/100)^2}=25{,}83265263166\ldots,
-$$
-где $R_{83}$ — квадрат текущей центральной плотности.
+Let $G$ be the MW80 Gram matrix, $c_0=0$ and $c_i=(10^9\,\mathrm{phase}_i+\mathrm{tilt}_i)/(41\cdot10^9)$. Take $p_{ij}$ from `points` in lexicographic pair order. Squared minimum fourteen requires
 
-**Неострые углы между внешними нормалями.** Если $M(q)^{-1}$ имеет неположительные внедиагональные элементы и неотрицательные суммы строк, то линейная функция $\operatorname{tr}(M(q)^{-1}M(h))$ имеет неотрицательные коэффициенты по $h_{ij}$. Поэтому она не больше 3. Все 30 матриц $M(h)$ положительно определены. По неравенству среднего арифметического и геометрического для собственных значений $M(q)^{-1/2}M(h)M(q)^{-1/2}$ имеем $\det M(q)\ge\det M(h)$. Минимум правой части по 30 испытаниям равен $27{,}28456545796\ldots$. Это даёт не более 98,276% действующей плотности в этой части поиска.
+$$q_{ij}\ge h_{ij}=14-\|c_j-c_i-p_{ij}\|_G^2.$$
 
-**Произвольные углы.** При условии $q_{ij}\le6$ все $2^6$ углов ящика $h_{ij}\le q_{ij}\le6$ проверены для каждого из 30 наборов. Все матрицы положительно определены, а наименьший определитель равен $26{,}71958319\ldots$. По выпуклости конуса положительно определённых матриц и вогнутости логарифма определителя эта граница действует во всём ящике.
+Any witness suffices. Put $M_{ij}(q)=(q_{0i}+q_{0j}-q_{ij})/2$ with $q_{ii}=0$. Matching the record requires $\det M(q)\le26.35188894955\ldots$. To improve by more than 1%, with reference squared center density $R_{83}$, require
 
-**Окрестность.** Если каждый сдвиг меняется в норме не более чем на $r=0{,}003$, в нижних границах $h$ достаточно вычесть $4(13/4)r+4r^2$, поскольку длина каждой сохранённой горизонтальной разности меньше $13/4$. При $q_{ij}\le23/4$ повторная проверка 1920 углов даёт минимум $26{,}45070965\ldots$, что также исключает улучшение.
+$$\det M(q)<\frac{(7/2)^{83}}{41^{12}R_{83}(101/100)^2}=25.83265263166\ldots.$$
 
-У шести из десяти исходных четвёрок есть дополнительная зависимость по модулю 41. При $q_{ij}=3{,}7$ одна из комбинаций двух положительных и одного отрицательного сдвига имеет полный квадрат длины меньше 8,937 во всех 18 соответствующих испытаниях. Требуется 14. Общая задача произвольных сдвигов MW80 остаётся открытой.
+* If $M(q)^{-1}$ has nonpositive off-diagonal entries and nonnegative row sums, $\operatorname{tr}(M(q)^{-1}M(h))$ has nonnegative coefficients in the edge variables and is at most three. All thirty matrices $M(h)$ are positive definite. AM–GM on the eigenvalues gives $\det M(q)\ge\det M(h)\ge27.28456545796\ldots$, at most 98.276% of the reference density.
+* For arbitrary angles with $q_{ij}\le6$, check all 64 corners of each box $h_{ij}\le q_{ij}\le6$. All are positive definite, with minimum determinant $26.71958319\ldots$. Convexity of the positive definite cone and concavity of log determinant extend the bound throughout each box.
+* With each shift perturbed by at most $r=0.003$, subtract $4(13/4)r+4r^2$ from the lower bounds since each witness length is below $13/4$. For $q_{ij}\le23/4$ the 1,920 corners now give minimum determinant $26.45070965\ldots$.
 
-## 49–52D. Дробные комбинации
+Six of ten starting quadruples have another dependence modulo 41. At $q_{ij}=3.7$ a combination of two positive shifts and one negative has total square below 8.937 in all eighteen associated tests. Unrestricted shifts remain open.
 
-Пять строк $P$ взяты из последней записи [кватернионной конструкции](../p48n_hurwitz_20261122/results.json). Проверялись $t=aP/(2d)$ с коэффициентами $0\le a_i<d$. Для 16 знаменателей от 5 до 41 использовано по 320 случайных наборов с фиксированным начальным состоянием генератора. После проверки общего НОД осталось 5071 испытание, после удаления повторяющихся записей $(d,a)$ осталось 5048. Это число наборов коэффициентов, совпадения точек на торе не исключались.
+## Fractional combinations in 49–52D
 
-Для каждой строки в [p48.npz](p48.npz) дана точка $p$ в базисе каталога. Точный максимум $\|t-p\|^2$ по этим свидетельствам равен $86/25=3{,}44$. Даже в шаре радиуса $29/200=0{,}145$ вокруг каждой такой точки $t$ глубина строго меньше 4 по неравенству треугольника. В [проверяемой общей схеме](../packing_outlook_20261230/README.md) для улучшения требуется глубина больше 4. Дробные комбинации за пределами выборки и другие механизмы склейки оценкой не охвачены.
+Take five rows $P$ from the last [quaternionic entry](../p48n_hurwitz_20261122/results.json). Test $t=aP/(2d)$ with $0\le a_i<d$. For sixteen denominators between 5 and 41 sample 320 tuples each with fixed seed. The gcd filter leaves 5,071 trials and deduplication leaves 5,048 distinct $(d,a)$, possibly representing coincident points on the torus.
 
-## Воспроизведение
+For the witnesses in [p48.npz](p48.npz) the maximum squared distance is $86/25$. The triangle inequality keeps depth strictly below four within radius $29/200$ of each sampled shift. The [common construction](../packing_outlook_20261230/README.md) requires depth above four. Unsampled combinations and other gluing rules remain open.
 
-Из этой папки при установленных Python с NumPy, SymPy, python-flint, а также Node.js и g++ с OpenMP выполните следующие команды. Встроенные проверки требуют включённых утверждений Python. **bounds.py** заново записывает **screen.csv**. **e6.py** выполняет две родительские проверки во временной папке. **layers.py** проверяет свидетельства независимо от оптимизатора.
+## Reproduction
+
+Run here with assertions enabled, NumPy, SymPy, python-flint, Node.js and G++ with OpenMP. `bounds.py` rewrites `screen.csv`. `e6.py` runs two parent checks in a temporary directory. `layers.py` checks the saved witnesses independently of the optimizer.
 
 ~~~bash
 python -B bounds.py
@@ -56,10 +52,10 @@ python -B sections.py
 OMP_NUM_THREADS=16 OPENBLAS_NUM_THREADS=5 python -B scan.py
 ~~~
 
-Последняя команда по умолчанию проверяет 88D и 89D. Для всех четырёх размерностей выполните следующую команду. Вариант с одной частью требует нескольких десятков гигабайт оперативной памяти. Для меньшей пиковой памяти можно разделить таблицы 86D, например задать **--parts 8** с повторным обходом троек.
+The default scan covers 88–89D. For all four dimensions the following version needs tens of gigabytes of memory. Use `--parts 8` to reduce peak memory by revisiting triples.
 
 ~~~bash
 OMP_NUM_THREADS=16 OPENBLAS_NUM_THREADS=5 python -B scan.py --wide --parts 1
 ~~~
 
-Опорные журналы находятся в [bounds.txt](bounds.txt), [layers.txt](layers.txt), [e6.txt](e6.txt), [sections.txt](sections.txt) и [replay.txt](replay.txt). Перебор использует [восстановление изометрий](../packing_outlook_20261230/normals.py) и исходные материалы в соседних папках проекта.
+See the logs for [bounds](bounds.txt), [layers](layers.txt), [E₆](e6.txt), [sections](sections.txt) and the [scan](replay.txt). The search uses [recovered isometries](../packing_outlook_20261230/normals.py) and adjacent project files.

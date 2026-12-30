@@ -26,7 +26,7 @@ Multiply by (3π/2)^24/24! to obtain occupied density. The old analytical intens
 
 Take R=19/10, c=10^−9 and t=||ξ||². For t≤4R² the midpoint identity gives W/V_R≤(1−t/(4R²))^24. If t≥6, set x=√t/(2R)>16/25. The normalized overlap is
     (2 V₄₇(1)/V₄₈(1))∫_x^1 (1−u²)^(47/2)du.
-Using a derivative and u≥x bounds it by [2V₄₇(1)/(49V₄₈(1)x)](1−x²)^(49/2)≤(1/5)(1−x²)^24: the exact volume ratio V₄₇(1)/V₄₈(1)=4^24(24!)²/(π·48!)<3, and 6/(49·16/25)<1/5. For t>4R² the overlap is zero and the old global f̂≥0 suffices.
+Using a derivative and u≥x bounds it by `[2V₄₇(1)/(49V₄₈(1)x)](1−x²)^(49/2)`≤(1/5)(1−x²)^24: the exact volume ratio V₄₇(1)/V₄₈(1)=4^24(24!)²/(π·48!)<3, and 6/(49·16/25)<1/5. For t>4R² the overlap is zero and the old global f̂≥0 suffices.
 
 Enclose π by the adjacent decimals 3.14159265358979323846<π<3.14159265358979323847, using exact fixed-point Machin bounds. Put A=4R²π_U. On each exact dyadic cell in [0,A] for X=π t, use the right endpoint for e^X and the left endpoint for (1−X/A)^24; the latter uses an upper π to give a directed upper overlap. On cells beginning at X≥6π_U, use the extra factor 1/5. The required f̂≥c W/V_R follows from
     H(X) ≥ (10^−9 or 2·10^−10) e^X (1−X/A)^24

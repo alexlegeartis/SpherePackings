@@ -6,9 +6,9 @@ If an even unimodular lattice \(L\) of rank 96 with squared minimum 10 exists, t
 \]
 This does not assert existence of such a lattice, or a bound on the ambient real covering radius. The hypothesis is extremality (minimum 10), not merely minimum 8.
 
-The [half-torsion analysis](HALF_BOUND.md) provides \(H=\operatorname{dist}(v/2,L)^2\le8\), at most \(15/2\) for anisotropic classes, and the 2-design property at depth 8. The purely geometric argument of [PRIOR_GATES.md](PRIOR_GATES.md), with \(D=8\), then either immediately establishes the desired bound, or gives one of the 22 residue/depth rows listed in `certificates.txt`. The arguments below close all 22 by comparing near Fourier coefficients at two related cusps.
+The [half-torsion analysis](../48-72-quarter-torus/HALF_BOUND.md) provides \(H=\operatorname{dist}(v/2,L)^2\le8\), at most \(15/2\) for anisotropic classes, and the 2-design property at depth 8. The purely geometric argument of [PRIOR_GATES.md](../48-72-quarter-torus/PRIOR_GATES.md), with \(D=8\), then either immediately establishes the desired bound, or gives one of the 22 residue/depth rows listed in `certificates.txt`. The arguments below close all 22 by comparing near Fourier coefficients at two related cusps.
 
-Use the notation of [PRIOR_GATES.md](PRIOR_GATES.md): \(r=v^2/2\bmod4\), and \(P=1,\alpha=0\) when \(r=0\), or \(P=\theta_4(2\tau)^r\theta_3(2\tau)^{4-r}, \alpha=(4-r)/4\) otherwise. A presumed counterexample with depth \(>8\) forces the scalar quarter-twist form to be of the shape
+Use the notation of [PRIOR_GATES.md](../48-72-quarter-torus/PRIOR_GATES.md): \(r=v^2/2\bmod4\), and \(P=1,\alpha=0\) when \(r=0\), or \(P=\theta_4(2\tau)^r\theta_3(2\tau)^{4-r}, \alpha=(4-r)/4\) otherwise. A presumed counterexample with depth \(>8\) forces the scalar quarter-twist form to be of the shape
 \[
  f=P Y^iW^j\sum_{u=0}^d c_uX^uY^{d-u},\qquad
  i=16+[r=0],\quad j=\lceil H/2-\alpha\rceil,\quad d=24-[r\ne0]-i-j.

@@ -1,28 +1,25 @@
-# Полуцелые сдвиги и пропуски в 39D
+# Half-integral shifts and vacancies in dimension 39
 
-## Увеличение группы сдвигов
+[Study overview](README.md) · [Original derivation](https://github.com/alexlegeartis/SpherePackings/blob/9eb9ca66d7c6a0ad017e519c9a32eb2ab6613f1c/research/packing_alternatives_20261230/ROOTS.md) · [Research catalog](../CATALOG.md)
 
-Сохраняем [ядро $H$](../mixed_neighbors39_20261229/README.md) и вертикальную геометрию $A_{11}$, разрешаем все сдвиги из $P=(\tfrac12 E_7)^4/H$. Мощность равна $2^{28+13}$. Масштабы фиксированы, для этого локального вопроса вертикальный период может быть произвольным. По-прежнему в занятом месте стоит один полный перенос $H$.
+## A local restriction on shifts
 
-**Лемма.** Если в одном наборе из двенадцати мест $a+e_i$ заняты хотя бы девять, то удвоения их меток в $P$ совпадают. Более того, после общего переноса дробная часть каждой метки либо нулевая, либо $(r/2,r/2,r/2,r/2)$. Здесь $r$ имеет маску 82 в координатах простых корней.
+Keep the [kernel H](../mixed_neighbors39_20261229/README.md), vertical A₁₁ geometry and scales fixed. Allow shifts in $P=(\tfrac12 E_7)^4/H$, of size $2^{28+13}$.
 
-Действительно, между любыми двумя из этих мест вертикальный квадрат расстояния равен 2, поэтому горизонтальный должен быть не меньше 6. Рассмотрим граф на $P$, где это условие задаёт рёбра. [Проверка](roots.py) состоит из следующих частей.
+If at least nine of the twelve sites $a+e_i$ are occupied, their doubled labels in $P$ coincide. After one translation the only fractional parts are zero and $(r/2,r/2,r/2,r/2)$, with simple-root mask 82 for $r$.
 
-1. Записываем сдвиг как четыре двоичных маски $b_i$ из семи битов в полевых координатах, поделённые после перехода к простым корням на два, и интегральную часть с синдромом $p$. Удвоение имеет синдром $S(b)$ независимо от $p$. Перебор в [neighbors.py](../mixed_neighbors39_20261229/neighbors.py) даёт минимумы в каждом классе $E_7/4E_7$. Для блока с маской $b$ и фазой $y$ цена равна минимуму квадрата нормы в классе $\phi(b)+2\phi(y)$ по модулю 4. Здесь $\phi$ переводит фазы в двоичные координаты простых корней. Минимизация суммы цен при заданном синдроме даёт четырёхкратный квадрат расстояния $C_b(p)$.
-2. Для сокращения перебора используем базис $1,2$ над подполем $\mathbb F_8$ в полевой части фазы $\mathbb F_{64}$. Восемь преобразований $(x,y)\mapsto(y,x+cy)$ для $c\in\mathbb F_8$ дополняются линейной поправкой последнего бита. Код проверяет линейность и для каждого преобразования строит целочисленную изометрию $E_7$, подбирая знаки корней с нужными чётностями и проверяя матрицу Грама. Одновременное действие на четыре блока сохраняет $H$. Полевая часть коммутирует с наклонами из подполя, а сумма поправок последнего бита обращается в ноль при нулевой сумме полевых координат.
-3. Группа на масках имеет 504 элемента. Проверяем, что первый ненулевой полевой элемент можно привести к единице, а первый независимый от него стабилизатором единицы привести к элементу $2\mathbb F_8^\times$. [Перебор](roots.cpp) перебирает 540816 нормализованных масок, включая все последние биты. Порог $C_b(p)\ge24$ достигается у 47 представителей. Замыкание под действием группы даёт 2589 масок и 277932 допустимые метки. Только у двух из этих масок удвоение равно нулю, они указаны в лемме.
-4. Если два удвоения различны, переносим первое место в нулевую метку, а маску второй приводим к одному из представителей. По всем оставшимся синдромам получается 4560 случаев. Для произвольных двух вершин $(b,p),(c,q)$ порог проверяется на маске $b\oplus c$ и синдроме
-$$
-p\oplus q\oplus S(c)\oplus S\!\left(\phi^{-1}(\phi(b)\mathbin{\&}\phi(c))\right).
-$$
-Побитовое пересечение в координатах корней объясняется формулой $u-v=(u\oplus v)+2(u\mathbin{\&}v)-2v$ для битов. В графе общих соседей фиксированной пары ищем клику из семи вершин. Частичный поиск отсекается, если разбиение оставшихся вершин на независимые множества использует меньше цветов, чем требуется вершин. [Максимум](roots.txt) с учётом двух концов ребра равен восьми. Это доказывает лемму.
+The vertical squared distance is 2. Join labels at horizontal squared distance at least 6. The [enumeration](roots.cpp) represents each shift by four seven-bit masks and an integral syndrome. In the field component use the basis $1,2$ over $\mathbb F_8$. Eight integral isometries induce a group of order 504 on masks. Normalize a pair with different doubles by translating one label to zero and reducing the other mask under these actions. Check all surviving syndromes.
 
-В полном уровне любые места соединяются цепочкой корневых перемещений. Каждое такое перемещение лежит в полном наборе из двенадцати мест. Поэтому все сдвиги одного полного уровня после общего переноса имеют только две указанные дробные части. В частности, аддитивное назначение на полном $A_{11}$ обращает $2A_{11}$ в ноль, так что переход к периоду $4A_{11}$ ради меток порядка четыре здесь ничего не даёт. У разных уровней общие переносы могут различаться. Для произвольных пропусков остаётся только локальное утверждение леммы.
+For masks $b,c$, syndromes $p,q$ and conversion $\phi$ to simple-root coordinates the difference syndrome is
 
-## Разбиения на группы мест
+$$p\oplus q\oplus S(c)\oplus S\left(\phi^{-1}(\phi(b)\mathbin{\&}\phi(c))\right).$$
 
-В исходной модели с 16 масками проверено также [122 пары линейных отображений](maps.txt). В каждой строке заданы 12 столбцов $s$ и 12 столбцов $F$, применяемых к слову $b$ по XOR. Суммы всех столбцов каждого отображения равны нулю. Группа определяется парой $(k,s(b))$. Её можно целиком пропустить либо взять все её места с одной маской и синдромом $F(b)\oplus p$. Маска и $p$ независимы для разных групп.
+This accounts for carries using $u-v=(u\oplus v)+2(u\mathbin{\&}v)-2v$. The [log](roots.txt) reports 540,816 normalized masks, 47 surviving representatives, 277,932 labels at depth at least 6 and 4,560 pair tests. No tested pair with distinct doubles extends beyond eight. Only two qualifying masks have zero double, yielding the two fractional parts above.
 
-[Проверка](cells.py) устанавливает размеры групп, внутренние расстояния и передаёт таблицу горизонтальных расстояний в [поиск клик](cells.cpp). Вершинами служат тройки из уровня, контрольной суммы и маски. Между двумя различными группами разрешаем ребро, если существует хотя бы одна разность $p$, выдерживающая все попарные расстояния. Для вычисления достаточно перебрать слова нужной чётности с предписанной разностью контрольных сумм. На разных рёбрах разности $p$ разрешено выбирать независимо, что может только увеличить оценку. Благодаря инвариантности по переносам одна вершина фиксируется в нуле.
+Root moves connect a full level. Each move belongs to a complete twelve-site simplex, so the restriction propagates over that level. In particular an additive assignment on all of $A_{11}$ kills $2A_{11}$. Extending the period to $4A_{11}$ cannot exploit order-four labels in this case. Different levels may require different translations. With vacancies the result is local.
 
-При 4, 8, 16 группах на каждом уровне [полученные границы](cells.txt) на суммарное число занятых групп равны соответственно 2, 2, 8 или меньше. Во всех 122 случаях это даёт не более 1024 мест. Остальные отображения и произвольная раскраска этой проверкой не охвачены.
+## Grouping sites
+
+For the original 16 masks, [122 pairs of linear maps](maps.txt) specify checksums and syndrome contributions from parity words. The [Python check](cells.py) verifies group sizes and internal distances. The [clique check](cells.cpp) uses triples of level, checksum and mask. Two groups are adjacent if some syndrome difference meets all pairwise distance requirements. Allowing independent choices on different edges relaxes the constraints. Translation fixes one vertex at zero.
+
+For 4, 8 and 16 groups per level, the [clique bounds](cells.txt) are respectively 2, 2 and 8. All 122 cases give at most 1,024 sites. This leaves other maps and arbitrary colorings open.

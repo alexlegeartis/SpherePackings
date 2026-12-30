@@ -12,57 +12,57 @@ from verify_table import build_candidates
 
 def plan(n):
     if n in [1, 2, 3, 4, 8, 24]:
-        return "оптимум по каталогу", "Нижняя и верхняя оценки совпадают"
+        return "Catalog optimum", "The lower and upper bounds coincide"
     if n in [5, 6, 7, 9, 10, 12, 13, 15, 16, 17, 18]:
-        return "дальний поиск", "Нет проверенного пути к 1% в этом обзоре"
+        return "Long term", "This survey found no verified route to a 1% gain"
     if n == 11:
-        return "резерв", "Иной поперечный код для слоёв Витта"
+        return "Secondary", "Try a different transverse code for the Witt layers"
     if n == 14:
-        return "сменить модель", "Новая геометрия слоёв или новые горизонтальные фазы"
+        return "Change model", "Change the geometry of the layers or the horizontal phases"
     if 19 <= n <= 23:
-        return "дальний поиск", "Перестроить проекцию решётки Лича или менять сами слои"
+        return "Long term", "Redesign the Leech projection or the layers themselves"
     if n == 26:
-        return "сменить модель", "Иной набор контактов восьми сдвигов или больше сдвигов"
+        return "Change model", "Change the contact pattern of the eight translates or add translates"
     if n in [25, 27, 28, 32]:
-        return "дальний поиск", "Новый код склейки или другая базовая решётка"
+        return "Long term", "Try a new glue code or base lattice"
     if n in [29, 30, 31]:
-        return "резерв", "Менять одновременно код Варди и периоды сдвигов"
+        return "Secondary", "Vary the Vardy code and the periods of the shifts jointly"
     if n in [33, 35]:
-        return "сменить модель", "Выход за проверенные пары слоёв D5 или D7"
+        return "Change model", "Go beyond the tested pairs of D5 or D7 layers"
     if n in [34, 36, 37, 38]:
-        return "резерв", "Иной код склейки блоков E7 и совместный выбор внешней метрики"
+        return "Secondary", "Choose a different glue code for E7 blocks and optimize the exterior metric jointly"
     if n == 39:
-        return "резерв", "Первый набор наклонов, 16 масок, нужно 5814 позиций"
+        return "Secondary", "Test the first set of tilts with 16 masks and a target of 5814 sites"
     if 40 <= n <= 45:
-        return "дальний поиск", "Новые наборы нормалей и сдвигов в сечениях P48"
+        return "Long term", "Try new normals and shifts in sections of P48"
     if n in [46, 47]:
-        return "сменить модель", "Для стандартной проекции симплекса по одному минимуму запаса 1% нет"
+        return "Change model", "The standard simplex projection using one minimum guarantee cannot yield 1%"
     if n in [48, 72, 80, 92]:
-        return "дальний поиск", "Базовая решётка, полезнее исследовать сечения и расширения"
+        return "Long term", "Investigate sections and extensions of the base lattice"
     if 49 <= n <= 52:
-        return "первая очередь", "Один вещественный сдвиг P48n и проверка коротких векторов"
+        return "Priority", "Try one real shift of P48n and check short vectors"
     if 53 <= n <= 64:
-        return "первая очередь", "Общая конструкция BW, цель 1035 меток вместо 1024"
+        return "Priority", "Seek 1035 labels instead of 1024 in the common Barnes–Wall construction"
     if n in [65, 66, 67]:
-        return "резерв", "После замены кода BW заново проверить раскраску нормальных слоёв"
+        return "Secondary", "Recheck the normal layer coloring after replacing the Barnes–Wall code"
     if 68 <= n <= 70:
-        return "резерв", "Изменить конфигурацию проецируемых слоёв Γ72"
+        return "Secondary", "Change the configuration of projected Γ72 layers"
     if n in [71, 79, 90, 91]:
-        return "сменить модель", "Запаса 1% нет в проверенной формуле потерь для одного симплекса"
+        return "Change model", "The tested loss formula for a single simplex leaves less than 1%"
     if 73 <= n <= 77:
-        return "резерв", "Сдвиги вне известных фаз Γ72 или новые поперечные решётки"
+        return "Secondary", "Try shifts outside the known Γ72 phases or new transverse lattices"
     if n == 78:
-        return "резерв", "Разреженное E6*, проба периода 3, минимум 553 позиции из 729"
+        return "Secondary", "Test sparse E6* with period three and at least 553 of 729 sites"
     if n in [81, 82]:
-        return "резерв", "Искать более глубокий сдвиг MW80, проверить следующие оболочки"
+        return "Secondary", "Seek a deeper MW80 shift and check subsequent shells"
     if n == 83:
-        return "первая очередь", "Совместно менять три сдвига MW80 и матрицу Грама ранга 3"
+        return "Priority", "Vary three MW80 shifts jointly with the rank-three Gram matrix"
     if n in [84, 85]:
-        return "резерв", "Равномерное продолжение найденной глубины MW80 не даёт 1%"
+        return "Secondary", "Uniform continuation of the known MW80 depth falls short of 1%"
     if 86 <= n <= 89:
-        return "высокий риск", "Смешать нормы в MW92, разрешить асимметрию, искать зависимости"
+        return "High risk", "Mix norms in MW92 and search for asymmetric or dependent choices"
     if 93 <= n <= 96:
-        return "сменить модель", "Выход из проверенной плоскости MW92 или неполные слои"
+        return "Change model", "Leave the tested MW92 plane or use partial layers"
     raise ValueError(n)
 
 
