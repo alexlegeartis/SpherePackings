@@ -8,6 +8,7 @@ import re
 
 import chart
 import lattice
+import overview
 import upper
 from build import dates, export, path, scoreboard, time_label, transitions
 from history import DIMS, Q, START, data, density, percent
@@ -174,5 +175,6 @@ def outputs(lower):
              "upper-bounds.svg": chart.ceilings(general, restricted)}
     files.update(upper_page(restricted, upper.LAT, "lattice-upper"))
     files.update(upper_page(general, upper.ALL, "upper"))
+    files.update(overview.outputs(lower, general, a, restricted))
     print(f"Checked {releases} lattice lower releases and both upper series in 1–96D.")
     return files

@@ -2,12 +2,14 @@
 
 import csv
 import io
+import re
 import unittest
 from xml.etree import ElementTree
 
 import chart
 import history
 import lattice
+import overview
 import series
 import upper
 from classical import simplex, levenshtein96
@@ -79,6 +81,34 @@ class SeriesTests(unittest.TestCase):
         prior = self.lat[13][self.lat[13].index(tiny)-1]
         self.assertEqual(series.decimal(tiny.q), series.decimal(prior.q))
         self.assertIn("e-636", series.display(series.reduction(tiny.q, prior.q)))
+
+    def test_readme_overview(self):
+        files = overview.outputs(self.generic, self.all, self.lower, self.lat)
+        for name, contents in files.items():
+            self.assertEqual((history.HERE / name).read_text(), contents)
+        ElementTree.fromstring(files["density-bounds.svg"])
+        block = files["../README.md"].split(overview.BEGIN)[1].split(overview.END_MARK)[0]
+        self.assertLess(block.index("density-bounds.svg"), block.index("| History |"))
+        self.assertEqual(block.count("<details"), 4)
+        self.assertEqual(block.count("</details>"), 4)
+        rows = [line for line in block.splitlines() if re.match(r"^\| \d+ \|", line)]
+        self.assertEqual(len(rows), len(DIMS))
+        for d, line in zip(DIMS, rows, strict=True):
+            cells = re.findall(r"\[([^\]]+)\]\(records/([^#]+)#(\d+)d\)", line)
+            self.assertEqual(len(cells), 4)
+            self.assertEqual([link for _, link, _ in cells],
+                             [overview.path(d), "UPPER.md", "LATTICE-LOWER.md", "LATTICE-UPPER.md"])
+            for _, page, anchor in cells:
+                self.assertEqual(int(anchor), d)
+                self.assertIn(f"## {d}D\n", (history.HERE / page).read_text())
+            general_lo, general_hi, lattice_lo, lattice_hi = (Q(v.strip("*")) for v, _, _ in cells)
+            self.assertLessEqual(lattice_lo, general_lo)
+            self.assertLessEqual(general_lo, general_hi)
+            self.assertLessEqual(lattice_lo, lattice_hi)
+            self.assertLessEqual(lattice_hi, general_hi)
+            for value, bound in [(general_hi, self.all[d][-1]), (lattice_hi, self.lat[d][-1])]:
+                if d > 1 and bound.kind != "optimum":
+                    self.assertGreaterEqual(value, bound.q)
 
     def test_graphics(self):
         ElementTree.fromstring(chart.ceilings(self.all, self.lat))

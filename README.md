@@ -1,6 +1,157 @@
 # Sphere-packing density bounds and constructions
 
-This repository collects sphere packings, density bounds and reproducible proofs. A **lower bound** comes from a packing or an existence proof. An **upper bound** limits every packing in the stated class. Unrestricted packings include lattices.
+The density Δ is the fraction of space occupied by congruent balls. **General** bounds cover all packings. **Lattice** bounds apply when the centers form a lattice.
+
+<!-- density-overview:start -->
+
+[![Density bounds for unrestricted and lattice packings, with relative differences by dimension](records/density-bounds.svg)](records/density-bounds.svg)
+
+**Record changes · 10 November – 29 December 2026**
+
+| History | Strict improvements | By this project | Dimensions improved | Data |
+|:--|--:|--:|--:|:--|
+| [General lower](records/README.md#contributors) | **200** | 198 | 56 | [CSV](records/chronology.csv) |
+| [General upper](records/UPPER.md#contributors) | **681** | 455 | 91 | [CSV](records/upper.csv) |
+| [Lattice lower](records/LATTICE-LOWER.md#contributors) | **149** | 149 | 49 | [CSV](records/lattice-lower.csv) |
+| [Lattice upper](records/LATTICE-UPPER.md#contributors) | **188** | 150 | 38 | [CSV](records/lattice-upper.csv) |
+
+Each row counts strict improvements in its own class. A general upper bound can also tighten the lattice bound without earning a second credit. The bars compare the two classes at the latest date. [Sources and counting rules](records/METHODS.md)
+
+## Bounds by dimension
+
+Select a value for its history, contributors and proof links. **Bold pairs** show the same optimum as a truncated decimal. Elsewhere lower bounds round down and upper bounds round up. The archive includes recent results awaiting independent review.
+
+<details open>
+<summary><strong>Dimensions 1–24</strong></summary>
+
+| n | General lower | General upper | Lattice lower | Lattice upper |
+|--:|--:|--:|--:|--:|
+| 1 | [**1**](records/1-24.md#1d) | [**1**](records/UPPER.md#1d) | [**1**](records/LATTICE-LOWER.md#1d) | [**1**](records/LATTICE-UPPER.md#1d) |
+| 2 | [**0.9068996**](records/1-24.md#2d) | [**0.9068996**](records/UPPER.md#2d) | [**0.9068996**](records/LATTICE-LOWER.md#2d) | [**0.9068996**](records/LATTICE-UPPER.md#2d) |
+| 3 | [**0.7404804**](records/1-24.md#3d) | [**0.7404804**](records/UPPER.md#3d) | [**0.7404804**](records/LATTICE-LOWER.md#3d) | [**0.7404804**](records/LATTICE-UPPER.md#3d) |
+| 4 | [**0.6168502**](records/1-24.md#4d) | [**0.6168502**](records/UPPER.md#4d) | [**0.6168502**](records/LATTICE-LOWER.md#4d) | [**0.6168502**](records/LATTICE-UPPER.md#4d) |
+| 5 | [0.4652576](records/1-24.md#5d) | [0.5041594](records/UPPER.md#5d) | [**0.4652576**](records/LATTICE-LOWER.md#5d) | [**0.4652576**](records/LATTICE-UPPER.md#5d) |
+| 6 | [0.3729475](records/1-24.md#6d) | [0.4001729](records/UPPER.md#6d) | [**0.3729475**](records/LATTICE-LOWER.md#6d) | [**0.3729475**](records/LATTICE-UPPER.md#6d) |
+| 7 | [0.2952978](records/1-24.md#7d) | [0.3161420](records/UPPER.md#7d) | [**0.2952978**](records/LATTICE-LOWER.md#7d) | [**0.2952978**](records/LATTICE-UPPER.md#7d) |
+| 8 | [**0.2536695**](records/1-24.md#8d) | [**0.2536695**](records/UPPER.md#8d) | [**0.2536695**](records/LATTICE-LOWER.md#8d) | [**0.2536695**](records/LATTICE-UPPER.md#8d) |
+| 9 | [0.1457748](records/1-24.md#9d) | [0.1874484](records/UPPER.md#9d) | [**0.1457748**](records/LATTICE-LOWER.md#9d) | [**0.1457748**](records/LATTICE-UPPER.md#9d) |
+| 10 | [0.09961578](records/1-24.md#10d) | [0.1387080](records/UPPER.md#10d) | [**0.09202111**](records/LATTICE-LOWER.md#10d) | [**0.09202111**](records/LATTICE-UPPER.md#10d) |
+| 11 | [0.06635302](records/1-24.md#11d) | [0.1035024](records/UPPER.md#11d) | [**0.06043266**](records/LATTICE-LOWER.md#11d) | [**0.06043266**](records/LATTICE-UPPER.md#11d) |
+| 12 | [0.04945417](records/1-24.md#12d) | [0.07685086](records/UPPER.md#12d) | [**0.04945417**](records/LATTICE-LOWER.md#12d) | [**0.04945417**](records/LATTICE-UPPER.md#12d) |
+| 13 | [0.03201429](records/1-24.md#13d) | [0.05713015](records/UPPER.md#13d) | [0.02920843](records/LATTICE-LOWER.md#13d) | [0.03901595](records/LATTICE-UPPER.md#13d) |
+| 14 | [0.02252510](records/1-24.md#14d) | [0.04245434](records/UPPER.md#14d) | [0.02162409](records/LATTICE-LOWER.md#14d) | [0.02781821](records/LATTICE-UPPER.md#14d) |
+| 15 | [0.01685757](records/1-24.md#15d) | [0.03138566](records/UPPER.md#15d) | [0.01685757](records/LATTICE-LOWER.md#15d) | [0.02011818](records/LATTICE-UPPER.md#15d) |
+| 16 | [0.01470816](records/1-24.md#16d) | [0.02242676](records/UPPER.md#16d) | [**0.01470816**](records/LATTICE-LOWER.md#16d) | [**0.01470816**](records/LATTICE-UPPER.md#16d) |
+| 17 | [0.008811319](records/1-24.md#17d) | [0.01679174](records/UPPER.md#17d) | [0.008811319](records/LATTICE-LOWER.md#17d) | [0.01044990](records/LATTICE-UPPER.md#17d) |
+| 18 | [0.006167898](records/1-24.md#18d) | [0.01224141](records/UPPER.md#18d) | [0.005928368](records/LATTICE-LOWER.md#18d) | [0.007638323](records/LATTICE-UPPER.md#18d) |
+| 19 | [0.004147369](records/1-24.md#19d) | [0.008902015](records/UPPER.md#19d) | [0.004120806](records/LATTICE-LOWER.md#19d) | [0.005771965](records/LATTICE-UPPER.md#19d) |
+| 20 | [0.004024165](records/1-24.md#20d) | [0.006425850](records/UPPER.md#20d) | [0.003225861](records/LATTICE-LOWER.md#20d) | [0.004503220](records/LATTICE-UPPER.md#20d) |
+| 21 | [0.002929829](records/1-24.md#21d) | [0.004668348](records/UPPER.md#21d) | [0.002465884](records/LATTICE-LOWER.md#21d) | [0.003563349](records/LATTICE-UPPER.md#21d) |
+| 22 | [0.002451034](records/1-24.md#22d) | [0.003438907](records/UPPER.md#22d) | [0.002127660](records/LATTICE-LOWER.md#22d) | [0.002836825](records/LATTICE-UPPER.md#22d) |
+| 23 | [0.001907194](records/1-24.md#23d) | [0.002538984](records/UPPER.md#23d) | [0.001905328](records/LATTICE-LOWER.md#23d) | [0.002237900](records/LATTICE-UPPER.md#23d) |
+| 24 | [**0.001929574**](records/1-24.md#24d) | [**0.001929574**](records/UPPER.md#24d) | [**0.001929574**](records/LATTICE-LOWER.md#24d) | [**0.001929574**](records/LATTICE-UPPER.md#24d) |
+
+</details>
+
+<details>
+<summary><strong>Dimensions 25–48</strong></summary>
+
+| n | General lower | General upper | Lattice lower | Lattice upper |
+|--:|--:|--:|--:|--:|
+| 25 | [0.0006772120](records/25-48.md#25d) | [0.001324839](records/UPPER.md#25d) | [0.0006772120](records/LATTICE-LOWER.md#25d) | [0.001286547](records/LATTICE-UPPER.md#25d) |
+| 26 | [0.0002697477](records/25-48.md#26d) | [0.0009185704](records/UPPER.md#26d) | [0.0002692200](records/LATTICE-LOWER.md#26d) | [0.0008690025](records/LATTICE-UPPER.md#26d) |
+| 27 | [0.0001575943](records/25-48.md#27d) | [0.0006442615](records/UPPER.md#27d) | [0.0001286752](records/LATTICE-LOWER.md#27d) | [0.0005804876](records/LATTICE-UPPER.md#27d) |
+| 28 | [0.0001046381](records/25-48.md#28d) | [0.0004537274](records/UPPER.md#28d) | [6.975873e-5](records/LATTICE-LOWER.md#28d) | [0.0003917989](records/LATTICE-UPPER.md#28d) |
+| 29 | [4.828782e-5](records/25-48.md#29d) | [0.0003203678](records/UPPER.md#29d) | [3.942684e-5](records/LATTICE-LOWER.md#29d) | [0.0002718574](records/LATTICE-UPPER.md#29d) |
+| 30 | [2.191535e-5](records/25-48.md#30d) | [0.0002257886](records/UPPER.md#30d) | [2.191535e-5](records/LATTICE-LOWER.md#30d) | [0.0001891458](records/LATTICE-UPPER.md#30d) |
+| 31 | [1.384110e-5](records/25-48.md#31d) | [0.0001611764](records/UPPER.md#31d) | [1.384110e-5](records/LATTICE-LOWER.md#31d) | [0.0001354105](records/LATTICE-UPPER.md#31d) |
+| 32 | [1.104074e-5](records/25-48.md#32d) | [0.0001140391](records/UPPER.md#32d) | [1.104074e-5](records/LATTICE-LOWER.md#32d) | [9.586637e-5](records/LATTICE-UPPER.md#32d) |
+| 33 | [4.303492e-6](records/25-48.md#33d) | [8.046092e-5](records/UPPER.md#33d) | [4.303492e-6](records/LATTICE-LOWER.md#33d) | [7.344533e-5](records/LATTICE-UPPER.md#33d) |
+| 34 | [3.180821e-6](records/25-48.md#34d) | [5.742897e-5](records/UPPER.md#34d) | [3.180821e-6](records/LATTICE-LOWER.md#34d) | [5.275838e-5](records/LATTICE-UPPER.md#34d) |
+| 35 | [1.545122e-6](records/25-48.md#35d) | [4.083128e-5](records/UPPER.md#35d) | [1.545122e-6](records/LATTICE-LOWER.md#35d) | [3.746505e-5](records/LATTICE-UPPER.md#35d) |
+| 36 | [1.110316e-6](records/25-48.md#36d) | [2.957380e-5](records/UPPER.md#36d) | [1.110316e-6](records/LATTICE-LOWER.md#36d) | [2.714586e-5](records/LATTICE-UPPER.md#36d) |
+| 37 | [5.247724e-7](records/25-48.md#37d) | [2.052681e-5](records/UPPER.md#37d) | [5.247724e-7](records/LATTICE-LOWER.md#37d) | [1.817643e-5](records/LATTICE-UPPER.md#37d) |
+| 38 | [2.826513e-7](records/25-48.md#38d) | [1.424349e-5](records/UPPER.md#38d) | [2.826513e-7](records/LATTICE-LOWER.md#38d) | [1.229555e-5](records/LATTICE-UPPER.md#38d) |
+| 39 | [1.680281e-7](records/25-48.md#39d) | [1.001726e-5](records/UPPER.md#39d) | [1.680281e-7](records/LATTICE-LOWER.md#39d) | [8.452914e-6](records/LATTICE-UPPER.md#39d) |
+| 40 | [1.479833e-7](records/25-48.md#40d) | [7.173444e-6](records/UPPER.md#40d) | [1.479833e-7](records/LATTICE-LOWER.md#40d) | [5.975996e-6](records/LATTICE-UPPER.md#40d) |
+| 41 | [8.636830e-8](records/25-48.md#41d) | [5.036660e-6](records/UPPER.md#41d) | [8.636830e-8](records/LATTICE-LOWER.md#41d) | [4.391540e-6](records/LATTICE-UPPER.md#41d) |
+| 42 | [5.751689e-8](records/25-48.md#42d) | [3.552312e-6](records/UPPER.md#42d) | [5.751689e-8](records/LATTICE-LOWER.md#42d) | [3.466038e-6](records/LATTICE-UPPER.md#42d) |
+| 43 | [4.642326e-8](records/25-48.md#43d) | [2.561960e-6](records/UPPER.md#43d) | [4.015719e-8](records/LATTICE-LOWER.md#43d) | [2.535989e-6](records/LATTICE-UPPER.md#43d) |
+| 44 | [3.924426e-8](records/25-48.md#44d) | [1.797747e-6](records/UPPER.md#44d) | [3.200853e-8](records/LATTICE-LOWER.md#44d) | [1.766748e-6](records/LATTICE-UPPER.md#44d) |
+| 45 | [3.558225e-8](records/25-48.md#45d) | [1.244465e-6](records/UPPER.md#45d) | [2.523150e-8](records/LATTICE-LOWER.md#45d) | [1.172723e-6](records/LATTICE-UPPER.md#45d) |
+| 46 | [2.860957e-8](records/25-48.md#46d) | [8.587300e-7](records/UPPER.md#46d) | [2.271798e-8](records/LATTICE-LOWER.md#46d) | [7.717675e-7](records/LATTICE-UPPER.md#46d) |
+| 47 | [2.266960e-8](records/25-48.md#47d) | [5.824822e-7](records/UPPER.md#47d) | [2.146607e-8](records/LATTICE-LOWER.md#47d) | [5.127257e-7](records/LATTICE-UPPER.md#47d) |
+| 48 | [2.317829e-8](records/25-48.md#48d) | [4.004280e-7](records/UPPER.md#48d) | [2.317829e-8](records/LATTICE-LOWER.md#48d) | [3.450754e-7](records/LATTICE-UPPER.md#48d) |
+
+</details>
+
+<details>
+<summary><strong>Dimensions 49–72</strong></summary>
+
+| n | General lower | General upper | Lattice lower | Lattice upper |
+|--:|--:|--:|--:|--:|
+| 49 | [7.151355e-9](records/49-72.md#49d) | [2.816431e-7](records/UPPER.md#49d) | [7.151355e-9](records/LATTICE-LOWER.md#49d) | [2.816431e-7](records/LATTICE-UPPER.md#49d) |
+| 50 | [2.522446e-9](records/49-72.md#50d) | [1.986792e-7](records/UPPER.md#50d) | [2.522446e-9](records/LATTICE-LOWER.md#50d) | [1.986792e-7](records/LATTICE-UPPER.md#50d) |
+| 51 | [9.344893e-10](records/49-72.md#51d) | [1.370059e-7](records/UPPER.md#51d) | [9.344893e-10](records/LATTICE-LOWER.md#51d) | [1.370059e-7](records/LATTICE-UPPER.md#51d) |
+| 52 | [3.959318e-10](records/49-72.md#52d) | [9.575554e-8](records/UPPER.md#52d) | [3.959318e-10](records/LATTICE-LOWER.md#52d) | [9.575554e-8](records/LATTICE-UPPER.md#52d) |
+| 53 | [2.347638e-10](records/49-72.md#53d) | [6.780954e-8](records/UPPER.md#53d) | [2.347638e-10](records/LATTICE-LOWER.md#53d) | [6.780954e-8](records/LATTICE-UPPER.md#53d) |
+| 54 | [1.594203e-10](records/49-72.md#54d) | [4.810516e-8](records/UPPER.md#54d) | [1.594203e-10](records/LATTICE-LOWER.md#54d) | [4.810516e-8](records/LATTICE-UPPER.md#54d) |
+| 55 | [1.072774e-10](records/49-72.md#55d) | [3.313285e-8](records/UPPER.md#55d) | [1.072774e-10](records/LATTICE-LOWER.md#55d) | [3.313285e-8](records/LATTICE-UPPER.md#55d) |
+| 56 | [7.154767e-11](records/49-72.md#56d) | [2.287186e-8](records/UPPER.md#56d) | [7.154767e-11](records/LATTICE-LOWER.md#56d) | [2.287186e-8](records/LATTICE-UPPER.md#56d) |
+| 57 | [3.344708e-11](records/49-72.md#57d) | [1.547990e-8](records/UPPER.md#57d) | [3.344708e-11](records/LATTICE-LOWER.md#57d) | [1.547990e-8](records/LATTICE-UPPER.md#57d) |
+| 58 | [1.789974e-11](records/49-72.md#58d) | [1.055276e-8](records/UPPER.md#58d) | [1.789974e-11](records/LATTICE-LOWER.md#58d) | [1.055276e-8](records/LATTICE-UPPER.md#58d) |
+| 59 | [1.007467e-11](records/49-72.md#59d) | [7.328235e-9](records/UPPER.md#59d) | [1.007467e-11](records/LATTICE-LOWER.md#59d) | [7.328235e-9](records/LATTICE-UPPER.md#59d) |
+| 60 | [6.493308e-12](records/49-72.md#60d) | [5.122127e-9](records/UPPER.md#60d) | [6.493308e-12](records/LATTICE-LOWER.md#60d) | [5.122127e-9](records/LATTICE-UPPER.md#60d) |
+| 61 | [4.150889e-12](records/49-72.md#61d) | [3.507690e-9](records/UPPER.md#61d) | [4.150889e-12](records/LATTICE-LOWER.md#61d) | [3.507690e-9](records/LATTICE-UPPER.md#61d) |
+| 62 | [3.039369e-12](records/49-72.md#62d) | [2.406855e-9](records/UPPER.md#62d) | [3.039369e-12](records/LATTICE-LOWER.md#62d) | [2.406855e-9](records/LATTICE-UPPER.md#62d) |
+| 63 | [2.341830e-12](records/49-72.md#63d) | [1.674072e-9](records/UPPER.md#63d) | [2.341830e-12](records/LATTICE-LOWER.md#63d) | [1.674072e-9](records/LATTICE-UPPER.md#63d) |
+| 64 | [2.067302e-12](records/49-72.md#64d) | [1.177075e-9](records/UPPER.md#64d) | [2.067302e-12](records/LATTICE-LOWER.md#64d) | [1.177075e-9](records/LATTICE-UPPER.md#64d) |
+| 65 | [9.054865e-13](records/49-72.md#65d) | [8.235222e-10](records/UPPER.md#65d) | [6.844835e-13](records/LATTICE-LOWER.md#65d) | [8.235222e-10](records/LATTICE-UPPER.md#65d) |
+| 66 | [4.545057e-13](records/49-72.md#66d) | [5.670463e-10](records/UPPER.md#66d) | [2.597175e-13](records/LATTICE-LOWER.md#66d) | [5.670463e-10](records/LATTICE-UPPER.md#66d) |
+| 67 | [2.401773e-13](records/49-72.md#67d) | [3.908444e-10](records/UPPER.md#67d) | [1.698310e-13](records/LATTICE-LOWER.md#67d) | [3.908444e-10](records/LATTICE-UPPER.md#67d) |
+| 68 | [2.200710e-13](records/49-72.md#68d) | [2.638905e-10](records/UPPER.md#68d) | [1.454792e-13](records/LATTICE-LOWER.md#68d) | [2.638905e-10](records/LATTICE-UPPER.md#68d) |
+| 69 | [1.908606e-13](records/49-72.md#69d) | [1.810156e-10](records/UPPER.md#69d) | [1.237194e-13](records/LATTICE-LOWER.md#69d) | [1.810156e-10](records/LATTICE-UPPER.md#69d) |
+| 70 | [1.731988e-13](records/49-72.md#70d) | [1.261689e-10](records/UPPER.md#70d) | [1.206263e-13](records/LATTICE-LOWER.md#70d) | [1.261689e-10](records/LATTICE-UPPER.md#70d) |
+| 71 | [1.417772e-13](records/49-72.md#71d) | [8.604693e-11](records/UPPER.md#71d) | [1.238694e-13](records/LATTICE-LOWER.md#71d) | [8.604693e-11](records/LATTICE-UPPER.md#71d) |
+| 72 | [1.458613e-13](records/49-72.md#72d) | [5.833592e-11](records/UPPER.md#72d) | [1.458613e-13](records/LATTICE-LOWER.md#72d) | [5.833592e-11](records/LATTICE-UPPER.md#72d) |
+
+</details>
+
+<details>
+<summary><strong>Dimensions 73–96</strong></summary>
+
+| n | General lower | General upper | Lattice lower | Lattice upper |
+|--:|--:|--:|--:|--:|
+| 73 | [4.264629e-14](records/73-96.md#73d) | [3.982075e-11](records/UPPER.md#73d) | [4.264629e-14](records/LATTICE-LOWER.md#73d) | [3.982075e-11](records/LATTICE-UPPER.md#73d) |
+| 74 | [1.430071e-14](records/73-96.md#74d) | [2.754803e-11](records/UPPER.md#74d) | [1.430071e-14](records/LATTICE-LOWER.md#74d) | [2.754803e-11](records/LATTICE-UPPER.md#74d) |
+| 75 | [5.052600e-15](records/73-96.md#75d) | [1.931326e-11](records/UPPER.md#75d) | [5.052600e-15](records/LATTICE-LOWER.md#75d) | [1.931326e-11](records/LATTICE-UPPER.md#75d) |
+| 76 | [2.047785e-15](records/73-96.md#76d) | [1.346494e-11](records/UPPER.md#76d) | [2.047785e-15](records/LATTICE-LOWER.md#76d) | [1.346494e-11](records/LATTICE-UPPER.md#76d) |
+| 77 | [6.732687e-16](records/73-96.md#77d) | [9.251885e-12](records/UPPER.md#77d) | [6.732687e-16](records/LATTICE-LOWER.md#77d) | [9.251885e-12](records/LATTICE-UPPER.md#77d) |
+| 78 | [2.539673e-16](records/73-96.md#78d) | [6.378710e-12](records/UPPER.md#78d) | [2.539673e-16](records/LATTICE-LOWER.md#78d) | [6.378710e-12](records/LATTICE-UPPER.md#78d) |
+| 79 | [1.119208e-16](records/73-96.md#79d) | [4.317630e-12](records/UPPER.md#79d) | [1.106066e-16](records/LATTICE-LOWER.md#79d) | [4.317630e-12](records/LATTICE-UPPER.md#79d) |
+| 80 | [1.149128e-16](records/73-96.md#80d) | [2.981455e-12](records/UPPER.md#80d) | [1.149128e-16](records/LATTICE-LOWER.md#80d) | [2.981455e-12](records/LATTICE-UPPER.md#80d) |
+| 81 | [3.116766e-17](records/73-96.md#81d) | [2.045596e-12](records/UPPER.md#81d) | [3.116766e-17](records/LATTICE-LOWER.md#81d) | [2.045596e-12](records/LATTICE-UPPER.md#81d) |
+| 82 | [9.702004e-18](records/73-96.md#82d) | [1.380791e-12](records/UPPER.md#82d) | [9.702004e-18](records/LATTICE-LOWER.md#82d) | [1.380791e-12](records/LATTICE-UPPER.md#82d) |
+| 83 | [3.080870e-18](records/73-96.md#83d) | [9.287331e-13](records/UPPER.md#83d) | [3.080870e-18](records/LATTICE-LOWER.md#83d) | [9.287331e-13](records/LATTICE-UPPER.md#83d) |
+| 84 | [1.188081e-18](records/73-96.md#84d) | [6.317640e-13](records/UPPER.md#84d) | [1.188081e-18](records/LATTICE-LOWER.md#84d) | [6.317640e-13](records/LATTICE-UPPER.md#84d) |
+| 85 | [4.554748e-19](records/73-96.md#85d) | [4.355384e-13](records/UPPER.md#85d) | [4.554748e-19](records/LATTICE-LOWER.md#85d) | [4.355384e-13](records/LATTICE-UPPER.md#85d) |
+| 86 | [3.299866e-19](records/73-96.md#86d) | [3.052135e-13](records/UPPER.md#86d) | [2.710566e-19](records/LATTICE-LOWER.md#86d) | [3.052135e-13](records/LATTICE-UPPER.md#86d) |
+| 87 | [2.851516e-19](records/73-96.md#87d) | [2.125891e-13](records/UPPER.md#87d) | [2.115455e-19](records/LATTICE-LOWER.md#87d) | [2.125891e-13](records/LATTICE-UPPER.md#87d) |
+| 88 | [2.422502e-19](records/73-96.md#88d) | [1.454648e-13](records/UPPER.md#88d) | [1.895612e-19](records/LATTICE-LOWER.md#88d) | [1.454648e-13](records/LATTICE-UPPER.md#88d) |
+| 89 | [1.988397e-19](records/73-96.md#89d) | [1.004438e-13](records/UPPER.md#89d) | [1.541053e-19](records/LATTICE-LOWER.md#89d) | [1.004438e-13](records/LATTICE-UPPER.md#89d) |
+| 90 | [1.615842e-19](records/73-96.md#90d) | [6.830668e-14](records/UPPER.md#90d) | [1.433649e-19](records/LATTICE-LOWER.md#90d) | [6.830668e-14](records/LATTICE-UPPER.md#90d) |
+| 91 | [1.280461e-19](records/73-96.md#91d) | [4.730808e-14](records/UPPER.md#91d) | [1.280461e-19](records/LATTICE-LOWER.md#91d) | [4.730808e-14](records/LATTICE-UPPER.md#91d) |
+| 92 | [1.313406e-19](records/73-96.md#92d) | [3.199560e-14](records/UPPER.md#92d) | [1.313406e-19](records/LATTICE-LOWER.md#92d) | [3.199560e-14](records/LATTICE-UPPER.md#92d) |
+| 93 | [3.404709e-20](records/73-96.md#93d) | [2.148646e-14](records/UPPER.md#93d) | [3.404709e-20](records/LATTICE-LOWER.md#93d) | [2.148646e-14](records/LATTICE-UPPER.md#93d) |
+| 94 | [1.013725e-20](records/73-96.md#94d) | [1.435608e-14](records/UPPER.md#94d) | [1.013725e-20](records/LATTICE-LOWER.md#94d) | [1.435608e-14](records/LATTICE-UPPER.md#94d) |
+| 95 | [3.184573e-21](records/73-96.md#95d) | [9.729199e-15](records/UPPER.md#95d) | [3.184573e-21](records/LATTICE-LOWER.md#95d) | [9.729199e-15](records/LATTICE-UPPER.md#95d) |
+| 96 | [1.149184e-21](records/73-96.md#96d) | [6.695638e-15](records/UPPER.md#96d) | [1.149184e-21](records/LATTICE-LOWER.md#96d) | [6.695638e-15](records/LATTICE-UPPER.md#96d) |
+
+</details>
+
+<!-- density-overview:end -->
+
+## Catalogs and proof packages
 
 | Packing class | Lower bounds and constructions | Upper bounds and proofs |
 | --- | --- | --- |
@@ -33,10 +184,6 @@ The 25 December table listed the exact unrestricted density **π²/16 in 4D** an
 
 ## Recent updates
 
-[All four histories, 1–96D](records/README.md) include source links, exact comparison data and contributor totals. The [upper comparison](records/UPPER.md) distinguishes unrestricted results from lattice-specific results.
-
-![Comparison of lattice and unrestricted upper bounds](records/upper-bounds.svg)
-
 | Date in 2026 | Dimensions | Result |
 | --- | --- | --- |
 | 29 Dec | 13–15, 17–23 | [Joint classes](research/cyclic_lattice_20261229/joint_classes/) improve ten lattice upper bounds again, including **0.00223789998585768** in 23D. |
@@ -61,7 +208,7 @@ The 25 December table listed the exact unrestricted density **π²/16 in 4D** an
 
 ## Reading the tables
 
-Densities are fractions of occupied volume unless labeled **center density**. Multiply center density by the volume of the unit ball to get occupied density. Each percentage compares with the source in its own row. A *derived* value follows from published inputs. The [comparison notes](COMPARISONS.md) explain the calculations.
+In the historical comparisons below, densities are fractions of occupied volume unless labeled **center density**. Multiply center density by the volume of the unit ball to get occupied density. Each percentage compares with the source in its own row. A *derived* value follows from published inputs. The [comparison notes](COMPARISONS.md) explain the calculations.
 
 <a id="packing-constructions-lower-bounds"></a>
 
@@ -69,11 +216,14 @@ Densities are fractions of occupied volume unless labeled **center density**. Mu
 
 The [1–96D catalog](LOWER_BOUNDS_1_96.md) includes published bounds and project constructions. In 11D, [Cohn’s alternating slabs](https://cohn.mit.edu/sphere-packing/#9) improved on our earlier construction.
 
-[![Sphere packing lower bounds and percentage gains in dimensions 1–96](records/lower-bounds.svg)](records/README.md)
-
 The [history by dimension](records/README.md#by-dimension) follows each bound from elementary packings to the latest construction. The race counts only strict increases in unrestricted density. In [76D](records/73-96.md#76d) the occupied fraction grew by a factor of **16** from the opening comparison. Older bounds derived from published ingredients are marked separately.
 
 [Contributors](records/README.md#contributors) · [Dated references](records/REFERENCES.md) · [Full history (CSV)](records/chronology.csv) · [Counting rules and verification](records/SOURCES.md)
+
+<details>
+<summary>General lower bounds · percentage gains and historical comparisons</summary>
+
+[![Sphere packing lower bounds and percentage gains in dimensions 1–96](records/lower-bounds.svg)](records/README.md)
 
 <a id="packing-11d"></a>
 
@@ -141,6 +291,8 @@ The [history by dimension](records/README.md#by-dimension) follows each bound fr
 
 **55D** also exceeds the [disputed printed figure](research/tilted55_20261116/PROOF.md#external-source-correction) by **12.23%**. The tables use the repaired lamination as the historical comparison. [Exact calculation](research/bw64_layers_20261212/SECTIONS.md)
 
+</details>
+
 <a id="registered-results"></a>
 
 ## General upper bounds
@@ -154,6 +306,9 @@ In 16D we widened the range over which triangles share the contribution of a lon
 The strongest relative improvements in this round are **3.43154% in 35D** and **2.79519% in 34D**. The [weighted-star calculations](research/deep_poles_20261229/METHODS.md#3-pricing-the-weighted-stars) use new neighbor matrices and prices from the radial dual. Seven additional comparisons bound the effect of refitting older stars.
 
 The proofs for 9–15D, 17–23D and 25–48D replay entirely from this repository. The 16D proof uses pinned verification programs from Urban’s sp2 repository. The [5–7D proof](research/variable_poles_20261228/EXTERIOR.md) uses Urban’s flag calculations and crop refinements based on Li’s and Hesse’s results.
+
+<details>
+<summary>General upper bounds · earlier certificates and historical comparisons</summary>
 
 ### Earlier unrestricted bounds
 
@@ -222,13 +377,18 @@ This table preserves the December 14 refinements in 4–7D and the [December 12 
 
 The 4–7D proofs use Li’s cropped-cell bounds. The [9D certificate](research/compact_profiles_20261212/PROOF.md) uses a published average neighbor count. The 16D replay checks its spherical count locally. See the [continuum framework](https://arxiv.org/abs/2206.15373) and each package’s assumptions.
 
+</details>
+
 ## Lattice-only lower bounds
 
 [History by dimension](records/LATTICE-LOWER.md) · [Contributor totals](records/LATTICE-LOWER.md#contributors) · [CSV](records/lattice-lower.csv)
 
-![Lattice packing lower bounds and percentage increases](records/lattice-lower.svg)
-
 The [1–48D](LATTICE_LOWER_BOUNDS_1_48.md) and [49–96D](LATTICE_LOWER_BOUNDS_49_96.md) catalogs give exact center densities. In 29D the unrestricted packing has center density 1, above the lattice value √(2/3). In 38D one lattice achieves both lower bounds.
+
+<details>
+<summary>Lattice lower bounds · percentage gains and historical comparisons</summary>
+
+[![Lattice packing lower bounds and percentage increases](records/lattice-lower.svg)](records/LATTICE-LOWER.md)
 
 <!-- lattice-lower-1-96:start -->
 ## Lattice-only lower bounds in 1D–96D
@@ -302,10 +462,17 @@ notes and exact center densities. The comparisons do not establish global
 optimality or exhaustive historical priority.
 <!-- lattice-lower-1-96:end -->
 
+</details>
+
 <!-- lattice-upper-20261116:start -->
 ## Lattice-only upper bounds
 
 [History in 1–96D](records/LATTICE-UPPER.md) · [CSV](records/lattice-upper.csv). The [joint class certificates](research/cyclic_lattice_20261229/joint_classes/) supersede the ten 13–15D and 17–23D cyclic entries in the comparison below. The comparison preserves its original benchmark and release.
+
+<details>
+<summary>Lattice upper bounds · benchmark comparison before the joint class update</summary>
+
+[![Comparison of lattice and unrestricted upper bounds](records/upper-bounds.svg)](records/LATTICE-UPPER.md)
 
 Across [Zubrilina’s 36 benchmark dimensions](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md), the catalog gives **35 smaller upper bounds** and ties the exact **24D** optimum. The largest reduction is **20.969379% in 17D**.
 
@@ -356,7 +523,8 @@ Lower bounds round down and upper bounds round up. In 9–12D, 16D and 24D the b
 | 47 | 2.14660e-8 | 5.12725633320e-7<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤5.12725628087e-7** | 0.0000010206% | 0.0000010652% | [Reciprocal vectors and angular energy](verifications/lattice/dual_mass_angular_energy_38_48_20261122/) |
 | 48 | 2.31782e-8 | 3.45305642424e-7<br>[Zubrilina](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) | **≤3.45075302989e-7** | 0.066706% | 0.071506% | [Signed plane weights and radial moments](verifications/lattice/signed_plane_schur_48_20261130/) |
 
-[Longer decimals and earlier project bounds](LATTICE_RESULTS.md#current-lattice-upper-bounds-in-dimensions-948) · [Earlier project registry](LATTICE_RESULTS.json) · [Previous lattice replay](verifications/lattice/replay.py) · [Cyclic replay](research/cyclic_lattice_20261229/verify.sh)
+[Longer decimals and earlier project bounds](LATTICE_RESULTS.md) · [Earlier project registry](LATTICE_RESULTS.json) · [Previous lattice replay](verifications/lattice/replay.py) · [Cyclic replay](research/cyclic_lattice_20261229/verify.sh)
+</details>
 <!-- lattice-upper-20261116:end -->
 
 ## Reproduce
@@ -364,6 +532,8 @@ Lower bounds round down and upper bounds round up. In 9–12D, 16D and 24D the b
 Run these checks from the repository root with Python 3.12 or newer and assertions enabled. They check table arithmetic and consistency.
 
 ```sh
+python records/build.py
+python -m unittest discover -s records
 python comparison.py
 python research/lower_bounds_1_96_20261122/verify_table.py
 python research/lattice_lower_bounds_1_48_20261122/verify_table.py
