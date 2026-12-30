@@ -823,4 +823,10 @@ Alexey Kravatskiy (2026). *Sphere-packing density: lower and upper bounds for un
 
 ## AI-assisted development
 
-The constructions, the verification code and the write-ups in this repository were developed by the author working with Claude Code (Anthropic), ChatGPT Pro (GPT 6), and Astra & Sol 6.1 in Codex.
+The author worked with **ChatGPT Pro (GPT-6)** and **OpenAI Codex** to search
+for dense packings, derive upper bounds for unrestricted and lattice packings,
+write verification code and document the results. The Codex models included
+**Astra 6**, **Astra 6.2**, **Astra 6.3**, **Sol 6.1** and **Sol 6.2**.
+
+The [reproduction guide](REPRODUCIBILITY.md) explains how to check a result.
+The [research catalog](research/CATALOG.md) links to the studies behind the bounds.
