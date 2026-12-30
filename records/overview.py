@@ -10,7 +10,7 @@ from posixpath import normpath
 
 from build import path
 from history import (DIMS, END, PROJECT, Q, ROOT, START, Step, V2, contributor,
-                     density, gain, literature, opening_bounds)
+                     data, density, gain, literature, opening_bounds)
 import lattice
 import upper
 from project_chart import draw
@@ -57,7 +57,13 @@ SERIES = (
     Series("lattice-upper", "Lattice-only upper bounds", "LATTICE-UPPER.md", 23,
            "The ten [joint class certificates](research/cyclic_lattice_20261229/joint_classes/) "
            "replace the earlier cyclic results in 13–15D and 17–23D. "
-           "Only improvements proved specifically for lattices receive project credit here."),
+           "Only lattice-specific advances enter the rankings and project shares.\n\n"
+           "**49–96D** also show general bounds that apply to every lattice. "
+           "Gain and gap closed use [Zubrilina’s 26 October 2026 table]"
+           "(https://arxiv.org/pdf/2610.35830#page=7) in 32 dimensions. "
+           "We omit percentages when the preceding entry dates to 1958 or 1979. "
+           "The stronger [50D research certificate](research/lattice50_independent_20261117/) "
+           "is listed separately from the registered bounds."),
 )
 
 
@@ -142,6 +148,10 @@ def comparisons(spec, archive, lower):
     result = {}
     for d, steps in archive.items():
         ours = [i for i, e in enumerate(steps) if is_project(spec, e)]
+        if not ours and spec.name == "lattice-upper" and d >= 49:
+            # Use only unrestricted steps that actually lowered the lattice ceiling.
+            ours = [i for i, e in enumerate(steps) if e.credit == PROJECT and
+                    e.when >= START and e.scope == upper.ALL]
         if not ours:
             continue
         first = ours[0]
@@ -153,7 +163,7 @@ def comparisons(spec, archive, lower):
                                                 key=lambda e: e.q, default=None)
         start = max(old.q, high[d]) if spec.higher else old.q
         # The archive has no intermediate comparison here. Do not rank the jump.
-        sparse = spec.name == "general-upper" and old.when in {"1958", "1979"}
+        sparse = not spec.higher and old.when in {"1958", "1979"}
         gap = floor = pct = None
         amounts, shares = {}, {}
         with localcontext() as ctx:
@@ -168,13 +178,14 @@ def comparisons(spec, archive, lower):
                     gap = dec(100 * (start-new.q) / (start-floor))
                     assert 0 < gap <= 100
                 assert pct > 0
-                amounts, shares = contributions(spec, steps[first:], start)
+                if is_project(spec, new):
+                    amounts, shares = contributions(spec, steps[first:], start)
         result[d] = Comparison(old, new, steps[-1], start, pct, gap, floor,
                                *citation(old, archive), external, amounts, shares)
     return result
 
 
-def participation(rows):
+def participation(spec, rows):
     raw = StringIO()
     writer = csv.writer(raw, lineterminator="\n")
     writer.writerow(["dimension", "first_comparison", "project_best", "external_best",
@@ -189,7 +200,10 @@ def participation(rows):
         common = [d, previous, value(r.result, 18), value(r.external, 18) if r.external else "",
                   value(r.latest, 18), r.percent, r.gap]
         if not r.shares:
-            writer.writerow([*common, "", "", "", "historical gap"])
+            basis = "historical gap" if r.percent is None else "archived"
+            if not is_project(spec, r.result):
+                basis = "inherited general bound, " + basis
+            writer.writerow([*common, "", "", "", basis])
         for who, amount in r.amounts.items():
             writer.writerow([*common, who, f"{amount:.16g}", f"{r.shares[who]:.16g}", basis])
     return raw.getvalue()
@@ -200,7 +214,9 @@ def target(source):
 
 
 def stamp(e):
-    if e.when < START:
+    if len(e.when) == 7:
+        label = date.fromisoformat(e.when+"-01").strftime("%b %Y")
+    elif e.when < "2026" or len(e.when) < 10:
         label = e.when[:4]
     else:
         label = date.fromisoformat(e.when[:10]).strftime("%d %b %Y").lstrip("0")
@@ -262,7 +278,16 @@ def table_row(spec, d, row):
         v = value(e, digits)
         return f"**{v}**" if e.q == last.q else v
 
-    project = f"{best(new)}<br>[{new.method}]({target(new.source)}) · {stamp(new)}"
+    inherited = not is_project(spec, new)
+    method = "General · " + new.method if inherited else new.method
+    project = f"{best(new)}<br>[{method}]({target(new.source)}) · {stamp(new)}"
+    if inherited and d == 50:
+        # Preserve the audit's research-only status and its strict safe endpoint.
+        audit = data("lattice50_independent_20261117/exact_result.json")
+        bound = Q(audit["safe_upper"])
+        assert audit["status"] == "PASS" and audit["dimension"] == d and bound < last.q
+        project += (f"<br>[Research only · &lt;{number(bound, 9, ROUND_CEILING)}]"
+                    "(research/lattice50_independent_20261117/AUDIT.md) · 17 Nov 2026")
     if ext is None:
         external = "—"
     elif ext == old:
@@ -286,12 +311,13 @@ def section(spec, archive, rows):
               "general-upper": ["registered-results"],
               "lattice-lower": ["lattice-only-lower-bounds-in-1d96d"]}
     out = [f'<a id="{anchor}"></a>' for anchor in labels.get(name, [])]
-    held = sum(r.latest.q == r.result.q for r in rows.values())
+    direct = [r for r in rows.values() if is_project(spec, r.result)]
+    held = sum(r.latest.q == r.result.q for r in direct)
     count = sum(is_project(spec, e)
                 for steps in archive.values() for e in steps)
     csv = {"general-lower": "chronology", "general-upper": "upper"}.get(name, name)
     out.extend(["", f"## {spec.title}", "",
-                f"**{count} project improvements in {len(rows)} dimensions** · "
+                f"**{count} project improvements in {len(direct)} dimensions** · "
                 f"{held} still leading · [Contributors](records/{spec.page}#contributors) · "
                 f"[Full history](records/{spec.page}#by-dimension) · [CSV](records/{csv}.csv) · "
                 f"[Shares by dimension](records/{name}-shares.csv)", "",
@@ -341,7 +367,8 @@ def outputs(*archives):
     for spec, a in zip(SERIES, archives, strict=True):
         rows = comparisons(spec, a, archives[0] if spec.scope == upper.ALL else archives[2])
         sections.append(section(spec, a, rows))
-        files[f"{spec.name}-shares.csv"] = participation(rows)
-        files[f"{spec.name}-comparison.svg"] = draw(spec, a, rows)
+        files[f"{spec.name}-shares.csv"] = participation(spec, rows)
+        ranked = {d: r for d, r in rows.items() if is_project(spec, r.result)}
+        files[f"{spec.name}-comparison.svg"] = draw(spec, a, ranked)
     files["../README.md"] = before + "\n\n".join([BEGIN, *sections, END_MARK]) + after
     return files

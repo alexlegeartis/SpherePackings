@@ -254,7 +254,7 @@ Select a dimension for the full chain and its sources.
 | 2003 | ≈0.111765042125408883 | 3.33478% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
 | 2022 | ≈0.106726 | 4.50860% | Cohn, de Laat & Salmon | [Three-point bounds · general](https://arxiv.org/abs/2206.15373) |
 | 2025-12-08 | ≈0.10672201 | 0.00373855% | Tutunov et al. | [Table 1 · general](https://arxiv.org/abs/2512.04829) |
-| 2026-10 | 0.0949892088 | 10.9938% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=6) |
+| 2026-10-26 | 0.0949892088 | 10.9938% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=6) |
 | by 2026-11-22 | 0.0604326601081653944 | 36.3794% | Géraud-Stewart & Naccache | [Lattice optimum](https://eprint.iacr.org/2026/2825) |
 
 ## 12D
@@ -269,7 +269,7 @@ Select a dimension for the full chain and its sources.
 | 2003 | ≈0.0838411492563796745 | 4.27607% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
 | 2022 | ≈0.079712 | 4.92497% | Cohn, de Laat & Salmon | [Three-point bounds · general](https://arxiv.org/abs/2206.15373) |
 | 2025-12-08 | ≈0.0797066 | 0.00677439% | Tutunov et al. | [Table 1 · general](https://arxiv.org/abs/2512.04829) |
-| 2026-10 | 0.0680145536 | 14.6689% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=6) |
+| 2026-10-26 | 0.0680145536 | 14.6689% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=6) |
 | by 2026-11-22 | 0.0494541766242440555 | 27.2888% | Géraud-Stewart & Naccache | [Lattice optimum](https://eprint.iacr.org/2026/2825) |
 
 ## 13D
@@ -284,7 +284,7 @@ Select a dimension for the full chain and its sources.
 | 2003 | ≈0.0625601954536115522 | 5.28300% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
 | 2022 | ≈0.060165 | 3.82863% | Cohn, de Laat & Salmon | [Three-point bounds · general](https://arxiv.org/abs/2206.15373) |
 | 2025-12-08 | ≈0.06012103 | 0.0730824% | Tutunov et al. | [Table 1 · general](https://arxiv.org/abs/2512.04829) |
-| 2026-10 | 0.0488231948 | 18.7918% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=6) |
+| 2026-10-26 | 0.0488231948 | 18.7918% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=6) |
 | by 2026-11-22 | 0.0420235135625773913 | 13.9272% | Mordell + rank 12 | [Dimension recurrence](METHODS.md#classical-bounds) |
 | 2026-11-22 | 0.0420235135625773913 | 8.03072e-636% | Alexey Kravatskiy | [Perfect determinant and Farey neighbors](https://github.com/alexlegeartis/SpherePackings/blob/8cd04dbe9fea63506a469c2848871fc85ac33650/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-12-29 | 0.04017146278516134 | 4.40718% | Alexey Kravatskiy | [Cyclic kernels and Poisson summation](https://github.com/alexlegeartis/SpherePackings/blob/b6949f3e411806df534e706a6b1d9d36602d4c71/LATTICE_UPPER_BOUNDS_9_48.json) |
@@ -302,7 +302,7 @@ Select a dimension for the full chain and its sources.
 | 2003 | ≈0.0464430010223613860 | 6.38657% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
 | 2022 | ≈0.045062 | 2.97354% | Cohn, de Laat & Salmon | [Three-point bounds · general](https://arxiv.org/abs/2206.15373) |
 | 2025-12-08 | ≈0.04501031 | 0.114709% | Tutunov et al. | [Table 1 · general](https://arxiv.org/abs/2512.04829) |
-| 2026-10 | 0.035239208 | 21.7086% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.035239208 | 21.7086% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-16 | 0.034712755778 | 1.49394% | Alexey Kravatskiy | [14D certificate](https://github.com/alexlegeartis/SpherePackings/blob/906c60499868d6e85fcd172262e9aefc91b61164/LATTICE_RESULTS.json) |
 | by 2026-11-22 | 0.0339968796175005754 | 2.06229% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.0339968524200186394 | 0.0000799999% | Alexey Kravatskiy | [New exact replay](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
@@ -321,7 +321,7 @@ Select a dimension for the full chain and its sources.
 | 2003 | ≈0.0343260808412891705 | 7.56222% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
 | 2022 | ≈0.033757 | 1.65787% | Cohn, de Laat & Salmon | [Three-point bounds · general](https://arxiv.org/abs/2206.15373) |
 | 2025-12-08 | ≈0.03372585 | 0.0922772% | Tutunov et al. | [Table 1 · general](https://arxiv.org/abs/2512.04829) |
-| 2026-10 | 0.0256118267 | 24.0588% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.0256118267 | 24.0588% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-16 | 0.025511135431 | 0.393144% | Alexey Kravatskiy | [15D certificate](https://github.com/alexlegeartis/SpherePackings/blob/906c60499868d6e85fcd172262e9aefc91b61164/LATTICE_RESULTS.json) |
 | by 2026-11-22 | 0.0251639157653184751 | 1.36105% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.0251639092227020772 | 0.0000260000% | Alexey Kravatskiy | [New exact replay](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
@@ -341,7 +341,7 @@ Select a dimension for the full chain and its sources.
 | 2003 | ≈0.0252698030879379524 | 8.80196% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
 | 2022 | ≈0.024995 | 1.08748% | Cohn, de Laat & Salmon | [Three-point bounds · general](https://arxiv.org/abs/2206.15373) |
 | 2025-12-08 | ≈0.02492121 | 0.295219% | Tutunov et al. | [Table 1 · general](https://arxiv.org/abs/2512.04829) |
-| 2026-10 | 0.0187461206 | 24.7784% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.0187461206 | 24.7784% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-16 | 0.018655117428 | 0.485451% | Alexey Kravatskiy | [16D certificate](https://github.com/alexlegeartis/SpherePackings/blob/906c60499868d6e85fcd172262e9aefc91b61164/LATTICE_RESULTS.json) |
 | by 2026-11-22 | 0.0172314323415889436 | 7.63161% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.0172314323415391447 | 2.89000e-10% | Alexey Kravatskiy | [New exact replay](https://github.com/alexlegeartis/SpherePackings/blob/c4cf23f58ff9b1ea4cdd4b5002238703dbf3fe4a/LATTICE_UPPER_BOUNDS_9_48.json) |
@@ -357,7 +357,7 @@ Select a dimension for the full chain and its sources.
 | 1929 | 0.0262402907080945371 | 97.3760% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.0206180962582044564 | 21.4258% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
 | 2003 | ≈0.0185390155596037835 | 10.0838% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
-| 2026-10 | 0.0138839313 | 25.1097% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.0138839313 | 25.1097% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-16 | 0.013832417384 | 0.371033% | Alexey Kravatskiy | [17D certificate](https://github.com/alexlegeartis/SpherePackings/blob/e15ce914d5f5ece25c5fe990c437314351dcfc74/LATTICE_RESULTS.json) |
 | by 2026-11-22 | 0.0136262383931045608 | 1.49055% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.0136262383852707384 | 5.74907e-8% | Alexey Kravatskiy | [Superlattice follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
@@ -375,7 +375,7 @@ Select a dimension for the full chain and its sources.
 | 1929 | 0.0195312500000000001 | 98.0469% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.0153035300720242553 | 21.6459% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
 | 2003 | ≈0.0135565356674344916 | 11.4156% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
-| 2026-10 | 0.0103704834 | 23.5020% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.0103704834 | 23.5020% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-16 | 0.010343803448 | 0.257268% | Alexey Kravatskiy | [18D certificate](https://github.com/alexlegeartis/SpherePackings/blob/906c60499868d6e85fcd172262e9aefc91b61164/LATTICE_RESULTS.json) |
 | by 2026-11-22 | 0.0102098093966456847 | 1.29540% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.0102097902193018875 | 0.000187833% | Alexey Kravatskiy | [Superlattice follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
@@ -392,7 +392,7 @@ Select a dimension for the full chain and its sources.
 | 1929 | 0.0145012132860522442 | 98.5499% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.0113330968117880888 | 21.8473% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
 | 2003 | ≈0.00988471185039937348 | 12.7801% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
-| 2026-10 | 0.00782447361 | 20.8427% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.00782447361 | 20.8427% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-16 | 0.007808430327 | 0.205040% | Alexey Kravatskiy | [19D certificate](https://github.com/alexlegeartis/SpherePackings/blob/e15ce914d5f5ece25c5fe990c437314351dcfc74/LATTICE_RESULTS.json) |
 | by 2026-11-22 | 0.00763128279574490650 | 2.26867% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.00763128279574427163 | 8.31933e-12% | Alexey Kravatskiy | [New exact replay](https://github.com/alexlegeartis/SpherePackings/blob/7a90360529884ecfc131ab8653f3c3cae721f16b/LATTICE_UPPER_BOUNDS_9_48.json) |
@@ -409,7 +409,7 @@ Select a dimension for the full chain and its sources.
 | 1929 | 0.0107421875000000001 | 98.9258% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.00837545668242286996 | 22.0321% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
 | 2003 | ≈0.00718850959668841642 | 14.1717% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
-| 2026-10 | 0.00595808443 | 17.1166% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.00595808443 | 17.1166% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-16 | 0.005954630716 | 0.0579669% | Alexey Kravatskiy | [20D certificate](https://github.com/alexlegeartis/SpherePackings/blob/969122e5d0ff49bfcca48b9b137b29a26885dafc/LATTICE_RESULTS.json) |
 | by 2026-11-22 | 0.00581287464640073486 | 2.38060% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.00581287464029041538 | 1.05117e-7% | Alexey Kravatskiy | [Superlattice follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
@@ -426,7 +426,7 @@ Select a dimension for the full chain and its sources.
 | 1929 | 0.00794114060902860990 | 99.2059% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.00617801152187842611 | 22.2025% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
 | 2003 | ≈0.00521544784642886214 | 15.5805% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
-| 2026-10 | 0.00456045297 | 12.5587% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.00456045297 | 12.5587% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-16 | 0.004557959175 | 0.0546831% | Alexey Kravatskiy | [21D certificate](https://github.com/alexlegeartis/SpherePackings/blob/969122e5d0ff49bfcca48b9b137b29a26885dafc/LATTICE_RESULTS.json) |
 | by 2026-11-22 | 0.00440919341485949219 | 3.26387% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.00440919341231054484 | 5.78098e-8% | Alexey Kravatskiy | [Superlattice follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
@@ -443,7 +443,7 @@ Select a dimension for the full chain and its sources.
 | 1929 | 0.00585937500000000001 | 99.4141% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.00454922049589573086 | 22.3600% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
 | 2003 | ≈0.00377594547779891905 | 16.9980% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
-| 2026-10 | 0.00348596988 | 7.67955% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.00348596988 | 7.67955% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-16 | 0.003482932334 | 0.0871363% | Alexey Kravatskiy | [22D certificate](https://github.com/alexlegeartis/SpherePackings/blob/969122e5d0ff49bfcca48b9b137b29a26885dafc/LATTICE_RESULTS.json) |
 | by 2026-11-22 | 0.00333006729411058083 | 4.38898% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.00333006729282283255 | 3.86703e-8% | Alexey Kravatskiy | [Superlattice follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
@@ -460,7 +460,7 @@ Select a dimension for the full chain and its sources.
 | 1929 | 0.00431583728751554886 | 99.5684% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.00334451342191532911 | 22.5060% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
 | 2003 | ≈0.00272846807954998998 | 18.4196% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
-| 2026-10 | 0.00264134013 | 3.19329% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.00264134013 | 3.19329% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-15 | 0.0026135387307 | 1.05255% | Alexey Kravatskiy | [Refinement combined · general](https://github.com/alexlegeartis/SpherePackings/blob/d9de615177a2c86296d5082df8c2f564981a2d63/RESULTS.json) |
 | 2026-11-16 | 0.002608401581 | 0.196559% | Alexey Kravatskiy | [23D certificate](https://github.com/alexlegeartis/SpherePackings/blob/107d86d8d1c5c4e029ef10845b22519738592620/LATTICE_RESULTS.json) |
 | 2026-11-18 | 0.0026052022978 | 0.122653% | Alexey Kravatskiy | [Refinement broad · general](https://github.com/alexlegeartis/SpherePackings/blob/9a9851887da20ca75825342bfb09e8ab031f4153/RESULTS.json) |
@@ -492,7 +492,7 @@ Select a dimension for the full chain and its sources.
 | 1929 | 0.00233055213525839639 | 99.7669% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.00179991969442418484 | 22.7685% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
 | 2003 | ≈0.00141743874228238409 | 21.2499% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
-| 2026-10 | 0.0013293081 | 6.21760% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.0013293081 | 6.21760% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-16 | 0.001325232433 | 0.306601% | Alexey Kravatskiy | [25D certificate](https://github.com/alexlegeartis/SpherePackings/blob/d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9/LATTICE_RESULTS.json) |
 | by 2026-11-22 | 0.00128655804668957621 | 2.91831% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.00128655669444999014 | 0.000105105% | Alexey Kravatskiy | [Angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
@@ -508,7 +508,7 @@ Select a dimension for the full chain and its sources.
 | 1929 | 0.00170898437500000001 | 99.8291% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.00131785066824501039 | 22.8869% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
 | 2003 | ≈0.00101940321580080854 | 22.6465% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
-| 2026-10 | 0.000915119176 | 10.2299% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.000915119176 | 10.2299% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-16 | 0.000907209997 | 0.864279% | Alexey Kravatskiy | [26D certificate](https://github.com/alexlegeartis/SpherePackings/blob/6e665adbeb4fe107ca3c9961a76742248b910eae/LATTICE_RESULTS.json) |
 | by 2026-11-22 | 0.000869110293813700688 | 4.19966% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.000869002438877317899 | 0.0124098% | Alexey Kravatskiy | [Angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
@@ -523,7 +523,7 @@ Select a dimension for the full chain and its sources.
 | 1929 | 0.00125159281337950917 | 99.8748% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.000963753940167770149 | 22.9978% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
 | 2003 | ≈0.000732217392395532319 | 24.0244% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
-| 2026-10 | 0.000631342154 | 13.7767% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.000631342154 | 13.7767% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-16 | 0.000622938953 | 1.33101% | Alexey Kravatskiy | [27D certificate](https://github.com/alexlegeartis/SpherePackings/blob/d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9/LATTICE_RESULTS.json) |
 | by 2026-11-22 | 0.000580593927514535882 | 6.79762% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.000580487524707361504 | 0.0183265% | Alexey Kravatskiy | [Angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
@@ -538,7 +538,7 @@ Select a dimension for the full chain and its sources.
 | 1929 | 0.000915527343750000001 | 99.9084% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.000704023061383598024 | 23.1019% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
 | 2003 | ≈0.000525345023204631109 | 25.3796% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
-| 2026-10 | 0.000437000598 | 16.8165% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.000437000598 | 16.8165% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-16 | 0.000429639101 | 1.68455% | Alexey Kravatskiy | [28D certificate](https://github.com/alexlegeartis/SpherePackings/blob/d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9/LATTICE_RESULTS.json) |
 | by 2026-11-22 | 0.000391850205807268433 | 8.79550% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.000391798824222620136 | 0.0131126% | Alexey Kravatskiy | [Angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
@@ -553,7 +553,7 @@ Select a dimension for the full chain and its sources.
 | 1929 | 0.000668954779564910073 | 99.9331% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.000513758426670412677 | 23.1998% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
 | 2003 | ≈0.000376539749909985195 | 26.7088% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
-| 2026-10 | 0.000303842544 | 19.3066% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.000303842544 | 19.3066% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-16 | 0.000298025039 | 1.91464% | Alexey Kravatskiy | [29D certificate](https://github.com/alexlegeartis/SpherePackings/blob/d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9/LATTICE_RESULTS.json) |
 | by 2026-11-22 | 0.000271857852999426051 | 8.78020% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.000271857399466378185 | 0.000166827% | Alexey Kravatskiy | [Angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
@@ -568,7 +568,7 @@ Select a dimension for the full chain and its sources.
 | 1929 | 0.000488281250000000001 | 99.9512% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.000374550286508238554 | 23.2921% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
 | 2003 | ≈0.000269644317286758193 | 28.0085% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
-| 2026-10 | 0.000212402597 | 21.2286% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.000212402597 | 21.2286% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-16 | 0.000207932946 | 2.10433% | Alexey Kravatskiy | [30D certificate](https://github.com/alexlegeartis/SpherePackings/blob/d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9/LATTICE_RESULTS.json) |
 | by 2026-11-22 | 0.000189146062526745612 | 9.03507% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.000189145770344631857 | 0.000154474% | Alexey Kravatskiy | [Angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
@@ -583,7 +583,7 @@ Select a dimension for the full chain and its sources.
 | 1929 | 0.000356056576220032781 | 99.9644% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.000272813371319086027 | 23.3792% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
 | 2003 | ≈0.000192943383295782065 | 29.2764% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
-| 2026-10 | 0.000149408588 | 22.5635% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.000149408588 | 22.5635% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-16 | 0.000146087217 | 2.22301% | Alexey Kravatskiy | [31D certificate](https://github.com/alexlegeartis/SpherePackings/blob/d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9/LATTICE_RESULTS.json) |
 | by 2026-11-22 | 0.000135429606979111238 | 7.29537% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.000135413980859408991 | 0.0115382% | Alexey Kravatskiy | [Angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
@@ -599,7 +599,7 @@ Select a dimension for the full chain and its sources.
 | 1929 | 0.000259399414062500001 | 99.9741% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.000198540239991693703 | 23.4616% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
 | 2003 | ≈0.000137965963774759495 | 30.5098% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
-| 2026-10 | 0.000105764483 | 23.3402% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.000105764483 | 23.3402% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-16 | 0.000104134823 | 1.54084% | Alexey Kravatskiy | [32D certificate](https://github.com/alexlegeartis/SpherePackings/blob/6e665adbeb4fe107ca3c9961a76742248b910eae/LATTICE_RESULTS.json) |
 | 2026-11-16 | 0.000102834508 | 1.24868% | Alexey Kravatskiy | [Dim32 multiwindow](https://github.com/alexlegeartis/SpherePackings/blob/969122e5d0ff49bfcca48b9b137b29a26885dafc/LATTICE_RESULTS.json) |
 | 2026-11-16 | 0.000101511777 | 1.28627% | Alexey Kravatskiy | [Dim32 threewindow](https://github.com/alexlegeartis/SpherePackings/blob/2ab1e27eb262f518df9304c8f79a9359e96c29d0/LATTICE_RESULTS.json) |
@@ -617,7 +617,7 @@ Select a dimension for the full chain and its sources.
 | 1929 | 0.000188817881328805263 | 99.9811% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.000144370968716918225 | 23.5396% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
 | 2003 | ≈0.0000985946274049627630 | 31.7074% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
-| 2026-10 | 0.000075516789 | 23.4068% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.000075516789 | 23.4068% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-16 | 0.000073827123 | 2.23747% | Alexey Kravatskiy | [33D certificate](https://github.com/alexlegeartis/SpherePackings/blob/d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9/LATTICE_RESULTS.json) |
 | by 2026-11-22 | 0.0000734524968734580586 | 0.507437% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.0000734453250082503981 | 0.00976395% | Alexey Kravatskiy | [Angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
@@ -632,7 +632,7 @@ Select a dimension for the full chain and its sources.
 | 1929 | 0.000137329101562500001 | 99.9863% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.000104900838478776961 | 23.6135% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
 | 2003 | ≈0.0000704227938330170306 | 32.8673% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
-| 2026-10 | 0.0000543081491 | 22.8827% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.0000543081491 | 22.8827% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-16 | 0.000053148401 | 2.13550% | Alexey Kravatskiy | [34D certificate](https://github.com/alexlegeartis/SpherePackings/blob/d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9/LATTICE_RESULTS.json) |
 | by 2026-11-22 | 0.0000527655054272063041 | 0.720427% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.0000527583769627631456 | 0.0135097% | Alexey Kravatskiy | [Angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
@@ -647,7 +647,7 @@ Select a dimension for the full chain and its sources.
 | 1929 | 0.0000998037372737970673 | 99.9900% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.0000761664258272557965 | 23.6838% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
 | 2003 | ≈0.0000502789571328980424 | 33.9880% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
-| 2026-10 | 0.0000393266737 | 21.7830% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.0000393266737 | 21.7830% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-16 | 0.000038509364 | 2.07826% | Alexey Kravatskiy | [35D certificate](https://github.com/alexlegeartis/SpherePackings/blob/d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9/LATTICE_RESULTS.json) |
 | 2026-11-16 | 0.000037664745 | 2.19328% | Alexey Kravatskiy | [Dim35 threewindow](https://github.com/alexlegeartis/SpherePackings/blob/2ab1e27eb262f518df9304c8f79a9359e96c29d0/LATTICE_RESULTS.json) |
 | by 2026-11-22 | 0.0000374695070686633445 | 0.518357% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
@@ -663,7 +663,7 @@ Select a dimension for the full chain and its sources.
 | 1929 | 0.0000724792480468750001 | 99.9928% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.0000552649899526171265 | 23.7506% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
 | 2003 | ≈0.0000358840232636822305 | 35.0692% | Cohn & Elkies | [Linear programming · general](https://arxiv.org/pdf/math/0110009#page=23) |
-| 2026-10 | 0.0000286680609 | 20.1091% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.0000286680609 | 20.1091% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-16 | 0.000028235617 | 1.50845% | Alexey Kravatskiy | [36D certificate](https://github.com/alexlegeartis/SpherePackings/blob/d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9/LATTICE_RESULTS.json) |
 | 2026-11-16 | 0.000027428605 | 2.85813% | Alexey Kravatskiy | [Dim36 threewindow](https://github.com/alexlegeartis/SpherePackings/blob/2ab1e27eb262f518df9304c8f79a9359e96c29d0/LATTICE_RESULTS.json) |
 | 2026-11-17 | 0.000027402464246 | 0.0953047% | Alexey Kravatskiy | [Rank two](https://github.com/alexlegeartis/SpherePackings/blob/2316dea3859d7161de5715ed723226a98494726c/LATTICE_RESULTS.json) |
@@ -681,7 +681,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 0.0000525992669415957517 | 99.9947% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.0000400731645801731909 | 23.8142% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 0.0000209981537 | 47.6005% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.0000209981537 | 47.6005% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-15 | 0.000020942659247 | 0.264283% | Alexey Kravatskiy | [Refinement profile · general](https://github.com/alexlegeartis/SpherePackings/blob/187124532a7e1e33d157e59906b2b9eb83e053df/RESULTS.json) |
 | 2026-11-16 | 0.00002058047 | 1.72943% | Alexey Kravatskiy | [37D certificate](https://github.com/alexlegeartis/SpherePackings/blob/eb8492c4515e7abfcdecb7448b3ae43a9d1dbe93/LATTICE_RESULTS.json) |
 | 2026-11-16 | 0.000018573668945 | 9.75100% | Alexey Kravatskiy | [Dim37 cyclic strong](https://github.com/alexlegeartis/SpherePackings/blob/20b638f5d5b0bf00a2a4ce8d70c4e062517a502e/LATTICE_RESULTS.json) |
@@ -701,7 +701,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 0.0000381469726562500001 | 99.9962% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.0000290394380509731875 | 23.8749% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 0.0000152662254 | 47.4293% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.0000152662254 | 47.4293% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-11 | 0.00001511771069 | 0.972832% | Alexey Kravatskiy | [38D certificate · general](https://github.com/alexlegeartis/SpherePackings/blob/c263c8569df5cae14097e52e9d519f02ee6d0288/RESULTS.json) |
 | 2026-11-15 | 0.000014518201854 | 3.96561% | Alexey Kravatskiy | [Refinement profile · general](https://github.com/alexlegeartis/SpherePackings/blob/187124532a7e1e33d157e59906b2b9eb83e053df/RESULTS.json) |
 | 2026-11-16 | 0.000013234279694 | 8.84353% | Alexey Kravatskiy | [38D certificate](https://github.com/alexlegeartis/SpherePackings/blob/4ebab628a90d5b474a709e9a0f014216040ebfe5/LATTICE_RESULTS.json) |
@@ -722,7 +722,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 0.0000276483326231464849 | 99.9972% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.0000210313320443621791 | 23.9327% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 0.000010948683 | 47.9411% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.000010948683 | 47.9411% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-11 | 0.00001064953048 | 2.73232% | Alexey Kravatskiy | [39D certificate · general](https://github.com/alexlegeartis/SpherePackings/blob/c263c8569df5cae14097e52e9d519f02ee6d0288/RESULTS.json) |
 | 2026-11-15 | 0.000010220070761 | 4.03266% | Alexey Kravatskiy | [Refinement profile · general](https://github.com/alexlegeartis/SpherePackings/blob/187124532a7e1e33d157e59906b2b9eb83e053df/RESULTS.json) |
 | 2026-11-16 | 0.000009086501484 | 11.0916% | Alexey Kravatskiy | [39D certificate](https://github.com/alexlegeartis/SpherePackings/blob/c6f6ea00ae142908066d7d71b370673bda2fe061/LATTICE_RESULTS.json) |
@@ -743,7 +743,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 0.0000200271606445312501 | 99.9980% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.0000152230410016570268 | 23.9880% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 0.00000782816106 | 48.5769% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.00000782816106 | 48.5769% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-11 | 0.000007516663425 | 3.97919% | Alexey Kravatskiy | [40D certificate · general](https://github.com/alexlegeartis/SpherePackings/blob/c263c8569df5cae14097e52e9d519f02ee6d0288/RESULTS.json) |
 | 2026-11-15 | 0.0000073056578108 | 2.80717% | Alexey Kravatskiy | [Refinement profile · general](https://github.com/alexlegeartis/SpherePackings/blob/187124532a7e1e33d157e59906b2b9eb83e053df/RESULTS.json) |
 | 2026-11-16 | 0.00000688762628 | 5.72202% | Alexey Kravatskiy | [40D certificate](https://github.com/alexlegeartis/SpherePackings/blob/c6f6ea00ae142908066d7d71b370673bda2fe061/LATTICE_RESULTS.json) |
@@ -799,7 +799,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 0.00000758643273196092573 | 99.9992% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.00000575506511843328611 | 24.1400% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 0.00000270203239 | 53.0495% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.00000270203239 | 53.0495% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-11 | 0.000002629078004 | 2.69998% | Alexey Kravatskiy | [43D certificate · general](https://github.com/alexlegeartis/SpherePackings/blob/52fa554550baeda541745ba1cc1ee46d96755858/RESULTS.json) |
 | 2026-11-15 | 0.0000026096189902 | 0.740146% | Alexey Kravatskiy | [Refinement profile · general](https://github.com/alexlegeartis/SpherePackings/blob/187124532a7e1e33d157e59906b2b9eb83e053df/RESULTS.json) |
 | 2026-11-16 | 0.000002566728865 | 1.64354% | Alexey Kravatskiy | [43D certificate](https://github.com/alexlegeartis/SpherePackings/blob/701f0ca1f0bcc877e6d903d65909ca443c049c81/LATTICE_RESULTS.json) |
@@ -817,7 +817,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 0.00000548362731933593751 | 99.9995% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.00000415732643524864872 | 24.1866% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 0.00000186230595 | 55.2042% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.00000186230595 | 55.2042% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-11 | 0.000001842868599 | 1.04372% | Alexey Kravatskiy | [44D certificate · general](https://github.com/alexlegeartis/SpherePackings/blob/2d74a6ef6b5248ee6c27e96ace972d49b819d0d8/RESULTS.json) |
 | 2026-11-15 | 0.0000018326064498 | 0.556857% | Alexey Kravatskiy | [Refinement profile · general](https://github.com/alexlegeartis/SpherePackings/blob/187124532a7e1e33d157e59906b2b9eb83e053df/RESULTS.json) |
 | 2026-11-16 | 0.000001783944991 | 2.65531% | Alexey Kravatskiy | [44D certificate](https://github.com/alexlegeartis/SpherePackings/blob/701f0ca1f0bcc877e6d903d65909ca443c049c81/LATTICE_RESULTS.json) |
@@ -837,7 +837,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 0.00000396180376002403899 | 99.9996% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.00000300181031002271915 | 24.2312% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 0.00000128034519 | 57.3476% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 0.00000128034519 | 57.3476% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-15 | 0.0000012656297919 | 1.14933% | Alexey Kravatskiy | [Refinement profile · general](https://github.com/alexlegeartis/SpherePackings/blob/187124532a7e1e33d157e59906b2b9eb83e053df/RESULTS.json) |
 | 2026-11-16 | 0.00000126363 | 0.158008% | Alexey Kravatskiy | [45D certificate](https://github.com/alexlegeartis/SpherePackings/blob/800da5d7ae36f4d3bb4df85b4a3b8cde7213cc85/LATTICE_RESULTS.json) |
 | 2026-11-16 | 0.000001185930816 | 6.14889% | Alexey Kravatskiy | [Dim45 cyclic](https://github.com/alexlegeartis/SpherePackings/blob/a8b6885bc802b9311a06e8a7723ea40e7135bd4c/LATTICE_RESULTS.json) |
@@ -856,7 +856,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 0.00000286102294921875001 | 99.9997% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.00000216653459064599183 | 24.2741% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 8.80676408E-7 | 59.3509% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 8.80676408E-7 | 59.3509% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-11 | 8.803541044E-7 | 0.0365973% | Alexey Kravatskiy | [Refinement degree47 · general](https://github.com/alexlegeartis/SpherePackings/blob/3f0ab3f6f48f38fa3f4786f796d7c62be5ca07f0/RESULTS.json) |
 | 2026-11-11 | 8.777229084E-7 | 0.298879% | Alexey Kravatskiy | [Refinement extended pair · general](https://github.com/alexlegeartis/SpherePackings/blob/dced16f5d2f52c512bbc0bf840d5ed53628a9135/RESULTS.json) |
 | 2026-11-14 | 8.756454737E-7 | 0.236685% | Alexey Kravatskiy | [Refinement radial · general](https://github.com/alexlegeartis/SpherePackings/blob/91634cc96ece5d03a76297edb11e47dc7ed03a9d/RESULTS.json) |
@@ -878,7 +878,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 0.00000206519557703380756 | 99.9998% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.00000156303541182032346 | 24.3154% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 6.07126117E-7 | 61.1572% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 6.07126117E-7 | 61.1572% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-11 | 6.010083731E-7 | 1.00766% | Alexey Kravatskiy | [Refinement joint · general](https://github.com/alexlegeartis/SpherePackings/blob/979af4440e269d560b2e6c600aafdd1b177158db/RESULTS.json) |
 | 2026-11-11 | 5.998306274E-7 | 0.195962% | Alexey Kravatskiy | [Refinement degree47 · general](https://github.com/alexlegeartis/SpherePackings/blob/3f0ab3f6f48f38fa3f4786f796d7c62be5ca07f0/RESULTS.json) |
 | 2026-11-14 | 5.972403006E-7 | 0.431843% | Alexey Kravatskiy | [Refinement radial · general](https://github.com/alexlegeartis/SpherePackings/blob/91634cc96ece5d03a76297edb11e47dc7ed03a9d/RESULTS.json) |
@@ -899,7 +899,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 0.00000149011611938476563 | 99.9999% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 0.00000112719722108881681 | 24.3551% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 4.1994822E-7 | 62.7440% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
+| 2026-10-26 | 4.1994822E-7 | 62.7440% | Nina Zubrilina | [Table 1](https://arxiv.org/html/2610.35830v1#S4.T1) |
 | 2026-11-10 | 4.13385739314E-7 | 1.56269% | Alexey Kravatskiy | [48D certificate · general](https://github.com/alexlegeartis/SpherePackings/blob/e4564b68d550ce0dd48cb27de831f3a47ca7e15a/RESULTS.json) |
 | 2026-11-15 | 4.0843570355E-7 | 1.19744% | Alexey Kravatskiy | [Refinement larger · general](https://github.com/alexlegeartis/SpherePackings/blob/6e6aaef684a42ed9720cd09387486f84bc6070eb/RESULTS.json) |
 | 2026-11-16 | 4.08175E-7 | 0.0638298% | Alexey Kravatskiy | [48D certificate](https://github.com/alexlegeartis/SpherePackings/blob/800da5d7ae36f4d3bb4df85b4a3b8cde7213cc85/LATTICE_RESULTS.json) |
@@ -921,7 +921,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 0.00000107474463702779782 | 99.9999% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 8.12578979677660276E-7 | 24.3933% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 2.91698991E-7 | 64.1021% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 2.91698991E-7 | 64.1021% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-11-17 | 2.85041752E-7 | 2.28223% | Alexey Kravatskiy | [High-dimensional certificate · general](https://github.com/alexlegeartis/SpherePackings/blob/ea47f9541a3d3189fa6ae57df9e3668a63942c88/NUMERICAL_BENCHMARKS49_96.md) |
 | 2026-12-25 | 2.816781178073E-7 | 1.18005% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 2.8164384829307E-7 | 0.0121662% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -936,7 +936,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 7.74860382080078126E-7 | 99.9999% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 5.85560991563226732E-7 | 24.4301% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 2.0345814E-7 | 65.2542% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 2.0345814E-7 | 65.2542% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-11-17 | 1.99548924E-7 | 1.92139% | Alexey Kravatskiy | [High-dimensional certificate · general](https://github.com/alexlegeartis/SpherePackings/blob/4d0fa612175ac0502cb744ab02b8e13e4258dfc0/NUMERICAL_BENCHMARKS49_96.md) |
 | 2026-12-25 | 1.9869811059559E-7 | 0.426368% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 1.9867976967681E-7 | 0.00923055% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -951,7 +951,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 5.58445742769345922E-7 | 99.9999% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 4.21818395663920746E-7 | 24.4656% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 1.42487373E-7 | 66.2207% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 1.42487373E-7 | 66.2207% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-11-17 | 1.39812853E-7 | 1.87702% | Alexey Kravatskiy | [High-dimensional certificate · general](https://github.com/alexlegeartis/SpherePackings/blob/a62f2c891071b2c1ff7fb988414f5a3e6afaa49c/NUMERICAL_BENCHMARKS49_96.md) |
 | 2026-11-17 | 1.38612634E-7 | 0.858447% | Alexey Kravatskiy | [High-dimensional certificate · general](https://github.com/alexlegeartis/SpherePackings/blob/6caf1ed66e4b2eafe5246a9cf308f77719be2bb9/NUMERICAL_BENCHMARKS49_96.md) |
 | 2026-11-17 | 1.37781396E-7 | 0.599684% | Alexey Kravatskiy | [High-dimensional certificate · general](https://github.com/alexlegeartis/SpherePackings/blob/fb0b396b62da5c9de068333dc4a153bbff45332a/NUMERICAL_BENCHMARKS49_96.md) |
@@ -968,7 +968,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 4.02331352233886719E-7 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 3.03760524566714885E-7 | 24.4999% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 1.0020949E-7 | 67.0104% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 1.0020949E-7 | 67.0104% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-11-17 | 9.7440293E-8 | 2.76341% | Alexey Kravatskiy | [High-dimensional certificate · general](https://github.com/alexlegeartis/SpherePackings/blob/79e197b2c0fbd68490271cc134986a0da98f082b/NUMERICAL_BENCHMARKS49_96.md) |
 | 2026-11-17 | 9.6610185E-8 | 0.851915% | Alexey Kravatskiy | [High-dimensional certificate · general](https://github.com/alexlegeartis/SpherePackings/blob/fb0b396b62da5c9de068333dc4a153bbff45332a/NUMERICAL_BENCHMARKS49_96.md) |
 | 2026-12-25 | 9.5755869716741E-8 | 0.884291% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
@@ -984,7 +984,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 2.89759583512396469E-7 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 2.18672870389039873E-7 | 24.5330% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 7.07065699E-8 | 67.6656% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 7.07065699E-8 | 67.6656% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-11-17 | 6.8841195E-8 | 2.63819% | Alexey Kravatskiy | [High-dimensional certificate · general](https://github.com/alexlegeartis/SpherePackings/blob/87ee8e70b9f66a999b4aa7eb50130b6fbd8ae55e/NUMERICAL_BENCHMARKS49_96.md) |
 | 2026-12-25 | 6.7809740227016E-8 | 1.49831% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 6.7809632406472E-8 | 0.000159005% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -999,7 +999,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 2.08616256713867188E-7 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 1.57369752030351621E-7 | 24.5650% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 4.97631903E-8 | 68.3782% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 4.97631903E-8 | 68.3782% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-11-17 | 4.8695034E-8 | 2.14648% | Alexey Kravatskiy | [High-dimensional certificate · general](https://github.com/alexlegeartis/SpherePackings/blob/3a536d18c754a7c52e818670fd7f1a5d14472f42/NUMERICAL_BENCHMARKS49_96.md) |
 | 2026-12-25 | 4.8105291428909E-8 | 1.21109% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 4.8105201091803E-8 | 0.000187790% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1014,7 +1014,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 1.50148147820059989E-7 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 1.13217918444051655E-7 | 24.5959% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 3.48109436E-8 | 69.2531% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 3.48109436E-8 | 69.2531% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 3.3132940774938E-8 | 4.82033% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 3.3132871020662E-8 | 0.000210528% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 3.313284050435348E-8 | 0.0000921028% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1028,7 +1028,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 1.08033418655395508E-7 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 8.14293831427439710E-8 | 24.6257% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 2.44093782E-8 | 70.0239% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 2.44093782E-8 | 70.0239% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-11-30 | 2.36711274E-8 | 3.02446% | Alexey Kravatskiy | [High-dimensional certificate · general](https://github.com/alexlegeartis/SpherePackings/blob/06ca5fea8349d78d88f797548a3914e619c70baa/NUMERICAL_BENCHMARKS49_96.md) |
 | 2026-12-25 | 2.2871937743489E-8 | 3.37622% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 2.2871884012266E-8 | 0.000234922% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1043,7 +1043,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 7.77082519419608712E-8 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 5.85495406100306076E-8 | 24.6547% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 1.71634335E-8 | 70.6856% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 1.71634335E-8 | 70.6856% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-11-17 | 1.5718326E-8 | 8.41969% | Alexey Kravatskiy | [High-dimensional certificate · general](https://github.com/alexlegeartis/SpherePackings/blob/fb0b396b62da5c9de068333dc4a153bbff45332a/NUMERICAL_BENCHMARKS49_96.md) |
 | 2026-12-25 | 1.547996695553E-8 | 1.51644% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 1.5479926320975E-8 | 0.000262498% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1111,7 +1111,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 1.49011611938476563E-8 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 1.12077101914876076E-8 | 24.7863% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 2.74632309E-9 | 75.4961% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 2.74632309E-9 | 75.4961% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 2.406872635522E-9 | 12.3602% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 2.4068624212344E-9 | 0.000424380% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 2.406854501232551E-9 | 0.000329059% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1125,7 +1125,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 1.07013482547191878E-8 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 8.04630731614732939E-9 | 24.8103% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 1.89257793E-9 | 76.4789% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 1.89257793E-9 | 76.4789% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 1.6740856081035E-9 | 11.5447% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 1.6740773266866E-9 | 0.000494683% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 1.674071713124593E-9 | 0.000335323% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1139,7 +1139,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 7.68341124057769776E-9 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 5.77533936394987147E-9 | 24.8337% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 1.29978772E-9 | 77.4942% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 1.29978772E-9 | 77.4942% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 1.1770843135336E-9 | 9.44027% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 1.1770775715287E-9 | 0.000572772% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 1.177074583141239E-9 | 0.000253882% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1153,7 +1153,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 5.51531025435527370E-9 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 4.14440792011779446E-9 | 24.8563% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 8.92325642E-10 | 78.4692% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 8.92325642E-10 | 78.4692% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 8.2353017175882E-10 | 7.70968% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 8.2352463098158E-10 | 0.000672808% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 8.235221629556606E-10 | 0.000299691% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1167,7 +1167,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 3.95812094211578370E-9 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 2.97340706832985477E-9 | 24.8783% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 6.13061198E-10 | 79.3819% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 6.13061198E-10 | 79.3819% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 5.6705233648556E-10 | 7.50477% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 5.6704813949354E-10 | 0.000740142% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 5.670462354892737E-10 | 0.000335775% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1181,7 +1181,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 2.83997319067547676E-9 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 2.13282786958325152E-9 | 24.8997% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 4.2180253E-10 | 80.2233% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 4.2180253E-10 | 80.2233% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 3.9084919072707E-10 | 7.33835% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 3.9084600317315E-10 | 0.000815546% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 3.908443893340992E-10 | 0.000412909% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1195,7 +1195,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 2.03726813197135926E-9 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 1.52957004021000843E-9 | 24.9205% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 2.90120314E-10 | 81.0326% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 2.90120314E-10 | 81.0326% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 2.6389406820265E-10 | 9.03978% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 2.6389178667907E-10 | 0.000864560% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 2.638904148203967E-10 | 0.000519857% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1209,7 +1209,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 1.46114562708665833E-9 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 1.09672440384880377E-9 | 24.9408% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 2.0073213E-10 | 81.6971% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 2.0073213E-10 | 81.6971% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 1.8101813549241E-10 | 9.82105% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 1.8101654464723E-10 | 0.000878832% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 1.810155778281082E-10 | 0.000534105% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1223,7 +1223,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 1.04773789644241334E-9 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 7.86217263354349102E-10 | 24.9605% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 1.38650284E-10 | 82.3649% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 1.38650284E-10 | 82.3649% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 1.2617081281937E-10 | 9.00068% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 1.2616957772574E-10 | 0.000978906% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 1.261688437097026E-10 | 0.000581769% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1237,7 +1237,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 7.51152329417789141E-10 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 5.63516749791703935E-10 | 24.9797% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 9.60867646E-11 | 82.9487% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 9.60867646E-11 | 82.9487% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 8.604845134495E-11 | 10.4471% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 8.6047520761163E-11 | 0.00108146% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 8.604692090432053E-11 | 0.000697123% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1251,7 +1251,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 5.38420863449573517E-10 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 4.03824286123459309E-10 | 24.9984% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 6.66598519E-11 | 83.4929% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 6.66598519E-11 | 83.4929% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 5.8342525222756E-11 | 12.4773% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 5.8336483546387E-11 | 0.0103555% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 5.833591700920165E-11 | 0.000971154% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1265,7 +1265,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 3.85865922646124559E-10 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 2.89335330821096048E-10 | 25.0166% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 4.62232194E-11 | 84.0243% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 4.62232194E-11 | 84.0243% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 3.9821525254572E-11 | 13.8495% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 3.9821069827264E-11 | 0.00114367% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 3.982074523612701E-11 | 0.000815124% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1279,7 +1279,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 2.76486389338970185E-10 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 2.07269753711736744E-10 | 25.0344% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 3.18709121E-11 | 84.6235% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 3.18709121E-11 | 84.6235% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 2.7548643649822E-11 | 13.5618% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 2.7548277888008E-11 | 0.00132769% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 2.754802992393555E-11 | 0.000900107% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1293,7 +1293,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 1.98077840291677274E-10 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 1.48455995810891631E-10 | 25.0517% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 2.19646063E-11 | 85.2046% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 2.19646063E-11 | 85.2046% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 1.9313711792017E-11 | 12.0689% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 1.9313428472348E-11 | 0.00146694% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 1.93132569987227E-11 | 0.000887847% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1398,7 +1398,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 1.36660847603835782E-11 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 1.02255022169838151E-11 | 25.1761% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 1.08926359E-12 | 89.3476% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 1.08926359E-12 | 89.3476% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 9.2878321138787E-13 | 14.7329% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 9.2875015816729E-13 | 0.00355877% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 9.287330881923875E-13 | 0.00183795% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1412,7 +1412,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 9.77706804405897856E-12 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 7.31422032759494515E-12 | 25.1900% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 7.47188544E-13 | 89.7844% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 7.47188544E-13 | 89.7844% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 6.3180021886094E-13 | 15.4430% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 6.3177614252206E-13 | 0.00381075% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 6.317639962083664E-13 | 0.00192257% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1426,7 +1426,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 6.99381984796100763E-12 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 5.23111768897183633E-12 | 25.2037% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 5.10524957E-13 | 90.2406% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 5.10524957E-13 | 90.2406% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 4.355667430157E-13 | 14.6826% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 4.3554769983458E-13 | 0.00437205% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 4.35538354822137E-13 | 0.00214558% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1440,7 +1440,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 5.00222085975110531E-12 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 3.74080687879405666E-12 | 25.2171% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 3.4880735E-13 | 90.6756% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 3.4880735E-13 | 90.6756% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 3.0523472274526E-13 | 12.4919% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 3.052202297005E-13 | 0.00474816% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 3.052134344108692E-13 | 0.00222636% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1454,7 +1454,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 3.57729865786511310E-12 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 2.67474060820167105E-12 | 25.2302% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 2.38928356E-13 | 91.0672% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 2.38928356E-13 | 91.0672% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 2.1260651875426E-13 | 11.0166% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 2.1259459045817E-13 | 0.00561050% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 2.12589045274301E-13 | 0.00260834% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1468,7 +1468,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 2.55795384873636067E-12 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 1.91225075137877959E-12 | 25.2430% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 1.63824494E-13 | 91.4329% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 1.63824494E-13 | 91.4329% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 1.4547814466889E-13 | 11.1988% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 1.4546899089286E-13 | 0.00629220% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 1.454647888943243E-13 | 0.00288859% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1482,7 +1482,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 1.82884369587486119E-12 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 1.36696046964121587E-12 | 25.2555% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 1.12348125E-13 | 91.7812% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 1.12348125E-13 | 91.7812% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 1.0045440785919E-13 | 10.5865% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 1.0044710868998E-13 | 0.00726615% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 1.004437627906464E-13 | 0.00333101% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1496,7 +1496,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 1.30739863379858435E-12 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 9.77048540744675871E-13 | 25.2677% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 7.71724614E-14 | 92.1015% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 7.71724614E-14 | 92.1015% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 6.8314247343082E-14 | 11.4785% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 6.8309058761239E-14 | 0.00759517% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 6.830667606233349E-14 | 0.00348812% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
@@ -1510,7 +1510,7 @@ Select a dimension for the full chain and its sources.
 | Start | 1 | — | Elementary | [Volume ceiling](METHODS.md#classical-bounds) |
 | 1929 | 9.34519031408582916E-13 | 100.000% | H. F. Blichfeldt | [Gauge function · general](METHODS.md#classical-bounds) |
 | 1958 | 6.98274981013555691E-13 | 25.2797% | C. A. Rogers | [Simplex bound · general](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) |
-| 2026-10 | 5.30260966E-14 | 92.4061% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
+| 2026-10-26 | 5.30260966E-14 | 92.4061% | Nina Zubrilina | [Table 1](https://arxiv.org/pdf/2610.35830#page=7) |
 | 2026-12-25 | 4.7314100472493E-14 | 10.7720% | Alexey Kravatskiy | [One and two shells · general](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | by 2026-12-26 | 4.7310027710775E-14 | 0.00860792% | Josef Urban | [First sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | by 2026-12-26 | 4.730807246989388E-14 | 0.00413283% | Josef Urban | [Second sprint · general](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |

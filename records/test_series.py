@@ -89,7 +89,7 @@ class SeriesTests(unittest.TestCase):
         block = files["../README.md"].split(overview.BEGIN)[1].split(overview.END_MARK)[0]
         self.assertEqual(block.count("!["), 4)
         self.assertEqual(block.count("| Starting record | This project | Best external | Gain | Project share |"), 4)
-        for spec, count in zip(overview.SERIES, [55, 91, 49, 35], strict=True):
+        for spec, count in zip(overview.SERIES, [55, 91, 49, 83], strict=True):
             figure = spec.name+"-comparison.svg"
             ElementTree.fromstring(files[figure])
             heading = "## "+spec.title
@@ -104,7 +104,19 @@ class SeriesTests(unittest.TestCase):
                 self.assertIn("2026", cells[2])
                 self.assertTrue(any("**" in cell for cell in cells[2:4]))
                 self.assertNotIn(overview.PROJECT, line)
-                if spec.name == "general-upper" and int(cells[0].split("[")[1].split("]")[0]) > 36:
+                d = int(cells[0].split("[")[1].split("]")[0])
+                if spec.name == "lattice-upper" and d >= 49:
+                    self.assertIn("General ·", cells[2])
+                    self.assertIn("Josef Urban", cells[3])
+                    self.assertEqual(cells[5], "—")
+                    self.assertEqual("Research only" in cells[2], d == 50)
+                    if "Zubrilina" in cells[1]:
+                        self.assertIn("26 Oct 2026", cells[1])
+                        self.assertIn("%", cells[4])
+                        self.assertIn("%", cells[6])
+                    else:
+                        self.assertEqual(cells[4:], ["—", "—", "— |"])
+                elif spec.name == "general-upper" and d > 36:
                     self.assertEqual(cells[4:6], ["—", "—"])
                 else:
                     self.assertIn("%", cells[4])
@@ -143,7 +155,19 @@ class SeriesTests(unittest.TestCase):
         self.assertEqual(general_upper[49].latest.credit, "Josef Urban")
         self.assertEqual(lattice_upper[23].external.credit, "Nina Zubrilina")
         self.assertEqual(lattice_upper[23].result.q, Q("0.00223789998585768"))
-        self.assertNotIn(49, lattice_upper)
+        inherited = {d for d, r in lattice_upper.items() if r.result.scope == upper.ALL}
+        self.assertEqual(inherited, set(range(49, 97)))
+        self.assertEqual(sum(lattice_upper[d].percent is not None for d in inherited), 32)
+        for d in inherited:
+            row = lattice_upper[d]
+            self.assertEqual(row.latest, general_upper[d].latest)
+            self.assertEqual(row.result, general_upper[d].result)
+            self.assertEqual(row.floor, Q(history.density(d, self.lower[d][-1].q)))
+            self.assertFalse(row.shares)
+            self.assertFalse(row.amounts)
+        self.assertEqual(lattice_upper[49].previous.credit, "Nina Zubrilina")
+        self.assertAlmostEqual(float(lattice_upper[49].percent), 3.435347, 5)
+        self.assertIsNone(lattice_upper[96].percent)
         for group in (lower, general_upper, lattice_lower, lattice_upper):
             for row in group.values():
                 if row.previous.credit == overview.PROJECT:
@@ -156,8 +180,9 @@ class SeriesTests(unittest.TestCase):
                 self.assertEqual(row.result.credit, overview.PROJECT)
                 if row.percent is not None:
                     self.assertGreater(row.percent, 0)
-                    self.assertAlmostEqual(float(sum(row.shares.values())), 100)
-                    self.assertGreater(row.shares["This project"], 0)
+                    if group is not lattice_upper or row.result.scope == upper.LAT:
+                        self.assertAlmostEqual(float(sum(row.shares.values())), 100)
+                        self.assertGreater(row.shares["This project"], 0)
                 if row.gap is not None:
                     self.assertLessEqual(row.gap, 100)
 
