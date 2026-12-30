@@ -6,9 +6,25 @@
 
 [Current tables](README.md) · [December](#december-2026) · [November](#november-2026) · [Limits of construction methods](#limits-of-construction-methods) · [Earlier certificates](#earlier-certificates)
 
-Each entry describes the results and comparisons available at the time. Later constructions can supersede both the project value and the cited benchmark. See the [29 December unrestricted comparison](research/deep_poles_20261229/BOUNDS.md) and the [25 December snapshot for both packing classes](research/cohn_listing_20261225/).
+Each entry describes the results and comparisons available at the time. See the [current bounds in 1–96D](BOUNDS.md) and the [25 December snapshot for both packing classes](research/cohn_listing_20261225/).
 
 ## December 2026
+
+### 30 December · upper bounds for general and lattice packings
+
+Four studies lowered the general upper bound in **54 dimensions** (5–7 and 46–96) and the lattice upper bound in **82 dimensions** (13–15, 17–23 and 25–96). All lower bounds and known optima stayed fixed. The [numerical appendix](research/common_neighbors_20261230/appendix.pdf) and [CSV with witnesses](research/common_neighbors_20261230/bounds-1-96.csv) give the final comparison.
+
+| Study in order of comparison | General decreases | Lattice decreases |
+|:--|--:|--:|
+| 1. [Exterior volume, profiles, lines and joint classes](research/natural_upper_20261230/) | 51 | 82 |
+| 2. [Matrix coefficients and joint classes](research/weighted_lines_20261230/) | 48 | 71 |
+| 3. [Triangles sharing an edge](research/edge_triangles_20261230/) | 48 | 0 |
+| 4. [Common neighbors](research/common_neighbors_20261230/) | 48 | 54 |
+| **Strict steps across the four studies** | **195** | **207** |
+
+Each row compares a study with its predecessor. Several studies improved the same dimension. The largest cumulative decreases were **0.5330% in general 62D** and **29.2018% in lattice 33D**. The first study used the stronger [November audit](research/lattice50_independent_20261117/AUDIT.md) as its starting point in lattice 50D. The [history](records/LATTICE-UPPER.md#50d) retains the registered starting value.
+
+The [four-point inequality](research/common_neighbors_20261230/note.pdf) enters 22 general and 28 lattice winners in the final study. The other winners use the ordinary cyclic sign. The [paired comparisons](research/common_neighbors_20261230/pairs.csv) separate the effects of the new constraint and reoptimization.
 
 ### 29 December · weighted stars and a wider 16D taper
 

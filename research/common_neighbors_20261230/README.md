@@ -13,7 +13,7 @@ All densities are occupied fractions of space. The starting point is the [shared
 | All packings | 46–93 | 48 | 22 | 0.00171447% | 0.02756314% in 72D |
 | Lattices | 40, 41, 45–96 | 54 | 28 | 0.06236868% | 0.40703042% in 95D |
 
-Only these dimensions had compatible matrix harmonic seeds. We keep the preceding upper bounds in the other 90 scope–dimension pairs, all lower bounds and the registered histories. The cumulative columns count each entry once across the four studies on 30 December. Relative to the [first study's starting table](../natural_upper_20261230/bounds-1-96.csv) the four studies decrease 54 unrestricted and 82 lattice upper bounds.
+Only these dimensions had compatible matrix harmonic seeds. The other 90 upper bounds and all lower bounds carry over from the preceding study. The cumulative columns count each entry once across the four studies on 30 December. Relative to the [first study's starting table](../natural_upper_20261230/bounds-1-96.csv) the four studies decrease 54 unrestricted and 82 lattice upper bounds.
 
 | Scope | Dimension | Preceding upper | New strict upper | Winning argument |
 | --- | ---: | ---: | ---: | --- |

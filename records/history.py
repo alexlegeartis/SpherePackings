@@ -22,7 +22,7 @@ from verify_table import build_candidates, pi_interval, unit_ball_squared
 
 DIMS = range(1, 97)
 START = "2026-11-10"
-END = "2026-12-29"
+END = "2026-12-30"
 MSK = timezone(timedelta(hours=3))
 REPO = "https://github.com/alexlegeartis/SpherePackings"
 PI_LO, PI_HI = pi_interval()

@@ -57,11 +57,30 @@ class SeriesTests(unittest.TestCase):
                 self.assertLessEqual(min(e.q for e in self.lat[d]
                                          if upper.chronological(e) <= upper.chronological(b)), b.q)
         self.assertFalse(any(e.when.startswith("2026-11") for e in self.lat[55]))
-        self.assertTrue(all(self.all[d][-1] == self.lat[d][-1] for d in range(49, 97)))
+        self.assertEqual([d for d in DIMS if self.all[d][-1].q == self.lat[d][-1].q],
+                         [1, 2, 3, 4, 8, 24])
         counts, inherited, derived, _ = series.upper_totals(self.lat, upper.LAT)
-        self.assertEqual(sum(map(len, counts.values())), 188)
+        self.assertEqual(sum(map(len, counts.values())), 395)
         self.assertEqual((inherited, derived), (184, 1))
-        self.assertEqual(self.lat[23][-1].q, Q("0.00223789998585768"))
+        self.assertEqual(self.lat[23][-2].q, Q("0.00223789998585768"))
+
+    def test_december_30_selections(self):
+        for scope, archive, counts, changed in [
+                (upper.ALL, self.all, [51, 48, 48, 48], {5, 6, 7, *range(46, 97)}),
+                (upper.LAT, self.lat, [82, 71, 0, 54], {*range(13, 16), *range(17, 24), *range(25, 97)})]:
+            updates = [e for steps in archive.values() for e in steps if e.when.startswith("2026-12-30")]
+            self.assertEqual({e.d for e in updates}, changed)
+            self.assertTrue(all(e.scope == scope and e.credit == history.PROJECT for e in updates))
+            for name, count in zip(upper.DEC30, counts, strict=True):
+                source = f"research/{name}/results.csv"
+                candidates = {}
+                for r in history.rows("../"+source):
+                    if r.get("scope", upper.ALL) == scope:
+                        d = int(r["n"])
+                        candidates[d] = min(candidates.get(d, Q(1)), Q(r["upper"]))
+                steps = [e for e in updates if e.source.endswith("/"+source)]
+                self.assertEqual(len(steps), count)
+                self.assertEqual({e.d: e.q for e in steps}, candidates)
 
     def test_csv_and_rounding(self):
         for archive, scope, name in [(self.all, upper.ALL, "upper"),
@@ -124,15 +143,12 @@ class SeriesTests(unittest.TestCase):
                 if spec.name == "general-upper":
                     self.assertEqual("†" in cells[1], d >= 37)
                 if spec.name == "lattice-upper" and d >= 49:
-                    self.assertIn("(general)", cells[2])
+                    self.assertIn("Josef Urban (general)", cells[1])
+                    self.assertNotIn("(general)", cells[2])
                     self.assertIn("Josef Urban", cells[3])
-                    self.assertIn("%<br>general", cells[5])
-                    self.assertEqual("research only" in cells[2], d == 50)
-                    self.assertEqual("†" in cells[1], "Zubrilina" not in cells[1])
-                    if "Zubrilina" in cells[1]:
-                        self.assertIn("26 Oct 2026", cells[1])
-                else:
-                    self.assertNotIn("<br>general", cells[5])
+                    self.assertEqual(cells[5], "100%")
+                    self.assertNotIn("†", cells[1])
+                self.assertNotIn("<br>general", cells[5])
         for url in re.findall(r"\]\(([^)]+)\)", block):
             if url.startswith("https://"):
                 continue
@@ -188,23 +204,25 @@ class SeriesTests(unittest.TestCase):
         self.assertAlmostEqual(float(general_upper[37].shares["This project"]), 99.605666, 5)
         self.assertAlmostEqual(float(general_upper[37].gap), 49.423909, 5)
         self.assertLess(lower[11].shares["This project"], 1e-6)
-        self.assertEqual(general_upper[49].latest.credit, "Josef Urban")
+        self.assertEqual([d for d, r in general_upper.items() if r.result != r.latest], [4])
+        self.assertEqual([d for d, r in lattice_upper.items() if r.result != r.latest], [16])
         self.assertEqual(lattice_upper[23].external.credit, "Nina Zubrilina")
-        self.assertEqual(lattice_upper[23].result.q, Q("0.00223789998585768"))
-        inherited = {d for d, r in lattice_upper.items() if r.result.scope == upper.ALL}
-        self.assertEqual(inherited, set(range(49, 97)))
-        self.assertEqual(sum(lattice_upper[d].classical_start for d in inherited), 16)
-        for d in inherited:
+        self.assertEqual(lattice_upper[23].result.q, Q("0.00223789667261279129"))
+        for d in range(49, 97):
             row = lattice_upper[d]
-            self.assertEqual(row.latest, general_upper[d].latest)
-            self.assertEqual(row.result, general_upper[d].result)
+            self.assertEqual(row.previous, general_upper[d].external)
+            self.assertEqual(row.previous.credit, "Josef Urban")
+            self.assertEqual(row.result.scope, upper.LAT)
+            self.assertLess(row.latest.q, general_upper[d].latest.q)
             self.assertEqual(row.floor, Q(history.density(d, self.lower[d][-1].q)))
-            self.assertNotIn("This project", row.shares)
-            self.assertGreater(row.shares[overview.INHERITED_PROJECT], 0)
-        self.assertEqual(lattice_upper[49].previous.credit, "Nina Zubrilina")
-        self.assertAlmostEqual(float(lattice_upper[49].percent), 3.435347, 5)
-        self.assertAlmostEqual(float(lattice_upper[49].shares[overview.INHERITED_PROJECT]), 99.651551, 5)
-        self.assertEqual(lattice_upper[96].percent, general_upper[96].percent)
+            self.assertEqual(row.shares, {"This project": 100})
+        self.assertAlmostEqual(float(lattice_upper[49].percent), 16.097460, 5)
+        audit = history.data("lattice50_independent_20261117/exact_result.json")
+        self.assertEqual(audit["status"], "PASS")
+        reference = Q(audit["safe_upper"])
+        self.assertLess(reference, lattice_upper[50].previous.q)
+        self.assertAlmostEqual(float(lattice_upper[50].percent), 16.042019, 5)
+        self.assertAlmostEqual(float(100*(1-lattice_upper[50].result.q/reference)), 4.737592, 5)
         for group in (lower, general_upper, lattice_lower, lattice_upper):
             for row in group.values():
                 if row.previous.credit == overview.PROJECT:
@@ -217,8 +235,7 @@ class SeriesTests(unittest.TestCase):
                 self.assertEqual(row.result.credit, overview.PROJECT)
                 self.assertGreater(row.percent, 0)
                 self.assertAlmostEqual(float(sum(row.shares.values())), 100)
-                if group is not lattice_upper or row.result.scope == upper.LAT:
-                    self.assertGreater(row.shares["This project"], 0)
+                self.assertGreater(row.shares["This project"], 0)
                 if row.gap is not None:
                     self.assertLessEqual(row.gap, 100)
 
@@ -228,8 +245,7 @@ class SeriesTests(unittest.TestCase):
             with (history.HERE / (name+"-shares.csv")).open() as src:
                 rows = list(csv.DictReader(src))
             for d, steps in archive.items():
-                inherited = name == "lattice-upper" and d >= 49
-                scope = upper.ALL if inherited or name == "general-upper" else upper.LAT
+                scope = upper.ALL if name == "general-upper" else upper.LAT
                 indices = [i for i, e in enumerate(steps) if e.credit == history.PROJECT and e.scope == scope]
                 if not indices:
                     continue
@@ -237,8 +253,7 @@ class SeriesTests(unittest.TestCase):
                 best = steps[indices[-1]].q
                 floor = Q(history.density(d, low[d][-1].q))
                 decrease = sum(steps[i-1].q-steps[i].q for i in indices)
-                who = "This project (general)" if inherited else "This project"
-                row, = [r for r in rows if int(r["dimension"]) == d and r["contributor"] == who]
+                row, = [r for r in rows if int(r["dimension"]) == d and r["contributor"] == "This project"]
                 for column, exact in [
                     ("project_gain_percent", 100*(start-best)/start),
                     ("gap_closed_percent", 100*(start-best)/(start-floor)),

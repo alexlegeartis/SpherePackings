@@ -2,7 +2,9 @@
 
 [General lower](README.md) &emsp; [Lattice lower](LATTICE-LOWER.md) &emsp; [Lattice upper](LATTICE-UPPER.md) &emsp; [General upper](UPPER.md) &emsp; [Methods](METHODS.md)
 
-From 10 November 2026 through 29 December 2026, **681 direct decreases in 91 dimensions**. The comparison uses the previous occupied fraction in the same dimension and class. External dates can be dates of observation. Recent proposals await independent review.
+From 10 November 2026 through 30 December 2026, **876 direct decreases in 91 dimensions**. The comparison uses the previous occupied fraction in the same dimension and class. External dates can be dates of observation. Recent proposals await independent review.
+
+The [four studies of 30 December](../HISTORY.md#december-2026) are numbered in comparison order. Each study contributes at most one decrease per dimension here.
 
 [By dimension](#by-dimension) &emsp; [Full history (CSV)](upper.csv) &emsp; [Input reports](upper-reports.csv) &emsp; [Evidence and dates](METHODS.md#upper-evidence)
 
@@ -12,8 +14,8 @@ From 10 November 2026 through 29 December 2026, **681 direct decreases in 91 dim
 
 | Contributor | Direct decreases | Dimensions | Still leading directly |
 |:--|--:|--:|--:|
-| This project | 455 | 91 | 42 |
-| Josef Urban | 136 | 79 | 48 |
+| This project | 650 | 91 | 90 |
+| Josef Urban | 136 | 79 | 0 |
 | K. Hashimoto | 45 | 43 | 0 |
 | C. Kremer | 37 | 37 | 0 |
 | Kevin Li | 6 | 4 | 0 |
@@ -27,15 +29,15 @@ From the first to the last recorded upper bound **within the race**. This avoids
 | Dimension | Reduction |
 |--:|--:|
 | [33D](#33d) | 10.6951% |
-| [51D](#51d) | 10.4439% |
+| [52D](#52d) | 10.5706% |
+| [51D](#51d) | 10.5422% |
 | [34D](#34d) | 10.1837% |
-| [52D](#52d) | 10.1027% |
 | [16D](#16d) | 10.0085% |
 | [21D](#21d) | 9.34463% |
-| [55D](#55d) | 8.80762% |
+| [55D](#55d) | 9.04726% |
+| [53D](#53d) | 8.77421% |
 | [32D](#32d) | 8.70733% |
 | [18D](#18d) | 8.70707% |
-| [31D](#31d) | 8.62470% |
 
 ## By dimension
 
@@ -47,9 +49,9 @@ Select a dimension for the full chain and its sources.
 | [2D](#2d) | 0.906899682117108926 | 1910 | Axel Thue | 1 |
 | [3D](#3d) | 0.740480489693061042 | 1998 | Hales & Ferguson | 8 |
 | [4D](#4d) | 0.616850275068084914 | 2026-12-25 | Kevin Li / M. Jaswal | 22 |
-| [5D](#5d) | 0.5041593560254094 | 2026-12-28 | This project | 23 |
-| [6D](#6d) | 0.400172822318494 | 2026-12-28 | This project | 21 |
-| [7D](#7d) | 0.316141921779772 | 2026-12-28 | This project | 18 |
+| [5D](#5d) | 0.504159345942135974 | 2026-12-30 | This project | 24 |
+| [6D](#6d) | 0.400172802308226001 | 2026-12-30 | This project | 22 |
+| [7D](#7d) | 0.316141764022889815 | 2026-12-30 | This project | 19 |
 | [8D](#8d) | 0.253669507901048014 | 2016 | Maryna Viazovska | 4 |
 | [9D](#9d) | 0.18744837561093391 | 2026-12-29 | This project | 16 |
 | [10D](#10d) | 0.13870799782499693 | 2026-12-29 | This project | 15 |
@@ -88,57 +90,57 @@ Select a dimension for the full chain and its sources.
 | [43D](#43d) | 0.0000025619590118324507 | 2026-12-29 | This project | 12 |
 | [44D](#44d) | 0.000001797746879936255 | 2026-12-28 | This project | 11 |
 | [45D](#45d) | 0.000001244464801685802 | 2026-12-28 | This project | 13 |
-| [46D](#46d) | 8.587299614480057E-7 | 2026-12-28 | This project | 17 |
-| [47D](#47d) | 5.824821387805991E-7 | 2026-12-28 | This project | 17 |
-| [48D](#48d) | 4.004279487472346E-7 | 2026-12-28 | This project | 14 |
-| [49D](#49d) | 2.816430780707203E-7 | 2026-12-26 | Josef Urban | 6 |
-| [50D](#50d) | 1.986791958752341E-7 | 2026-12-26 | Josef Urban | 7 |
-| [51D](#51d) | 1.370058858577721E-7 | 2026-12-26 | Josef Urban | 9 |
-| [52D](#52d) | 9.575553831969712E-8 | 2026-12-26 | Josef Urban | 8 |
-| [53D](#53d) | 6.780953774778048E-8 | 2026-12-26 | Josef Urban | 7 |
-| [54D](#54d) | 4.810515387450792E-8 | 2026-12-26 | Josef Urban | 6 |
-| [55D](#55d) | 3.313284050435348E-8 | 2026-12-26 | Josef Urban | 6 |
-| [56D](#56d) | 2.287185317043879E-8 | 2026-12-26 | Josef Urban | 6 |
-| [57D](#57d) | 1.547989414338278E-8 | 2026-12-26 | Josef Urban | 6 |
-| [58D](#58d) | 1.055275755767953E-8 | 2026-12-26 | Josef Urban | 6 |
-| [59D](#59d) | 7.328234706601726E-9 | 2026-12-26 | Josef Urban | 5 |
-| [60D](#60d) | 5.122126787086943E-9 | 2026-12-26 | Josef Urban | 5 |
-| [61D](#61d) | 3.507689815816313E-9 | 2026-12-26 | Josef Urban | 5 |
-| [62D](#62d) | 2.406854501232551E-9 | 2026-12-26 | Josef Urban | 5 |
-| [63D](#63d) | 1.674071713124593E-9 | 2026-12-26 | Josef Urban | 5 |
-| [64D](#64d) | 1.177074583141239E-9 | 2026-12-26 | Josef Urban | 5 |
-| [65D](#65d) | 8.235221629556606E-10 | 2026-12-26 | Josef Urban | 5 |
-| [66D](#66d) | 5.670462354892737E-10 | 2026-12-26 | Josef Urban | 5 |
-| [67D](#67d) | 3.908443893340992E-10 | 2026-12-26 | Josef Urban | 5 |
-| [68D](#68d) | 2.638904148203967E-10 | 2026-12-26 | Josef Urban | 5 |
-| [69D](#69d) | 1.810155778281082E-10 | 2026-12-26 | Josef Urban | 5 |
-| [70D](#70d) | 1.261688437097026E-10 | 2026-12-26 | Josef Urban | 5 |
-| [71D](#71d) | 8.604692090432053E-11 | 2026-12-26 | Josef Urban | 5 |
-| [72D](#72d) | 5.833591700920165E-11 | 2026-12-26 | Josef Urban | 5 |
-| [73D](#73d) | 3.982074523612701E-11 | 2026-12-26 | Josef Urban | 5 |
-| [74D](#74d) | 2.754802992393555E-11 | 2026-12-26 | Josef Urban | 5 |
-| [75D](#75d) | 1.93132569987227E-11 | 2026-12-26 | Josef Urban | 5 |
-| [76D](#76d) | 1.34649322139548E-11 | 2026-12-26 | Josef Urban | 5 |
-| [77D](#77d) | 9.25188490305762E-12 | 2026-12-26 | Josef Urban | 5 |
-| [78D](#78d) | 6.378709474421039E-12 | 2026-12-26 | Josef Urban | 5 |
-| [79D](#79d) | 4.317629368991592E-12 | 2026-12-26 | Josef Urban | 5 |
-| [80D](#80d) | 2.981454787335759E-12 | 2026-12-26 | Josef Urban | 5 |
-| [81D](#81d) | 2.045595727934214E-12 | 2026-12-26 | Josef Urban | 5 |
-| [82D](#82d) | 1.380790887478656E-12 | 2026-12-26 | Josef Urban | 5 |
-| [83D](#83d) | 9.287330881923875E-13 | 2026-12-26 | Josef Urban | 5 |
-| [84D](#84d) | 6.317639962083664E-13 | 2026-12-26 | Josef Urban | 5 |
-| [85D](#85d) | 4.35538354822137E-13 | 2026-12-26 | Josef Urban | 5 |
-| [86D](#86d) | 3.052134344108692E-13 | 2026-12-26 | Josef Urban | 5 |
-| [87D](#87d) | 2.12589045274301E-13 | 2026-12-26 | Josef Urban | 5 |
-| [88D](#88d) | 1.454647888943243E-13 | 2026-12-26 | Josef Urban | 5 |
-| [89D](#89d) | 1.004437627906464E-13 | 2026-12-26 | Josef Urban | 5 |
-| [90D](#90d) | 6.830667606233349E-14 | 2026-12-26 | Josef Urban | 5 |
-| [91D](#91d) | 4.730807246989388E-14 | 2026-12-26 | Josef Urban | 5 |
-| [92D](#92d) | 3.199559069401771E-14 | 2026-12-26 | Josef Urban | 5 |
-| [93D](#93d) | 2.148645027245124E-14 | 2026-12-26 | Josef Urban | 5 |
-| [94D](#94d) | 1.435607204959935E-14 | 2026-12-26 | Josef Urban | 5 |
-| [95D](#95d) | 9.729198082809935E-15 | 2026-12-26 | Josef Urban | 5 |
-| [96D](#96d) | 6.69563747996545E-15 | 2026-12-26 | Josef Urban | 6 |
+| [46D](#46d) | 8.58180387492473212E-7 | 2026-12-30 | This project | 20 |
+| [47D](#47d) | 5.82410849318220417E-7 | 2026-12-30 | This project | 20 |
+| [48D](#48d) | 4.0026549871321624E-7 | 2026-12-30 | This project | 17 |
+| [49D](#49d) | 2.8041779736807641E-7 | 2026-12-30 | This project | 10 |
+| [50D](#50d) | 1.97864996191742463E-7 | 2026-12-30 | This project | 11 |
+| [51D](#51d) | 1.36855398288199218E-7 | 2026-12-30 | This project | 13 |
+| [52D](#52d) | 9.5257186281787612E-8 | 2026-12-30 | This project | 12 |
+| [53D](#53d) | 6.75760056179264732E-8 | 2026-12-30 | This project | 11 |
+| [54D](#54d) | 4.79963270244335651E-8 | 2026-12-30 | This project | 10 |
+| [55D](#55d) | 3.30457741496158628E-8 | 2026-12-30 | This project | 10 |
+| [56D](#56d) | 2.28056700904861502E-8 | 2026-12-30 | This project | 10 |
+| [57D](#57d) | 1.54240367611916831E-8 | 2026-12-30 | This project | 10 |
+| [58D](#58d) | 1.0523156622493199E-8 | 2026-12-30 | This project | 10 |
+| [59D](#59d) | 7.29564678585465503E-9 | 2026-12-30 | This project | 9 |
+| [60D](#60d) | 5.10001467382367544E-9 | 2026-12-30 | This project | 9 |
+| [61D](#61d) | 3.49320090391420388E-9 | 2026-12-30 | This project | 9 |
+| [62D](#62d) | 2.39402610226128599E-9 | 2026-12-30 | This project | 9 |
+| [63D](#63d) | 1.66640852059255535E-9 | 2026-12-30 | This project | 9 |
+| [64D](#64d) | 1.17233568119702183E-9 | 2026-12-30 | This project | 9 |
+| [65D](#65d) | 8.20972398238226825E-10 | 2026-12-30 | This project | 9 |
+| [66D](#66d) | 5.65523280419228828E-10 | 2026-12-30 | This project | 9 |
+| [67D](#67d) | 3.89926084960431165E-10 | 2026-12-30 | This project | 9 |
+| [68D](#68d) | 2.63016787841105196E-10 | 2026-12-30 | This project | 9 |
+| [69D](#69d) | 1.80257759546479831E-10 | 2026-12-30 | This project | 9 |
+| [70D](#70d) | 1.2567922842839535E-10 | 2026-12-30 | This project | 9 |
+| [71D](#71d) | 8.57763964881581227E-11 | 2026-12-30 | This project | 9 |
+| [72D](#72d) | 5.8222561019502511E-11 | 2026-12-30 | This project | 9 |
+| [73D](#73d) | 3.9635262423359904E-11 | 2026-12-30 | This project | 9 |
+| [74D](#74d) | 2.75304280676074868E-11 | 2026-12-30 | This project | 9 |
+| [75D](#75d) | 1.92776157369181189E-11 | 2026-12-30 | This project | 9 |
+| [76D](#76d) | 1.34255383529905065E-11 | 2026-12-30 | This project | 9 |
+| [77D](#77d) | 9.24246784055151032E-12 | 2026-12-30 | This project | 9 |
+| [78D](#78d) | 6.35802635389973647E-12 | 2026-12-30 | This project | 9 |
+| [79D](#79d) | 4.29956352037432162E-12 | 2026-12-30 | This project | 9 |
+| [80D](#80d) | 2.97316467449888516E-12 | 2026-12-30 | This project | 9 |
+| [81D](#81d) | 2.03946034490069354E-12 | 2026-12-30 | This project | 9 |
+| [82D](#82d) | 1.37787479315249703E-12 | 2026-12-30 | This project | 9 |
+| [83D](#83d) | 9.27511077476028317E-13 | 2026-12-30 | This project | 9 |
+| [84D](#84d) | 6.28913676191168013E-13 | 2026-12-30 | This project | 9 |
+| [85D](#85d) | 4.35037438596007215E-13 | 2026-12-30 | This project | 9 |
+| [86D](#86d) | 3.04102158422323105E-13 | 2026-12-30 | This project | 9 |
+| [87D](#87d) | 2.12471191837768987E-13 | 2026-12-30 | This project | 9 |
+| [88D](#88d) | 1.45223663239264833E-13 | 2026-12-30 | This project | 9 |
+| [89D](#89d) | 1.00133437870807634E-13 | 2026-12-30 | This project | 9 |
+| [90D](#90d) | 6.81490889705587138E-14 | 2026-12-30 | This project | 9 |
+| [91D](#91d) | 4.71409575127402442E-14 | 2026-12-30 | This project | 9 |
+| [92D](#92d) | 3.18908643675819896E-14 | 2026-12-30 | This project | 9 |
+| [93D](#93d) | 2.14132195059276233E-14 | 2026-12-30 | This project | 9 |
+| [94D](#94d) | 1.43538763099908695E-14 | 2026-12-30 | This project | 6 |
+| [95D](#95d) | 9.72822556187505019E-15 | 2026-12-30 | This project | 6 |
+| [96D](#96d) | 6.69550011219841352E-15 | 2026-12-30 | This project | 7 |
 
 ## 1D
 
@@ -233,6 +235,7 @@ Select a dimension for the full chain and its sources.
 | Documented 2026-12-26 | 0.504437297706625 | 2.16500e-7% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 0.504159633315426 | 0.0550444% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | 2026-12-28 | 0.5041593560254094 | 0.0000550004% | Alexey Kravatskiy | [Variable poles](https://github.com/alexlegeartis/SpherePackings/blob/b76d4054ba2272d660c0a43422dbd170b28962b5/research/variable_poles_20261228/results.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.504159345942135974 | 0.00000200002% | Alexey Kravatskiy | [Exterior volume](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
 
 ## 6D
 
@@ -262,6 +265,7 @@ Select a dimension for the full chain and its sources.
 | Documented 2026-12-26 | 0.400339769586546 | 0.0000480001% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 0.400173342585461 | 0.0415714% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | 2026-12-28 | 0.400172822318494 | 0.000130010% | Alexey Kravatskiy | [Variable poles](https://github.com/alexlegeartis/SpherePackings/blob/b76d4054ba2272d660c0a43422dbd170b28962b5/research/variable_poles_20261228/results.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.400172802308226001 | 0.00000500041% | Alexey Kravatskiy | [Exterior volume](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
 
 ## 7D
 
@@ -288,6 +292,7 @@ Select a dimension for the full chain and its sources.
 | Documented 2026-12-26 | 0.316363789524426 | 0.00320062% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 0.316145076917318 | 0.0691333% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | 2026-12-28 | 0.316141921779772 | 0.000998003% | Alexey Kravatskiy | [Variable poles](https://github.com/alexlegeartis/SpherePackings/blob/b76d4054ba2272d660c0a43422dbd170b28962b5/research/variable_poles_20261228/results.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.316141764022889815 | 0.0000499007% | Alexey Kravatskiy | [Exterior volume](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
 
 ## 8D
 
@@ -1233,6 +1238,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-26 | 8.5979800635856E-7 | 0.0874772% | Alexey Kravatskiy | [Weighted stars](https://github.com/alexlegeartis/SpherePackings/blob/f9bbca3fdd4734ee73628494690a8cec1e111622/research/weighted_stars_20261225/results.json) |
 | Documented 2026-12-26 | 8.5877321428436E-7 | 0.119190% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | 2026-12-28 | 8.587299614480057E-7 | 0.00503658% | Alexey Kravatskiy | [Variable poles](https://github.com/alexlegeartis/SpherePackings/blob/b76d4054ba2272d660c0a43422dbd170b28962b5/research/variable_poles_20261228/results.json) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 8.58214541447224245E-7 | 0.0600212% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 8.58184305802459626E-7 | 0.00352309% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 8.58180387492473212E-7 | 0.000456581% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 47D
 
@@ -1260,6 +1268,9 @@ Select a dimension for the full chain and its sources.
 | Documented 2026-12-26 | 5.8368581576808E-7 | 0.0599332% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 5.825621238651E-7 | 0.192517% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | 2026-12-28 | 5.824821387805991E-7 | 0.0137299% | Alexey Kravatskiy | [Variable poles](https://github.com/alexlegeartis/SpherePackings/blob/b76d4054ba2272d660c0a43422dbd170b28962b5/research/variable_poles_20261228/results.json) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 5.82413150173702111E-7 | 0.0118439% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 5.82411068854731645E-7 | 0.000357361% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 5.82410849318220417E-7 | 0.0000376944% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 48D
 
@@ -1284,6 +1295,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-26 | 4.0127412251366E-7 | 0.149298% | Alexey Kravatskiy | [Weighted stars](https://github.com/alexlegeartis/SpherePackings/blob/f9bbca3fdd4734ee73628494690a8cec1e111622/research/weighted_stars_20261225/results.json) |
 | Documented 2026-12-26 | 4.0073049476568E-7 | 0.135475% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | 2026-12-28 | 4.004279487472346E-7 | 0.0754986% | Alexey Kravatskiy | [Variable poles](https://github.com/alexlegeartis/SpherePackings/blob/b76d4054ba2272d660c0a43422dbd170b28962b5/research/variable_poles_20261228/results.json) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 4.00271091160246461E-7 | 0.0391725% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 4.00269722636907937E-7 | 0.000341899% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 4.0026549871321624E-7 | 0.00105527% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 49D
 
@@ -1300,6 +1314,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 2.816781178073E-7 | 1.18005% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 2.8164384829307E-7 | 0.0121662% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 2.816430780707203E-7 | 0.000273474% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 2.81642977898776942E-7 | 0.0000355670% | Alexey Kravatskiy | [Two shells](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 2.80524991370704326E-7 | 0.396952% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 2.80421383775263036E-7 | 0.0369335% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 2.8041779736807641E-7 | 0.00127893% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 50D
 
@@ -1317,6 +1335,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.9869811059559E-7 | 0.426368% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.9867976967681E-7 | 0.00923055% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.986791958752341E-7 | 0.000288807% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.98679123103787056E-7 | 0.0000366276% | Alexey Kravatskiy | [Two shells](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.97909892498137731E-7 | 0.387172% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 1.97865902370447239E-7 | 0.0222274% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.97864996191742463E-7 | 0.000457976% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 51D
 
@@ -1336,6 +1358,10 @@ Select a dimension for the full chain and its sources.
 | 2026-11-18 | 1.37012082E-7 | 0.558358% | Alexey Kravatskiy | [High-dimensional certificate](https://github.com/alexlegeartis/SpherePackings/blob/1b95e843f074417369fe054a00c3a4dc007db098/NUMERICAL_BENCHMARKS49_96.md) |
 | Documented 2026-12-26 | 1.3700591277309E-7 | 0.00450269% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.370058858577721E-7 | 0.0000196454% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.37005885184040509E-7 | 4.91754e-7% | Alexey Kravatskiy | [Three powers](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.36970258470497422E-7 | 0.0260038% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 1.36881005004077407E-7 | 0.0651627% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.36855398288199218E-7 | 0.0187073% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 52D
 
@@ -1354,6 +1380,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 9.5755869716741E-8 | 0.884291% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 9.5755739920054E-8 | 0.000135550% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 9.575553831969712E-8 | 0.000210536% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 9.57534940671384399E-8 | 0.00213487% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 9.535816175141349E-8 | 0.412865% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 9.52586436356113918E-8 | 0.104362% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 9.5257186281787612E-8 | 0.00152989% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 53D
 
@@ -1371,6 +1401,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 6.7809740227016E-8 | 1.49831% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 6.7809632406472E-8 | 0.000159005% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 6.780953774778048E-8 | 0.000139595% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 6.7807899919028319E-8 | 0.00241534% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 6.76240700887908985E-8 | 0.271104% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 6.75885544620079725E-8 | 0.0525192% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 6.75760056179264732E-8 | 0.0185665% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 54D
 
@@ -1387,6 +1421,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 4.8105291428909E-8 | 1.21109% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 4.8105201091803E-8 | 0.000187790% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 4.810515387450792E-8 | 0.0000981542% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 4.80990861419095172E-8 | 0.0126135% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 4.80075762341982713E-8 | 0.190253% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 4.79988327480737099E-8 | 0.0182127% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 4.79963270244335651E-8 | 0.00522038% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 55D
 
@@ -1403,6 +1441,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 3.3132940774938E-8 | 8.80735% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 3.3132871020662E-8 | 0.000210528% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 3.313284050435348E-8 | 0.0000921028% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 3.31301588347544178E-8 | 0.00809369% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 3.30566633763606029E-8 | 0.221839% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 3.30461951108574756E-8 | 0.0316676% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 3.30457741496158628E-8 | 0.00127386% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 56D
 
@@ -1419,6 +1461,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 2.2871937743489E-8 | 3.37622% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 2.2871884012266E-8 | 0.000234922% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 2.287185317043879E-8 | 0.000134846% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 2.28706419358829346E-8 | 0.00529574% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 2.28426593270701744E-8 | 0.122352% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 2.28060148510113888E-8 | 0.160421% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 2.28056700904861502E-8 | 0.00151171% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 57D
 
@@ -1435,6 +1481,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.547996695553E-8 | 1.51644% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.5479926320975E-8 | 0.000262498% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.547989414338278E-8 | 0.000207867% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.54793874987218206E-8 | 0.00327292% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.54291504251047369E-8 | 0.324542% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 1.54256332750583898E-8 | 0.0227955% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.54240367611916831E-8 | 0.0103497% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 58D
 
@@ -1451,6 +1501,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.0552813363469E-8 | 1.70931% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.0552783218088E-8 | 0.000285662% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.055275755767953E-8 | 0.000243162% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.05525263608015875E-8 | 0.00219087% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.0523533912999493E-8 | 0.274744% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 1.05231594053328588E-8 | 0.00355876% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.0523156622493199E-8 | 0.0000264449% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 59D
 
@@ -1466,6 +1520,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 7.3282765499189E-9 | 75.7703% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 7.3282526639776E-9 | 0.000325942% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 7.328234706601726E-9 | 0.000245043% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 7.32815402975864877E-9 | 0.00110090% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 7.30812388382374329E-9 | 0.273331% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 7.29645508552540745E-9 | 0.159669% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 7.29564678585465503E-9 | 0.0110780% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 60D
 
@@ -1481,6 +1539,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 5.1221588630566E-9 | 76.4276% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 5.1221397636345E-9 | 0.000372878% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 5.122126787086943E-9 | 0.000253342% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 5.12204240294960566E-9 | 0.00164744% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 5.10250905739055548E-9 | 0.381359% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 5.10012355269490647E-9 | 0.0467516% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 5.10001467382367544E-9 | 0.00213483% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 61D
 
@@ -1496,6 +1558,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 3.5077141131131E-9 | 77.5256% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 3.5076998232519E-9 | 0.000407384% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 3.507689815816313E-9 | 0.000285299% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 3.50760907541381602E-9 | 0.00230181% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 3.49669448249605278E-9 | 0.311169% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 3.49328613646019236E-9 | 0.0974734% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 3.49320090391420388E-9 | 0.00243990% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 62D
 
@@ -1511,6 +1577,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 2.406872635522E-9 | 78.5248% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 2.4068624212344E-9 | 0.000424380% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 2.406854501232551E-9 | 0.000329059% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 2.40679156526715127E-9 | 0.00261486% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 2.39678418342231367E-9 | 0.415798% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 2.39409763967688208E-9 | 0.112090% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 2.39402610226128599E-9 | 0.00298807% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 63D
 
@@ -1526,6 +1596,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.6740856081035E-9 | 79.1944% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.6740773266866E-9 | 0.000494683% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.674071713124593E-9 | 0.000335323% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.67401155116250463E-9 | 0.00359375% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.66825504711384801E-9 | 0.343875% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 1.66647196871733785E-9 | 0.106883% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.66640852059255535E-9 | 0.00380733% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 64D
 
@@ -1541,6 +1615,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.1770843135336E-9 | 79.6188% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.1770775715287E-9 | 0.000572772% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.177074583141239E-9 | 0.000253882% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.17706578802166202E-9 | 0.000747202% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.17366218271821678E-9 | 0.289160% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 1.17236906300869098E-9 | 0.110178% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.17233568119702183E-9 | 0.00284738% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 65D
 
@@ -1556,6 +1634,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 8.2353017175882E-10 | 80.1291% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 8.2352463098158E-10 | 0.000672808% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 8.235221629556606E-10 | 0.000299691% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 8.23510926190745291E-10 | 0.00136448% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 8.22398743677744791E-10 | 0.135054% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 8.21003465956176585E-10 | 0.169660% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 8.20972398238226825E-10 | 0.00378412% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 66D
 
@@ -1571,6 +1653,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 5.6705233648556E-10 | 80.9292% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 5.6704813949354E-10 | 0.000740142% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 5.670462354892737E-10 | 0.000335775% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 5.67036023932502115E-10 | 0.00180083% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 5.65609330156480991E-10 | 0.251605% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 5.65568202598495859E-10 | 0.00727137% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 5.65523280419228828E-10 | 0.00794284% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 67D
 
@@ -1586,6 +1672,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 3.9084919072707E-10 | 81.6746% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 3.9084600317315E-10 | 0.000815546% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 3.908443893340992E-10 | 0.000412909% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 3.90844022565051529E-10 | 0.0000938402% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 3.90535535770704188E-10 | 0.0789284% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 3.89984960265959373E-10 | 0.140980% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 3.89926084960431165E-10 | 0.0150968% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 68D
 
@@ -1601,6 +1691,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 2.6389406820265E-10 | 82.7472% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 2.6389178667907E-10 | 0.000864560% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 2.638904148203967E-10 | 0.000519857% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 2.63884462144934012E-10 | 0.00225574% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 2.63359432895513428E-10 | 0.198962% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 2.63038768575859864E-10 | 0.121759% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 2.63016787841105196E-10 | 0.00835646% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 69D
 
@@ -1616,6 +1710,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.8101813549241E-10 | 83.4947% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.8101654464723E-10 | 0.000878832% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.810155778281082E-10 | 0.000534105% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.81012020669362699E-10 | 0.00196511% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.80644284657997713E-10 | 0.203156% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 1.80261671442303853E-10 | 0.211805% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.80257759546479831E-10 | 0.00217012% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 70D
 
@@ -1631,6 +1729,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.2617081281937E-10 | 83.9522% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.2616957772574E-10 | 0.000978906% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.261688437097026E-10 | 0.000581769% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.26167845694817856E-10 | 0.000791015% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.25848372124121275E-10 | 0.253213% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 1.25679276628367554E-10 | 0.134364% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.2567922842839535E-10 | 0.0000383516% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 71D
 
@@ -1646,6 +1748,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 8.604845134495E-11 | 84.7301% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 8.6047520761163E-11 | 0.00108146% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 8.604692090432053E-11 | 0.000697123% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 8.60433919764232815E-11 | 0.00410117% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 8.57858661502842545E-11 | 0.299298% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 8.57856251874673656E-11 | 0.000280889% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 8.57763964881581227E-11 | 0.0107579% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 72D
 
@@ -1661,6 +1767,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 5.8342525222756E-11 | 85.5525% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 5.8336483546387E-11 | 0.0103555% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 5.833591700920165E-11 | 0.000971154% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 5.83358133283641178E-11 | 0.000177731% | Alexey Kravatskiy | [Two shells](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 5.82425486997176201E-11 | 0.159875% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 5.82386134110820545E-11 | 0.00675672% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 5.8222561019502511E-11 | 0.0275631% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 73D
 
@@ -1676,6 +1786,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 3.9821525254572E-11 | 86.2369% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 3.9821069827264E-11 | 0.00114367% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 3.982074523612701E-11 | 0.000815124% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 3.98167936781510997E-11 | 0.00992337% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 3.96471203559596686E-11 | 0.426135% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 3.96357588399625105E-11 | 0.0286566% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 3.9635262423359904E-11 | 0.00125245% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 74D
 
@@ -1691,6 +1805,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 2.7548643649822E-11 | 86.7088% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 2.7548277888008E-11 | 0.00132769% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 2.754802992393555E-11 | 0.000900107% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 2.75458628580968503E-11 | 0.00786650% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 2.75381700331034332E-11 | 0.0279273% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 2.75307962314939778E-11 | 0.0267767% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 2.75304280676074868E-11 | 0.00133728% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 75D
 
@@ -1706,6 +1824,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.9313711792017E-11 | 86.9903% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.9313428472348E-11 | 0.00146694% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.93132569987227E-11 | 0.000887847% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.93124884607041676E-11 | 0.00397933% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.92915707792735241E-11 | 0.108312% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 1.92780501219567519E-11 | 0.0700858% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.92776157369181189E-11 | 0.00225326% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 76D
 
@@ -1721,6 +1843,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.3465304140596E-11 | 87.3344% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.3465070542751E-11 | 0.00173481% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.34649322139548E-11 | 0.00102732% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.34646143949327659E-11 | 0.00236035% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.34292525697416536E-11 | 0.262628% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 1.34257933145862283E-11 | 0.0257591% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.34255383529905065E-11 | 0.00189904% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 77D
 
@@ -1736,6 +1862,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 9.2521712602236E-12 | 87.8456% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 9.2519904765738E-12 | 0.00195396% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 9.25188490305762E-12 | 0.00114109% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 9.25157320124869222E-12 | 0.00336906% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 9.2440223708801439E-12 | 0.0816167% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 9.24325196850453717E-12 | 0.00833406% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 9.24246784055151032E-12 | 0.00848325% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 78D
 
@@ -1751,6 +1881,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 6.3789296469212E-12 | 88.2947% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 6.3788268495215E-12 | 0.00161151% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 6.378709474421039E-12 | 0.00184007% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 6.37863834382132648E-12 | 0.00111513% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 6.35964571980013419E-12 | 0.297754% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 6.35810237465288249E-12 | 0.0242678% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 6.35802635389973647E-12 | 0.00119565% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 79D
 
@@ -1766,6 +1900,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 4.3177877844347E-12 | 88.9310% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 4.3176864781447E-12 | 0.00234625% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 4.317629368991592E-12 | 0.00132268% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 4.31754829769348417E-12 | 0.00187768% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 4.30136823821433162E-12 | 0.374751% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 4.29956505376274924E-12 | 0.0419212% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 4.29956352037432162E-12 | 0.0000356638% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 80D
 
@@ -1781,6 +1919,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 2.9815745203495E-12 | 89.3201% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 2.981497195161E-12 | 0.00259343% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 2.981454787335759E-12 | 0.00142237% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 2.98133960304746801E-12 | 0.00386336% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 2.97621440390635553E-12 | 0.171909% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 2.97354148060598823E-12 | 0.0898095% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 2.97316467449888516E-12 | 0.0126720% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 81D
 
@@ -1796,6 +1938,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 2.0456876553047E-12 | 89.7601% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 2.0456402123205E-12 | 0.00231917% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 2.045595727934214E-12 | 0.00217459% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 2.04556199385846937E-12 | 0.00164911% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 2.04050969153943562E-12 | 0.246988% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 2.0396245766398338E-12 | 0.0433771% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 2.03946034490069354E-12 | 0.00805206% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 82D
 
@@ -1811,6 +1957,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.3808625186824E-12 | 90.3393% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.3808226353465E-12 | 0.00288829% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.380790887478656E-12 | 0.00229920% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.38078312674436197E-12 | 0.000562050% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.3783073818948862E-12 | 0.179300% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 1.37787526016077531E-12 | 0.0313516% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.37787479315249703E-12 | 0.0000338934% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 83D
 
@@ -1826,6 +1976,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 9.2878321138787E-13 | 90.9170% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 9.2875015816729E-13 | 0.00355877% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 9.287330881923875E-13 | 0.00183795% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 9.28656958381439051E-13 | 0.00819717% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 9.28254678113230108E-13 | 0.0433185% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 9.27620877192739513E-13 | 0.0682788% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 9.27511077476028317E-13 | 0.0118367% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 84D
 
@@ -1841,6 +1995,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 6.3180021886094E-13 | 91.3620% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 6.3177614252206E-13 | 0.00381075% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 6.317639962083664E-13 | 0.00192257% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 6.31674907364393147E-13 | 0.0141016% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 6.2914230786223527E-13 | 0.400934% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 6.2891389447323187E-13 | 0.0363055% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 6.28913676191168013E-13 | 0.0000347078% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 85D
 
@@ -1856,6 +2014,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 4.355667430157E-13 | 91.6735% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 4.3554769983458E-13 | 0.00437205% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 4.35538354822137E-13 | 0.00214558% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 4.35492268530001401E-13 | 0.0105815% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 4.35245734885781662E-13 | 0.0566103% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 4.35037584882453894E-13 | 0.0478236% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 4.35037438596007215E-13 | 0.0000336262% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 86D
 
@@ -1871,6 +2033,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 3.0523472274526E-13 | 91.8404% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 3.052202297005E-13 | 0.00474816% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 3.052134344108692E-13 | 0.00222636% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 3.0519148529275503E-13 | 0.00719140% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 3.04355428633621118E-13 | 0.273945% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 3.04102262896292327E-13 | 0.0831810% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 3.04102158422323105E-13 | 0.0000343549% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 87D
 
@@ -1886,6 +2052,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 2.1260651875426E-13 | 92.0513% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 2.1259459045817E-13 | 0.00561050% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 2.12589045274301E-13 | 0.00260834% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 2.12578513932634098E-13 | 0.00495385% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 2.12559517951105768E-13 | 0.00893598% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 2.12471261783764351E-13 | 0.0415207% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 2.12471191837768987E-13 | 0.0000329202% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 88D
 
@@ -1901,6 +2071,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.4547814466889E-13 | 92.3923% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.4546899089286E-13 | 0.00629220% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.454647888943243E-13 | 0.00288859% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.45463103757068034E-13 | 0.00115845% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.4534754496623979E-13 | 0.0794420% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 1.45223714091905794E-13 | 0.0851964% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.45223663239264833E-13 | 0.0000350168% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 89D
 
@@ -1916,6 +2090,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.0045440785919E-13 | 92.6513% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.0044710868998E-13 | 0.00726615% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.004437627906464E-13 | 0.00333101% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.00440235782617055E-13 | 0.00351143% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.00266310849770207E-13 | 0.173163% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 1.00133471841524917E-13 | 0.132486% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.00133437870807634E-13 | 0.0000339254% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 90D
 
@@ -1931,6 +2109,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 6.8314247343082E-14 | 93.0081% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 6.8309058761239E-14 | 0.00759517% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 6.830667606233349E-14 | 0.00348812% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 6.8305095377077188E-14 | 0.00231410% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 6.82249912076073594E-14 | 0.117274% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 6.81607609657259243E-14 | 0.0941447% | Alexey Kravatskiy | [Shared edge](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 6.81490889705587138E-14 | 0.0171242% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 91D
 
@@ -1946,6 +2128,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 4.7314100472493E-14 | 93.2241% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 4.7310027710775E-14 | 0.00860792% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 4.730807246989388E-14 | 0.00413283% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 4.73074653615168121E-14 | 0.00128331% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 4.71931631616947888E-14 | 0.241616% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 4.71409742178338328E-14 | 0.110586% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 4.71409575127402442E-14 | 0.0000354365% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 92D
 
@@ -1961,6 +2147,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 3.1999699014867E-14 | 93.5870% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 3.199689394263E-14 | 0.00876593% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 3.199559069401771E-14 | 0.00407305% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 3.19946677219547413E-14 | 0.00288469% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 3.1930086090190591E-14 | 0.201851% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 3.18908750336148876E-14 | 0.122803% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 3.18908643675819896E-14 | 0.0000334454% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 93D
 
@@ -1976,6 +2166,10 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 2.1490208408667E-14 | 93.9725% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 2.1487601077859E-14 | 0.0121326% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 2.148645027245124E-14 | 0.00535567% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 2.14860618734870844E-14 | 0.00180765% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 2.14423842889567478E-14 | 0.203283% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 3](../research/edge_triangles_20261230/) | 2.14132267946200924E-14 | 0.135981% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/edge_triangles_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 2.14132195059276233E-14 | 0.0000340383% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 94D
 
@@ -1991,6 +2185,7 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.4358250208428E-14 | 94.3632% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.4356779571166E-14 | 0.0102425% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.435607204959935E-14 | 0.00492814% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.43538763099908695E-14 | 0.0152948% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
 
 ## 95D
 
@@ -2006,6 +2201,7 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 9.7306590869864E-15 | 94.6525% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 9.7296991232832E-15 | 0.00986535% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 9.729198082809935E-15 | 0.00514960% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 9.72822556187505019E-15 | 0.00999590% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
 
 ## 96D
 
@@ -2022,3 +2218,4 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 6.6967238232496E-15 | 94.8102% | Alexey Kravatskiy | [One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 6.6959895259123E-15 | 0.0109650% | Josef Urban | [First sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 6.69563747996545E-15 | 0.00525756% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 6.69550011219841352E-15 | 0.00205160% | Alexey Kravatskiy | [Compact profile](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |

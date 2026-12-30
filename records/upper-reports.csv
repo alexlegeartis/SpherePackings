@@ -965,3 +965,405 @@ date,scope,dimension,upper,kind,credit,method,source
 2026-12-29 13:27:43,lattice,21,0.00356334859319333,project,Alexey Kravatskiy,Joint class constraints,0fb586d534203a10802c2623ae2e11f4ce9c804f:research/cyclic_lattice_20261229/joint_classes/results.csv
 2026-12-29 13:27:43,lattice,22,0.00283682461887777,project,Alexey Kravatskiy,Joint class constraints,0fb586d534203a10802c2623ae2e11f4ce9c804f:research/cyclic_lattice_20261229/joint_classes/results.csv
 2026-12-29 13:27:43,lattice,23,0.00223789998585768,project,Alexey Kravatskiy,Joint class constraints,0fb586d534203a10802c2623ae2e11f4ce9c804f:research/cyclic_lattice_20261229/joint_classes/results.csv
+2026-12-30 16:42:18,lattice,13,0.0390148199328144580,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,14,0.0278176483876519139,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,15,0.0200403678350442096,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,17,0.0104188488216131473,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,18,0.00763830333546029855,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,19,0.00577195662548655142,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,20,0.00450320336594699477,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,21,0.00356334261318813754,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,22,0.00283671373222230302,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,23,0.00223789667261279129,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,25,0.00118203681408837112,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,26,0.000762806709782090325,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,27,0.000507021756935903641,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,28,0.000349126909698077003,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,29,0.000232906163908288278,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,30,0.000160502722954698324,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,31,0.000113562404482955839,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,32,0.0000811718646644599374,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,33,0.0000583484241265308227,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,34,0.0000441805937963467912,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,35,0.0000350080221155944617,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,36,0.0000270259478123682974,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,37,0.0000181754572507760477,project,Alexey Kravatskiy,Plane certificate,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,38,0.0000122954512261578002,project,Alexey Kravatskiy,Plane certificate,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,39,0.00000845267720240071634,project,Alexey Kravatskiy,Plane certificate,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,40,0.00000597594299819872856,project,Alexey Kravatskiy,Plane and class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,41,0.00000439145975037517015,project,Alexey Kravatskiy,Plane and class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,42,0.00000346563984753908766,project,Alexey Kravatskiy,Plane certificate,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,43,0.00000253598481917936429,project,Alexey Kravatskiy,Plane and class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,44,0.00000176670236360933966,project,Alexey Kravatskiy,Plane and class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,45,0.00000116565185021540108,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,46,7.71143432654013397E-7,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,47,5.12719932604903693E-7,project,Alexey Kravatskiy,Plane and class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,48,3.44675303918981898E-7,project,Alexey Kravatskiy,Plane and class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,49,2.37902970682975248E-7,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,50,1.68038369612096105E-7,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,51,1.24313917634994076E-7,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,52,9.52532726798702111E-8,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,53,6.61943065207977570E-8,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,54,4.66157507394462588E-8,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,55,3.14522049121075912E-8,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,56,2.06704777193174414E-8,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,57,1.36912774314902843E-8,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,58,9.17767949799083521E-9,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,59,6.26427596820084010E-9,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,60,4.39590553607970920E-9,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,61,3.22410836676139668E-9,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,62,2.38423664773079872E-9,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,63,1.62628962355719633E-9,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,64,1.12148052433907265E-9,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,65,7.85555432529440044E-10,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,66,5.32343164629525919E-10,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,67,3.50196181766038552E-10,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,68,2.32914559756434994E-10,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,69,1.57472166924653916E-10,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,70,1.09115702420852932E-10,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,71,7.85607055803287406E-11,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,72,5.76111229933511069E-11,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,73,3.86554616675541098E-11,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,74,2.61571462203563347E-11,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,75,1.79181721623507699E-11,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,76,1.24913289359535542E-11,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,77,8.69370046383196111E-12,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,78,5.73100437688763874E-12,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,79,3.83057287206376209E-12,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,80,2.61307147156594141E-12,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,81,1.83848243071029280E-12,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,82,1.35875835227803772E-12,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,83,9.02658800208459994E-13,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,84,6.00968358272265699E-13,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,85,4.03777161175674982E-13,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,86,2.74861971131512076E-13,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,87,1.90652830051376355E-13,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,88,1.35944537754586829E-13,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,89,9.11453609291431046E-14,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,90,6.11878023835068502E-14,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,91,4.20637206639329552E-14,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,92,2.99866984665702124E-14,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,93,2.08880023095747067E-14,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,94,1.37220971443519721E-14,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,95,9.07241054637150228E-15,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,96,6.05494957285019287E-15,project,Alexey Kravatskiy,Weighted lines,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,5,0.504159345942135974,project,Alexey Kravatskiy,Exterior volume,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,6,0.400172802308226001,project,Alexey Kravatskiy,Exterior volume,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,7,0.316141764022889815,project,Alexey Kravatskiy,Exterior volume,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,49,2.81642977898776942E-7,project,Alexey Kravatskiy,Two shells,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,50,1.98679123103787056E-7,project,Alexey Kravatskiy,Two shells,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,51,1.37005885184040509E-7,project,Alexey Kravatskiy,Three powers,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,52,9.57534940671384399E-8,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,53,6.78078999190283190E-8,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,54,4.80990861419095172E-8,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,55,3.31301588347544178E-8,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,56,2.28706419358829346E-8,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,57,1.54793874987218206E-8,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,58,1.05525263608015875E-8,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,59,7.32815402975864877E-9,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,60,5.12204240294960566E-9,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,61,3.50760907541381602E-9,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,62,2.40679156526715127E-9,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,63,1.67401155116250463E-9,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,64,1.17706578802166202E-9,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,65,8.23510926190745291E-10,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,66,5.67036023932502115E-10,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,67,3.90844022565051529E-10,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,68,2.63884462144934012E-10,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,69,1.81012020669362699E-10,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,70,1.26167845694817856E-10,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,71,8.60433919764232815E-11,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,72,5.83358133283641178E-11,project,Alexey Kravatskiy,Two shells,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,73,3.98167936781510997E-11,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,74,2.75458628580968503E-11,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,75,1.93124884607041676E-11,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,76,1.34646143949327659E-11,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,77,9.25157320124869222E-12,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,78,6.37863834382132648E-12,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,79,4.31754829769348417E-12,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,80,2.98133960304746801E-12,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,81,2.04556199385846937E-12,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,82,1.38078312674436197E-12,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,83,9.28656958381439051E-13,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,84,6.31674907364393147E-13,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,85,4.35492268530001401E-13,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,86,3.05191485292755030E-13,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,87,2.12578513932634098E-13,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,88,1.45463103757068034E-13,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,89,1.00440235782617055E-13,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,90,6.83050953770771880E-14,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,91,4.73074653615168121E-14,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,92,3.19946677219547413E-14,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,93,2.14860618734870844E-14,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,94,1.43538763099908695E-14,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,95,9.72822556187505019E-15,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,general,96,6.69550011219841352E-15,project,Alexey Kravatskiy,Compact profile,53032767436ebe08463fe9c00934dd2efecf522e:research/natural_upper_20261230/results.csv
+2026-12-30 16:42:18,lattice,15,0.0200368149164425376,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,17,0.0103809882315912825,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,20,0.00439565647564558828,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,21,0.00350295093220357362,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,22,0.00280756302900384045,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,25,0.00116994564643352793,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,26,0.000737508468164302372,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,27,0.000480310907878983191,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,28,0.000321057219159800198,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,29,0.000216851129267657373,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,30,0.000148691134760048457,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,31,0.000103485552172797433,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,32,0.0000747104609546487247,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,33,0.0000519979419565010511,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,34,0.0000393462131750284278,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,35,0.0000305836665329606477,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,36,0.0000249281404082432733,project,Alexey Kravatskiy,Joint class constraints,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,40,0.00000595058294887245679,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,41,0.00000438291932158232158,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,45,0.00000116318038279458633,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,46,7.68421807416360103E-7,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,47,5.11550307271870185E-7,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,48,3.44500646571719359E-7,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,49,2.36323325885413511E-7,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,50,1.66902235839393969E-7,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,51,1.23585727891989404E-7,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,52,9.47905844345529132E-8,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,53,6.59304492699846638E-8,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,54,4.64971621983992366E-8,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,55,3.13645582175780300E-8,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,56,2.05938886339478911E-8,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,57,1.36232915677350750E-8,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,58,9.13670401355278039E-9,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,59,6.22506951597930906E-9,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,60,4.36884540634996393E-9,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,61,3.20276860103959726E-9,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,62,2.37102573535932044E-9,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,63,1.61818453190792509E-9,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,64,1.11667357822998784E-9,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,65,7.83221300780992935E-10,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,66,5.30660678797078139E-10,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,67,3.48648271294659116E-10,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,68,2.31700016039257864E-10,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,69,1.56488530302733404E-10,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,70,1.08418019693094943E-10,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,71,7.83034720956414059E-11,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,72,5.72302018105294799E-11,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,73,3.84800097485841471E-11,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,74,2.60498126585704195E-11,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,75,1.78547692669416253E-11,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,76,1.24430743228239195E-11,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,77,8.65937924143349455E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,78,5.70752736477780038E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,79,3.81014363786496055E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,80,2.59756944314946852E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,81,1.82785790914595087E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,82,1.35241733500240782E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,83,8.97607014133987711E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,84,5.97745883639281135E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,85,4.01378876413086818E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,86,2.73842454256867016E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,87,1.89704867725182471E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,88,1.35629047156936323E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,89,9.07588117484431589E-14,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,90,6.08925477514146859E-14,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,91,4.18878124699806235E-14,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,92,2.98474594510176224E-14,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,93,2.08082606173108898E-14,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,94,1.36480955693159734E-14,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,95,9.04838763092985587E-15,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,lattice,96,6.01785132572206865E-15,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,46,8.58214541447224245E-7,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,47,5.82413150173702111E-7,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,48,4.00271091160246461E-7,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,49,2.80524991370704326E-7,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,50,1.97909892498137731E-7,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,51,1.36970258470497422E-7,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,52,9.53581617514134900E-8,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,53,6.76240700887908985E-8,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,54,4.80075762341982713E-8,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,55,3.30566633763606029E-8,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,56,2.28426593270701744E-8,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,57,1.54291504251047369E-8,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,58,1.05235339129994930E-8,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,59,7.30812388382374329E-9,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,60,5.10250905739055548E-9,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,61,3.49669448249605278E-9,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,62,2.39678418342231367E-9,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,63,1.66825504711384801E-9,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,64,1.17366218271821678E-9,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,65,8.22398743677744791E-10,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,66,5.65609330156480991E-10,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,67,3.90535535770704188E-10,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,68,2.63359432895513428E-10,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,69,1.80644284657997713E-10,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,70,1.25848372124121275E-10,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,71,8.57858661502842545E-11,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,72,5.82425486997176201E-11,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,73,3.96471203559596686E-11,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,74,2.75381700331034332E-11,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,75,1.92915707792735241E-11,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,76,1.34292525697416536E-11,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,77,9.24402237088014390E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,78,6.35964571980013419E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,79,4.30136823821433162E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,80,2.97621440390635553E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,81,2.04050969153943562E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,82,1.37830738189488620E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,83,9.28254678113230108E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,84,6.29142307862235270E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,85,4.35245734885781662E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,86,3.04355428633621118E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,87,2.12559517951105768E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,88,1.45347544966239790E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,89,1.00266310849770207E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,90,6.82249912076073594E-14,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,91,4.71931631616947888E-14,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,92,3.19300860901905910E-14,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,93,2.14423842889567478E-14,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/weighted_lines_20261230/results.csv
+2026-12-30 16:42:18,general,46,8.58184305802459626E-7,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,47,5.82411068854731645E-7,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,48,4.00269722636907937E-7,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,49,2.80421383775263036E-7,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,50,1.97865902370447239E-7,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,51,1.36881005004077407E-7,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,52,9.52586436356113918E-8,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,53,6.75885544620079725E-8,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,54,4.79988327480737099E-8,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,55,3.30461951108574756E-8,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,56,2.28060148510113888E-8,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,57,1.54256332750583898E-8,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,58,1.05231594053328588E-8,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,59,7.29645508552540745E-9,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,60,5.10012355269490647E-9,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,61,3.49328613646019236E-9,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,62,2.39409763967688208E-9,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,63,1.66647196871733785E-9,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,64,1.17236906300869098E-9,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,65,8.21003465956176585E-10,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,66,5.65568202598495859E-10,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,67,3.89984960265959373E-10,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,68,2.63038768575859864E-10,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,69,1.80261671442303853E-10,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,70,1.25679276628367554E-10,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,71,8.57856251874673656E-11,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,72,5.82386134110820545E-11,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,73,3.96357588399625105E-11,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,74,2.75307962314939778E-11,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,75,1.92780501219567519E-11,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,76,1.34257933145862283E-11,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,77,9.24325196850453717E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,78,6.35810237465288249E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,79,4.29956505376274924E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,80,2.97354148060598823E-12,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,81,2.03962457663983380E-12,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,82,1.37787526016077531E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,83,9.27620877192739513E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,84,6.28913894473231870E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,85,4.35037584882453894E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,86,3.04102262896292327E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,87,2.12471261783764351E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,88,1.45223714091905794E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,89,1.00133471841524917E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,90,6.81607609657259243E-14,project,Alexey Kravatskiy,Shared edge,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,91,4.71409742178338328E-14,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,92,3.18908750336148876E-14,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,general,93,2.14132267946200924E-14,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/edge_triangles_20261230/results.csv
+2026-12-30 16:42:18,lattice,40,0.00000594916719052569156,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,41,0.00000438279843737154467,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,45,0.00000116312161217312755,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,46,7.68377180971358719E-7,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,47,5.11402184363234301E-7,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,48,3.44471645280726277E-7,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,49,2.36305695617363809E-7,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,50,1.66807042450732642E-7,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,51,1.23413049641472036E-7,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,52,9.47136694922378647E-8,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,53,6.59165632760080555E-8,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,54,4.64946277370563798E-8,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,55,3.13569815377085045E-8,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,56,2.05915988325292198E-8,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,57,1.36220309338470678E-8,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,58,9.12232278441156323E-9,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,59,6.22109123915411375E-9,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,60,4.36340866136637793E-9,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,61,3.20082035657359921E-9,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,62,2.36985393269507410E-9,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,63,1.61740646910824556E-9,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,64,1.11647125426716759E-9,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,65,7.82912225279338377E-10,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,66,5.30459958135498810E-10,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,67,3.48469174225331572E-10,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,68,2.31581738603405119E-10,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,69,1.56397617634314517E-10,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,70,1.08380879130209556E-10,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,71,7.80637935305926132E-11,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,72,5.72235563753608353E-11,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,73,3.84284308753397523E-11,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,74,2.60067741075355362E-11,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,75,1.78198852371307156E-11,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,76,1.24333442315236874E-11,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,77,8.65836651481177755E-12,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,78,5.70271074976844700E-12,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,79,3.80633109727972143E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,80,2.59470433673821844E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,81,1.82507796764255624E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,82,1.34996224858378081E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,83,8.96652907438493750E-13,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,84,5.97163811781503014E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,85,4.01080891083939215E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,86,2.73573684578005514E-13,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,87,1.89529019352616051E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,88,1.35603218827482075E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,89,9.06456952494790432E-14,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,90,6.07956440085554894E-14,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,91,4.18150184933437081E-14,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,92,2.97840001844058313E-14,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,93,2.07581349196563837E-14,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,94,1.36405072095877748E-14,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,95,9.01155794101660851E-15,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,lattice,96,6.01345716242124218E-15,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,46,8.58180387492473212E-7,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,47,5.82410849318220417E-7,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,48,4.00265498713216240E-7,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,49,2.80417797368076410E-7,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,50,1.97864996191742463E-7,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,51,1.36855398288199218E-7,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,52,9.52571862817876120E-8,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,53,6.75760056179264732E-8,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,54,4.79963270244335651E-8,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,55,3.30457741496158628E-8,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,56,2.28056700904861502E-8,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,57,1.54240367611916831E-8,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,58,1.05231566224931990E-8,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,59,7.29564678585465503E-9,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,60,5.10001467382367544E-9,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,61,3.49320090391420388E-9,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,62,2.39402610226128599E-9,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,63,1.66640852059255535E-9,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,64,1.17233568119702183E-9,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,65,8.20972398238226825E-10,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,66,5.65523280419228828E-10,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,67,3.89926084960431165E-10,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,68,2.63016787841105196E-10,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,69,1.80257759546479831E-10,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,70,1.25679228428395350E-10,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,71,8.57763964881581227E-11,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,72,5.82225610195025110E-11,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,73,3.96352624233599040E-11,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,74,2.75304280676074868E-11,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,75,1.92776157369181189E-11,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,76,1.34255383529905065E-11,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,77,9.24246784055151032E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,78,6.35802635389973647E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,79,4.29956352037432162E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,80,2.97316467449888516E-12,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,81,2.03946034490069354E-12,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,82,1.37787479315249703E-12,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,83,9.27511077476028317E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,84,6.28913676191168013E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,85,4.35037438596007215E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,86,3.04102158422323105E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,87,2.12471191837768987E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,88,1.45223663239264833E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,89,1.00133437870807634E-13,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,90,6.81490889705587138E-14,project,Alexey Kravatskiy,Common neighbors,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,91,4.71409575127402442E-14,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,92,3.18908643675819896E-14,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30 16:42:18,general,93,2.14132195059276233E-14,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv

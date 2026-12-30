@@ -11,14 +11,13 @@ from posixpath import normpath
 from build import path
 from references import source_link
 from history import (DIMS, END, PROJECT, Q, ROOT, START, Step, V2, contributor,
-                     data, density, gain, literature, opening_bounds)
+                     density, gain, literature, opening_bounds)
 import lattice
 import upper
 from project_chart import draw
 
 BEGIN = "<!-- density-overview:start -->"
 END_MARK = "<!-- density-overview:end -->"
-INHERITED_PROJECT = "This project (general)"
 
 
 @dataclass(frozen=True)
@@ -52,20 +51,17 @@ SERIES = (
            "Shares include the first recorded drop from that bound and may overstate our contribution "
            "if intermediate results are missing. The chart ranks gains and shows shares for 4–36D. "
            "[Numerical estimates from 2020](NUMERICAL_BENCHMARKS49_96.md) stay outside the record chain. "
-           "Urban subsequently improved all 48 of our 49–96D bounds."),
+           "In 49–96D the [30 December certificates](research/common_neighbors_20261230/bounds-1-96.csv) "
+           "improve all 48 bounds from Urban’s December comparison."),
     Series("lattice-lower", "Lattice-only lower bounds", "LATTICE-LOWER.md", 30,
            "Each comparison uses lattices on both sides. For instance, the earlier 29D lattice "
            "was Bacher’s, while Vardy’s packing sets the general comparison."),
     Series("lattice-upper", "Lattice-only upper bounds", "LATTICE-UPPER.md", 23,
-           "The ten [joint class certificates](research/cyclic_lattice_20261229/joint_classes/) "
-           "replace the earlier cyclic results in 13–15D and 17–23D. "
-           "Only lattice-specific advances enter the rankings.\n\n"
-           "**49–96D** show how much general results lowered the lattice bound. "
-           "Shares marked *general* use the lattice history, starting with "
-           "[Zubrilina v1](https://arxiv.org/pdf/2610.35830v1#page=7) in 32 dimensions. "
-           "In the other 16 (†), the first recorded drop spans decades and may include missing steps. "
-           "The stronger [50D research certificate](research/lattice50_independent_20261117/) "
-           "is listed separately from the registered bounds."),
+           "Each comparison starts just before our first lattice-specific improvement. "
+           "In **49–96D** this was Urban’s general bound in every dimension. "
+           "The [30 December studies](HISTORY.md#december-2026) give direct lattice bounds in all 48. "
+           "In [50D](records/LATTICE-UPPER.md#50d) the gain is 16.04% from the registered bound "
+           "and 4.74% from the separate [November research bound](research/lattice50_independent_20261117/)."),
 )
 
 
@@ -154,10 +150,6 @@ def comparisons(spec, archive, lower):
     result = {}
     for d, steps in archive.items():
         ours = [i for i, e in enumerate(steps) if is_project(spec, e)]
-        if not ours and spec.name == "lattice-upper" and d >= 49:
-            # Use only unrestricted steps that actually lowered the lattice ceiling.
-            ours = [i for i, e in enumerate(steps) if e.credit == PROJECT and
-                    e.when >= START and e.scope == upper.ALL]
         if not ours:
             continue
         first = ours[0]
@@ -201,8 +193,6 @@ def participation(spec, rows):
             basis = "high endpoint"
         common = [d, previous, value(r.result, 18), value(r.external, 18) if r.external else "",
                   value(r.latest, 18), r.percent, r.gap]
-        if not is_project(spec, r.result):
-            basis = "inherited general bound, " + basis
         for who, amount in r.amounts.items():
             writer.writerow([*common, who, f"{amount:.16g}", f"{r.shares[who]:.16g}", basis])
     return raw.getvalue()
@@ -275,7 +265,7 @@ def table_row(spec, d, row):
     label = f"{row.author}, {method}" if method else contributor(row.author)
     if label == "V. I. Levenshtein":
         label += " via Cohn & Elkies"
-    if old.credit == PROJECT:
+    if spec.name == "lattice-upper" and old.scope == upper.ALL:
         label += " (general)"
     previous = f"{prior}<br>{source_link(label, target(row.source))}<br>{stamp(old)}"
     if row.classical_start:
@@ -285,16 +275,7 @@ def table_row(spec, d, row):
         v = value(e, digits)
         return f"**{v}**" if e.q == last.q else v
 
-    inherited = not is_project(spec, new)
-    method = new.method + " (general)" if inherited else new.method
-    project = f"{best(new)}<br>[{method}]({target(new.source)})<br>{stamp(new)}"
-    if inherited and d == 50:
-        # Preserve the audit's research-only status and its strict safe endpoint.
-        audit = data("lattice50_independent_20261117/exact_result.json")
-        bound = Q(audit["safe_upper"])
-        assert audit["status"] == "PASS" and audit["dimension"] == d and bound < last.q
-        project += (f"<br>[&lt;{number(bound, 9, ROUND_CEILING)} (research only)]"
-                    "(research/lattice50_independent_20261117/AUDIT.md)<br>17 Nov 2026")
+    project = f"{best(new)}<br>[{new.method}]({target(new.source)})<br>{stamp(new)}"
     if ext is None:
         external = "—"
     elif ext == old:
@@ -305,8 +286,7 @@ def table_row(spec, d, row):
     if row.floor is not None:
         lower_page = path(d) if spec.scope == upper.ALL else "LATTICE-LOWER.md"
         dimension += f"<br>[{number(row.floor, 5, ROUND_FLOOR)}](records/{lower_page}#{d}d)"
-    share = (percent(row.shares[INHERITED_PROJECT]) + "<br>general" if inherited
-             else percent(row.shares["This project"]))
+    share = percent(row.shares["This project"])
     cells = [dimension, previous, project, external, percent(row.percent), share]
     if not spec.higher:
         cells.append(percent(row.gap))
@@ -340,15 +320,14 @@ def section(spec, archive, rows):
               "general-upper": ["registered-results"],
               "lattice-lower": ["lattice-only-lower-bounds-in-1d96d"]}
     out = [f'<a id="{anchor}"></a>' for anchor in labels.get(name, [])]
-    direct = [r for r in rows.values() if is_project(spec, r.result)]
-    held = sum(r.latest.q == r.result.q for r in direct)
+    held = sum(r.latest.q == r.result.q for r in rows.values())
     count = sum(is_project(spec, e)
                 for steps in archive.values() for e in steps)
     csv = {"general-lower": "chronology", "general-upper": "upper"}.get(name, name)
     details = breakdown(spec, rows)
     shares_link = f"[Shares by dimension](#{name}-shares) &emsp; " if details else ""
     out.extend(["", f"## {spec.title}", "",
-                f"**{count} project improvements in {len(direct)} dimensions** "
+                f"**{count} project improvements in {len(rows)} dimensions** "
                 f"({held} still leading)", "",
                 f"[Contributors](records/{spec.page}#contributors) &emsp; "
                 f"[Full history](records/{spec.page}#by-dimension) &emsp; [CSV](records/{csv}.csv) &emsp; "

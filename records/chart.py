@@ -1,5 +1,6 @@
 """Generate the README figure from the same rational bounds as the tables."""
 
+from datetime import date
 from html import escape
 from math import log10
 
@@ -159,7 +160,7 @@ def ceilings(general, restricted):
         return 95+13*(d-1)
 
     text(42, 48, "Sphere packing upper bounds in dimensions 1–96", 35, bold=True)
-    text(1340, 46, "Through 29 December 2026", 22, SLATE, "end")
+    text(1340, 46, f"Through {date.fromisoformat(END):%d %B %Y}", 22, SLATE, "end")
     svg.append(f'<path d="M42 67H1350" stroke="{INK}"/>')
     text(43, 102, "Occupied fraction Δ (log scale)", 22, bold=True)
     text(878, 102, "●  All packings", 22, RED, bold=True)
@@ -182,12 +183,11 @@ def ceilings(general, restricted):
                 svg.append(f'<path d="M{x(d)} {y-5:.2f}l5 5 -5 5 -5 -5Z" fill="{TEAL}"/>')
     gaps = {d: 100*(1-restricted[d][-1].q/general[d][-1].q) for d in DIMS}
     text(92, 495, "Reduction from restricting to lattices", 22, bold=True)
-    text(1338, 495, "Same upper bound in 49–96D", 21, SLATE, "end")
+    d = max(gaps, key=gaps.get)
+    text(1338, 495, f"Largest difference in {d}D ({float(gaps[d]):.2f}%)", 21, TEAL, "end", True)
     for d, p in gaps.items():
         h = float(p)*2
         svg.append(f'<rect x="{x(d)-4}" y="{604-h:.2f}" width="8" height="{h:.2f}" fill="{TEAL}"/>')
-    d = max(gaps, key=gaps.get)
-    text(760, 555, f"Largest difference in {d}D ({float(gaps[d]):.2f}%)", 22, TEAL, bold=True)
     for p in (0, 20, 40):
         text(77, 610-2*p, f"{p}%", 17, SLATE, "end")
         svg.append(f'<path d="M87 {604-2*p}H1340" stroke="{GRID}"/>')

@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="930" viewBox="0 0 1500 930" role="img" aria-labelledby="title description">
 <title id="title">Lattice packing lower bounds in dimensions 1–96</title>
-<desc id="description">Occupied fractions on a log scale, 2026-11-10 through 2026-12-29. 149 strict advances in 49 dimensions. See records/README.md for the data.</desc>
+<desc id="description">Occupied fractions on a log scale, 2026-11-10 through 2026-12-30. 149 strict advances in 49 dimensions. See records/README.md for the data.</desc>
 <rect width="1500" height="930" fill="white"/>
 <g font-family="'Times New Roman','Liberation Serif',serif">
 <text x="46.0" y="54.0" text-anchor="start" font-size="38" fill="#122335" font-weight="bold">Lattice packing lower bounds in dimensions 1–96</text>
-<text x="1454.0" y="51.0" text-anchor="end" font-size="23" fill="#4d647c">10 November – 29 December 2026</text>
+<text x="1454.0" y="51.0" text-anchor="end" font-size="23" fill="#4d647c">10 November – 30 December 2026</text>
 <path d="M46.0 76.0L1454.0 76.0" stroke="#122335" stroke-width="1.6"/>
 <text x="47.0" y="115.0" text-anchor="start" font-size="23" fill="#122335" font-weight="bold">Occupied fraction Δ (log scale)</text>
 <path d="M552.0 108.0L590.0 108.0" stroke="#94a9be" stroke-width="2" stroke-dasharray="4 4"/>

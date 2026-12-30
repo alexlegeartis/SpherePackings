@@ -4,7 +4,7 @@
 
 [By dimension](#by-dimension) &emsp; [Dated sources](REFERENCES.md) &emsp; [Chronology (CSV)](chronology.csv) &emsp; [Counting rules](SOURCES.md) &emsp; [Current catalog](../LOWER_BOUNDS_1_96.md)
 
-From 10 November 2026 through 29 December 2026, the archive records **200 strict increases** in **56 dimensions**. Each compares the occupied fraction with the best earlier unrestricted lower bound in the archive. A new lattice counts when it also improves that bound.
+From 10 November 2026 through 30 December 2026, the archive records **200 strict increases** in **56 dimensions**. Each compares the occupied fraction with the best earlier unrestricted lower bound in the archive. A new lattice counts when it also improves that bound.
 
 ![Occupied fractions and relative increases in 1–96 dimensions](lower-bounds.svg)
 

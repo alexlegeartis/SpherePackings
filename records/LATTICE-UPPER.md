@@ -2,9 +2,11 @@
 
 [General lower](README.md) &emsp; [Lattice lower](LATTICE-LOWER.md) &emsp; [Lattice upper](LATTICE-UPPER.md) &emsp; [General upper](UPPER.md) &emsp; [Methods](METHODS.md)
 
-From 10 November 2026 through 29 December 2026, **188 direct decreases in 38 dimensions**. The comparison uses the previous occupied fraction in the same dimension and class. External dates can be dates of observation. Recent proposals await independent review.
+From 10 November 2026 through 30 December 2026, **395 direct decreases in 86 dimensions**. The comparison uses the previous occupied fraction in the same dimension and class. External dates can be dates of observation. Recent proposals await independent review.
 
 **184 additional decreases** follow from unrestricted bounds. **1** follows from Mordell’s inequality. Neither adds to the contributor totals.
+
+The [four studies of 30 December](../HISTORY.md#december-2026) are numbered in comparison order. Each study contributes at most one decrease per dimension here.
 
 [By dimension](#by-dimension) &emsp; [Full history (CSV)](lattice-upper.csv) &emsp; [Input reports](upper-reports.csv) &emsp; [Evidence and dates](METHODS.md#upper-evidence)
 
@@ -14,7 +16,7 @@ From 10 November 2026 through 29 December 2026, **188 direct decreases in 38 dim
 
 | Contributor | Direct decreases | Dimensions | Still leading directly |
 |:--|--:|--:|--:|
-| This project | 150 | 35 | 34 |
+| This project | 357 | 83 | 82 |
 | Nina Zubrilina | 34 | 34 | 0 |
 | Géraud-Stewart & Naccache | 3 | 3 | 3 |
 | Josef Urban | 1 | 1 | 1 |
@@ -25,16 +27,16 @@ From the first to the last recorded upper bound **within the race**. This avoids
 
 | Dimension | Reduction |
 |--:|--:|
-| [18D](#18d) | 26.1556% |
-| [19D](#19d) | 26.0803% |
-| [17D](#17d) | 24.4536% |
-| [20D](#20d) | 24.3745% |
-| [21D](#21d) | 21.8214% |
-| [16D](#16d) | 21.1575% |
-| [15D](#15d) | 21.1396% |
-| [39D](#39d) | 20.6264% |
-| [40D](#40d) | 20.4967% |
-| [14D](#14d) | 19.8617% |
+| [33D](#33d) | 29.5680% |
+| [31D](#31d) | 29.1618% |
+| [30D](#30d) | 28.4908% |
+| [32D](#32d) | 28.2560% |
+| [29D](#29d) | 27.2373% |
+| [20D](#20d) | 26.1809% |
+| [18D](#18d) | 26.1558% |
+| [19D](#19d) | 26.0804% |
+| [34D](#34d) | 25.9691% |
+| [28D](#28d) | 25.2728% |
 
 ## By dimension
 
@@ -54,90 +56,90 @@ Select a dimension for the full chain and its sources.
 | [10D](#10d) | 0.0920211184313055578 | 2026-11-22 | Géraud-Stewart & Naccache | 6 |
 | [11D](#11d) | 0.0604326601081653944 | 2026-11-22 | Géraud-Stewart & Naccache | 7 |
 | [12D](#12d) | 0.0494541766242440555 | 2026-11-22 | Géraud-Stewart & Naccache | 7 |
-| [13D](#13d) | 0.0390159473050221 | 2026-12-29 | This project | 10 |
-| [14D](#14d) | 0.02781820207340788 | 2026-12-29 | This project | 11 |
-| [15D](#15d) | 0.02011817275081022 | 2026-12-29 | This project | 12 |
+| [13D](#13d) | 0.039014819932814458 | 2026-12-30 | This project | 11 |
+| [14D](#14d) | 0.0278176483876519139 | 2026-12-30 | This project | 12 |
+| [15D](#15d) | 0.0200368149164425376 | 2026-12-30 | This project | 14 |
 | [16D](#16d) | 0.0147081643974308253 | 2026-12-29 | Josef Urban | 10 |
-| [17D](#17d) | 0.01044989720605097 | 2026-12-29 | This project | 10 |
-| [18D](#18d) | 0.00763832266598294 | 2026-12-29 | This project | 9 |
-| [19D](#19d) | 0.00577196462784263 | 2026-12-29 | This project | 9 |
-| [20D](#20d) | 0.00450321931630677 | 2026-12-29 | This project | 9 |
-| [21D](#21d) | 0.00356334859319333 | 2026-12-29 | This project | 9 |
-| [22D](#22d) | 0.00283682461887777 | 2026-12-29 | This project | 9 |
-| [23D](#23d) | 0.00223789998585768 | 2026-12-29 | This project | 12 |
+| [17D](#17d) | 0.0103809882315912825 | 2026-12-30 | This project | 12 |
+| [18D](#18d) | 0.00763830333546029855 | 2026-12-30 | This project | 10 |
+| [19D](#19d) | 0.00577195662548655142 | 2026-12-30 | This project | 10 |
+| [20D](#20d) | 0.00439565647564558828 | 2026-12-30 | This project | 11 |
+| [21D](#21d) | 0.00350295093220357362 | 2026-12-30 | This project | 11 |
+| [22D](#22d) | 0.00280756302900384045 | 2026-12-30 | This project | 11 |
+| [23D](#23d) | 0.00223789667261279129 | 2026-12-30 | This project | 13 |
 | [24D](#24d) | 0.00192957430940392305 | 2004 | Cohn & Kumar | 4 |
-| [25D](#25d) | 0.00128654608374319219 | 2026-11-22 | This project | 8 |
-| [26D](#26d) | 0.000869002438877317899 | 2026-11-22 | This project | 7 |
-| [27D](#27d) | 0.000580487524707361504 | 2026-11-22 | This project | 7 |
-| [28D](#28d) | 0.000391798824222620136 | 2026-11-22 | This project | 7 |
-| [29D](#29d) | 0.000271857399466378185 | 2026-11-22 | This project | 7 |
-| [30D](#30d) | 0.000189145770344631857 | 2026-11-22 | This project | 7 |
-| [31D](#31d) | 0.000135410497501983338 | 2026-11-22 | This project | 8 |
-| [32D](#32d) | 0.0000958663604037306928 | 2026-11-22 | This project | 10 |
-| [33D](#33d) | 0.0000734453250082503981 | 2026-11-22 | This project | 7 |
-| [34D](#34d) | 0.0000527583769627631456 | 2026-11-22 | This project | 7 |
-| [35D](#35d) | 0.0000374650450434542721 | 2026-11-22 | This project | 8 |
-| [36D](#36d) | 0.0000271458526488115245 | 2026-11-22 | This project | 11 |
-| [37D](#37d) | 0.0000181764245403890331 | 2026-11-22 | This project | 12 |
-| [38D](#38d) | 0.0000122955457350375704 | 2026-11-22 | This project | 13 |
-| [39D](#39d) | 0.00000845291367154137428 | 2026-11-22 | This project | 13 |
-| [40D](#40d) | 0.00000597599547479233727 | 2026-11-22 | This project | 12 |
-| [41D](#41d) | 0.00000439153949642222086 | 2026-11-22 | This project | 9 |
-| [42D](#42d) | 0.00000346603735498588186 | 2026-11-22 | This project | 11 |
-| [43D](#43d) | 0.00000253598810693487615 | 2026-11-22 | This project | 10 |
-| [44D](#44d) | 0.00000176674771106268576 | 2026-12-01 | This project | 12 |
-| [45D](#45d) | 0.00000117272259398865166 | 2026-11-22 | This project | 11 |
-| [46D](#46d) | 7.71767411986851312E-7 | 2026-11-22 | This project | 14 |
-| [47D](#47d) | 5.12725628086970114E-7 | 2026-11-22 | This project | 13 |
-| [48D](#48d) | 3.45075302988114107E-7 | 2026-11-30 | This project | 14 |
-| [49D](#49d) | 2.816430780707203E-7 | 2026-12-26 | Josef Urban | 7 |
-| [50D](#50d) | 1.986791958752341E-7 | 2026-12-26 | Josef Urban | 7 |
-| [51D](#51d) | 1.370058858577721E-7 | 2026-12-26 | Josef Urban | 9 |
-| [52D](#52d) | 9.575553831969712E-8 | 2026-12-26 | Josef Urban | 8 |
-| [53D](#53d) | 6.780953774778048E-8 | 2026-12-26 | Josef Urban | 7 |
-| [54D](#54d) | 4.810515387450792E-8 | 2026-12-26 | Josef Urban | 7 |
-| [55D](#55d) | 3.313284050435348E-8 | 2026-12-26 | Josef Urban | 6 |
-| [56D](#56d) | 2.287185317043879E-8 | 2026-12-26 | Josef Urban | 7 |
-| [57D](#57d) | 1.547989414338278E-8 | 2026-12-26 | Josef Urban | 7 |
-| [58D](#58d) | 1.055275755767953E-8 | 2026-12-26 | Josef Urban | 6 |
-| [59D](#59d) | 7.328234706601726E-9 | 2026-12-26 | Josef Urban | 5 |
-| [60D](#60d) | 5.122126787086943E-9 | 2026-12-26 | Josef Urban | 5 |
-| [61D](#61d) | 3.507689815816313E-9 | 2026-12-26 | Josef Urban | 5 |
-| [62D](#62d) | 2.406854501232551E-9 | 2026-12-26 | Josef Urban | 6 |
-| [63D](#63d) | 1.674071713124593E-9 | 2026-12-26 | Josef Urban | 6 |
-| [64D](#64d) | 1.177074583141239E-9 | 2026-12-26 | Josef Urban | 6 |
-| [65D](#65d) | 8.235221629556606E-10 | 2026-12-26 | Josef Urban | 6 |
-| [66D](#66d) | 5.670462354892737E-10 | 2026-12-26 | Josef Urban | 6 |
-| [67D](#67d) | 3.908443893340992E-10 | 2026-12-26 | Josef Urban | 6 |
-| [68D](#68d) | 2.638904148203967E-10 | 2026-12-26 | Josef Urban | 6 |
-| [69D](#69d) | 1.810155778281082E-10 | 2026-12-26 | Josef Urban | 6 |
-| [70D](#70d) | 1.261688437097026E-10 | 2026-12-26 | Josef Urban | 6 |
-| [71D](#71d) | 8.604692090432053E-11 | 2026-12-26 | Josef Urban | 6 |
-| [72D](#72d) | 5.833591700920165E-11 | 2026-12-26 | Josef Urban | 6 |
-| [73D](#73d) | 3.982074523612701E-11 | 2026-12-26 | Josef Urban | 6 |
-| [74D](#74d) | 2.754802992393555E-11 | 2026-12-26 | Josef Urban | 6 |
-| [75D](#75d) | 1.93132569987227E-11 | 2026-12-26 | Josef Urban | 6 |
-| [76D](#76d) | 1.34649322139548E-11 | 2026-12-26 | Josef Urban | 5 |
-| [77D](#77d) | 9.25188490305762E-12 | 2026-12-26 | Josef Urban | 5 |
-| [78D](#78d) | 6.378709474421039E-12 | 2026-12-26 | Josef Urban | 5 |
-| [79D](#79d) | 4.317629368991592E-12 | 2026-12-26 | Josef Urban | 5 |
-| [80D](#80d) | 2.981454787335759E-12 | 2026-12-26 | Josef Urban | 5 |
-| [81D](#81d) | 2.045595727934214E-12 | 2026-12-26 | Josef Urban | 5 |
-| [82D](#82d) | 1.380790887478656E-12 | 2026-12-26 | Josef Urban | 5 |
-| [83D](#83d) | 9.287330881923875E-13 | 2026-12-26 | Josef Urban | 6 |
-| [84D](#84d) | 6.317639962083664E-13 | 2026-12-26 | Josef Urban | 6 |
-| [85D](#85d) | 4.35538354822137E-13 | 2026-12-26 | Josef Urban | 6 |
-| [86D](#86d) | 3.052134344108692E-13 | 2026-12-26 | Josef Urban | 6 |
-| [87D](#87d) | 2.12589045274301E-13 | 2026-12-26 | Josef Urban | 6 |
-| [88D](#88d) | 1.454647888943243E-13 | 2026-12-26 | Josef Urban | 6 |
-| [89D](#89d) | 1.004437627906464E-13 | 2026-12-26 | Josef Urban | 6 |
-| [90D](#90d) | 6.830667606233349E-14 | 2026-12-26 | Josef Urban | 6 |
-| [91D](#91d) | 4.730807246989388E-14 | 2026-12-26 | Josef Urban | 6 |
-| [92D](#92d) | 3.199559069401771E-14 | 2026-12-26 | Josef Urban | 5 |
-| [93D](#93d) | 2.148645027245124E-14 | 2026-12-26 | Josef Urban | 5 |
-| [94D](#94d) | 1.435607204959935E-14 | 2026-12-26 | Josef Urban | 5 |
-| [95D](#95d) | 9.729198082809935E-15 | 2026-12-26 | Josef Urban | 5 |
-| [96D](#96d) | 6.69563747996545E-15 | 2026-12-26 | Josef Urban | 6 |
+| [25D](#25d) | 0.00116994564643352793 | 2026-12-30 | This project | 10 |
+| [26D](#26d) | 0.000737508468164302372 | 2026-12-30 | This project | 9 |
+| [27D](#27d) | 0.000480310907878983191 | 2026-12-30 | This project | 9 |
+| [28D](#28d) | 0.000321057219159800198 | 2026-12-30 | This project | 9 |
+| [29D](#29d) | 0.000216851129267657373 | 2026-12-30 | This project | 9 |
+| [30D](#30d) | 0.000148691134760048457 | 2026-12-30 | This project | 9 |
+| [31D](#31d) | 0.000103485552172797433 | 2026-12-30 | This project | 10 |
+| [32D](#32d) | 0.0000747104609546487247 | 2026-12-30 | This project | 12 |
+| [33D](#33d) | 0.0000519979419565010511 | 2026-12-30 | This project | 9 |
+| [34D](#34d) | 0.0000393462131750284278 | 2026-12-30 | This project | 9 |
+| [35D](#35d) | 0.0000305836665329606477 | 2026-12-30 | This project | 10 |
+| [36D](#36d) | 0.0000249281404082432733 | 2026-12-30 | This project | 13 |
+| [37D](#37d) | 0.0000181754572507760477 | 2026-12-30 | This project | 13 |
+| [38D](#38d) | 0.0000122954512261578002 | 2026-12-30 | This project | 14 |
+| [39D](#39d) | 0.00000845267720240071634 | 2026-12-30 | This project | 14 |
+| [40D](#40d) | 0.00000594916719052569156 | 2026-12-30 | This project | 15 |
+| [41D](#41d) | 0.00000438279843737154467 | 2026-12-30 | This project | 12 |
+| [42D](#42d) | 0.00000346563984753908766 | 2026-12-30 | This project | 12 |
+| [43D](#43d) | 0.00000253598481917936429 | 2026-12-30 | This project | 11 |
+| [44D](#44d) | 0.00000176670236360933966 | 2026-12-30 | This project | 13 |
+| [45D](#45d) | 0.00000116312161217312755 | 2026-12-30 | This project | 14 |
+| [46D](#46d) | 7.68377180971358719E-7 | 2026-12-30 | This project | 17 |
+| [47D](#47d) | 5.11402184363234301E-7 | 2026-12-30 | This project | 16 |
+| [48D](#48d) | 3.44471645280726277E-7 | 2026-12-30 | This project | 17 |
+| [49D](#49d) | 2.36305695617363809E-7 | 2026-12-30 | This project | 10 |
+| [50D](#50d) | 1.66807042450732642E-7 | 2026-12-30 | This project | 10 |
+| [51D](#51d) | 1.23413049641472036E-7 | 2026-12-30 | This project | 12 |
+| [52D](#52d) | 9.47136694922378647E-8 | 2026-12-30 | This project | 11 |
+| [53D](#53d) | 6.59165632760080555E-8 | 2026-12-30 | This project | 10 |
+| [54D](#54d) | 4.64946277370563798E-8 | 2026-12-30 | This project | 10 |
+| [55D](#55d) | 3.13569815377085045E-8 | 2026-12-30 | This project | 9 |
+| [56D](#56d) | 2.05915988325292198E-8 | 2026-12-30 | This project | 10 |
+| [57D](#57d) | 1.36220309338470678E-8 | 2026-12-30 | This project | 10 |
+| [58D](#58d) | 9.12232278441156323E-9 | 2026-12-30 | This project | 9 |
+| [59D](#59d) | 6.22109123915411375E-9 | 2026-12-30 | This project | 8 |
+| [60D](#60d) | 4.36340866136637793E-9 | 2026-12-30 | This project | 8 |
+| [61D](#61d) | 3.20082035657359921E-9 | 2026-12-30 | This project | 8 |
+| [62D](#62d) | 2.3698539326950741E-9 | 2026-12-30 | This project | 9 |
+| [63D](#63d) | 1.61740646910824556E-9 | 2026-12-30 | This project | 9 |
+| [64D](#64d) | 1.11647125426716759E-9 | 2026-12-30 | This project | 9 |
+| [65D](#65d) | 7.82912225279338377E-10 | 2026-12-30 | This project | 9 |
+| [66D](#66d) | 5.3045995813549881E-10 | 2026-12-30 | This project | 9 |
+| [67D](#67d) | 3.48469174225331572E-10 | 2026-12-30 | This project | 9 |
+| [68D](#68d) | 2.31581738603405119E-10 | 2026-12-30 | This project | 9 |
+| [69D](#69d) | 1.56397617634314517E-10 | 2026-12-30 | This project | 9 |
+| [70D](#70d) | 1.08380879130209556E-10 | 2026-12-30 | This project | 9 |
+| [71D](#71d) | 7.80637935305926132E-11 | 2026-12-30 | This project | 9 |
+| [72D](#72d) | 5.72235563753608353E-11 | 2026-12-30 | This project | 9 |
+| [73D](#73d) | 3.84284308753397523E-11 | 2026-12-30 | This project | 9 |
+| [74D](#74d) | 2.60067741075355362E-11 | 2026-12-30 | This project | 9 |
+| [75D](#75d) | 1.78198852371307156E-11 | 2026-12-30 | This project | 9 |
+| [76D](#76d) | 1.24333442315236874E-11 | 2026-12-30 | This project | 8 |
+| [77D](#77d) | 8.65836651481177755E-12 | 2026-12-30 | This project | 8 |
+| [78D](#78d) | 5.702710749768447E-12 | 2026-12-30 | This project | 8 |
+| [79D](#79d) | 3.80633109727972143E-12 | 2026-12-30 | This project | 8 |
+| [80D](#80d) | 2.59470433673821844E-12 | 2026-12-30 | This project | 8 |
+| [81D](#81d) | 1.82507796764255624E-12 | 2026-12-30 | This project | 8 |
+| [82D](#82d) | 1.34996224858378081E-12 | 2026-12-30 | This project | 8 |
+| [83D](#83d) | 8.9665290743849375E-13 | 2026-12-30 | This project | 9 |
+| [84D](#84d) | 5.97163811781503014E-13 | 2026-12-30 | This project | 9 |
+| [85D](#85d) | 4.01080891083939215E-13 | 2026-12-30 | This project | 9 |
+| [86D](#86d) | 2.73573684578005514E-13 | 2026-12-30 | This project | 9 |
+| [87D](#87d) | 1.89529019352616051E-13 | 2026-12-30 | This project | 9 |
+| [88D](#88d) | 1.35603218827482075E-13 | 2026-12-30 | This project | 9 |
+| [89D](#89d) | 9.06456952494790432E-14 | 2026-12-30 | This project | 9 |
+| [90D](#90d) | 6.07956440085554894E-14 | 2026-12-30 | This project | 9 |
+| [91D](#91d) | 4.18150184933437081E-14 | 2026-12-30 | This project | 9 |
+| [92D](#92d) | 2.97840001844058313E-14 | 2026-12-30 | This project | 8 |
+| [93D](#93d) | 2.07581349196563837E-14 | 2026-12-30 | This project | 8 |
+| [94D](#94d) | 1.36405072095877748E-14 | 2026-12-30 | This project | 8 |
+| [95D](#95d) | 9.01155794101660851E-15 | 2026-12-30 | This project | 8 |
+| [96D](#96d) | 6.01345716242124218E-15 | 2026-12-30 | This project | 9 |
 
 ## 1D
 
@@ -289,6 +291,7 @@ Select a dimension for the full chain and its sources.
 | 2026-11-22 | 0.0420235135625773913 | 8.03072e-636% | Alexey Kravatskiy | [Perfect determinant and Farey neighbors](https://github.com/alexlegeartis/SpherePackings/blob/8cd04dbe9fea63506a469c2848871fc85ac33650/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-12-29 | 0.04017146278516134 | 4.40718% | Alexey Kravatskiy | [Cyclic kernels and Poisson summation](https://github.com/alexlegeartis/SpherePackings/blob/b6949f3e411806df534e706a6b1d9d36602d4c71/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-12-29 | 0.0390159473050221 | 2.87646% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/0fb586d534203a10802c2623ae2e11f4ce9c804f/research/cyclic_lattice_20261229/joint_classes/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.039014819932814458 | 0.00288952% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
 
 ## 14D
 
@@ -308,6 +311,7 @@ Select a dimension for the full chain and its sources.
 | 2026-11-22 | 0.0339968524200186394 | 0.0000799999% | Alexey Kravatskiy | [New exact replay](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-12-29 | 0.02835323918213151 | 16.6004% | Alexey Kravatskiy | [Cyclic kernels and Poisson summation](https://github.com/alexlegeartis/SpherePackings/blob/b6949f3e411806df534e706a6b1d9d36602d4c71/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-12-29 | 0.02781820207340788 | 1.88704% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/0fb586d534203a10802c2623ae2e11f4ce9c804f/research/cyclic_lattice_20261229/joint_classes/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.0278176483876519139 | 0.00199037% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
 
 ## 15D
 
@@ -328,6 +332,8 @@ Select a dimension for the full chain and its sources.
 | 2026-12-29 | 0.02029585832862073 | 19.3454% | Alexey Kravatskiy | [Cyclic kernels and Poisson summation](https://github.com/alexlegeartis/SpherePackings/blob/b6949f3e411806df534e706a6b1d9d36602d4c71/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-12-29 | 0.02029141957074882 | 0.0218703% | Alexey Kravatskiy | [Cyclic kernels and Poisson summation](https://github.com/alexlegeartis/SpherePackings/blob/c64fdba8b8416befcf281e60df83f4c1c2fb416f/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-12-29 | 0.02011817275081022 | 0.853793% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/0fb586d534203a10802c2623ae2e11f4ce9c804f/research/cyclic_lattice_20261229/joint_classes/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.0200403678350442096 | 0.386739% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 0.0200368149164425376 | 0.0177288% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
 
 ## 16D
 
@@ -364,6 +370,8 @@ Select a dimension for the full chain and its sources.
 | 2026-12-29 | 0.0108035440024676 | 20.7151% | Alexey Kravatskiy | [Cyclic kernels and Poisson summation](https://github.com/alexlegeartis/SpherePackings/blob/b6949f3e411806df534e706a6b1d9d36602d4c71/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-12-29 | 0.01076890078527797 | 0.320665% | Alexey Kravatskiy | [Cyclic kernels and Poisson summation](https://github.com/alexlegeartis/SpherePackings/blob/c64fdba8b8416befcf281e60df83f4c1c2fb416f/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-12-29 | 0.01044989720605097 | 2.96227% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/0fb586d534203a10802c2623ae2e11f4ce9c804f/research/cyclic_lattice_20261229/joint_classes/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.0104188488216131473 | 0.297117% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 0.0103809882315912825 | 0.363386% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
 
 ## 18D
 
@@ -381,6 +389,7 @@ Select a dimension for the full chain and its sources.
 | 2026-11-22 | 0.0102097902193018875 | 0.000187833% | Alexey Kravatskiy | [Superlattice follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-12-29 | 0.00811713233425704 | 20.4966% | Alexey Kravatskiy | [Cyclic kernels and Poisson summation](https://github.com/alexlegeartis/SpherePackings/blob/b6949f3e411806df534e706a6b1d9d36602d4c71/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-12-29 | 0.00763832266598294 | 5.89875% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/0fb586d534203a10802c2623ae2e11f4ce9c804f/research/cyclic_lattice_20261229/joint_classes/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.00763830333546029855 | 0.000253073% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
 
 ## 19D
 
@@ -398,6 +407,7 @@ Select a dimension for the full chain and its sources.
 | 2026-11-22 | 0.00763128279574427163 | 8.31933e-12% | Alexey Kravatskiy | [New exact replay](https://github.com/alexlegeartis/SpherePackings/blob/7a90360529884ecfc131ab8653f3c3cae721f16b/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-12-29 | 0.00618964935369609 | 18.8911% | Alexey Kravatskiy | [Cyclic kernels and Poisson summation](https://github.com/alexlegeartis/SpherePackings/blob/b6949f3e411806df534e706a6b1d9d36602d4c71/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-12-29 | 0.00577196462784263 | 6.74812% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/0fb586d534203a10802c2623ae2e11f4ce9c804f/research/cyclic_lattice_20261229/joint_classes/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.00577195662548655142 | 0.000138642% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
 
 ## 20D
 
@@ -415,6 +425,8 @@ Select a dimension for the full chain and its sources.
 | 2026-11-22 | 0.00581287464029041538 | 1.05117e-7% | Alexey Kravatskiy | [Superlattice follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-12-29 | 0.00488942714621154 | 15.8862% | Alexey Kravatskiy | [Cyclic kernels and Poisson summation](https://github.com/alexlegeartis/SpherePackings/blob/b6949f3e411806df534e706a6b1d9d36602d4c71/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-12-29 | 0.00450321931630677 | 7.89884% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/0fb586d534203a10802c2623ae2e11f4ce9c804f/research/cyclic_lattice_20261229/joint_classes/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.00450320336594699477 | 0.000354199% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 0.00439565647564558828 | 2.38823% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
 
 ## 21D
 
@@ -432,6 +444,8 @@ Select a dimension for the full chain and its sources.
 | 2026-11-22 | 0.00440919341231054484 | 5.78098e-8% | Alexey Kravatskiy | [Superlattice follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-12-29 | 0.00386171602901514 | 12.4167% | Alexey Kravatskiy | [Cyclic kernels and Poisson summation](https://github.com/alexlegeartis/SpherePackings/blob/b6949f3e411806df534e706a6b1d9d36602d4c71/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-12-29 | 0.00356334859319333 | 7.72629% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/0fb586d534203a10802c2623ae2e11f4ce9c804f/research/cyclic_lattice_20261229/joint_classes/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.00356334261318813754 | 0.000167820% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 0.00350295093220357362 | 1.69480% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
 
 ## 22D
 
@@ -449,6 +463,8 @@ Select a dimension for the full chain and its sources.
 | 2026-11-22 | 0.00333006729282283255 | 3.86703e-8% | Alexey Kravatskiy | [Superlattice follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-12-29 | 0.00294606457118747 | 11.5314% | Alexey Kravatskiy | [Cyclic kernels and Poisson summation](https://github.com/alexlegeartis/SpherePackings/blob/b6949f3e411806df534e706a6b1d9d36602d4c71/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-12-29 | 0.00283682461887777 | 3.70800% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/0fb586d534203a10802c2623ae2e11f4ce9c804f/research/cyclic_lattice_20261229/joint_classes/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.00283671373222230302 | 0.00390883% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 0.00280756302900384045 | 1.02762% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
 
 ## 23D
 
@@ -469,6 +485,7 @@ Select a dimension for the full chain and its sources.
 | 2026-12-29 | 0.00226492540743003 | 10.3556% | Alexey Kravatskiy | [Cyclic kernels and Poisson summation](https://github.com/alexlegeartis/SpherePackings/blob/b6949f3e411806df534e706a6b1d9d36602d4c71/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-12-29 | 0.0022620571391373 | 0.126639% | Alexey Kravatskiy | [Cyclic kernels and Poisson summation](https://github.com/alexlegeartis/SpherePackings/blob/c64fdba8b8416befcf281e60df83f4c1c2fb416f/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-12-29 | 0.00223789998585768 | 1.06793% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/0fb586d534203a10802c2623ae2e11f4ce9c804f/research/cyclic_lattice_20261229/joint_classes/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.00223789667261279129 | 0.000148052% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
 
 ## 24D
 
@@ -497,6 +514,8 @@ Select a dimension for the full chain and its sources.
 | Documented 2026-11-22 | 0.00128655804668957621 | 2.91831% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.00128655669444999014 | 0.000105105% | Alexey Kravatskiy | [Angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-11-22 | 0.00128654608374319219 | 0.000824737% | Alexey Kravatskiy | [Poisson counts in short-vector windows](https://github.com/alexlegeartis/SpherePackings/blob/1e31a27062afe6426263d3af4201fe0f85fc86fd/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.00118203681408837112 | 8.12324% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 0.00116994564643352793 | 1.02291% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
 
 ## 26D
 
@@ -512,6 +531,8 @@ Select a dimension for the full chain and its sources.
 | 2026-11-16 | 0.000907209997 | 0.864279% | Alexey Kravatskiy | [26D certificate](https://github.com/alexlegeartis/SpherePackings/blob/6e665adbeb4fe107ca3c9961a76742248b910eae/LATTICE_RESULTS.json) |
 | Documented 2026-11-22 | 0.000869110293813700688 | 4.19966% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.000869002438877317899 | 0.0124098% | Alexey Kravatskiy | [Angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.000762806709782090325 | 12.2204% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 0.000737508468164302372 | 3.31647% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
 
 ## 27D
 
@@ -527,6 +548,8 @@ Select a dimension for the full chain and its sources.
 | 2026-11-16 | 0.000622938953 | 1.33101% | Alexey Kravatskiy | [27D certificate](https://github.com/alexlegeartis/SpherePackings/blob/d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9/LATTICE_RESULTS.json) |
 | Documented 2026-11-22 | 0.000580593927514535882 | 6.79762% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.000580487524707361504 | 0.0183265% | Alexey Kravatskiy | [Angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.000507021756935903641 | 12.6559% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 0.000480310907878983191 | 5.26819% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
 
 ## 28D
 
@@ -542,6 +565,8 @@ Select a dimension for the full chain and its sources.
 | 2026-11-16 | 0.000429639101 | 1.68455% | Alexey Kravatskiy | [28D certificate](https://github.com/alexlegeartis/SpherePackings/blob/d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9/LATTICE_RESULTS.json) |
 | Documented 2026-11-22 | 0.000391850205807268433 | 8.79550% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.000391798824222620136 | 0.0131126% | Alexey Kravatskiy | [Angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.000349126909698077003 | 10.8913% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 0.000321057219159800198 | 8.03997% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
 
 ## 29D
 
@@ -557,6 +582,8 @@ Select a dimension for the full chain and its sources.
 | 2026-11-16 | 0.000298025039 | 1.91464% | Alexey Kravatskiy | [29D certificate](https://github.com/alexlegeartis/SpherePackings/blob/d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9/LATTICE_RESULTS.json) |
 | Documented 2026-11-22 | 0.000271857852999426051 | 8.78020% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.000271857399466378185 | 0.000166827% | Alexey Kravatskiy | [Angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.000232906163908288278 | 14.3278% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 0.000216851129267657373 | 6.89335% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
 
 ## 30D
 
@@ -572,6 +599,8 @@ Select a dimension for the full chain and its sources.
 | 2026-11-16 | 0.000207932946 | 2.10433% | Alexey Kravatskiy | [30D certificate](https://github.com/alexlegeartis/SpherePackings/blob/d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9/LATTICE_RESULTS.json) |
 | Documented 2026-11-22 | 0.000189146062526745612 | 9.03507% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.000189145770344631857 | 0.000154474% | Alexey Kravatskiy | [Angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.000160502722954698324 | 15.1434% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 0.000148691134760048457 | 7.35912% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
 
 ## 31D
 
@@ -588,6 +617,8 @@ Select a dimension for the full chain and its sources.
 | Documented 2026-11-22 | 0.000135429606979111238 | 7.29537% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.000135413980859408991 | 0.0115382% | Alexey Kravatskiy | [Angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-11-22 | 0.000135410497501983338 | 0.00257238% | Alexey Kravatskiy | [Poisson counts in short-vector windows](https://github.com/alexlegeartis/SpherePackings/blob/1e31a27062afe6426263d3af4201fe0f85fc86fd/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.000113562404482955839 | 16.1347% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 0.000103485552172797433 | 8.87341% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
 
 ## 32D
 
@@ -606,6 +637,8 @@ Select a dimension for the full chain and its sources.
 | Documented 2026-11-22 | 0.00009587690012801728 | 5.55096% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.0000958689943081682508 | 0.00824580% | Alexey Kravatskiy | [Angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-11-22 | 0.0000958663604037306928 | 0.00274740% | Alexey Kravatskiy | [Poisson counts in short-vector windows](https://github.com/alexlegeartis/SpherePackings/blob/1e31a27062afe6426263d3af4201fe0f85fc86fd/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.0000811718646644599374 | 15.3281% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 0.0000747104609546487247 | 7.96015% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
 
 ## 33D
 
@@ -621,6 +654,8 @@ Select a dimension for the full chain and its sources.
 | 2026-11-16 | 0.000073827123 | 2.23747% | Alexey Kravatskiy | [33D certificate](https://github.com/alexlegeartis/SpherePackings/blob/d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9/LATTICE_RESULTS.json) |
 | Documented 2026-11-22 | 0.0000734524968734580586 | 0.507437% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.0000734453250082503981 | 0.00976395% | Alexey Kravatskiy | [Angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.0000583484241265308227 | 20.5553% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 0.0000519979419565010511 | 10.8837% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
 
 ## 34D
 
@@ -636,6 +671,8 @@ Select a dimension for the full chain and its sources.
 | 2026-11-16 | 0.000053148401 | 2.13550% | Alexey Kravatskiy | [34D certificate](https://github.com/alexlegeartis/SpherePackings/blob/d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9/LATTICE_RESULTS.json) |
 | Documented 2026-11-22 | 0.0000527655054272063041 | 0.720427% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.0000527583769627631456 | 0.0135097% | Alexey Kravatskiy | [Angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.0000441805937963467912 | 16.2586% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 0.0000393462131750284278 | 10.9423% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
 
 ## 35D
 
@@ -652,6 +689,8 @@ Select a dimension for the full chain and its sources.
 | 2026-11-16 | 0.000037664745 | 2.19328% | Alexey Kravatskiy | [Dim35 threewindow](https://github.com/alexlegeartis/SpherePackings/blob/2ab1e27eb262f518df9304c8f79a9359e96c29d0/LATTICE_RESULTS.json) |
 | Documented 2026-11-22 | 0.0000374695070686633445 | 0.518357% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.0000374650450434542721 | 0.0119084% | Alexey Kravatskiy | [Angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.0000350080221155944617 | 6.55817% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 0.0000305836665329606477 | 12.6381% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
 
 ## 36D
 
@@ -671,6 +710,8 @@ Select a dimension for the full chain and its sources.
 | Documented 2026-11-22 | 0.0000271458822564916363 | 0.480872% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.0000271458796046205825 | 0.00000976896% | Alexey Kravatskiy | [New exact replay](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-11-22 | 0.0000271458526488115245 | 0.0000992998% | Alexey Kravatskiy | [Joint spatial and radial moments](https://github.com/alexlegeartis/SpherePackings/blob/fba3eaa0ae73fa6ad44570d899955fcd3a645a21/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.0000270259478123682974 | 0.441706% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 0.0000249281404082432733 | 7.76220% | Alexey Kravatskiy | [Joint class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
 
 ## 37D
 
@@ -691,6 +732,7 @@ Select a dimension for the full chain and its sources.
 | 2026-11-22 | 0.0000182404738979538537 | 0.0278921% | Alexey Kravatskiy | [Angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-11-22 | 0.0000181802505303071128 | 0.330163% | Alexey Kravatskiy | [Joint Fourier and plane certificate](https://github.com/alexlegeartis/SpherePackings/blob/fba3eaa0ae73fa6ad44570d899955fcd3a645a21/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-11-22 | 0.0000181764245403890331 | 0.0210448% | Alexey Kravatskiy | [Joint Fourier and plane certificate](https://github.com/alexlegeartis/SpherePackings/blob/1e31a27062afe6426263d3af4201fe0f85fc86fd/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.0000181754572507760477 | 0.00532167% | Alexey Kravatskiy | [Plane certificate](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
 
 ## 38D
 
@@ -712,6 +754,7 @@ Select a dimension for the full chain and its sources.
 | Documented 2026-11-22 | 0.0000123429048442353659 | 0.0748864% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.0000123421888282022775 | 0.00580103% | Alexey Kravatskiy | [Reciprocal and angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-11-22 | 0.0000122955457350375704 | 0.377916% | Alexey Kravatskiy | [Joint Fourier and plane certificate](https://github.com/alexlegeartis/SpherePackings/blob/c72791791f84898be409597ac988e60f8da78870/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.0000122954512261578002 | 0.000768643% | Alexey Kravatskiy | [Plane certificate](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
 
 ## 39D
 
@@ -733,6 +776,7 @@ Select a dimension for the full chain and its sources.
 | Documented 2026-11-22 | 0.0000084768372418329309 | 0.0365913% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.00000847683041320502182 | 0.0000805563% | Alexey Kravatskiy | [Reciprocal and angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-11-22 | 0.00000845291367154137428 | 0.282143% | Alexey Kravatskiy | [Joint Fourier and plane certificate](https://github.com/alexlegeartis/SpherePackings/blob/fba3eaa0ae73fa6ad44570d899955fcd3a645a21/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.00000845267720240071634 | 0.00279749% | Alexey Kravatskiy | [Plane certificate](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
 
 ## 40D
 
@@ -753,6 +797,9 @@ Select a dimension for the full chain and its sources.
 | 2026-11-17 | 0.0000059777359372 | 2.92652% | Alexey Kravatskiy | [Compact power6 40 42](https://github.com/alexlegeartis/SpherePackings/blob/023a5a2e7cba40ba5ed09d4a49de2893e6f0aa9e/LATTICE_RESULTS.json) |
 | Documented 2026-11-22 | 0.00000597599547629544025 | 0.0291157% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.00000597599547479233727 | 2.51523e-8% | Alexey Kravatskiy | [Reciprocal and angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.00000597594299819872856 | 0.000878123% | Alexey Kravatskiy | [Plane and class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 0.00000595058294887245679 | 0.424369% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 0.00000594916719052569156 | 0.0237919% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 41D
 
@@ -770,6 +817,9 @@ Select a dimension for the full chain and its sources.
 | 2026-11-17 | 0.0000043927514316 | 2.24560% | Alexey Kravatskiy | [Compact power6 40 42](https://github.com/alexlegeartis/SpherePackings/blob/023a5a2e7cba40ba5ed09d4a49de2893e6f0aa9e/LATTICE_RESULTS.json) |
 | Documented 2026-11-22 | 0.00000439153950072801255 | 0.0275893% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.00000439153949642222086 | 9.80474e-8% | Alexey Kravatskiy | [Reciprocal and angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.00000439145975037517015 | 0.00181590% | Alexey Kravatskiy | [Plane and class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 0.00000438291932158232158 | 0.194478% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 0.00000438279843737154467 | 0.00275808% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 42D
 
@@ -789,6 +839,7 @@ Select a dimension for the full chain and its sources.
 | Documented 2026-11-22 | 0.00000347235461086162196 | 0.0196667% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.00000347235461035623223 | 1.45547e-8% | Alexey Kravatskiy | [Reciprocal and angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-11-22 | 0.00000346603735498588186 | 0.181930% | Alexey Kravatskiy | [Joint Fourier and plane certificate](https://github.com/alexlegeartis/SpherePackings/blob/1e31a27062afe6426263d3af4201fe0f85fc86fd/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.00000346563984753908766 | 0.0114686% | Alexey Kravatskiy | [Plane certificate](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
 
 ## 43D
 
@@ -807,6 +858,7 @@ Select a dimension for the full chain and its sources.
 | 2026-11-17 | 0.0000025363822051 | 0.725467% | Alexey Kravatskiy | [Compact power6 adapted](https://github.com/alexlegeartis/SpherePackings/blob/40bacdac39fabc5e827dfe7972adbfdb8054788e/LATTICE_RESULTS.json) |
 | Documented 2026-11-22 | 0.00000253598810939750405 | 0.0155377% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.00000253598810693487615 | 9.71072e-8% | Alexey Kravatskiy | [Reciprocal and angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.00000253598481917936429 | 0.000129644% | Alexey Kravatskiy | [Plane and class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
 
 ## 44D
 
@@ -827,6 +879,7 @@ Select a dimension for the full chain and its sources.
 | Documented 2026-11-22 | 0.00000176674994051655333 | 0.0526680% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.00000176674994051654980 | 2.00000e-13% | Alexey Kravatskiy | [Reciprocal and angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-12-01 | 0.00000176674771106268576 | 0.000126190% | Alexey Kravatskiy | [Joint radial and origin refit](https://github.com/alexlegeartis/SpherePackings/blob/3ae325f039b2ad142e89207adfde3fc547ebc71d/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.00000176670236360933966 | 0.00256672% | Alexey Kravatskiy | [Plane and class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
 
 ## 45D
 
@@ -846,6 +899,9 @@ Select a dimension for the full chain and its sources.
 | 2026-11-17 | 0.0000011728551765 | 0.0613594% | Alexey Kravatskiy | [Compact power6 45 48](https://github.com/alexlegeartis/SpherePackings/blob/e52d0af923eff3e6ae21eb1aad620b75a5e8af26/LATTICE_RESULTS.json) |
 | Documented 2026-11-22 | 0.00000117272262219493074 | 0.0113018% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 0.00000117272259398865166 | 0.00000240520% | Alexey Kravatskiy | [Reciprocal and angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.00000116565185021540108 | 0.602934% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 0.00000116318038279458633 | 0.212024% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 0.00000116312161217312755 | 0.00505258% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 46D
 
@@ -868,6 +924,9 @@ Select a dimension for the full chain and its sources.
 | 2026-11-17 | 7.721596228E-7 | 0.573070% | Alexey Kravatskiy | [Compact power6 45 48](https://github.com/alexlegeartis/SpherePackings/blob/e52d0af923eff3e6ae21eb1aad620b75a5e8af26/LATTICE_RESULTS.json) |
 | Documented 2026-11-22 | 7.71767424575652342E-7 | 0.0507924% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 7.71767411986851312E-7 | 0.00000163117% | Alexey Kravatskiy | [Reciprocal and angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 7.71143432654013397E-7 | 0.0808507% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 7.68421807416360103E-7 | 0.352934% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 7.68377180971358719E-7 | 0.00580755% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 47D
 
@@ -889,6 +948,9 @@ Select a dimension for the full chain and its sources.
 | 2026-11-17 | 5.130033534E-7 | 1.09340% | Alexey Kravatskiy | [Compact power6 45 48](https://github.com/alexlegeartis/SpherePackings/blob/e52d0af923eff3e6ae21eb1aad620b75a5e8af26/LATTICE_RESULTS.json) |
 | Documented 2026-11-22 | 5.12725633319819114E-7 | 0.0541361% | Nina Zubrilina | [Pinned lattice benchmark](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json) |
 | 2026-11-22 | 5.12725628086970114E-7 | 0.00000102059% | Alexey Kravatskiy | [Reciprocal and angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 5.12719932604903693E-7 | 0.00111082% | Alexey Kravatskiy | [Plane and class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 5.11550307271870185E-7 | 0.228122% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 5.11402184363234301E-7 | 0.0289557% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 48D
 
@@ -911,6 +973,9 @@ Select a dimension for the full chain and its sources.
 | 2026-11-22 | 3.45305640998882739E-7 | 4.12692e-7% | Alexey Kravatskiy | [Reciprocal and angular follow-up](https://github.com/alexlegeartis/SpherePackings/blob/d25a57dc203f34128d33118fbc6d97c110441342/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-11-22 | 3.4510710122965769E-7 | 0.0574968% | Alexey Kravatskiy | [Joint Fourier and plane certificate](https://github.com/alexlegeartis/SpherePackings/blob/1e31a27062afe6426263d3af4201fe0f85fc86fd/LATTICE_UPPER_BOUNDS_9_48.json) |
 | 2026-11-30 | 3.45075302988114107E-7 | 0.00921402% | Alexey Kravatskiy | [Signed weighted-plane Schur and radial moments](https://github.com/alexlegeartis/SpherePackings/blob/d418af7b4561f99e5533bef7c14879f3f7fc2d9b/LATTICE_UPPER_BOUNDS_9_48.json) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 3.44675303918981898E-7 | 0.115916% | Alexey Kravatskiy | [Plane and class constraints](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 3.44500646571719359E-7 | 0.0506730% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 3.44471645280726277E-7 | 0.00841836% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 49D
 
@@ -926,6 +991,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 2.816781178073E-7 | 1.18005% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 2.8164384829307E-7 | 0.0121662% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 2.816430780707203E-7 | 0.000273474% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 2.37902970682975248E-7 | 15.5303% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 2.36323325885413511E-7 | 0.663987% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 2.36305695617363809E-7 | 0.00746023% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 50D
 
@@ -941,6 +1009,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.9869811059559E-7 | 0.426368% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.9867976967681E-7 | 0.00923055% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.986791958752341E-7 | 0.000288807% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.68038369612096105E-7 | 15.4223% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.66902235839393969E-7 | 0.676116% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.66807042450732642E-7 | 0.0570354% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 51D
 
@@ -958,6 +1029,9 @@ Select a dimension for the full chain and its sources.
 | 2026-11-18 | 1.37012082E-7 | 0.558358% | Alexey Kravatskiy | [High-dimensional certificate (general)](https://github.com/alexlegeartis/SpherePackings/blob/1b95e843f074417369fe054a00c3a4dc007db098/NUMERICAL_BENCHMARKS49_96.md) |
 | Documented 2026-12-26 | 1.3700591277309E-7 | 0.00450269% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.370058858577721E-7 | 0.0000196454% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.24313917634994076E-7 | 9.26381% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.23585727891989404E-7 | 0.585767% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.23413049641472036E-7 | 0.139723% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 52D
 
@@ -974,6 +1048,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 9.5755869716741E-8 | 0.884291% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 9.5755739920054E-8 | 0.000135550% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 9.575553831969712E-8 | 0.000210536% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 9.52532726798702111E-8 | 0.524529% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 9.47905844345529132E-8 | 0.485745% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 9.47136694922378647E-8 | 0.0811420% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 53D
 
@@ -989,6 +1066,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 6.7809740227016E-8 | 1.49831% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 6.7809632406472E-8 | 0.000159005% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 6.780953774778048E-8 | 0.000139595% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 6.6194306520797757E-8 | 2.38201% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 6.59304492699846638E-8 | 0.398610% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 6.59165632760080555E-8 | 0.0210616% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 54D
 
@@ -1004,6 +1084,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 4.8105291428909E-8 | 1.21109% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 4.8105201091803E-8 | 0.000187790% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 4.810515387450792E-8 | 0.0000981542% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 4.66157507394462588E-8 | 3.09614% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 4.64971621983992366E-8 | 0.254396% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 4.64946277370563798E-8 | 0.00545079% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 55D
 
@@ -1018,6 +1101,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 3.3132940774938E-8 | 4.82033% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 3.3132871020662E-8 | 0.000210528% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 3.313284050435348E-8 | 0.0000921028% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 3.14522049121075912E-8 | 5.07242% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 3.136455821757803E-8 | 0.278666% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 3.13569815377085045E-8 | 0.0241568% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 56D
 
@@ -1033,6 +1119,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 2.2871937743489E-8 | 3.37622% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 2.2871884012266E-8 | 0.000234922% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 2.287185317043879E-8 | 0.000134846% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 2.06704777193174414E-8 | 9.62482% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 2.05938886339478911E-8 | 0.370524% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 2.05915988325292198E-8 | 0.0111188% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 57D
 
@@ -1048,6 +1137,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.547996695553E-8 | 1.51644% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.5479926320975E-8 | 0.000262498% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.547989414338278E-8 | 0.000207867% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.36912774314902843E-8 | 11.5545% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.3623291567735075E-8 | 0.496563% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.36220309338470678E-8 | 0.00925352% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 58D
 
@@ -1062,6 +1154,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.0552813363469E-8 | 1.70931% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.0552783218088E-8 | 0.000285662% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.055275755767953E-8 | 0.000243162% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 9.17767949799083521E-9 | 13.0305% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 9.13670401355278039E-9 | 0.446469% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 9.12232278441156323E-9 | 0.157401% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 59D
 
@@ -1075,6 +1170,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 7.3282765499189E-9 | 75.7703% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 7.3282526639776E-9 | 0.000325942% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 7.328234706601726E-9 | 0.000245043% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 6.2642759682008401E-9 | 14.5186% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 6.22506951597930906E-9 | 0.625874% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 6.22109123915411375E-9 | 0.0639073% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 60D
 
@@ -1088,6 +1186,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 5.1221588630566E-9 | 76.4276% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 5.1221397636345E-9 | 0.000372878% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 5.122126787086943E-9 | 0.000253342% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 4.3959055360797092E-9 | 14.1781% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 4.36884540634996393E-9 | 0.615576% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 4.36340866136637793E-9 | 0.124444% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 61D
 
@@ -1101,6 +1202,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 3.5077141131131E-9 | 77.5256% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 3.5076998232519E-9 | 0.000407384% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 3.507689815816313E-9 | 0.000285299% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 3.22410836676139668E-9 | 8.08456% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 3.20276860103959726E-9 | 0.661881% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 3.20082035657359921E-9 | 0.0608300% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 62D
 
@@ -1115,6 +1219,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 2.406872635522E-9 | 12.3602% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 2.4068624212344E-9 | 0.000424380% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 2.406854501232551E-9 | 0.000329059% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 2.38423664773079872E-9 | 0.939727% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 2.37102573535932044E-9 | 0.554094% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 2.3698539326950741E-9 | 0.0494218% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 63D
 
@@ -1129,6 +1236,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.6740856081035E-9 | 11.5447% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.6740773266866E-9 | 0.000494683% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.674071713124593E-9 | 0.000335323% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.62628962355719633E-9 | 2.85424% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.61818453190792509E-9 | 0.498379% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.61740646910824556E-9 | 0.0480825% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 64D
 
@@ -1143,6 +1253,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.1770843135336E-9 | 9.44027% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.1770775715287E-9 | 0.000572772% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.177074583141239E-9 | 0.000253882% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.12148052433907265E-9 | 4.72307% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.11667357822998784E-9 | 0.428625% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.11647125426716759E-9 | 0.0181185% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 65D
 
@@ -1157,6 +1270,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 8.2353017175882E-10 | 7.70968% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 8.2352463098158E-10 | 0.000672808% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 8.235221629556606E-10 | 0.000299691% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 7.85555432529440044E-10 | 4.61029% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 7.83221300780992935E-10 | 0.297131% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 7.82912225279338377E-10 | 0.0394621% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 66D
 
@@ -1171,6 +1287,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 5.6705233648556E-10 | 7.50477% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 5.6704813949354E-10 | 0.000740142% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 5.670462354892737E-10 | 0.000335775% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 5.32343164629525919E-10 | 6.11997% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 5.30660678797078139E-10 | 0.316053% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 5.3045995813549881E-10 | 0.0378247% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 67D
 
@@ -1185,6 +1304,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 3.9084919072707E-10 | 7.33835% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 3.9084600317315E-10 | 0.000815546% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 3.908443893340992E-10 | 0.000412909% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 3.50196181766038552E-10 | 10.4001% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 3.48648271294659116E-10 | 0.442012% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 3.48469174225331572E-10 | 0.0513690% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 68D
 
@@ -1199,6 +1321,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 2.6389406820265E-10 | 9.03978% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 2.6389178667907E-10 | 0.000864560% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 2.638904148203967E-10 | 0.000519857% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 2.32914559756434994E-10 | 11.7382% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 2.31700016039257864E-10 | 0.521455% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 2.31581738603405119E-10 | 0.0510477% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 69D
 
@@ -1213,6 +1338,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.8101813549241E-10 | 9.82105% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.8101654464723E-10 | 0.000878832% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.810155778281082E-10 | 0.000534105% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.57472166924653916E-10 | 13.0063% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.56488530302733404E-10 | 0.624642% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.56397617634314517E-10 | 0.0580954% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 70D
 
@@ -1227,6 +1355,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.2617081281937E-10 | 9.00068% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.2616957772574E-10 | 0.000978906% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.261688437097026E-10 | 0.000581769% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.09115702420852932E-10 | 13.5161% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.08418019693094943E-10 | 0.639397% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.08380879130209556E-10 | 0.0342568% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 71D
 
@@ -1241,6 +1372,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 8.604845134495E-11 | 10.4471% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 8.6047520761163E-11 | 0.00108146% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 8.604692090432053E-11 | 0.000697123% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 7.85607055803287406E-11 | 8.70015% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 7.83034720956414059E-11 | 0.327433% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 7.80637935305926132E-11 | 0.306089% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 72D
 
@@ -1255,6 +1389,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 5.8342525222756E-11 | 12.4773% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 5.8336483546387E-11 | 0.0103555% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 5.833591700920165E-11 | 0.000971154% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 5.76111229933511069E-11 | 1.24245% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 5.72302018105294799E-11 | 0.661194% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 5.72235563753608353E-11 | 0.0116118% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 73D
 
@@ -1269,6 +1406,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 3.9821525254572E-11 | 13.8495% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 3.9821069827264E-11 | 0.00114367% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 3.982074523612701E-11 | 0.000815124% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 3.86554616675541098E-11 | 2.92632% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 3.84800097485841471E-11 | 0.453886% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 3.84284308753397523E-11 | 0.134041% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 74D
 
@@ -1283,6 +1423,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 2.7548643649822E-11 | 13.5618% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 2.7548277888008E-11 | 0.00132769% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 2.754802992393555E-11 | 0.000900107% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 2.61571462203563347E-11 | 5.04894% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 2.60498126585704195E-11 | 0.410341% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 2.60067741075355362E-11 | 0.165216% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 75D
 
@@ -1297,6 +1440,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.9313711792017E-11 | 12.0689% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.9313428472348E-11 | 0.00146694% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.93132569987227E-11 | 0.000887847% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.79181721623507699E-11 | 7.22346% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.78547692669416253E-11 | 0.353847% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.78198852371307156E-11 | 0.195377% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 76D
 
@@ -1310,6 +1456,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.3465304140596E-11 | 87.3344% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.3465070542751E-11 | 0.00173481% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.34649322139548E-11 | 0.00102732% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.24913289359535542E-11 | 7.23066% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.24430743228239195E-11 | 0.386305% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.24333442315236874E-11 | 0.0781968% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 77D
 
@@ -1323,6 +1472,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 9.2521712602236E-12 | 87.8456% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 9.2519904765738E-12 | 0.00195396% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 9.25188490305762E-12 | 0.00114109% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 8.69370046383196111E-12 | 6.03320% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 8.65937924143349455E-12 | 0.394783% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 8.65836651481177755E-12 | 0.0116951% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 78D
 
@@ -1336,6 +1488,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 6.3789296469212E-12 | 88.2947% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 6.3788268495215E-12 | 0.00161151% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 6.378709474421039E-12 | 0.00184007% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 5.73100437688763874E-12 | 10.1542% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 5.70752736477780038E-12 | 0.409649% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 5.702710749768447E-12 | 0.0843906% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 79D
 
@@ -1349,6 +1504,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 4.3177877844347E-12 | 88.9310% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 4.3176864781447E-12 | 0.00234625% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 4.317629368991592E-12 | 0.00132268% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 3.83057287206376209E-12 | 11.2806% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 3.81014363786496055E-12 | 0.533321% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 3.80633109727972143E-12 | 0.100063% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 80D
 
@@ -1362,6 +1520,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 2.9815745203495E-12 | 89.3201% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 2.981497195161E-12 | 0.00259343% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 2.981454787335759E-12 | 0.00142237% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 2.61307147156594141E-12 | 12.3558% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 2.59756944314946852E-12 | 0.593249% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 2.59470433673821844E-12 | 0.110300% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 81D
 
@@ -1375,6 +1536,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 2.0456876553047E-12 | 89.7601% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 2.0456402123205E-12 | 0.00231917% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 2.045595727934214E-12 | 0.00217459% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.8384824307102928E-12 | 10.1248% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.82785790914595087E-12 | 0.577896% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.82507796764255624E-12 | 0.152087% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 82D
 
@@ -1388,6 +1552,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.3808625186824E-12 | 90.3393% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.3808226353465E-12 | 0.00288829% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.380790887478656E-12 | 0.00229920% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.35875835227803772E-12 | 1.59565% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.35241733500240782E-12 | 0.466677% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.34996224858378081E-12 | 0.181533% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 83D
 
@@ -1402,6 +1569,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 9.2878321138787E-13 | 14.7329% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 9.2875015816729E-13 | 0.00355877% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 9.287330881923875E-13 | 0.00183795% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 9.02658800208459994E-13 | 2.80751% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 8.97607014133987711E-13 | 0.559656% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 8.9665290743849375E-13 | 0.106294% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 84D
 
@@ -1416,6 +1586,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 6.3180021886094E-13 | 15.4430% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 6.3177614252206E-13 | 0.00381075% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 6.317639962083664E-13 | 0.00192257% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 6.00968358272265699E-13 | 4.87455% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 5.97745883639281135E-13 | 0.536214% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 5.97163811781503014E-13 | 0.0973778% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 85D
 
@@ -1430,6 +1603,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 4.355667430157E-13 | 14.6826% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 4.3554769983458E-13 | 0.00437205% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 4.35538354822137E-13 | 0.00214558% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 4.03777161175674982E-13 | 7.29240% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 4.01378876413086818E-13 | 0.593962% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 4.01080891083939215E-13 | 0.0742404% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 86D
 
@@ -1444,6 +1620,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 3.0523472274526E-13 | 12.4919% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 3.052202297005E-13 | 0.00474816% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 3.052134344108692E-13 | 0.00222636% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 2.74861971131512076E-13 | 9.94434% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 2.73842454256867016E-13 | 0.370920% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 2.73573684578005514E-13 | 0.0981476% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 87D
 
@@ -1458,6 +1637,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 2.1260651875426E-13 | 11.0166% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 2.1259459045817E-13 | 0.00561050% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 2.12589045274301E-13 | 0.00260834% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.90652830051376355E-13 | 10.3186% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.89704867725182471E-13 | 0.497219% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.89529019352616051E-13 | 0.0926958% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 88D
 
@@ -1472,6 +1654,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.4547814466889E-13 | 11.1988% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.4546899089286E-13 | 0.00629220% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.454647888943243E-13 | 0.00288859% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.35944537754586829E-13 | 6.54471% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.35629047156936323E-13 | 0.232073% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.35603218827482075E-13 | 0.0190434% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 89D
 
@@ -1486,6 +1671,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.0045440785919E-13 | 10.5865% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.0044710868998E-13 | 0.00726615% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.004437627906464E-13 | 0.00333101% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 9.11453609291431046E-14 | 9.25732% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 9.07588117484431589E-14 | 0.424102% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 9.06456952494790432E-14 | 0.124634% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 90D
 
@@ -1500,6 +1688,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 6.8314247343082E-14 | 11.4785% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 6.8309058761239E-14 | 0.00759517% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 6.830667606233349E-14 | 0.00348812% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 6.11878023835068502E-14 | 10.4219% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 6.08925477514146859E-14 | 0.482538% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 6.07956440085554894E-14 | 0.159139% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 91D
 
@@ -1514,6 +1705,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 4.7314100472493E-14 | 10.7720% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 4.7310027710775E-14 | 0.00860792% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 4.730807246989388E-14 | 0.00413283% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 4.20637206639329552E-14 | 11.0855% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 4.18878124699806235E-14 | 0.418195% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 4.18150184933437081E-14 | 0.173783% | Alexey Kravatskiy | [Common neighbors](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 92D
 
@@ -1527,6 +1721,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 3.1999699014867E-14 | 93.5870% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 3.199689394263E-14 | 0.00876593% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 3.199559069401771E-14 | 0.00407305% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 2.99866984665702124E-14 | 6.27865% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 2.98474594510176224E-14 | 0.464336% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 2.97840001844058313E-14 | 0.212612% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 93D
 
@@ -1540,6 +1737,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 2.1490208408667E-14 | 93.9725% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 2.1487601077859E-14 | 0.0121326% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 2.148645027245124E-14 | 0.00535567% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 2.08880023095747067E-14 | 2.78523% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 2.08082606173108898E-14 | 0.381758% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 2.07581349196563837E-14 | 0.240893% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 94D
 
@@ -1553,6 +1753,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 1.4358250208428E-14 | 94.3632% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 1.4356779571166E-14 | 0.0102425% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 1.435607204959935E-14 | 0.00492814% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 1.37220971443519721E-14 | 4.41607% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 1.36480955693159734E-14 | 0.539288% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 1.36405072095877748E-14 | 0.0556001% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 95D
 
@@ -1566,6 +1769,9 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 9.7306590869864E-15 | 94.6525% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 9.7296991232832E-15 | 0.00986535% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 9.729198082809935E-15 | 0.00514960% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 9.07241054637150228E-15 | 6.75069% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 9.04838763092985587E-15 | 0.264791% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 9.01155794101660851E-15 | 0.407030% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |
 
 ## 96D
 
@@ -1580,3 +1786,6 @@ Select a dimension for the full chain and its sources.
 | 2026-12-25 | 6.6967238232496E-15 | 94.8102% | Alexey Kravatskiy | [One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json) |
 | Documented 2026-12-26 | 6.6959895259123E-15 | 0.0109650% | Josef Urban | [First sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | Documented 2026-12-26 | 6.69563747996545E-15 | 0.00525756% | Josef Urban | [Second sprint (general)](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
+| 2026-12-30 [study 1](../research/natural_upper_20261230/) | 6.05494957285019287E-15 | 9.56874% | Alexey Kravatskiy | [Weighted lines](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-30 [study 2](../research/weighted_lines_20261230/) | 6.01785132572206865E-15 | 0.612693% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/weighted_lines_20261230/results.csv) |
+| 2026-12-30 [study 4](../research/common_neighbors_20261230/) | 6.01345716242124218E-15 | 0.0730188% | Alexey Kravatskiy | [Matrix harmonics](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/common_neighbors_20261230/results.csv) |

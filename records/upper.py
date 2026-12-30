@@ -13,6 +13,8 @@ JOINT = "research/cyclic_lattice_20261229/joint_classes/results.csv"
 CATALOG = "LATTICE_UPPER_BOUNDS_9_48.json"
 ALL = "general"
 LAT = "lattice"
+DEC30 = ("natural_upper_20261230", "weighted_lines_20261230",
+         "edge_triangles_20261230", "common_neighbors_20261230")
 
 
 @dataclass(frozen=True)
@@ -116,19 +118,48 @@ def replay():
     return general, restricted
 
 
+def december_study(e):
+    return next((name for name in DEC30 if e.source.endswith(f"/research/{name}/results.csv")), None)
+
+
+def verify_december_tables(general, restricted):
+    """Compare each selected step with the published tables, including unchanged rows."""
+    base = rows("../research/natural_upper_20261230/baseline.csv")
+    tables = [rows(f"../research/{name}/bounds-1-96.csv") for name in DEC30]
+    for table in [base, *tables]:
+        assert [int(r["n"]) for r in table] == list(DIMS)
+    for scope, archive in [(ALL, general), (LAT, restricted)]:
+        for d, steps in archive.items():
+            previous = next(e for e in reversed(steps) if e.when < "2026-12-30")
+            assert previous.q == Q(base[d-1][scope+"_exact_upper"]), (scope, d)
+            # Retain exact optima and rational bounds behind rounded displays.
+            displayed = Q(base[d-1][scope+"_registered"])
+            selected = []
+            for name, table in zip(DEC30, tables, strict=True):
+                q = Q(table[d-1][scope+"_upper"])
+                if q != displayed:
+                    assert q < displayed and q < previous.q, (scope, d, name)
+                    selected.append((scope, q, name))
+                    displayed = q
+            actual = [(e.scope, e.q, december_study(e)) for e in steps
+                      if e.when.startswith("2026-12-30")]
+            assert actual == selected, (scope, d, actual, selected)
+    for r in data("deep_poles_20261229/results.json"):
+        assert Q(base[r["n"]-1]["general_exact_upper"]) == Q(r["upper"]), r["n"]
+    with (ROOT / JOINT).open() as f:
+        for r in csv.DictReader(f):
+            assert Q(base[int(r["n"])-1]["lattice_exact_upper"]) == Q(r["upper"]), r["n"]
+
+
 def verify(general, restricted, lower, lattice_lower):
+    verify_december_tables(general, restricted)
     for d in DIMS:
         assert restricted[d][-1].q <= general[d][-1].q
         for upper, bottom in [(general, lower), (restricted, lattice_lower)]:
             assert upper[d][-1].q**2 >= V2[d]*bottom[d][-1].q, d
-    for r in data("deep_poles_20261229/results.json"):
-        assert general[r["n"]][-1].q == Q(r["upper"]), r["n"]
     for r in data("two_shells_20261225/results.json"):
         d = r["dimension"]
         assert general[d][-1].q <= Q(r["density_upper"]), d
     for r in json.loads((ROOT / CATALOG).read_text())["dimensions"]:
         d = r["dimension"]
         assert restricted[d][-1].q <= Q(r["proof_upper_rational"]), d
-    with (ROOT / JOINT).open() as f:
-        for r in csv.DictReader(f):
-            assert restricted[int(r["n"])][-1].q == Q(r["upper"]), r["n"]

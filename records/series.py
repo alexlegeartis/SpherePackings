@@ -109,6 +109,8 @@ def upper_page(a, scope, name):
     if scope == upper.LAT:
         out += [f"**{inherited} additional decreases** follow from unrestricted bounds. "
                 f"**{derived}** follows from Mordell’s inequality. Neither adds to the contributor totals.", ""]
+    out += ["The [four studies of 30 December](../HISTORY.md#december-2026) are numbered in "
+            "comparison order. Each study contributes at most one decrease per dimension here.", ""]
     out += [f"[By dimension](#by-dimension) &emsp; [Full history (CSV)]({name}.csv) &emsp; "
             "[Input reports](upper-reports.csv) &emsp; [Evidence and dates](METHODS.md#upper-evidence)", "",
             "![Upper bounds and relative difference between classes](upper-bounds.svg)", "",
@@ -146,6 +148,8 @@ def upper_page(a, scope, name):
             w.writerow([d, i, e.when, scope, e.scope, e.kind, e.credit, e.method,
                         prev, e.q, value, decimal(change, 12) if change else "", e.source])
             label = e.when[:10] or "Start"
+            if study := upper.december_study(e):
+                label += f" [study {upper.DEC30.index(study)+1}](../research/{study}/)"
             if e.kind in ("reported", "optimum", "derived") and e.when >= START:
                 label = "Documented "+label
             method = e.method
