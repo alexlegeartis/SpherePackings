@@ -1,0 +1,37 @@
+Signed normals 337836 orbit sizes 51888 51888 6768 6768 6486 6486 103776 103776
+89 anchor 0 norm 182 neighbors 103774 rank-full 0 best/record -
+89 anchor 1 norm 182 neighbors 103774 rank-full 0 best/record -
+89 anchor 2 norm 184 neighbors 117310 rank-full 23 best/record 0.9701967194
+89 anchor 3 norm 184 neighbors 117310 rank-full 23 best/record 0.9701967194
+89 anchor 4 norm 192 neighbors 130282 rank-full 0 best/record -
+89 anchor 5 norm 192 neighbors 130282 rank-full 0 best/record -
+89 anchor 6 norm 200 neighbors 337834 rank-full 18 best/record 1.0000000000
+89 anchor 7 norm 200 neighbors 337834 rank-full 18 best/record 1.0000000000
+89 best squared ratio 1
+88 anchor 0 norm 182 neighbors 103774 rank-full 30 best/record 1.0000000000
+88 anchor 1 norm 182 neighbors 103774 rank-full 30 best/record 1.0000000000
+88 anchor 2 norm 184 neighbors 117310 rank-full 115 best/record 0.8728038453
+88 anchor 3 norm 184 neighbors 117310 rank-full 115 best/record 0.8728038453
+88 anchor 4 norm 192 neighbors 130282 rank-full 0 best/record -
+88 anchor 5 norm 192 neighbors 130282 rank-full 0 best/record -
+88 anchor 6 norm 200 neighbors 337834 rank-full 114 best/record 0.9463166081
+88 anchor 7 norm 200 neighbors 337834 rank-full 114 best/record 0.9463166081
+88 best squared ratio 1
+87 anchor 0 norm 182 neighbors 31380 rank-full 102 best/record 0.9731490813
+87 anchor 1 norm 182 neighbors 31380 rank-full 102 best/record 0.9731490813
+87 anchor 2 norm 184 neighbors 35010 rank-full 368 best/record 1.0000000000
+87 anchor 3 norm 184 neighbors 35010 rank-full 368 best/record 1.0000000000
+87 anchor 4 norm 192 neighbors 41428 rank-full 144 best/record 0.9926048232
+87 anchor 5 norm 192 neighbors 41428 rank-full 144 best/record 0.9926048232
+87 anchor 6 norm 200 neighbors 57017 rank-full 148 best/record 0.9500212893
+87 anchor 7 norm 200 neighbors 57017 rank-full 148 best/record 0.9500212893
+87 best squared ratio 1
+86 anchor 0 norm 182 neighbors 24386 rank-full 42 best/record 1.0000000000
+86 anchor 1 norm 182 neighbors 24386 rank-full 42 best/record 1.0000000000
+86 anchor 2 norm 184 neighbors 21070 rank-full 0 best/record -
+86 anchor 3 norm 184 neighbors 21070 rank-full 0 best/record -
+86 anchor 4 norm 192 neighbors 19602 rank-full 0 best/record -
+86 anchor 5 norm 192 neighbors 19602 rank-full 0 best/record -
+86 anchor 6 norm 200 neighbors 29127 rank-full 0 best/record -
+86 anchor 7 norm 200 neighbors 29127 rank-full 0 best/record -
+86 best squared ratio 1

@@ -1,0 +1,6 @@
+P48n 5048 maximum witness 86/25
+Parallelograms [1, 2, 3, 4, 6, 7] worst short squared length at h=3.7 8.936860937622116
+MW80 30 shifts, minimum determinant bound 27.284565457965535 at trial 5
+83D required determinant below 25.832652631662747 upper ratio for nonobtuse tetrahedra 0.9827597362499932
+shift radius 0 corners 1920 minimum 26.719583193686187 upper ratio 0.9930955508950731
+shift radius 3/1000 corners 1920 minimum 26.450709657321163 upper ratio 0.9981302358007633

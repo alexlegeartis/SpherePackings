@@ -1,0 +1,54 @@
+Checking the reference sections
+Horizontal checks {'Walsh': 1010, 'sign then Walsh': 13}
+GCDs for zero and the 27 individual bits [8, 8, 8, 8, 8, 8, 8, 8, 4, 4, 4]
+53 through 64, all 12 determinants and density squares agree
+65 cosets 3 root pairs 3 density square agrees
+66 cosets 9 root pairs 27 density square agrees
+67 cosets 27 root pairs 162 density square agrees
+Tail differences 323 tests 330752
+geometry
+Checked S, U, and all 1919 forbidden nonzero differences in U
+F = -41, differences 64921472, safe
+F = -297, differences 25804800, safe
+F = 215, differences 41271296, short already in dimension 53
+F = 2007, differences 2209960, short already in dimension 53
+F = 10199, differences 10199, short already in dimension 53
+All 27-bit differences checked. Character bound 1184
+Candidate valid, ordered q=1 pairs 0, density ratio in 53-64D 1024/1024
+symmetry
+64D full 32-bit model, 30 character symmetries, 4 orbits on 32768 four-subset patterns, bound 1848
+63D bits 31, trivial characters 1, bound 1804
+62D bits 30, trivial characters 3, bound 1722
+61D bits 30, trivial characters 3, bound 1722
+60D bits 30, trivial characters 3, bound 1722
+59D bits 29, trivial characters 7, bound 1578
+58D bits 28, trivial characters 15, bound 1353
+57D bits 28, trivial characters 15, bound 1353
+56D bits 28, trivial characters 15, bound 1353
+Short-vector witnesses checked for all 2^31 labels with top bit zero in the deepest applicable cut down to 56D
+overlap
+U threshold 7400, M=1025 needs at least 222 removals, M=1035 needs at least 225 removals, M=1088 needs at least 234 removals
+W threshold 7960, M=1025 needs at least 214 removals, M=1035 needs at least 216 removals, M=1088 needs at least 224 removals
+subspaces
+Walsh numerators (denominators 8 and 16) 760 960, max compatible old labels outside two branches 731
+Rank 8, checked 174251, maximum extra cells 6, total extras 12993, limit 1024
+Rank 7, checked 6347715, maximum extra cells 254, total extras 285903291, limit 1024
+Rank 6, checked 53743987, maximum extra cells 247, total extras 7452326028, limit 1024
+full
+Nonzero 32-bit differences by F (-41,-297,215,2007,10199) 2103615360 906608640 1240842240 43825320 75735
+64D full 32-bit model, rank 8, checked 174251, total candidate cosets 16457599, maximum 142, no 5-coset packing
+mixed 1000 3000
+Rank 7 retained, one safe q=1 pair pinned, trials 1000, moves 3000, min/median/max 206 351 968
+moves 100 8000
+cap 860 min/median/max 868 868 868
+cap 768 min/median/max 781 782 782
+cap 600 min/median/max 626 627 628
+cap 512 min/median/max 547 548 550
+cap 256 min/median/max 338 339 512
+five 131072
+n 131072 nodes 93583653 maxd 3
+fresh 50000
+Initial generators drawn in S 0, trials 50000, candidate cosets 89237863, q=1 0, no 17-coset packing
+Initial generators drawn in S 2, trials 50000, candidate cosets 89321006, q=1 0, no 17-coset packing
+Initial generators drawn in S 4, trials 50000, candidate cosets 89813347, q=1 0, no 17-coset packing
+Initial generators drawn in S 5, trials 50000, candidate cosets 90540546, q=1 0, no 17-coset packing

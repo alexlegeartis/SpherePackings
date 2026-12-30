@@ -1,0 +1,4 @@
+Parent vectors of squared norm 16 12972
+Signed normals 337836 orbit sizes 51888 51888 6768 6768 6486 6486 103776 103776
+87 anchors 20 band -101 -15 rank-full 24 best ratio 0.9844952854864635 min contacts 117
+86 anchors 20 band -55 -22 rank-full 0 best ratio - min contacts -

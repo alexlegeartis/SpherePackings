@@ -1,0 +1,19 @@
+All pairs 4560 excluded by volume 1005
+k=1..4 374 surviving counts 1 3 9 15
+89D norm limit 199.15129510094366
+88D pair determinant limit 35881.79716632724
+72 -> 71 best one-normal squared ratio 1 at 10
+80 -> 79 best one-normal squared ratio 1 at 234
+8 -> 5 cap 2.91424 options [(2, 0)] matrices 0 best ratio 0.0 best None
+23 -> 19 cap 15.8162 options [(12, 2), (15, -1), (15, 1)] matrices 2 best ratio 0.907379086 best ([[12, -4, -4, -2], [-4, 12, -4, -2], [-4, -4, 12, -2], [-2, -2, -2, 15]], 12288, Fraction(7, 12))
+24 -> 20 cap 4.46101 options [(4, 0)] matrices 1 best ratio 1.0 best ([[4, -1, -1, -1], [-1, 4, -1, -1], [-1, -1, 4, -1], [-1, -1, -1, 4]], 125, Fraction(2, 5))
+24 -> 21 cap 4.87121 options [(4, 0)] matrices 3 best ratio 1.0 best ([[4, -2, -1], [-2, 4, -1], [-1, -1, 4]], 36, Fraction(5, 12))
+47 -> 43 cap 29.97315 options [(27, 3)] matrices 0 best ratio 0.0 best None
+48 -> 44 cap 8.30941 options [(6, 0), (8, 0)] matrices 628 best ratio 1.0 best ([[6, -2, -2, -1], [-2, 6, -1, -2], [-2, -1, 6, -1], [-1, -2, -1, 6]], 605, Fraction(16, 55))
+48 -> 45 cap 6.00276 options [(6, 0)] matrices 1 best ratio 1.0 best ([[6, -2, -2], [-2, 6, -2], [-2, -2, 6]], 128, Fraction(1, 4))
+48 -> 46 cap 7.27336 options [(6, 0)] matrices 1 best ratio 1.0 best ([[6, -3], [-3, 6]], 27, Fraction(2, 9))
+71 -> 67 cap 54.83056 options [(48, 4)] matrices 0 best ratio 0.0 best None
+72 -> 68 cap 11.47052 options [(8, 0), (10, 0)] matrices 2248 best ratio 1.0 best ([[8, -2, -2, -2], [-2, 8, -2, -2], [-2, -2, 8, -2], [-2, -2, -2, 8]], 2000, Fraction(1, 5))
+72 -> 69 cap 9.12743 options [(8, 0)] matrices 6 best ratio 1.0 best ([[8, -3, -3], [-3, 8, -2], [-3, -2, 8]], 300, Fraction(1, 5))
+72 -> 70 cap 8.74758 options [(8, 0)] matrices 1 best ratio 1.0 best ([[8, -4], [-4, 8]], 48, Fraction(1, 6))
+Remaining k<=4, n>=5 [(90, 86), (91, 87), (92, 88), (92, 89)]

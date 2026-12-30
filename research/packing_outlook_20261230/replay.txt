@@ -1,0 +1,53 @@
+Verified density floors and sources for 96 dimensions.
+Both unrestricted lower-bound series agree in dimensions 1 to 96.
+P48n, norm 1 depth >= 81/20 doubled representatives [(2, 0, 0, 0)]
+P48n, norm 2 depth >= 21/10 doubled representatives [(2, 2, 0, 0)]
+P48n, norm 3 depth >= 3/20 doubled representatives [(3, 1, 1, 1), (3, 1, 1, -1), (3, 1, -1, 1), (3, 1, -1, -1)]
+49 target depth > 4.0394079012 gain at 4.05 1.273937
+50 target depth > 4.0198019802 gain at 4.05 2.564103
+51 target depth > 4.0132232009 gain at 4.05 3.870704
+52 target depth > 4.0099256196 gain at 4.05 5.193951
+81 det < 3.5955695493 uniform depth > 10.4044304507 gain at same depth 0.0
+82 det < 9.8909817027 uniform depth > 10.3684747552 gain at same depth 0.0
+83 det < 25.8326526317 uniform depth > 10.2755141105 gain at same depth 3.348746
+84 det < 45.2071421054 uniform depth > 10.3329505957 gain at same depth 0.956437
+85 det < 79.1124986845 uniform depth > 10.3669864496 gain at same depth -1.380496
+83D, det 24.671827977 gain 3.348746 required depths with multiplicities [(10.3321595, 12), (6.664319, 6), (2.9964785, 24)]
+83D, det 25.687799751 gain 1.284368 required depths with multiplicities [(10.3321595, 10), (10.0, 2), (6.9964785, 2), (6.3321595, 4), (3.328638, 4), (2.9964785, 12), (2.3321595, 8)]
+Pairs completing the fixed edge in the mod-41 model [((2, 2), (2, 6)), ((2, 2), (2, 39)), ((2, 6), (2, 35)), ((2, 6), (6, 6)), ((2, 6), (39, 6)), ((2, 35), (2, 39)), ((2, 35), (6, 35)), ((2, 35), (39, 35)), ((6, 6), (6, 35)), ((39, 6), (39, 35))]
+90 formal det 24843 beta 94/273 gain 0.0
+89 formal det 3572404 beta 47/121 gain 4.812211
+88 formal det 535716005 beta 21432/51755 gain 6.979718
+87 formal det 82809302730 beta 10293/23870 gain 9.006302
+86 formal det 13090795798087 beta 4244664/9572647 gain 9.586692
+23 ceiling gain, two consecutive labels 0.0
+47 ceiling gain, two consecutive labels 0.0
+71 ceiling gain, two consecutive labels 0.271912621
+79 ceiling gain, two consecutive labels 3.7713e-05
+91 ceiling gain, two consecutive labels -0.179430169
+46 ceiling gain, three independent labels 0.696358139
+90 ceiling gain, three independent labels 0.005220724
+Horizontal checks {'Walsh': 1010, 'sign then Walsh': 13}
+GCDs for zero and the 27 individual bits [8, 8, 8, 8, 8, 8, 8, 8, 4, 4, 4]
+53 through 64, all 12 determinants and density squares agree
+65 cosets 3 root pairs 3 density square agrees
+66 cosets 9 root pairs 27 density square agrees
+67 cosets 27 root pairs 162 density square agrees
+Tail differences 323 tests 330752
+Any 1035-label set passing the stated test must omit at least 164 reference labels.
+Unresolved branch with >512 reference labels: generator 177561 vertices 65536 forbidden nonzero differences 1919
+ambient 27 fixed rank 8 candidates 3 need 4 additional cosets, found False
+ambient 27 fixed rank 7 candidates 88 need 8 additional cosets, found False
+ambient 27 fixed rank 6 candidates 2737 need 16 additional cosets, found False
+ambient 32 fixed rank 8 candidates 70 need 4 additional cosets, found False
+ambient 32 fixed rank 7 candidates 7328 need 8 additional cosets, found False
+2208 nonzero classes, two length-squared 12 orbits spanning dimension 92 each pair
+103776 signed normals
+89 off-diagonal interval -63 -58 neighbors [114, 114] no clique
+88 off-diagonal interval -48 -43 neighbors [768, 768] no clique
+87 off-diagonal interval -39 -34 neighbors [2020, 2020] no clique
+86 off-diagonal interval -33 -28 neighbors [3410, 3410] no clique
+10080 normalized five-cliques, unique sixth label
+upper bounds on u, t=10..14 [64, 48, 32, 32, 0]
+model 0, representatives 2737881, masks above 6: 4, syndromes on representatives: 288
+model 1, representatives 2737881, masks above 6: 5, syndromes on representatives: 289

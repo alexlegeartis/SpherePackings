@@ -1,0 +1,2 @@
+Counts by (cells per level, clique bound) [((4, 2), 42), ((8, 2), 60), ((16, 4), 19), ((16, 8), 1)]
+Maximum upper bound on sites 1024

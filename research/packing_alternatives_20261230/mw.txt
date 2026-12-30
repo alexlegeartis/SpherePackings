@@ -1,0 +1,17 @@
+Parent vectors of squared norm 16 12972
+Signed action certified 3 155664
+Total signed normals 67377132
+182 2 103776
+184 2 13536
+192 2 12972
+200 2 207552
+204 2 622656 neighbors 30502..30502 rank-four 4 max ratio 0.8973770944 min contacts 251
+206 6 518880 neighbors 16850..16932 rank-four 0 max ratio 0.0000000000
+208 12 2490624 neighbors 9678..9862 rank-four 0 max ratio 0.0000000000
+210 16 2594400 neighbors 5456..5940 rank-four 0 max ratio 0.0000000000
+212 38 5603904 neighbors 3394..3826 rank-four 48 max ratio 0.3647206127 min contacts 48
+214 20 5292576 neighbors 2228..2424 rank-four 20 max ratio 0.9729756505 min contacts 140
+216 24 4047264 neighbors 1362..1594 rank-four 8 max ratio 0.3433304568 min contacts 130
+218 36 8924736 neighbors 812..1080 rank-four 16 max ratio 0.2869223914 min contacts 50
+220 54 12349344 neighbors 550..704 rank-four 80 max ratio 0.2961288867 min contacts 84
+222 84 24594912 neighbors 322..480 rank-four 0 max ratio 0.0000000000

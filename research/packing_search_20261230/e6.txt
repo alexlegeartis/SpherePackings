@@ -1,0 +1,23 @@
+PASS 73 full lattice, min squared 8, Gram determinant 2
+vertical short parities 2 6
+PASS 74 full lattice, min squared 8, Gram determinant 3
+vertical short parities 3 13
+PASS 75 full lattice, min squared 8, Gram determinant 4
+vertical short parities 4 27
+PASS 76 full lattice, min squared 8, Gram determinant 4
+vertical short parities 5 43
+PASS 77 full lattice, min squared 8, Gram determinant 8
+vertical short parities 6 78
+PASS 78 full lattice, min squared 8, Gram determinant 12
+PASS exact density comparisons 73
+PASS exact density comparisons 74
+PASS exact density comparisons 75
+PASS exact density comparisons 76
+PASS exact density comparisons 77
+PASS exact density comparisons 78
+PASS all 5850 projected candidates; 14 neighbors each, link exactly seven disjoint edges
+PASS all 128 parity depths simultaneously attain the maximum compatible with their A-projections; improved by 2 on 2,6,24 masks in ranks 5,6,7
+Five-neighbor stars 23400 maximum extendible spokes 1
+Orbits by number of holes [1, 1, 2, 4, 8, 18, 39, 73, 135, 234, 363, 509]
+Cases below 120 [(134206752, 134206752, 110)]
+Upper occupation 9/13 upper density ratio 12/13

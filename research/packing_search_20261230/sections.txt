@@ -1,0 +1,9 @@
+Signed normals 337836 orbit sizes 51888 51888 6768 6768 6486 6486 103776 103776
+91 norm below 151.67791724485124 lift below 197.17791724485124
+90 norm below 140.48468360390018 lift below 201.15135027056687
+91 parent indices [0] lifts 28 projected 26 full-rank zero-sum fives 0
+90 parent indices [0, 3] lifts 0 projected 0 full-rank zero-sum fives 0
+90 parent indices [0, 9] lifts 0 projected 0 full-rank zero-sum fives 0
+91 parent indices [51888] lifts 28 projected 26 full-rank zero-sum fives 0
+90 parent indices [51888, 51891] lifts 0 projected 0 full-rank zero-sum fives 0
+90 parent indices [51888, 51897] lifts 0 projected 0 full-rank zero-sum fives 0

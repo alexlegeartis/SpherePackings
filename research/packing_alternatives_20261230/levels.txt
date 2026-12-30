@@ -1,0 +1,87 @@
+Mask 7 slope 0 degree 36, clique counts [(0, 1), (1, 72), (2, 1296), (3, 6720), (4, 10080), (5, 4032), (6, 672)]
+Mask 11 slope 25 degree 36, clique counts [(0, 1), (1, 72), (2, 1296), (3, 6720), (4, 10080), (5, 4032), (6, 672)]
+Mask 13 slope 24 degree 36, clique counts [(0, 1), (1, 72), (2, 1296), (3, 6720), (4, 10080), (5, 4032), (6, 672)]
+Mask 14 slope 23 degree 36, clique counts [(0, 1), (1, 72), (2, 1296), (3, 6720), (4, 10080), (5, 4032), (6, 672)]
+Opposite sixes verified [0, 1, 34, 41, 43, 45] [60, 61, 30, 21, 23, 17]
+Maximum under a common mask 8
+Opposite stars by (size, usable columns) [((6, 2), 2016), ((6, 12), 6048), ((7, 0), 2016)]
+Six-clique common columns, no miss and one miss [((0, 12), 6048), ((2, 0), 2016)]
+Disjoint six and two verified
+gap3 1055 profiles, upper bound 3698
+mixed 2280 profiles, upper bound 5433
+step4 1213 profiles, upper bound 4554
+step3 1433 profiles, upper bound 5677
+Local profiles 154 cycle tests 2145
+all 3701 profiles, upper bound 6977
+Levels 0, 2, 5, 9 3410 profiles, upper bound 5649
+First improvement 5757 first above 1% 5814
+1 levels, maximum 2048 below first improvement 12 below +1% 12 of 12
+2 levels, maximum 4096 below first improvement 66 below +1% 66 of 66
+3 levels, maximum 5677 below first improvement 220 below +1% 220 of 220
+4 levels, maximum 5746 below first improvement 495 below +1% 495 of 495
+5 levels, maximum 6473 below first improvement 240 below +1% 288 of 792
+6 levels, maximum 6977 below first improvement 42 below +1% 42 of 924
+7 levels, maximum 6977 below first improvement 0 below +1% 0 of 792
+8 levels, maximum 6977 below first improvement 0 below +1% 0 of 495
+9 levels, maximum 6977 below first improvement 0 below +1% 0 of 220
+10 levels, maximum 6977 below first improvement 0 below +1% 0 of 66
+11 levels, maximum 6977 below first improvement 0 below +1% 0 of 12
+12 levels, maximum 6977 below first improvement 0 below +1% 0 of 1
+5 levels, surviving shapes 16 of 38 surviving subsets 336 of 792
+levels 0 1 2 4 7 population bound 5870 formal counts 1647 127 398 1650 2048
+levels 0 1 2 4 8 population bound 5814 formal counts 232 1486 149 1899 2048
+levels 0 1 2 4 9 population bound 5870 formal counts 1647 127 310 1738 2048
+levels 0 1 2 4 10 population bound 5833 formal counts 87 1737 87 1961 1961
+levels 0 1 2 5 8 population bound 6308 formal counts 1024 562 1024 1650 2048
+levels 0 1 2 5 9 population bound 6303 formal counts 873 654 876 1852 2048
+levels 0 1 3 5 8 population bound 5870 formal counts 124 1650 398 1650 2048
+levels 0 1 3 5 9 population bound 5870 formal counts 1647 127 310 1738 2048
+levels 0 1 3 5 10 population bound 5832 formal counts 87 1736 312 1736 1961
+levels 0 1 3 6 8 population bound 5833 formal counts 1737 87 1961 313 1735
+levels 0 1 3 6 9 population bound 6473 formal counts 727 796 1252 1650 2048
+levels 0 1 3 6 10 population bound 6144 formal counts 495 398 1650 2048 1553
+levels 0 1 3 7 9 population bound 5833 formal counts 1737 87 1961 87 1961
+levels 0 1 4 6 9 population bound 5870 formal counts 1647 127 398 1650 2048
+levels 0 2 4 6 9 population bound 6144 formal counts 398 1650 398 1650 2048
+levels 0 2 4 7 9 population bound 5896 formal counts 1800 247 1801 620 1428
+6 levels, surviving shapes 40 of 50 surviving subsets 782 of 924
+levels 0 1 2 3 4 6 necessary conditions admit counts 1936 22 112 1696 46 2002
+levels 0 1 2 3 4 7 necessary conditions admit counts 658 509 1018 563 1018 2048
+levels 0 1 2 3 4 8 necessary conditions admit counts 658 509 1018 563 1018 2048
+levels 0 1 2 3 5 7 necessary conditions admit counts 1889 32 78 1767 271 1777
+levels 0 1 2 3 5 8 necessary conditions admit counts 280 563 1018 255 1650 2048
+levels 0 1 2 3 5 9 necessary conditions admit counts 238 462 1018 4 2044 2048
+levels 0 1 2 3 5 10 necessary conditions admit counts 29 232 1486 120 1928 2019
+levels 0 1 2 3 6 8 necessary conditions admit counts 1748 70 23 1925 288 1760
+levels 0 1 2 3 6 9 necessary conditions admit counts 40 509 549 1018 1650 2048
+levels 0 1 2 4 5 7 necessary conditions admit counts 1631 133 309 1693 43 2005
+levels 0 1 2 4 5 8 necessary conditions admit counts 658 509 1018 563 1018 2048
+levels 0 1 2 4 5 9 necessary conditions admit counts 658 509 1018 563 1018 2048
+levels 0 1 2 4 5 10 necessary conditions admit counts 46 1696 112 1936 22 2002
+levels 0 1 2 4 6 7 necessary conditions admit counts 1714 97 283 1765 22 1933
+levels 0 1 2 4 6 8 necessary conditions admit counts 1486 232 514 1534 514 1534
+levels 0 1 2 4 6 9 necessary conditions admit counts 137 563 1018 398 1650 2048
+levels 0 1 2 4 6 10 necessary conditions admit counts 466 232 1486 562 1486 1582
+levels 0 1 2 4 7 8 necessary conditions admit counts 1726 92 275 1773 1925 23
+levels 0 1 2 4 7 9 necessary conditions admit counts 95 1623 1 2047 285 1763
+levels 0 1 2 4 7 10 necessary conditions admit counts 51 17 86 1962 1701 1997
+levels 0 1 2 4 8 9 necessary conditions admit counts 1553 176 204 1844 1 2036
+levels 0 1 2 5 6 8 necessary conditions admit counts 689 562 1024 1491 1 2047
+levels 0 1 2 5 6 9 necessary conditions admit counts 658 509 1018 563 1018 2048
+levels 0 1 2 5 7 8 necessary conditions admit counts 705 525 1045 2047 1 1491
+levels 0 1 2 5 7 9 necessary conditions admit counts 199 544 1018 2005 43 2005
+levels 0 1 3 4 6 8 necessary conditions admit counts 22 1899 78 1767 281 1767
+levels 0 1 3 4 6 9 necessary conditions admit counts 239 604 1018 255 1650 2048
+levels 0 1 3 4 6 10 necessary conditions admit counts 42 350 1368 123 1925 2006
+levels 0 1 3 4 7 9 necessary conditions admit counts 138 1622 5 2001 238 1810
+levels 0 1 3 5 6 8 necessary conditions admit counts 64 1654 394 1654 4 2044
+levels 0 1 3 5 6 9 necessary conditions admit counts 508 192 1856 192 1018 2048
+levels 0 1 3 5 7 8 necessary conditions admit counts 110 1659 340 1708 7 1990
+levels 0 1 3 5 7 9 necessary conditions admit counts 232 1486 514 1534 514 1534
+levels 0 1 3 5 7 10 necessary conditions admit counts 2 66 1652 396 1652 2046
+levels 0 1 3 5 8 9 necessary conditions admit counts 110 1659 340 1708 1990 7
+levels 0 1 3 5 8 10 necessary conditions admit counts 95 1623 114 1934 172 1876
+levels 0 1 3 6 7 9 necessary conditions admit counts 350 26 2022 1368 111 1937
+levels 0 1 3 6 7 10 necessary conditions admit counts 14 135 1913 232 1486 2034
+levels 0 1 3 6 8 9 necessary conditions admit counts 404 137 1857 1841 207 1368
+levels 0 2 4 6 8 10 necessary conditions admit counts 556 1337 673 1259 750 1239
