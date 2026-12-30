@@ -61,7 +61,7 @@ def draw(archive, opening, totals, ranking, *, lattice=False):
     text(46, 54, title, 38, bold=True)
     text(1454, 51, f"{START[8:]} November – {END[8:]} December {END[:4]}", 23, SLATE, "end")
     line(46, 76, 1454, 76, width=1.6)
-    text(47, 115, "Occupied fraction Δ  ·  logarithmic scale", 23, bold=True)
+    text(47, 115, "Occupied fraction Δ (log scale)", 23, bold=True)
     line(552, 108, 590, 108, LINE, 2, True)
     text(600, 115, "Opening bound", 21, SLATE)
     for left, col, txt in ((803, SLATE, "Unchanged"), (986, RED, "Project improvement"),
@@ -98,9 +98,9 @@ def draw(archive, opening, totals, ranking, *, lattice=False):
             dot(x(d), bottom, LINE, 3.2)
         dot(x(d), top, color(d))
 
-    for d, name, dx, dy in [(8, "8D · E₈", -5, 44), (24, "24D · Leech", 9, -42),
-                            (36, "36D", -34, 55), (48, "48D · P₄₈", 30, -42),
-                            (64, "64D", -43, 53), (72, "72D · Γ₇₂", 30, -43),
+    for d, name, dx, dy in [(8, "8D (E₈)", -5, 44), (24, "24D (Leech)", 9, -42),
+                            (36, "36D", -34, 55), (48, "48D (P₄₈)", 30, -42),
+                            (64, "64D", -43, 53), (72, "72D (Γ₇₂)", 30, -43),
                             (76, "76D", -45, 54), (88, "88D", -20, 59),
                             (96, "96D", -3, -58)]:
         h, v = x(d), y(d, current[d].q)
@@ -133,7 +133,7 @@ def draw(archive, opening, totals, ranking, *, lattice=False):
         for left, val in ((1180, n), (1292, dims), (1427, final)):
             text(left, pos, val, 20, col, "end", True)
     line(912, 246 + len(totals)*39, 1431, 246 + len(totals)*39, SLATE)
-    text(47, 913, ("Lattice" if lattice else "Unrestricted") + " packings  ·  strict gains only", 18, SLATE)
+    text(47, 913, ("Lattice" if lattice else "Unrestricted") + " packings (strict gains only)", 18, SLATE)
     text(1454, 913, "Sources and calculation in records/", 18, SLATE, "end")
     return "\n".join(svg + ["</g>", "</svg>", ""])
 
@@ -161,7 +161,7 @@ def ceilings(general, restricted):
     text(42, 48, "Sphere packing upper bounds in dimensions 1–96", 35, bold=True)
     text(1340, 46, "Through 29 December 2026", 22, SLATE, "end")
     svg.append(f'<path d="M42 67H1350" stroke="{INK}"/>')
-    text(43, 102, "Occupied fraction Δ   ·   logarithmic scale", 22, bold=True)
+    text(43, 102, "Occupied fraction Δ (log scale)", 22, bold=True)
     text(878, 102, "●  All packings", 22, RED, bold=True)
     text(1080, 102, "◆  Lattices", 22, TEAL, bold=True)
     text(1240, 102, "●  Equal", 22, SLATE, bold=True)
@@ -187,7 +187,7 @@ def ceilings(general, restricted):
         h = float(p)*2
         svg.append(f'<rect x="{x(d)-4}" y="{604-h:.2f}" width="8" height="{h:.2f}" fill="{TEAL}"/>')
     d = max(gaps, key=gaps.get)
-    text(760, 555, f"Largest difference in {d}D  ·  {float(gaps[d]):.2f}%", 22, TEAL, bold=True)
+    text(760, 555, f"Largest difference in {d}D ({float(gaps[d]):.2f}%)", 22, TEAL, bold=True)
     for p in (0, 20, 40):
         text(77, 610-2*p, f"{p}%", 17, SLATE, "end")
         svg.append(f'<path d="M87 {604-2*p}H1340" stroke="{GRID}"/>')

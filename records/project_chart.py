@@ -6,6 +6,7 @@ from math import log10
 
 from chart import GRID, INK, LINE, SLATE, TEAL, RED
 from participation import panel
+from references import reference
 from history import DIMS, END, PROJECT, V2, density
 
 
@@ -56,7 +57,7 @@ def draw(spec, archive, rows):
     text(43, 52, spec.title+" in dimensions 1–96", 38, bold=True)
     text(1395, 50, date.fromisoformat(END).strftime("%d %B %Y"), 24, SLATE, "end")
     line(43, 73, 1395, 73, INK, 1.6)
-    text(43, 111, "Occupied fraction Δ   ·   log scale", 24, bold=True)
+    text(43, 111, "Occupied fraction Δ (log scale)", 24, bold=True)
     keys = [("leading", "This project"), ("later", "Later result by others"), ("other", "Other bounds")]
     if all(r.result == r.latest for r in rows.values()):
         keys.pop(1)
@@ -86,14 +87,14 @@ def draw(spec, archive, rows):
         dot(x(d), y(d), style)
 
     for d, dx, dy in [(8, -12, 57), (24, 21, -47), (48, 25, -50), (72, -28, 57), (96, -8, -54)]:
-        label = {8: "8D · E₈", 24: "24D · Leech"}.get(d, f"{d}D")
+        label = {8: "8D (E₈)", 24: "24D (Leech)"}.get(d, f"{d}D")
         line(x(d), y(d)+(9 if dy > 0 else -9), x(d)+dx, y(d)+dy+(-22 if dy > 0 else 8))
         text(x(d)+dx, y(d)+dy, label, 21, INK, "middle", True)
     text(742, 756, "Dimension", 24, INK, "middle", True)
 
     # Keep the insets clear of the curve at both vertical scales.
     rect(120, 385, 497, 279)
-    suffix = " · 4–36D" if spec.name == "general-upper" else ""
+    suffix = " in 4–36D" if spec.name == "general-upper" else ""
     text(143, 419, f"Largest {change}s"+suffix, 27, color, bold=True)
     text(143, 449, "This project vs. starting record", 21, SLATE)
     for i, d in enumerate(ranking[:5]):
@@ -108,9 +109,10 @@ def draw(spec, archive, rows):
     d = spec.focus
     row = rows[d]
     rect(853, 135, 545, 202)
-    text(878, 172, f"{d}D  ·  {row.percent:.6g}% {change}", 27, color, bold=True)
+    text(878, 172, f"{row.percent:.6g}% {change} in {d}D", 27, color, bold=True)
     line(878, 186, 1374, 186, INK)
-    for i, (who, e) in enumerate([("General bound" if row.author == PROJECT else row.author, row.previous), ("This project", row.result)]):
+    author, _ = reference("General bound" if row.author == PROJECT else row.author, row.source)
+    for i, (who, e) in enumerate([(author, row.previous), ("This project", row.result)]):
         value = float(density(d, e.q)) if spec.higher else float(e.q)
         label = f"{value:.9g}"
         text(878, 218+i*41, f"{who} ({e.when[:4]})", 22, SLATE if not i else INK)

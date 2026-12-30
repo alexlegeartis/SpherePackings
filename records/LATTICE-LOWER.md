@@ -1,10 +1,10 @@
 # Lattice packing lower bounds in dimensions 1–96
 
-[General lower](README.md) · [Lattice lower](LATTICE-LOWER.md) · [Lattice upper](LATTICE-UPPER.md) · [General upper](UPPER.md) · [Methods](METHODS.md)
+[General lower](README.md) &emsp; [Lattice lower](LATTICE-LOWER.md) &emsp; [Lattice upper](LATTICE-UPPER.md) &emsp; [General upper](UPPER.md) &emsp; [Methods](METHODS.md)
 
 From 10 November 2026 through 29 December 2026, the archive records **149 strict increases in 49 dimensions**. Each step must beat the best earlier lattice. Periodic packings with several translates require separate evidence that the full set of centers is a lattice.
 
-[By dimension](#by-dimension) · [Full history (CSV)](lattice-lower.csv) · [Historical inputs](REFERENCES.md) · [Race evidence](lattice-reports.csv)
+[By dimension](#by-dimension) &emsp; [Full history (CSV)](lattice-lower.csv) &emsp; [Historical inputs](REFERENCES.md) &emsp; [Race evidence](lattice-reports.csv)
 
 ![Occupied fractions and relative gains for lattices](lattice-lower.svg)
 
@@ -136,7 +136,7 @@ Select a dimension for the full chain and its sources.
 
 ## 1D
 
-[Index](#by-dimension) · [General lower](1-24.md#1d) · [Lattice lower](LATTICE-LOWER.md#1d) · [Lattice upper](LATTICE-UPPER.md#1d) · [General upper](UPPER.md#1d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#1d) &emsp; [Lattice lower](LATTICE-LOWER.md#1d) &emsp; [Lattice upper](LATTICE-UPPER.md#1d) &emsp; [General upper](UPPER.md#1d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -144,25 +144,25 @@ Select a dimension for the full chain and its sources.
 
 ## 2D
 
-[Index](#by-dimension) · [General lower](1-24.md#2d) · [Lattice lower](LATTICE-LOWER.md#2d) · [Lattice upper](LATTICE-UPPER.md#2d) · [General upper](UPPER.md#2d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#2d) &emsp; [Lattice lower](LATTICE-LOWER.md#2d) &emsp; [Lattice upper](LATTICE-UPPER.md#2d) &emsp; [General upper](UPPER.md#2d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
 | Start | 7.85398163397448309e-1 | — | Elementary | [Simple cubic grid](SOURCES.md#starting-point) |
-| by 1611 | 9.06899682117108925e-1 | +15.4701% | Johannes Kepler | [Triangular layers and close packing](https://readancienttexts.com/kepler/strena_seu_de_nive/1) |
+| Documented 1611 | 9.06899682117108925e-1 | +15.4701% | Johannes Kepler | [Triangular layers and close packing](https://readancienttexts.com/kepler/strena_seu_de_nive/1) |
 
 ## 3D
 
-[Index](#by-dimension) · [General lower](1-24.md#3d) · [Lattice lower](LATTICE-LOWER.md#3d) · [Lattice upper](LATTICE-UPPER.md#3d) · [General upper](UPPER.md#3d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#3d) &emsp; [Lattice lower](LATTICE-LOWER.md#3d) &emsp; [Lattice upper](LATTICE-UPPER.md#3d) &emsp; [General upper](UPPER.md#3d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
 | Start | 5.23598775598298873e-1 | — | Elementary | [Simple cubic grid](SOURCES.md#starting-point) |
-| by 1611 | 7.40480489693061041e-1 | +41.4214% | Johannes Kepler | [Triangular layers and close packing](https://readancienttexts.com/kepler/strena_seu_de_nive/1) |
+| Documented 1611 | 7.40480489693061041e-1 | +41.4214% | Johannes Kepler | [Triangular layers and close packing](https://readancienttexts.com/kepler/strena_seu_de_nive/1) |
 
 ## 4D
 
-[Index](#by-dimension) · [General lower](1-24.md#4d) · [Lattice lower](LATTICE-LOWER.md#4d) · [Lattice upper](LATTICE-UPPER.md#4d) · [General upper](UPPER.md#4d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#4d) &emsp; [Lattice lower](LATTICE-LOWER.md#4d) &emsp; [Lattice upper](LATTICE-UPPER.md#4d) &emsp; [General upper](UPPER.md#4d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -172,7 +172,7 @@ Select a dimension for the full chain and its sources.
 
 ## 5D
 
-[Index](#by-dimension) · [General lower](1-24.md#5d) · [Lattice lower](LATTICE-LOWER.md#5d) · [Lattice upper](LATTICE-UPPER.md#5d) · [General upper](UPPER.md#5d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#5d) &emsp; [Lattice lower](LATTICE-LOWER.md#5d) &emsp; [Lattice upper](LATTICE-UPPER.md#5d) &emsp; [General upper](UPPER.md#5d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -183,7 +183,7 @@ Select a dimension for the full chain and its sources.
 
 ## 6D
 
-[Index](#by-dimension) · [General lower](1-24.md#6d) · [Lattice lower](LATTICE-LOWER.md#6d) · [Lattice upper](LATTICE-UPPER.md#6d) · [General upper](UPPER.md#6d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#6d) &emsp; [Lattice lower](LATTICE-LOWER.md#6d) &emsp; [Lattice upper](LATTICE-UPPER.md#6d) &emsp; [General upper](UPPER.md#6d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -194,7 +194,7 @@ Select a dimension for the full chain and its sources.
 
 ## 7D
 
-[Index](#by-dimension) · [General lower](1-24.md#7d) · [Lattice lower](LATTICE-LOWER.md#7d) · [Lattice upper](LATTICE-UPPER.md#7d) · [General upper](UPPER.md#7d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#7d) &emsp; [Lattice lower](LATTICE-LOWER.md#7d) &emsp; [Lattice upper](LATTICE-UPPER.md#7d) &emsp; [General upper](UPPER.md#7d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -205,7 +205,7 @@ Select a dimension for the full chain and its sources.
 
 ## 8D
 
-[Index](#by-dimension) · [General lower](1-24.md#8d) · [Lattice lower](LATTICE-LOWER.md#8d) · [Lattice upper](LATTICE-UPPER.md#8d) · [General upper](UPPER.md#8d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#8d) &emsp; [Lattice lower](LATTICE-LOWER.md#8d) &emsp; [Lattice upper](LATTICE-UPPER.md#8d) &emsp; [General upper](UPPER.md#8d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -216,7 +216,7 @@ Select a dimension for the full chain and its sources.
 
 ## 9D
 
-[Index](#by-dimension) · [General lower](1-24.md#9d) · [Lattice lower](LATTICE-LOWER.md#9d) · [Lattice upper](LATTICE-UPPER.md#9d) · [General upper](UPPER.md#9d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#9d) &emsp; [Lattice lower](LATTICE-LOWER.md#9d) &emsp; [Lattice upper](LATTICE-UPPER.md#9d) &emsp; [General upper](UPPER.md#9d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -227,7 +227,7 @@ Select a dimension for the full chain and its sources.
 
 ## 10D
 
-[Index](#by-dimension) · [General lower](1-24.md#10d) · [Lattice lower](LATTICE-LOWER.md#10d) · [Lattice upper](LATTICE-UPPER.md#10d) · [General upper](UPPER.md#10d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#10d) &emsp; [Lattice lower](LATTICE-LOWER.md#10d) &emsp; [Lattice upper](LATTICE-UPPER.md#10d) &emsp; [General upper](UPPER.md#10d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -239,7 +239,7 @@ Select a dimension for the full chain and its sources.
 
 ## 11D
 
-[Index](#by-dimension) · [General lower](1-24.md#11d) · [Lattice lower](LATTICE-LOWER.md#11d) · [Lattice upper](LATTICE-UPPER.md#11d) · [General upper](UPPER.md#11d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#11d) &emsp; [Lattice lower](LATTICE-LOWER.md#11d) &emsp; [Lattice upper](LATTICE-UPPER.md#11d) &emsp; [General upper](UPPER.md#11d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -252,7 +252,7 @@ Select a dimension for the full chain and its sources.
 
 ## 12D
 
-[Index](#by-dimension) · [General lower](1-24.md#12d) · [Lattice lower](LATTICE-LOWER.md#12d) · [Lattice upper](LATTICE-UPPER.md#12d) · [General upper](UPPER.md#12d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#12d) &emsp; [Lattice lower](LATTICE-LOWER.md#12d) &emsp; [Lattice upper](LATTICE-UPPER.md#12d) &emsp; [General upper](UPPER.md#12d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -265,7 +265,7 @@ Select a dimension for the full chain and its sources.
 
 ## 13D
 
-[Index](#by-dimension) · [General lower](1-24.md#13d) · [Lattice lower](LATTICE-LOWER.md#13d) · [Lattice upper](LATTICE-UPPER.md#13d) · [General upper](UPPER.md#13d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#13d) &emsp; [Lattice lower](LATTICE-LOWER.md#13d) &emsp; [Lattice upper](LATTICE-UPPER.md#13d) &emsp; [General upper](UPPER.md#13d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -276,11 +276,11 @@ Select a dimension for the full chain and its sources.
 | 1946 inputs | 5.80879113105486978e-3 | +15.4701% | Product | [10D × 3D](SOURCES.md#products) |
 | 1953 inputs | 1.68634954589496878e-2 | +190.3099% | Product | [12D × 1D](SOURCES.md#products) |
 | 1964 | 2.84571485869775983e-2 | +68.75% | John Leech | [Early 24D packing and sections](https://doi.org/10.4153/CJM-1964-065-1) |
-| by 1969 | 2.92084309281079019e-2 | +2.64% | John Conway | [K₁₃](https://neilsloane.com/doc/BEST/Me194.pdf#page=3) |
+| Documented 1969 | 2.92084309281079019e-2 | +2.64% | John Conway | [K₁₃](https://neilsloane.com/doc/BEST/Me194.pdf#page=3) |
 
 ## 14D
 
-[Index](#by-dimension) · [General lower](1-24.md#14d) · [Lattice lower](LATTICE-LOWER.md#14d) · [Lattice upper](LATTICE-UPPER.md#14d) · [General upper](UPPER.md#14d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#14d) &emsp; [Lattice lower](LATTICE-LOWER.md#14d) &emsp; [Lattice upper](LATTICE-UPPER.md#14d) &emsp; [General upper](UPPER.md#14d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -293,7 +293,7 @@ Select a dimension for the full chain and its sources.
 
 ## 15D
 
-[Index](#by-dimension) · [General lower](1-24.md#15d) · [Lattice lower](LATTICE-LOWER.md#15d) · [Lattice upper](LATTICE-UPPER.md#15d) · [General upper](UPPER.md#15d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#15d) &emsp; [Lattice lower](LATTICE-LOWER.md#15d) &emsp; [Lattice upper](LATTICE-UPPER.md#15d) &emsp; [General upper](UPPER.md#15d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -306,7 +306,7 @@ Select a dimension for the full chain and its sources.
 
 ## 16D
 
-[Index](#by-dimension) · [General lower](1-24.md#16d) · [Lattice lower](LATTICE-LOWER.md#16d) · [Lattice upper](LATTICE-UPPER.md#16d) · [General upper](UPPER.md#16d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#16d) &emsp; [Lattice lower](LATTICE-LOWER.md#16d) &emsp; [Lattice upper](LATTICE-UPPER.md#16d) &emsp; [General upper](UPPER.md#16d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -319,7 +319,7 @@ Select a dimension for the full chain and its sources.
 
 ## 17D
 
-[Index](#by-dimension) · [General lower](1-24.md#17d) · [Lattice lower](LATTICE-LOWER.md#17d) · [Lattice upper](LATTICE-UPPER.md#17d) · [General upper](UPPER.md#17d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#17d) &emsp; [Lattice lower](LATTICE-LOWER.md#17d) &emsp; [Lattice upper](LATTICE-UPPER.md#17d) &emsp; [General upper](UPPER.md#17d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -333,7 +333,7 @@ Select a dimension for the full chain and its sources.
 
 ## 18D
 
-[Index](#by-dimension) · [General lower](1-24.md#18d) · [Lattice lower](LATTICE-LOWER.md#18d) · [Lattice upper](LATTICE-UPPER.md#18d) · [General upper](UPPER.md#18d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#18d) &emsp; [Lattice lower](LATTICE-LOWER.md#18d) &emsp; [Lattice upper](LATTICE-UPPER.md#18d) &emsp; [General upper](UPPER.md#18d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -348,7 +348,7 @@ Select a dimension for the full chain and its sources.
 
 ## 19D
 
-[Index](#by-dimension) · [General lower](1-24.md#19d) · [Lattice lower](LATTICE-LOWER.md#19d) · [Lattice upper](LATTICE-UPPER.md#19d) · [General upper](UPPER.md#19d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#19d) &emsp; [Lattice lower](LATTICE-LOWER.md#19d) &emsp; [Lattice upper](LATTICE-UPPER.md#19d) &emsp; [General upper](UPPER.md#19d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -363,7 +363,7 @@ Select a dimension for the full chain and its sources.
 
 ## 20D
 
-[Index](#by-dimension) · [General lower](1-24.md#20d) · [Lattice lower](LATTICE-LOWER.md#20d) · [Lattice upper](LATTICE-UPPER.md#20d) · [General upper](UPPER.md#20d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#20d) &emsp; [Lattice lower](LATTICE-LOWER.md#20d) &emsp; [Lattice upper](LATTICE-UPPER.md#20d) &emsp; [General upper](UPPER.md#20d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -378,7 +378,7 @@ Select a dimension for the full chain and its sources.
 
 ## 21D
 
-[Index](#by-dimension) · [General lower](1-24.md#21d) · [Lattice lower](LATTICE-LOWER.md#21d) · [Lattice upper](LATTICE-UPPER.md#21d) · [General upper](UPPER.md#21d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#21d) &emsp; [Lattice lower](LATTICE-LOWER.md#21d) &emsp; [Lattice upper](LATTICE-UPPER.md#21d) &emsp; [General upper](UPPER.md#21d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -393,7 +393,7 @@ Select a dimension for the full chain and its sources.
 
 ## 22D
 
-[Index](#by-dimension) · [General lower](1-24.md#22d) · [Lattice lower](LATTICE-LOWER.md#22d) · [Lattice upper](LATTICE-UPPER.md#22d) · [General upper](UPPER.md#22d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#22d) &emsp; [Lattice lower](LATTICE-LOWER.md#22d) &emsp; [Lattice upper](LATTICE-UPPER.md#22d) &emsp; [General upper](UPPER.md#22d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -410,7 +410,7 @@ Select a dimension for the full chain and its sources.
 
 ## 23D
 
-[Index](#by-dimension) · [General lower](1-24.md#23d) · [Lattice lower](LATTICE-LOWER.md#23d) · [Lattice upper](LATTICE-UPPER.md#23d) · [General upper](UPPER.md#23d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#23d) &emsp; [Lattice lower](LATTICE-LOWER.md#23d) &emsp; [Lattice upper](LATTICE-UPPER.md#23d) &emsp; [General upper](UPPER.md#23d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -426,7 +426,7 @@ Select a dimension for the full chain and its sources.
 
 ## 24D
 
-[Index](#by-dimension) · [General lower](1-24.md#24d) · [Lattice lower](LATTICE-LOWER.md#24d) · [Lattice upper](LATTICE-UPPER.md#24d) · [General upper](UPPER.md#24d)
+[Index](#by-dimension) &emsp; [General lower](1-24.md#24d) &emsp; [Lattice lower](LATTICE-LOWER.md#24d) &emsp; [Lattice upper](LATTICE-UPPER.md#24d) &emsp; [General upper](UPPER.md#24d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -442,7 +442,7 @@ Select a dimension for the full chain and its sources.
 
 ## 25D
 
-[Index](#by-dimension) · [General lower](25-48.md#25d) · [Lattice lower](LATTICE-LOWER.md#25d) · [Lattice upper](LATTICE-UPPER.md#25d) · [General upper](UPPER.md#25d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#25d) &emsp; [Lattice lower](LATTICE-LOWER.md#25d) &emsp; [Lattice upper](LATTICE-UPPER.md#25d) &emsp; [General upper](UPPER.md#25d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -459,7 +459,7 @@ Select a dimension for the full chain and its sources.
 
 ## 26D
 
-[Index](#by-dimension) · [General lower](25-48.md#26d) · [Lattice lower](LATTICE-LOWER.md#26d) · [Lattice upper](LATTICE-UPPER.md#26d) · [General upper](UPPER.md#26d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#26d) &emsp; [Lattice lower](LATTICE-LOWER.md#26d) &emsp; [Lattice upper](LATTICE-UPPER.md#26d) &emsp; [General upper](UPPER.md#26d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -476,7 +476,7 @@ Select a dimension for the full chain and its sources.
 
 ## 27D
 
-[Index](#by-dimension) · [General lower](25-48.md#27d) · [Lattice lower](LATTICE-LOWER.md#27d) · [Lattice upper](LATTICE-UPPER.md#27d) · [General upper](UPPER.md#27d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#27d) &emsp; [Lattice lower](LATTICE-LOWER.md#27d) &emsp; [Lattice upper](LATTICE-UPPER.md#27d) &emsp; [General upper](UPPER.md#27d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -494,7 +494,7 @@ Select a dimension for the full chain and its sources.
 
 ## 28D
 
-[Index](#by-dimension) · [General lower](25-48.md#28d) · [Lattice lower](LATTICE-LOWER.md#28d) · [Lattice upper](LATTICE-UPPER.md#28d) · [General upper](UPPER.md#28d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#28d) &emsp; [Lattice lower](LATTICE-LOWER.md#28d) &emsp; [Lattice upper](LATTICE-UPPER.md#28d) &emsp; [General upper](UPPER.md#28d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -513,7 +513,7 @@ Select a dimension for the full chain and its sources.
 
 ## 29D
 
-[Index](#by-dimension) · [General lower](25-48.md#29d) · [Lattice lower](LATTICE-LOWER.md#29d) · [Lattice upper](LATTICE-UPPER.md#29d) · [General upper](UPPER.md#29d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#29d) &emsp; [Lattice lower](LATTICE-LOWER.md#29d) &emsp; [Lattice upper](LATTICE-UPPER.md#29d) &emsp; [General upper](UPPER.md#29d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -534,7 +534,7 @@ Select a dimension for the full chain and its sources.
 
 ## 30D
 
-[Index](#by-dimension) · [General lower](25-48.md#30d) · [Lattice lower](LATTICE-LOWER.md#30d) · [Lattice upper](LATTICE-UPPER.md#30d) · [General upper](UPPER.md#30d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#30d) &emsp; [Lattice lower](LATTICE-LOWER.md#30d) &emsp; [Lattice upper](LATTICE-UPPER.md#30d) &emsp; [General upper](UPPER.md#30d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -554,7 +554,7 @@ Select a dimension for the full chain and its sources.
 
 ## 31D
 
-[Index](#by-dimension) · [General lower](25-48.md#31d) · [Lattice lower](LATTICE-LOWER.md#31d) · [Lattice upper](LATTICE-UPPER.md#31d) · [General upper](UPPER.md#31d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#31d) &emsp; [Lattice lower](LATTICE-LOWER.md#31d) &emsp; [Lattice upper](LATTICE-UPPER.md#31d) &emsp; [General upper](UPPER.md#31d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -573,7 +573,7 @@ Select a dimension for the full chain and its sources.
 
 ## 32D
 
-[Index](#by-dimension) · [General lower](25-48.md#32d) · [Lattice lower](LATTICE-LOWER.md#32d) · [Lattice upper](LATTICE-UPPER.md#32d) · [General upper](UPPER.md#32d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#32d) &emsp; [Lattice lower](LATTICE-LOWER.md#32d) &emsp; [Lattice upper](LATTICE-UPPER.md#32d) &emsp; [General upper](UPPER.md#32d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -588,7 +588,7 @@ Select a dimension for the full chain and its sources.
 
 ## 33D
 
-[Index](#by-dimension) · [General lower](25-48.md#33d) · [Lattice lower](LATTICE-LOWER.md#33d) · [Lattice upper](LATTICE-UPPER.md#33d) · [General upper](UPPER.md#33d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#33d) &emsp; [Lattice lower](LATTICE-LOWER.md#33d) &emsp; [Lattice upper](LATTICE-UPPER.md#33d) &emsp; [General upper](UPPER.md#33d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -601,12 +601,12 @@ Select a dimension for the full chain and its sources.
 | 1959 inputs | 9.31733544131070139e-7 | +32,863.4102% | Product | [32D × 1D](SOURCES.md#products) |
 | 1982 | 1.86346708826214027e-6 | +100% | Conway & Sloane | [Laminated lattices](https://neilsloane.com/doc/Me95.pdf#page=2) |
 | 1983 | 2.63534042925622013e-6 | +41.4214% | Barnes & Sloane | [Construction D](https://neilsloane.com/doc/Me96.pdf#page=4) |
-| by 1995 | 4.14068828964967822e-6 | +57.1216% | Noam Elkies | [Q₃₃ and Q₃₄](https://www.math.rwth-aachen.de/homes/Gabriele.Nebe/LATTICES/density.html) |
+| Documented 1995 | 4.14068828964967822e-6 | +57.1216% | Noam Elkies | [Q₃₃ and Q₃₄](https://www.math.rwth-aachen.de/homes/Gabriele.Nebe/LATTICES/density.html) |
 | 2026-11-25 | 4.30349290013661921e-6 | +3.9318% | Alexey Kravatskiy | [D6/E7 glue](https://github.com/alexlegeartis/SpherePackings/blob/8266a13e0c13bc8d6d9f0ae3d3d6e1f577981de2/research/e7_d6_lattice34_20261125/results.json) |
 
 ## 34D
 
-[Index](#by-dimension) · [General lower](25-48.md#34d) · [Lattice lower](LATTICE-LOWER.md#34d) · [Lattice upper](LATTICE-UPPER.md#34d) · [General upper](UPPER.md#34d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#34d) &emsp; [Lattice lower](LATTICE-LOWER.md#34d) &emsp; [Lattice upper](LATTICE-UPPER.md#34d) &emsp; [General upper](UPPER.md#34d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -619,13 +619,13 @@ Select a dimension for the full chain and its sources.
 | 1959 inputs | 2.29556025918116401e-7 | +15,665.0052% | Product | [32D × 2D](SOURCES.md#products) |
 | 1982 | 9.18224103672465604e-7 | +300% | Conway & Sloane | [Laminated lattices](https://neilsloane.com/doc/Me95.pdf#page=2) |
 | 1983 | 1.59041080029510255e-6 | +73.2051% | Barnes & Sloane | [Construction D](https://neilsloane.com/doc/Me96.pdf#page=4) |
-| by 1995 | 1.76697388915406326e-6 | +11.1017% | Noam Elkies | [Q₃₃ and Q₃₄](https://www.math.rwth-aachen.de/homes/Gabriele.Nebe/LATTICES/density.html) |
+| Documented 1995 | 1.76697388915406326e-6 | +11.1017% | Noam Elkies | [Q₃₃ and Q₃₄](https://www.math.rwth-aachen.de/homes/Gabriele.Nebe/LATTICES/density.html) |
 | 2026-11-23 | 1.83644820734493120e-6 | +3.9318% | Alexey Kravatskiy | [Hermitian E7 glue, primitive section](https://github.com/alexlegeartis/SpherePackings/blob/d65c09a1b2289e18fa1fb392a62eab7471d0b3ed/research/e7_hermitian35_20261123/README.md) |
 | 2026-11-25 | 3.18082160059020511e-6 | +73.2051% | Alexey Kravatskiy | [D6/E7 index-two lattice](https://github.com/alexlegeartis/SpherePackings/blob/8266a13e0c13bc8d6d9f0ae3d3d6e1f577981de2/research/e7_d6_lattice34_20261125/README.md) |
 
 ## 35D
 
-[Index](#by-dimension) · [General lower](25-48.md#35d) · [Lattice lower](LATTICE-LOWER.md#35d) · [Lattice upper](LATTICE-UPPER.md#35d) · [General upper](UPPER.md#35d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#35d) &emsp; [Lattice lower](LATTICE-LOWER.md#35d) &emsp; [Lattice upper](LATTICE-UPPER.md#35d) &emsp; [General upper](UPPER.md#35d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -643,7 +643,7 @@ Select a dimension for the full chain and its sources.
 
 ## 36D
 
-[Index](#by-dimension) · [General lower](25-48.md#36d) · [Lattice lower](LATTICE-LOWER.md#36d) · [Lattice upper](LATTICE-UPPER.md#36d) · [General upper](UPPER.md#36d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#36d) &emsp; [Lattice lower](LATTICE-LOWER.md#36d) &emsp; [Lattice upper](LATTICE-UPPER.md#36d) &emsp; [General upper](UPPER.md#36d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -662,7 +662,7 @@ Select a dimension for the full chain and its sources.
 
 ## 37D
 
-[Index](#by-dimension) · [General lower](25-48.md#37d) · [Lattice lower](LATTICE-LOWER.md#37d) · [Lattice upper](LATTICE-UPPER.md#37d) · [General upper](UPPER.md#37d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#37d) &emsp; [Lattice lower](LATTICE-LOWER.md#37d) &emsp; [Lattice upper](LATTICE-UPPER.md#37d) &emsp; [General upper](UPPER.md#37d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -675,13 +675,13 @@ Select a dimension for the full chain and its sources.
 | 1959 inputs | 5.02119063686407525e-9 | +2,435.0079% | Product | [32D × 5D](SOURCES.md#products) |
 | 1971 inputs | 5.68082871833117899e-8 | +1,031.3708% | Product | [36D × 1D](SOURCES.md#products) |
 | 1982 | 1.60678100379650408e-7 | +182.8427% | Conway & Sloane | [Laminated lattices](https://neilsloane.com/doc/Me95.pdf#page=2) |
-| by 1999 | 3.21356200759300816e-7 | +100% | Conway–Sloane tables | [D₃₇ and D₃₈](https://www.math.rwth-aachen.de/homes/Gabriele.Nebe/LATTICES/density.html) |
+| Documented 1999 | 3.21356200759300816e-7 | +100% | Conway–Sloane tables | [D₃₇ and D₃₈](https://www.math.rwth-aachen.de/homes/Gabriele.Nebe/LATTICES/density.html) |
 | 2026-11-23 | 4.54466297466494319e-7 | +41.4214% | Alexey Kravatskiy | [Hermitian E7 glue, order-two lift](https://github.com/alexlegeartis/SpherePackings/blob/d65c09a1b2289e18fa1fb392a62eab7471d0b3ed/research/e7_hermitian35_20261123/README.md) |
 | 2026-11-23 | 5.24772478359786065e-7 | +15.4701% | Alexey Kravatskiy | [Hermitian E7 glue, primitive section of the coupled lift](https://github.com/alexlegeartis/SpherePackings/blob/8215bb094ca9f9549ad63c11df21435f3971949b/research/e7_37_section_20261123/README.md) |
 
 ## 38D
 
-[Index](#by-dimension) · [General lower](25-48.md#38d) · [Lattice lower](LATTICE-LOWER.md#38d) · [Lattice upper](LATTICE-UPPER.md#38d) · [General upper](UPPER.md#38d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#38d) &emsp; [Lattice lower](LATTICE-LOWER.md#38d) &emsp; [Lattice upper](LATTICE-UPPER.md#38d) &emsp; [General upper](UPPER.md#38d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -694,14 +694,14 @@ Select a dimension for the full chain and its sources.
 | 1959 inputs | 1.65616020738159686e-9 | +1,528.2574% | Product | [32D × 6D](SOURCES.md#products) |
 | 1971 inputs | 1.32492816590527748e-8 | +700% | Product | [36D × 2D](SOURCES.md#products) |
 | 1982 | 1.28202425644849590e-7 | +867.6179% | Conway & Sloane | [P₄₈p cross-sections](https://neilsloane.com/doc/Me95.pdf#page=2) |
-| by 1999 | 1.83587431978158984e-7 | +43.2012% | Conway–Sloane tables | [D₃₇ and D₃₈](https://www.math.rwth-aachen.de/homes/Gabriele.Nebe/LATTICES/density.html) |
-| by 2026-08-29 | 2.17566730891289491e-7 | +18.5085% | Dorofeev, Sun & Wang | [Cross-sections, v4](https://arxiv.org/html/2607.20359v4#S1.T1) |
+| Documented 1999 | 1.83587431978158984e-7 | +43.2012% | Conway–Sloane tables | [D₃₇ and D₃₈](https://www.math.rwth-aachen.de/homes/Gabriele.Nebe/LATTICES/density.html) |
+| Documented 2026-08-29 | 2.17566730891289491e-7 | +18.5085% | Dorofeev, Sun & Wang | [Cross-sections, v4](https://arxiv.org/html/2607.20359v4#S1.T1) |
 | 2026-11-23 | 2.59631836184760486e-7 | +19.3343% | Alexey Kravatskiy | [Coupled E7 lattice](https://github.com/alexlegeartis/SpherePackings/blob/8215bb094ca9f9549ad63c11df21435f3971949b/research/e7_lattice38_20261123/results.json) |
 | 2026-12-12 | 2.82651342059792531e-7 | +8.8662% | Alexey Kravatskiy | [Triangular layers over five E7 blocks](https://github.com/alexlegeartis/SpherePackings/blob/d39dd19e3b43f3b48edbd3b23361ee906fb4585e/research/e7_triangular38_20261212/README.md) |
 
 ## 39D
 
-[Index](#by-dimension) · [General lower](25-48.md#39d) · [Lattice lower](LATTICE-LOWER.md#39d) · [Lattice upper](LATTICE-UPPER.md#39d) · [General upper](UPPER.md#39d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#39d) &emsp; [Lattice lower](LATTICE-LOWER.md#39d) &emsp; [Lattice upper](LATTICE-UPPER.md#39d) &emsp; [General upper](UPPER.md#39d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -714,11 +714,11 @@ Select a dimension for the full chain and its sources.
 | 1959 inputs | 5.72014415634972843e-10 | +995.9145% | Product | [32D × 7D](SOURCES.md#products) |
 | 1971 inputs | 3.23580217785559673e-9 | +465.6854% | Product | [36D × 3D](SOURCES.md#products) |
 | 1982 | 1.00416042380739257e-7 | +3,003.2813% | Conway & Sloane | [P₄₈p cross-sections](https://neilsloane.com/doc/Me95.pdf#page=2) |
-| by 2026-08-29 | 1.68028177365432323e-7 | +67.332% | Dorofeev, Sun & Wang | [Cross-sections, v4](https://arxiv.org/html/2607.20359v4#S1.T1) |
+| Documented 2026-08-29 | 1.68028177365432323e-7 | +67.332% | Dorofeev, Sun & Wang | [Cross-sections, v4](https://arxiv.org/html/2607.20359v4#S1.T1) |
 
 ## 40D
 
-[Index](#by-dimension) · [General lower](25-48.md#40d) · [Lattice lower](LATTICE-LOWER.md#40d) · [Lattice upper](LATTICE-UPPER.md#40d) · [General upper](UPPER.md#40d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#40d) &emsp; [Lattice lower](LATTICE-LOWER.md#40d) &emsp; [Lattice upper](LATTICE-UPPER.md#40d) &emsp; [General upper](UPPER.md#40d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -731,11 +731,11 @@ Select a dimension for the full chain and its sources.
 | 1959 inputs | 2.25295674841406308e-10 | +741.6997% | Product | [32D × 8D](SOURCES.md#products) |
 | 1971 | 5.76756927594000149e-8 | +25,500% | Leech & Sloane | [Packings from codes](https://neilsloane.com/doc/Me14.pdf#page=26) |
 | 1982 | 7.84800488681705610e-8 | +36.0713% | Conway & Sloane | [P₄₈p cross-sections](https://neilsloane.com/doc/Me95.pdf#page=2) |
-| by 2026-08-29 | 1.47983399313426767e-7 | +88.5618% | Dorofeev, Sun & Wang | [Cross-sections, v4](https://arxiv.org/html/2607.20359v4#S1.T1) |
+| Documented 2026-08-29 | 1.47983399313426767e-7 | +88.5618% | Dorofeev, Sun & Wang | [Cross-sections, v4](https://arxiv.org/html/2607.20359v4#S1.T1) |
 
 ## 41D
 
-[Index](#by-dimension) · [General lower](25-48.md#41d) · [Lattice lower](LATTICE-LOWER.md#41d) · [Lattice upper](LATTICE-UPPER.md#41d) · [General upper](UPPER.md#41d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#41d) &emsp; [Lattice lower](LATTICE-LOWER.md#41d) &emsp; [Lattice upper](LATTICE-UPPER.md#41d) &emsp; [General upper](UPPER.md#41d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -749,11 +749,11 @@ Select a dimension for the full chain and its sources.
 | 1967 inputs | 8.76603066295750853e-11 | +41.4214% | Product | [24D × 17D](SOURCES.md#products) |
 | 1971 inputs | 1.12205192485856109e-8 | +12,700% | Product | [40D × 1D](SOURCES.md#products) |
 | 1982 | 6.10716131406486591e-8 | +444.2851% | Conway & Sloane | [P₄₈p cross-sections](https://neilsloane.com/doc/Me95.pdf#page=2) |
-| by 2026-08-29 | 8.63683035795082636e-8 | +41.4214% | Dorofeev, Sun & Wang | [Cross-sections, v4](https://arxiv.org/html/2607.20359v4#S1.T1) |
+| Documented 2026-08-29 | 8.63683035795082636e-8 | +41.4214% | Dorofeev, Sun & Wang | [Cross-sections, v4](https://arxiv.org/html/2607.20359v4#S1.T1) |
 
 ## 42D
 
-[Index](#by-dimension) · [General lower](25-48.md#42d) · [Lattice lower](LATTICE-LOWER.md#42d) · [Lattice upper](LATTICE-UPPER.md#42d) · [General upper](UPPER.md#42d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#42d) &emsp; [Lattice lower](LATTICE-LOWER.md#42d) &emsp; [Lattice upper](LATTICE-UPPER.md#42d) &emsp; [General upper](UPPER.md#42d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -767,11 +767,11 @@ Select a dimension for the full chain and its sources.
 | 1967 inputs | 3.89182049325773173e-11 | +100% | Product | [24D × 18D](SOURCES.md#products) |
 | 1971 inputs | 2.49076511568494830e-9 | +6,300% | Product | [40D × 2D](SOURCES.md#products) |
 | 1982 | 4.98110957288899696e-8 | +1,899.8311% | Conway & Sloane | [P₄₈p cross-sections](https://neilsloane.com/doc/Me95.pdf#page=2) |
-| by 2026-08-29 | 5.75168990554096843e-8 | +15.4701% | Dorofeev, Sun & Wang | [Cross-sections, v4](https://arxiv.org/html/2607.20359v4#S1.T1) |
+| Documented 2026-08-29 | 5.75168990554096843e-8 | +15.4701% | Dorofeev, Sun & Wang | [Cross-sections, v4](https://arxiv.org/html/2607.20359v4#S1.T1) |
 
 ## 43D
 
-[Index](#by-dimension) · [General lower](25-48.md#43d) · [Lattice lower](LATTICE-LOWER.md#43d) · [Lattice upper](LATTICE-UPPER.md#43d) · [General upper](UPPER.md#43d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#43d) &emsp; [Lattice lower](LATTICE-LOWER.md#43d) &emsp; [Lattice upper](LATTICE-UPPER.md#43d) &emsp; [General upper](UPPER.md#43d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -789,7 +789,7 @@ Select a dimension for the full chain and its sources.
 
 ## 44D
 
-[Index](#by-dimension) · [General lower](25-48.md#44d) · [Lattice lower](LATTICE-LOWER.md#44d) · [Lattice upper](LATTICE-UPPER.md#44d) · [General upper](UPPER.md#44d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#44d) &emsp; [Lattice lower](LATTICE-LOWER.md#44d) &emsp; [Lattice upper](LATTICE-UPPER.md#44d) &emsp; [General upper](UPPER.md#44d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -807,7 +807,7 @@ Select a dimension for the full chain and its sources.
 
 ## 45D
 
-[Index](#by-dimension) · [General lower](25-48.md#45d) · [Lattice lower](LATTICE-LOWER.md#45d) · [Lattice upper](LATTICE-UPPER.md#45d) · [General upper](UPPER.md#45d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#45d) &emsp; [Lattice lower](LATTICE-LOWER.md#45d) &emsp; [Lattice upper](LATTICE-UPPER.md#45d) &emsp; [General upper](UPPER.md#45d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -824,7 +824,7 @@ Select a dimension for the full chain and its sources.
 
 ## 46D
 
-[Index](#by-dimension) · [General lower](25-48.md#46d) · [Lattice lower](LATTICE-LOWER.md#46d) · [Lattice upper](LATTICE-UPPER.md#46d) · [General upper](UPPER.md#46d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#46d) &emsp; [Lattice lower](LATTICE-LOWER.md#46d) &emsp; [Lattice upper](LATTICE-UPPER.md#46d) &emsp; [General upper](UPPER.md#46d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -841,7 +841,7 @@ Select a dimension for the full chain and its sources.
 
 ## 47D
 
-[Index](#by-dimension) · [General lower](25-48.md#47d) · [Lattice lower](LATTICE-LOWER.md#47d) · [Lattice upper](LATTICE-UPPER.md#47d) · [General upper](UPPER.md#47d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#47d) &emsp; [Lattice lower](LATTICE-LOWER.md#47d) &emsp; [Lattice upper](LATTICE-UPPER.md#47d) &emsp; [General upper](UPPER.md#47d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -858,7 +858,7 @@ Select a dimension for the full chain and its sources.
 
 ## 48D
 
-[Index](#by-dimension) · [General lower](25-48.md#48d) · [Lattice lower](LATTICE-LOWER.md#48d) · [Lattice upper](LATTICE-UPPER.md#48d) · [General upper](UPPER.md#48d)
+[Index](#by-dimension) &emsp; [General lower](25-48.md#48d) &emsp; [Lattice lower](LATTICE-LOWER.md#48d) &emsp; [Lattice upper](LATTICE-UPPER.md#48d) &emsp; [General upper](UPPER.md#48d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -874,7 +874,7 @@ Select a dimension for the full chain and its sources.
 
 ## 49D
 
-[Index](#by-dimension) · [General lower](49-72.md#49d) · [Lattice lower](LATTICE-LOWER.md#49d) · [Lattice upper](LATTICE-UPPER.md#49d) · [General upper](UPPER.md#49d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#49d) &emsp; [Lattice lower](LATTICE-LOWER.md#49d) &emsp; [Lattice upper](LATTICE-UPPER.md#49d) &emsp; [General upper](UPPER.md#49d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -891,7 +891,7 @@ Select a dimension for the full chain and its sources.
 
 ## 50D
 
-[Index](#by-dimension) · [General lower](49-72.md#50d) · [Lattice lower](LATTICE-LOWER.md#50d) · [Lattice upper](LATTICE-UPPER.md#50d) · [General upper](UPPER.md#50d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#50d) &emsp; [Lattice lower](LATTICE-LOWER.md#50d) &emsp; [Lattice upper](LATTICE-UPPER.md#50d) &emsp; [General upper](UPPER.md#50d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -909,7 +909,7 @@ Select a dimension for the full chain and its sources.
 
 ## 51D
 
-[Index](#by-dimension) · [General lower](49-72.md#51d) · [Lattice lower](LATTICE-LOWER.md#51d) · [Lattice upper](LATTICE-UPPER.md#51d) · [General upper](UPPER.md#51d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#51d) &emsp; [Lattice lower](LATTICE-LOWER.md#51d) &emsp; [Lattice upper](LATTICE-UPPER.md#51d) &emsp; [General upper](UPPER.md#51d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -927,7 +927,7 @@ Select a dimension for the full chain and its sources.
 
 ## 52D
 
-[Index](#by-dimension) · [General lower](49-72.md#52d) · [Lattice lower](LATTICE-LOWER.md#52d) · [Lattice upper](LATTICE-UPPER.md#52d) · [General upper](UPPER.md#52d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#52d) &emsp; [Lattice lower](LATTICE-LOWER.md#52d) &emsp; [Lattice upper](LATTICE-UPPER.md#52d) &emsp; [General upper](UPPER.md#52d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -946,7 +946,7 @@ Select a dimension for the full chain and its sources.
 
 ## 53D
 
-[Index](#by-dimension) · [General lower](49-72.md#53d) · [Lattice lower](LATTICE-LOWER.md#53d) · [Lattice upper](LATTICE-UPPER.md#53d) · [General upper](UPPER.md#53d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#53d) &emsp; [Lattice lower](LATTICE-LOWER.md#53d) &emsp; [Lattice upper](LATTICE-UPPER.md#53d) &emsp; [General upper](UPPER.md#53d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -965,7 +965,7 @@ Select a dimension for the full chain and its sources.
 
 ## 54D
 
-[Index](#by-dimension) · [General lower](49-72.md#54d) · [Lattice lower](LATTICE-LOWER.md#54d) · [Lattice upper](LATTICE-UPPER.md#54d) · [General upper](UPPER.md#54d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#54d) &emsp; [Lattice lower](LATTICE-LOWER.md#54d) &emsp; [Lattice upper](LATTICE-UPPER.md#54d) &emsp; [General upper](UPPER.md#54d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -976,12 +976,12 @@ Select a dimension for the full chain and its sources.
 | 1905 | 1.11022302462515660e-16 | +6.1257e+8% | Hermann Minkowski | [Lattice existence](SOURCES.md#existence-bounds) |
 | 1947 | 2.20551241972376371e-15 | +1,886.549% | C. A. Rogers | [Lattice existence](SOURCES.md#existence-bounds) |
 | 1971 inputs | 2.95531225533081717e-12 | +133,896.6272% | Product | [48D × 6D](SOURCES.md#products) |
-| by 1999 | 1.46699394710872865e-10 | +4,863.922% | Elkies / Leterrier | [MW₅₄](https://doi.org/10.1007/s40993-022-00321-0) |
+| Documented 1999 | 1.46699394710872865e-10 | +4,863.922% | Elkies / Leterrier | [MW₅₄](https://doi.org/10.1007/s40993-022-00321-0) |
 | 2026-12-12 | 1.59420329492046731e-10 | +8.6714% | Alexey Kravatskiy | [Barnes–Wall section](https://github.com/alexlegeartis/SpherePackings/blob/5c767c21afd125ed9103558a6bff4ca2dc066375/research/bw64_layers_20261212/SECTIONS.md) |
 
 ## 55D
 
-[Index](#by-dimension) · [General lower](49-72.md#55d) · [Lattice lower](LATTICE-LOWER.md#55d) · [Lattice upper](LATTICE-UPPER.md#55d) · [General upper](UPPER.md#55d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#55d) &emsp; [Lattice lower](LATTICE-LOWER.md#55d) &emsp; [Lattice upper](LATTICE-UPPER.md#55d) &emsp; [General upper](UPPER.md#55d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1001,7 +1001,7 @@ Select a dimension for the full chain and its sources.
 
 ## 56D
 
-[Index](#by-dimension) · [General lower](49-72.md#56d) · [Lattice lower](LATTICE-LOWER.md#56d) · [Lattice upper](LATTICE-UPPER.md#56d) · [General upper](UPPER.md#56d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#56d) &emsp; [Lattice lower](LATTICE-LOWER.md#56d) &emsp; [Lattice upper](LATTICE-UPPER.md#56d) &emsp; [General upper](UPPER.md#56d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1018,7 +1018,7 @@ Select a dimension for the full chain and its sources.
 
 ## 57D
 
-[Index](#by-dimension) · [General lower](49-72.md#57d) · [Lattice lower](LATTICE-LOWER.md#57d) · [Lattice upper](LATTICE-UPPER.md#57d) · [General upper](UPPER.md#57d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#57d) &emsp; [Lattice lower](LATTICE-LOWER.md#57d) &emsp; [Lattice upper](LATTICE-UPPER.md#57d) &emsp; [General upper](UPPER.md#57d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1038,7 +1038,7 @@ Select a dimension for the full chain and its sources.
 
 ## 58D
 
-[Index](#by-dimension) · [General lower](49-72.md#58d) · [Lattice lower](LATTICE-LOWER.md#58d) · [Lattice upper](LATTICE-UPPER.md#58d) · [General upper](UPPER.md#58d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#58d) &emsp; [Lattice lower](LATTICE-LOWER.md#58d) &emsp; [Lattice upper](LATTICE-UPPER.md#58d) &emsp; [General upper](UPPER.md#58d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1051,7 +1051,7 @@ Select a dimension for the full chain and its sources.
 | 1971 inputs | 1.79604450996344529e-14 | +12,030.9088% | Product | [48D × 10D](SOURCES.md#products) |
 | 1982 inputs | 3.49604338008200079e-14 | +94.6524% | Product | [56D × 2D](SOURCES.md#products) |
 | 1991 inputs | 1.67473121882801503e-12 | +4,690.3617% | Product | [56D × 2D](SOURCES.md#products) |
-| by 1996-02 | 2.66539277732839663e-12 | +59.1535% | Elkies via Vardy | [E₅₇–E₆₃](https://doi.org/10.1090/S0002-9947-99-02169-8) |
+| Documented 1996-02 | 2.66539277732839663e-12 | +59.1535% | Elkies via Vardy | [E₅₇–E₆₃](https://doi.org/10.1090/S0002-9947-99-02169-8) |
 | 2010-08-17 inputs | 4.47493552650496101e-12 | +67.8903% | Γ₇₂ inputs | [Leech-block sections](../research/novel_routes_20261113/audits/verify_gamma72_leech_sections.py) |
 | 2026-11-16 | 4.78494633950861437e-12 | +6.9277% | Alexey Kravatskiy | [MW56 CM plane with one certified deep coset](https://github.com/alexlegeartis/SpherePackings/blob/f0217194ec528125f6b115b254584b0439c68a5a/research/cm58_20261116/results.json) |
 | 2026-11-17 | 5.58243739609338343e-12 | +16.6667% | Alexey Kravatskiy | [Depth-7 MW half-coset with triangular layers](https://github.com/alexlegeartis/SpherePackings/blob/ea47f9541a3d3189fa6ae57df9e3668a63942c88/research/packing_binary57_58_20261117/README.md) |
@@ -1062,7 +1062,7 @@ Select a dimension for the full chain and its sources.
 
 ## 59D
 
-[Index](#by-dimension) · [General lower](49-72.md#59d) · [Lattice lower](LATTICE-LOWER.md#59d) · [Lattice upper](LATTICE-UPPER.md#59d) · [General upper](UPPER.md#59d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#59d) &emsp; [Lattice lower](LATTICE-LOWER.md#59d) &emsp; [Lattice upper](LATTICE-UPPER.md#59d) &emsp; [General upper](UPPER.md#59d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1075,7 +1075,7 @@ Select a dimension for the full chain and its sources.
 | 1971 inputs | 5.18786132251553960e-15 | +6,789.2283% | Product | [48D × 11D](SOURCES.md#products) |
 | 1982 inputs | 6.95690755374804475e-15 | +34.0997% | Product | [56D × 3D](SOURCES.md#products) |
 | 1991 inputs | 3.33261032547285234e-13 | +4,690.3617% | Product | [56D × 3D](SOURCES.md#products) |
-| by 1996-02 | 2.11794021408789571e-12 | +535.5199% | Elkies via Vardy | [E₅₇–E₆₃](https://doi.org/10.1090/S0002-9947-99-02169-8) |
+| Documented 1996-02 | 2.11794021408789571e-12 | +535.5199% | Elkies via Vardy | [E₅₇–E₆₃](https://doi.org/10.1090/S0002-9947-99-02169-8) |
 | 2010-08-17 inputs | 2.58516365378698761e-12 | +22.0603% | Γ₇₂ inputs | [Leech-block sections](../research/novel_routes_20261113/audits/verify_gamma72_leech_sections.py) |
 | 2026-11-29 | 3.72597161513749840e-12 | +44.129% | Alexey Kravatskiy | [Depth-8 MW56 extension](https://github.com/alexlegeartis/SpherePackings/blob/b725cf5e878177c88c789c5a07762c41bc85201e/research/mw56_depth8_split_20261128/README.md) |
 | 2026-12-04 | 7.12387333503799782e-12 | +91.1951% | Alexey Kravatskiy | [MW64 norm-2 dual section](https://github.com/alexlegeartis/SpherePackings/blob/97fade936dc4a957f0de34cee48b1507881a2ae0/research/mw64_jet_parity_20261204/DUAL_NORM2.md) |
@@ -1084,7 +1084,7 @@ Select a dimension for the full chain and its sources.
 
 ## 60D
 
-[Index](#by-dimension) · [General lower](49-72.md#60d) · [Lattice lower](LATTICE-LOWER.md#60d) · [Lattice upper](LATTICE-UPPER.md#60d) · [General upper](UPPER.md#60d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#60d) &emsp; [Lattice lower](LATTICE-LOWER.md#60d) &emsp; [Lattice upper](LATTICE-UPPER.md#60d) &emsp; [General upper](UPPER.md#60d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1095,14 +1095,14 @@ Select a dimension for the full chain and its sources.
 | 1905 | 1.73472347597680709e-18 | +6.0158e+10% | Hermann Minkowski | [Lattice existence](SOURCES.md#existence-bounds) |
 | 1947 | 3.82901461757597846e-17 | +2,107.2766% | C. A. Rogers | [Lattice existence](SOURCES.md#existence-bounds) |
 | 1971 | 2.96854667566821458e-13 | +775,176.9243% | Leech & Sloane | [Packings from codes](https://neilsloane.com/doc/Me14.pdf#page=26) |
-| by 1996-02 | 1.66896497767271135e-12 | +462.2162% | Elkies via Vardy | [E₅₇–E₆₃](https://doi.org/10.1090/S0002-9947-99-02169-8) |
+| Documented 1996-02 | 1.66896497767271135e-12 | +462.2162% | Elkies via Vardy | [E₅₇–E₆₃](https://doi.org/10.1090/S0002-9947-99-02169-8) |
 | 2026-11-22 | 1.92394316159142239e-12 | +14.4813% | Alexey Kravatskiy | [Γ72 section normal to √2 K12](https://github.com/alexlegeartis/SpherePackings/blob/f35cf8724f816c5299b56911b8155ee2a7b89c94/research/lattice_lower_49_96_20261122/SOURCE_NOTES.md#60d-coxetertodd-section) |
 | 2026-12-04 | 2.12026389236605732e-12 | +10.2041% | Alexey Kravatskiy | [Bare jet-parity section](https://github.com/alexlegeartis/SpherePackings/blob/48a038ae20b2e17afe29c036c9827ea4e5c24c30/research/mw64_jet_parity_20261204/ANTIPODE.md) |
 | 2026-12-04 | 6.49330817037105056e-12 | +206.25% | Alexey Kravatskiy | [MW64 norm-2 dual section](https://github.com/alexlegeartis/SpherePackings/blob/97fade936dc4a957f0de34cee48b1507881a2ae0/research/mw64_jet_parity_20261204/DUAL_NORM2.md) |
 
 ## 61D
 
-[Index](#by-dimension) · [General lower](49-72.md#61d) · [Lattice lower](LATTICE-LOWER.md#61d) · [Lattice upper](LATTICE-UPPER.md#61d) · [General upper](UPPER.md#61d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#61d) &emsp; [Lattice lower](LATTICE-LOWER.md#61d) &emsp; [Lattice upper](LATTICE-UPPER.md#61d) &emsp; [General upper](UPPER.md#61d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1113,14 +1113,14 @@ Select a dimension for the full chain and its sources.
 | 1905 | 8.67361737988403547e-19 | +1.3309e+11% | Hermann Minkowski | [Lattice existence](SOURCES.md#existence-bounds) |
 | 1947 | 1.94641576393445571e-17 | +2,144.0646% | C. A. Rogers | [Lattice existence](SOURCES.md#existence-bounds) |
 | 1971 inputs | 4.74415737518085443e-14 | +243,638.1295% | Product | [60D × 1D](SOURCES.md#products) |
-| by 1996-02 | 1.50881995002352505e-12 | +3,080.375% | Elkies via Vardy | [E₅₇–E₆₃](https://doi.org/10.1090/S0002-9947-99-02169-8) |
+| Documented 1996-02 | 1.50881995002352505e-12 | +3,080.375% | Elkies via Vardy | [E₅₇–E₆₃](https://doi.org/10.1090/S0002-9947-99-02169-8) |
 | 2026-12-04 | 1.70798990126625260e-12 | +12.4184% | Alexey Kravatskiy | [Bare jet-parity section](https://github.com/alexlegeartis/SpherePackings/blob/09bd917c99bc89d96d18ea57f68575e4caf94aba/research/mw64_jet_parity_20261204/README.md) |
 | 2026-12-04 | 1.79301589025525951e-12 | +4.9781% | Alexey Kravatskiy | [Bare jet-parity section](https://github.com/alexlegeartis/SpherePackings/blob/48a038ae20b2e17afe29c036c9827ea4e5c24c30/research/mw64_jet_parity_20261204/ANTIPODE.md) |
 | 2026-12-04 | 4.15088987460218481e-12 | +131.5032% | Alexey Kravatskiy | [MW64 norm-2 dual section](https://github.com/alexlegeartis/SpherePackings/blob/97fade936dc4a957f0de34cee48b1507881a2ae0/research/mw64_jet_parity_20261204/DUAL_NORM2.md) |
 
 ## 62D
 
-[Index](#by-dimension) · [General lower](49-72.md#62d) · [Lattice lower](LATTICE-LOWER.md#62d) · [Lattice upper](LATTICE-UPPER.md#62d) · [General upper](UPPER.md#62d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#62d) &emsp; [Lattice lower](LATTICE-LOWER.md#62d) &emsp; [Lattice upper](LATTICE-UPPER.md#62d) &emsp; [General upper](UPPER.md#62d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1131,13 +1131,13 @@ Select a dimension for the full chain and its sources.
 | 1905 | 4.33680868994201773e-19 | +2.9681e+11% | Hermann Minkowski | [Lattice existence](SOURCES.md#existence-bounds) |
 | 1947 | 9.89162109540461101e-18 | +2,180.8525% | C. A. Rogers | [Lattice existence](SOURCES.md#existence-bounds) |
 | 1971 inputs | 8.68443237584936857e-15 | +87,695.8455% | Product | [60D × 2D](SOURCES.md#products) |
-| by 1996-02 | 1.44018435505352996e-12 | +16,483.5174% | Elkies via Vardy | [E₅₇–E₆₃](https://doi.org/10.1090/S0002-9947-99-02169-8) |
+| Documented 1996-02 | 1.44018435505352996e-12 | +16,483.5174% | Elkies via Vardy | [E₅₇–E₆₃](https://doi.org/10.1090/S0002-9947-99-02169-8) |
 | 2026-12-04 | 1.73678278063717807e-12 | +19.7615% | Alexey Kravatskiy | [MW64 jet-parity section](https://github.com/alexlegeartis/SpherePackings/tree/c6b492b691ca4a84df8219fb183c03bb60b57a88/research/mw64_jet_parity_20261204/#63d-and-62d-sections) |
 | 2026-12-04 | 3.03936986611506163e-12 | +75% | Alexey Kravatskiy | [MW64 norm-2 dual section](https://github.com/alexlegeartis/SpherePackings/blob/97fade936dc4a957f0de34cee48b1507881a2ae0/research/mw64_jet_parity_20261204/DUAL_NORM2.md) |
 
 ## 63D
 
-[Index](#by-dimension) · [General lower](49-72.md#63d) · [Lattice lower](LATTICE-LOWER.md#63d) · [Lattice upper](LATTICE-UPPER.md#63d) · [General upper](UPPER.md#63d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#63d) &emsp; [Lattice lower](LATTICE-LOWER.md#63d) &emsp; [Lattice upper](LATTICE-UPPER.md#63d) &emsp; [General upper](UPPER.md#63d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1148,13 +1148,13 @@ Select a dimension for the full chain and its sources.
 | 1905 | 2.16840434497100886e-19 | +6.6721e+11% | Hermann Minkowski | [Lattice existence](SOURCES.md#existence-bounds) |
 | 1947 | 5.02558168556847172e-18 | +2,217.6405% | C. A. Rogers | [Lattice existence](SOURCES.md#existence-bounds) |
 | 1971 inputs | 1.67283617921660295e-15 | +33,186.419% | Product | [60D × 3D](SOURCES.md#products) |
-| by 1996-02 | 1.56659999939401123e-12 | +93,549.3375% | Elkies via Vardy | [E₅₇–E₆₃](https://doi.org/10.1090/S0002-9947-99-02169-8) |
+| Documented 1996-02 | 1.56659999939401123e-12 | +93,549.3375% | Elkies via Vardy | [E₅₇–E₆₃](https://doi.org/10.1090/S0002-9947-99-02169-8) |
 | 2026-12-04 | 1.77025771259153914e-12 | +12.2194% | Alexey Kravatskiy | [MW64 jet-parity section](https://github.com/alexlegeartis/SpherePackings/tree/c6b492b691ca4a84df8219fb183c03bb60b57a88/research/mw64_jet_parity_20261204/#63d-and-62d-sections) |
 | 2026-12-04 | 2.34183083200563394e-12 | +32.2876% | Alexey Kravatskiy | [MW64 norm-2 dual section](https://github.com/alexlegeartis/SpherePackings/blob/97fade936dc4a957f0de34cee48b1507881a2ae0/research/mw64_jet_parity_20261204/DUAL_NORM2.md) |
 
 ## 64D
 
-[Index](#by-dimension) · [General lower](49-72.md#64d) · [Lattice lower](LATTICE-LOWER.md#64d) · [Lattice upper](LATTICE-UPPER.md#64d) · [General upper](UPPER.md#64d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#64d) &emsp; [Lattice lower](LATTICE-LOWER.md#64d) &emsp; [Lattice upper](LATTICE-UPPER.md#64d) &emsp; [General upper](UPPER.md#64d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1173,7 +1173,7 @@ Select a dimension for the full chain and its sources.
 
 ## 65D
 
-[Index](#by-dimension) · [General lower](49-72.md#65d) · [Lattice lower](LATTICE-LOWER.md#65d) · [Lattice upper](LATTICE-UPPER.md#65d) · [General upper](UPPER.md#65d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#65d) &emsp; [Lattice lower](LATTICE-LOWER.md#65d) &emsp; [Lattice upper](LATTICE-UPPER.md#65d) &emsp; [General upper](UPPER.md#65d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1196,7 +1196,7 @@ Select a dimension for the full chain and its sources.
 
 ## 66D
 
-[Index](#by-dimension) · [General lower](49-72.md#66d) · [Lattice lower](LATTICE-LOWER.md#66d) · [Lattice upper](LATTICE-UPPER.md#66d) · [General upper](UPPER.md#66d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#66d) &emsp; [Lattice lower](LATTICE-LOWER.md#66d) &emsp; [Lattice upper](LATTICE-UPPER.md#66d) &emsp; [General upper](UPPER.md#66d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1217,7 +1217,7 @@ Select a dimension for the full chain and its sources.
 
 ## 67D
 
-[Index](#by-dimension) · [General lower](49-72.md#67d) · [Lattice lower](LATTICE-LOWER.md#67d) · [Lattice upper](LATTICE-UPPER.md#67d) · [General upper](UPPER.md#67d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#67d) &emsp; [Lattice lower](LATTICE-LOWER.md#67d) &emsp; [Lattice upper](LATTICE-UPPER.md#67d) &emsp; [General upper](UPPER.md#67d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1236,7 +1236,7 @@ Select a dimension for the full chain and its sources.
 
 ## 68D
 
-[Index](#by-dimension) · [General lower](49-72.md#68d) · [Lattice lower](LATTICE-LOWER.md#68d) · [Lattice upper](LATTICE-UPPER.md#68d) · [General upper](UPPER.md#68d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#68d) &emsp; [Lattice lower](LATTICE-LOWER.md#68d) &emsp; [Lattice upper](LATTICE-UPPER.md#68d) &emsp; [General upper](UPPER.md#68d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1255,7 +1255,7 @@ Select a dimension for the full chain and its sources.
 
 ## 69D
 
-[Index](#by-dimension) · [General lower](49-72.md#69d) · [Lattice lower](LATTICE-LOWER.md#69d) · [Lattice upper](LATTICE-UPPER.md#69d) · [General upper](UPPER.md#69d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#69d) &emsp; [Lattice lower](LATTICE-LOWER.md#69d) &emsp; [Lattice upper](LATTICE-UPPER.md#69d) &emsp; [General upper](UPPER.md#69d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1274,7 +1274,7 @@ Select a dimension for the full chain and its sources.
 
 ## 70D
 
-[Index](#by-dimension) · [General lower](49-72.md#70d) · [Lattice lower](LATTICE-LOWER.md#70d) · [Lattice upper](LATTICE-UPPER.md#70d) · [General upper](UPPER.md#70d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#70d) &emsp; [Lattice lower](LATTICE-LOWER.md#70d) &emsp; [Lattice upper](LATTICE-UPPER.md#70d) &emsp; [General upper](UPPER.md#70d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1293,7 +1293,7 @@ Select a dimension for the full chain and its sources.
 
 ## 71D
 
-[Index](#by-dimension) · [General lower](49-72.md#71d) · [Lattice lower](LATTICE-LOWER.md#71d) · [Lattice upper](LATTICE-UPPER.md#71d) · [General upper](UPPER.md#71d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#71d) &emsp; [Lattice lower](LATTICE-LOWER.md#71d) &emsp; [Lattice upper](LATTICE-UPPER.md#71d) &emsp; [General upper](UPPER.md#71d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1313,7 +1313,7 @@ Select a dimension for the full chain and its sources.
 
 ## 72D
 
-[Index](#by-dimension) · [General lower](49-72.md#72d) · [Lattice lower](LATTICE-LOWER.md#72d) · [Lattice upper](LATTICE-UPPER.md#72d) · [General upper](UPPER.md#72d)
+[Index](#by-dimension) &emsp; [General lower](49-72.md#72d) &emsp; [Lattice lower](LATTICE-LOWER.md#72d) &emsp; [Lattice upper](LATTICE-UPPER.md#72d) &emsp; [General upper](UPPER.md#72d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1326,11 +1326,11 @@ Select a dimension for the full chain and its sources.
 | 1967 inputs | 1.73880232210445242e-20 | +55.0036% | Product | [64D × 8D](SOURCES.md#products) |
 | 1971 inputs | 3.57314372278085617e-20 | +105.4945% | Product | [48D × 24D](SOURCES.md#products) |
 | 1982 inputs | 5.69770744907186970e-16 | +1.5945e+6% | Bos, Conway & Sloane inputs | [E₈ and nested codes](../research/priority_resolution_20261115/CLASSICAL_SECTIONS.md) |
-| 2010-08-17 | 1.45861310696239864e-13 | +25,500% | Gabriele Nebe | [Extremal Γ₇₂](https://arxiv.org/abs/1008.2862) |
+| 2010-08-17 | 1.45861310696239864e-13 | +25,500% | Gabriele Nebe | [Extremal Γ₇₂ v1](https://arxiv.org/abs/1008.2862v1) |
 
 ## 73D
 
-[Index](#by-dimension) · [General lower](73-96.md#73d) · [Lattice lower](LATTICE-LOWER.md#73d) · [Lattice upper](LATTICE-UPPER.md#73d) · [General upper](UPPER.md#73d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#73d) &emsp; [Lattice lower](LATTICE-LOWER.md#73d) &emsp; [Lattice upper](LATTICE-UPPER.md#73d) &emsp; [General upper](UPPER.md#73d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1348,7 +1348,7 @@ Select a dimension for the full chain and its sources.
 
 ## 74D
 
-[Index](#by-dimension) · [General lower](73-96.md#74d) · [Lattice lower](LATTICE-LOWER.md#74d) · [Lattice upper](LATTICE-UPPER.md#74d) · [General upper](UPPER.md#74d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#74d) &emsp; [Lattice lower](LATTICE-LOWER.md#74d) &emsp; [Lattice upper](LATTICE-UPPER.md#74d) &emsp; [General upper](UPPER.md#74d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1366,7 +1366,7 @@ Select a dimension for the full chain and its sources.
 
 ## 75D
 
-[Index](#by-dimension) · [General lower](73-96.md#75d) · [Lattice lower](LATTICE-LOWER.md#75d) · [Lattice upper](LATTICE-UPPER.md#75d) · [General upper](UPPER.md#75d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#75d) &emsp; [Lattice lower](LATTICE-LOWER.md#75d) &emsp; [Lattice upper](LATTICE-UPPER.md#75d) &emsp; [General upper](UPPER.md#75d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1384,7 +1384,7 @@ Select a dimension for the full chain and its sources.
 
 ## 76D
 
-[Index](#by-dimension) · [General lower](73-96.md#76d) · [Lattice lower](LATTICE-LOWER.md#76d) · [Lattice upper](LATTICE-UPPER.md#76d) · [General upper](UPPER.md#76d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#76d) &emsp; [Lattice lower](LATTICE-LOWER.md#76d) &emsp; [Lattice upper](LATTICE-UPPER.md#76d) &emsp; [General upper](UPPER.md#76d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1402,7 +1402,7 @@ Select a dimension for the full chain and its sources.
 
 ## 77D
 
-[Index](#by-dimension) · [General lower](73-96.md#77d) · [Lattice lower](LATTICE-LOWER.md#77d) · [Lattice upper](LATTICE-UPPER.md#77d) · [General upper](UPPER.md#77d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#77d) &emsp; [Lattice lower](LATTICE-LOWER.md#77d) &emsp; [Lattice upper](LATTICE-UPPER.md#77d) &emsp; [General upper](UPPER.md#77d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1423,7 +1423,7 @@ Select a dimension for the full chain and its sources.
 
 ## 78D
 
-[Index](#by-dimension) · [General lower](73-96.md#78d) · [Lattice lower](LATTICE-LOWER.md#78d) · [Lattice upper](LATTICE-UPPER.md#78d) · [General upper](UPPER.md#78d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#78d) &emsp; [Lattice lower](LATTICE-LOWER.md#78d) &emsp; [Lattice upper](LATTICE-UPPER.md#78d) &emsp; [General upper](UPPER.md#78d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1442,7 +1442,7 @@ Select a dimension for the full chain and its sources.
 
 ## 79D
 
-[Index](#by-dimension) · [General lower](73-96.md#79d) · [Lattice lower](LATTICE-LOWER.md#79d) · [Lattice upper](LATTICE-UPPER.md#79d) · [General upper](UPPER.md#79d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#79d) &emsp; [Lattice lower](LATTICE-LOWER.md#79d) &emsp; [Lattice upper](LATTICE-UPPER.md#79d) &emsp; [General upper](UPPER.md#79d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1458,7 +1458,7 @@ Select a dimension for the full chain and its sources.
 
 ## 80D
 
-[Index](#by-dimension) · [General lower](73-96.md#80d) · [Lattice lower](LATTICE-LOWER.md#80d) · [Lattice upper](LATTICE-UPPER.md#80d) · [General upper](UPPER.md#80d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#80d) &emsp; [Lattice lower](LATTICE-LOWER.md#80d) &emsp; [Lattice upper](LATTICE-UPPER.md#80d) &emsp; [General upper](UPPER.md#80d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1473,7 +1473,7 @@ Select a dimension for the full chain and its sources.
 
 ## 81D
 
-[Index](#by-dimension) · [General lower](73-96.md#81d) · [Lattice lower](LATTICE-LOWER.md#81d) · [Lattice upper](LATTICE-UPPER.md#81d) · [General upper](UPPER.md#81d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#81d) &emsp; [Lattice lower](LATTICE-LOWER.md#81d) &emsp; [Lattice upper](LATTICE-UPPER.md#81d) &emsp; [General upper](UPPER.md#81d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1492,7 +1492,7 @@ Select a dimension for the full chain and its sources.
 
 ## 82D
 
-[Index](#by-dimension) · [General lower](73-96.md#82d) · [Lattice lower](LATTICE-LOWER.md#82d) · [Lattice upper](LATTICE-UPPER.md#82d) · [General upper](UPPER.md#82d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#82d) &emsp; [Lattice lower](LATTICE-LOWER.md#82d) &emsp; [Lattice upper](LATTICE-UPPER.md#82d) &emsp; [General upper](UPPER.md#82d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1511,7 +1511,7 @@ Select a dimension for the full chain and its sources.
 
 ## 83D
 
-[Index](#by-dimension) · [General lower](73-96.md#83d) · [Lattice lower](LATTICE-LOWER.md#83d) · [Lattice upper](LATTICE-UPPER.md#83d) · [General upper](UPPER.md#83d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#83d) &emsp; [Lattice lower](LATTICE-LOWER.md#83d) &emsp; [Lattice upper](LATTICE-UPPER.md#83d) &emsp; [General upper](UPPER.md#83d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1528,7 +1528,7 @@ Select a dimension for the full chain and its sources.
 
 ## 84D
 
-[Index](#by-dimension) · [General lower](73-96.md#84d) · [Lattice lower](LATTICE-LOWER.md#84d) · [Lattice upper](LATTICE-UPPER.md#84d) · [General upper](UPPER.md#84d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#84d) &emsp; [Lattice lower](LATTICE-LOWER.md#84d) &emsp; [Lattice upper](LATTICE-UPPER.md#84d) &emsp; [General upper](UPPER.md#84d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1544,7 +1544,7 @@ Select a dimension for the full chain and its sources.
 
 ## 85D
 
-[Index](#by-dimension) · [General lower](73-96.md#85d) · [Lattice lower](LATTICE-LOWER.md#85d) · [Lattice upper](LATTICE-UPPER.md#85d) · [General upper](UPPER.md#85d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#85d) &emsp; [Lattice lower](LATTICE-LOWER.md#85d) &emsp; [Lattice upper](LATTICE-UPPER.md#85d) &emsp; [General upper](UPPER.md#85d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1561,7 +1561,7 @@ Select a dimension for the full chain and its sources.
 
 ## 86D
 
-[Index](#by-dimension) · [General lower](73-96.md#86d) · [Lattice lower](LATTICE-LOWER.md#86d) · [Lattice upper](LATTICE-UPPER.md#86d) · [General upper](UPPER.md#86d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#86d) &emsp; [Lattice lower](LATTICE-LOWER.md#86d) &emsp; [Lattice upper](LATTICE-UPPER.md#86d) &emsp; [General upper](UPPER.md#86d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1577,7 +1577,7 @@ Select a dimension for the full chain and its sources.
 
 ## 87D
 
-[Index](#by-dimension) · [General lower](73-96.md#87d) · [Lattice lower](LATTICE-LOWER.md#87d) · [Lattice upper](LATTICE-UPPER.md#87d) · [General upper](UPPER.md#87d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#87d) &emsp; [Lattice lower](LATTICE-LOWER.md#87d) &emsp; [Lattice upper](LATTICE-UPPER.md#87d) &emsp; [General upper](UPPER.md#87d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1593,7 +1593,7 @@ Select a dimension for the full chain and its sources.
 
 ## 88D
 
-[Index](#by-dimension) · [General lower](73-96.md#88d) · [Lattice lower](LATTICE-LOWER.md#88d) · [Lattice upper](LATTICE-UPPER.md#88d) · [General upper](UPPER.md#88d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#88d) &emsp; [Lattice lower](LATTICE-LOWER.md#88d) &emsp; [Lattice upper](LATTICE-UPPER.md#88d) &emsp; [General upper](UPPER.md#88d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1609,7 +1609,7 @@ Select a dimension for the full chain and its sources.
 
 ## 89D
 
-[Index](#by-dimension) · [General lower](73-96.md#89d) · [Lattice lower](LATTICE-LOWER.md#89d) · [Lattice upper](LATTICE-UPPER.md#89d) · [General upper](UPPER.md#89d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#89d) &emsp; [Lattice lower](LATTICE-LOWER.md#89d) &emsp; [Lattice upper](LATTICE-UPPER.md#89d) &emsp; [General upper](UPPER.md#89d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1628,7 +1628,7 @@ Select a dimension for the full chain and its sources.
 
 ## 90D
 
-[Index](#by-dimension) · [General lower](73-96.md#90d) · [Lattice lower](LATTICE-LOWER.md#90d) · [Lattice upper](LATTICE-UPPER.md#90d) · [General upper](UPPER.md#90d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#90d) &emsp; [Lattice lower](LATTICE-LOWER.md#90d) &emsp; [Lattice upper](LATTICE-UPPER.md#90d) &emsp; [General upper](UPPER.md#90d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1645,7 +1645,7 @@ Select a dimension for the full chain and its sources.
 
 ## 91D
 
-[Index](#by-dimension) · [General lower](73-96.md#91d) · [Lattice lower](LATTICE-LOWER.md#91d) · [Lattice upper](LATTICE-UPPER.md#91d) · [General upper](UPPER.md#91d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#91d) &emsp; [Lattice lower](LATTICE-LOWER.md#91d) &emsp; [Lattice upper](LATTICE-UPPER.md#91d) &emsp; [General upper](UPPER.md#91d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1661,7 +1661,7 @@ Select a dimension for the full chain and its sources.
 
 ## 92D
 
-[Index](#by-dimension) · [General lower](73-96.md#92d) · [Lattice lower](LATTICE-LOWER.md#92d) · [Lattice upper](LATTICE-UPPER.md#92d) · [General upper](UPPER.md#92d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#92d) &emsp; [Lattice lower](LATTICE-LOWER.md#92d) &emsp; [Lattice upper](LATTICE-UPPER.md#92d) &emsp; [General upper](UPPER.md#92d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1676,7 +1676,7 @@ Select a dimension for the full chain and its sources.
 
 ## 93D
 
-[Index](#by-dimension) · [General lower](73-96.md#93d) · [Lattice lower](LATTICE-LOWER.md#93d) · [Lattice upper](LATTICE-UPPER.md#93d) · [General upper](UPPER.md#93d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#93d) &emsp; [Lattice lower](LATTICE-LOWER.md#93d) &emsp; [Lattice upper](LATTICE-UPPER.md#93d) &emsp; [General upper](UPPER.md#93d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1694,7 +1694,7 @@ Select a dimension for the full chain and its sources.
 
 ## 94D
 
-[Index](#by-dimension) · [General lower](73-96.md#94d) · [Lattice lower](LATTICE-LOWER.md#94d) · [Lattice upper](LATTICE-UPPER.md#94d) · [General upper](UPPER.md#94d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#94d) &emsp; [Lattice lower](LATTICE-LOWER.md#94d) &emsp; [Lattice upper](LATTICE-UPPER.md#94d) &emsp; [General upper](UPPER.md#94d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1716,7 +1716,7 @@ Select a dimension for the full chain and its sources.
 
 ## 95D
 
-[Index](#by-dimension) · [General lower](73-96.md#95d) · [Lattice lower](LATTICE-LOWER.md#95d) · [Lattice upper](LATTICE-UPPER.md#95d) · [General upper](UPPER.md#95d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#95d) &emsp; [Lattice lower](LATTICE-LOWER.md#95d) &emsp; [Lattice upper](LATTICE-UPPER.md#95d) &emsp; [General upper](UPPER.md#95d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|
@@ -1742,7 +1742,7 @@ Select a dimension for the full chain and its sources.
 
 ## 96D
 
-[Index](#by-dimension) · [General lower](73-96.md#96d) · [Lattice lower](LATTICE-LOWER.md#96d) · [Lattice upper](LATTICE-UPPER.md#96d) · [General upper](UPPER.md#96d)
+[Index](#by-dimension) &emsp; [General lower](73-96.md#96d) &emsp; [Lattice lower](LATTICE-LOWER.md#96d) &emsp; [Lattice upper](LATTICE-UPPER.md#96d) &emsp; [General upper](UPPER.md#96d)
 
 | Date | Occupied lower | Gain | Contributor or input | Evidence |
 |:--|--:|--:|:--|:--|

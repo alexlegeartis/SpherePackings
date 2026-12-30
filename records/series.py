@@ -10,12 +10,13 @@ import chart
 import lattice
 import overview
 import upper
+from references import source_link
 from build import dates, export, path, scoreboard, time_label, transitions
 from history import contributor
 from history import DIMS, Q, START, data, density, percent
 
-NAV = ("[General lower](README.md) · [Lattice lower](LATTICE-LOWER.md) · "
-       "[Lattice upper](LATTICE-UPPER.md) · [General upper](UPPER.md) · [Methods](METHODS.md)")
+NAV = ("[General lower](README.md) &emsp; [Lattice lower](LATTICE-LOWER.md) &emsp; "
+       "[Lattice upper](LATTICE-UPPER.md) &emsp; [General upper](UPPER.md) &emsp; [Methods](METHODS.md)")
 
 
 def decimal(q, digits=18):
@@ -45,9 +46,9 @@ def index(a, scope):
 
 
 def heading(d):
-    return ["", f"## {d}D", "", f"[Index](#by-dimension) · [General lower]({path(d)}#{d}d)"
-            f" · [Lattice lower](LATTICE-LOWER.md#{d}d) · [Lattice upper](LATTICE-UPPER.md#{d}d)"
-            f" · [General upper](UPPER.md#{d}d)", ""]
+    return ["", f"## {d}D", "", f"[Index](#by-dimension) &emsp; [General lower]({path(d)}#{d}d)"
+            f" &emsp; [Lattice lower](LATTICE-LOWER.md#{d}d) &emsp; [Lattice upper](LATTICE-UPPER.md#{d}d)"
+            f" &emsp; [General upper](UPPER.md#{d}d)", ""]
 
 
 def lower_page(a, high, totals, ranking):
@@ -57,8 +58,8 @@ def lower_page(a, high, totals, ranking):
            f"From {dates()}, the archive records **{n} strict increases in {dims} dimensions**. "
            "Each step must beat the best earlier lattice. Periodic packings with several translates "
            "require separate evidence that the full set of centers is a lattice.", "",
-           "[By dimension](#by-dimension) · [Full history (CSV)](lattice-lower.csv) · "
-           "[Historical inputs](REFERENCES.md) · [Race evidence](lattice-reports.csv)", "",
+           "[By dimension](#by-dimension) &emsp; [Full history (CSV)](lattice-lower.csv) &emsp; "
+           "[Historical inputs](REFERENCES.md) &emsp; [Race evidence](lattice-reports.csv)", "",
            "![Occupied fractions and relative gains for lattices](lattice-lower.svg)", "",
            "## Contributors", "",
            "| Contributor | Increases | Dimensions | Still leading |", "|:--|--:|--:|--:|",
@@ -74,7 +75,7 @@ def lower_page(a, high, totals, ranking):
         for e, lo, hi in transitions(steps, high):
             delta = percent(e.q/hi) if hi else "—"
             who = e.credit or ("Product" if e.kind == "product" else "Elementary")
-            out.append(f"| {time_label(e)} | {density(d, e.q)} | {delta} | {who} | [{e.method}]({e.source}) |")
+            out.append(f"| {time_label(e)} | {density(d, e.q)} | {delta} | {who} | {source_link(e.method, e.source)} |")
     return "\n".join(out)+"\n"
 
 
@@ -108,8 +109,8 @@ def upper_page(a, scope, name):
     if scope == upper.LAT:
         out += [f"**{inherited} additional decreases** follow from unrestricted bounds. "
                 f"**{derived}** follows from Mordell’s inequality. Neither adds to the contributor totals.", ""]
-    out += [f"[By dimension](#by-dimension) · [Full history (CSV)]({name}.csv) · "
-            "[Input reports](upper-reports.csv) · [Evidence and dates](METHODS.md#upper-evidence)", "",
+    out += [f"[By dimension](#by-dimension) &emsp; [Full history (CSV)]({name}.csv) &emsp; "
+            "[Input reports](upper-reports.csv) &emsp; [Evidence and dates](METHODS.md#upper-evidence)", "",
             "![Upper bounds and relative difference between classes](upper-bounds.svg)", "",
             "## Contributors", "", "| Contributor | Direct decreases | Dimensions | Still leading directly |",
             "|:--|--:|--:|--:|"]
@@ -146,7 +147,7 @@ def upper_page(a, scope, name):
                         prev, e.q, value, decimal(change, 12) if change else "", e.source])
             label = e.when[:10] or "Start"
             if e.kind in ("reported", "optimum", "derived") and e.when >= START:
-                label = "by "+label
+                label = "Documented "+label
             method = e.method
             if e.kind == "project":
                 method = re.sub(r"_?2026[0-9]{4}$", "", method.split("/")[-1]).replace("_", " ")
@@ -154,11 +155,11 @@ def upper_page(a, scope, name):
                     method = f"{d}D certificate"
                 method = method[0].upper() + method[1:]
             if e.scope != scope and i:
-                method += " · general"
+                method += " (general)"
             if e.kind == "table":
                 value = "≈"+value
             delta = display(change) if change else "—"
-            out.append(f"| {label} | {value} | {delta} | {e.credit or 'Elementary'} | [{method}]({e.source}) |")
+            out.append(f"| {label} | {value} | {delta} | {e.credit or 'Elementary'} | {source_link(method, e.source)} |")
             prev = e.q
     return {name.upper()+".md": "\n".join(out)+"\n", name+".csv": raw.getvalue()}
 

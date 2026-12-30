@@ -1,6 +1,6 @@
 # Sphere packing bounds by dimension
 
-[Project comparisons](README.md) · [Evidence and dates](records/METHODS.md)
+[Project comparisons](README.md) &emsp; [Evidence and dates](records/METHODS.md)
 
 Latest archived values through 29 December 2026. Select any value for its history. **Bold pairs** show an optimum as a truncated decimal. Elsewhere lower bounds round down and upper bounds round up.
 

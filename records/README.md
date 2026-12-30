@@ -1,8 +1,8 @@
 # Sphere packing lower bounds in dimensions 1–96
 
-[Lattice lower bounds](LATTICE-LOWER.md) · [Lattice upper bounds](LATTICE-UPPER.md) · [Unrestricted upper bounds](UPPER.md)
+[Lattice lower bounds](LATTICE-LOWER.md) &emsp; [Lattice upper bounds](LATTICE-UPPER.md) &emsp; [Unrestricted upper bounds](UPPER.md)
 
-[By dimension](#by-dimension) · [Dated sources](REFERENCES.md) · [Chronology (CSV)](chronology.csv) · [Counting rules](SOURCES.md) · [Current catalog](../LOWER_BOUNDS_1_96.md)
+[By dimension](#by-dimension) &emsp; [Dated sources](REFERENCES.md) &emsp; [Chronology (CSV)](chronology.csv) &emsp; [Counting rules](SOURCES.md) &emsp; [Current catalog](../LOWER_BOUNDS_1_96.md)
 
 From 10 November 2026 through 29 December 2026, the archive records **200 strict increases** in **56 dimensions**. Each compares the occupied fraction with the best earlier unrestricted lower bound in the archive. A new lattice counts when it also improves that bound.
 
@@ -18,7 +18,7 @@ From 10 November 2026 through 29 December 2026, the archive records **200 strict
 
 A dimension can change hands. For instance, both small project improvements in [11D](1-24.md#11d) count before Cohn’s alternating slabs. The [26D](25-48.md#26d) replay gives Kummer one increase. Matching Vardy in [30D](25-48.md#30d) contributes none. Gains across dimensions are never added.
 
-[Race inputs and evidence](reports.csv) · [Dates, withdrawals and ties](SOURCES.md#decisions-on-individual-results)
+[Race inputs and evidence](reports.csv) &emsp; [Dates, withdrawals and ties](SOURCES.md#decisions-on-individual-results)
 
 ## Largest gains by dimension
 
@@ -43,27 +43,27 @@ Follow a dimension to see its starting grid, earlier constructions, derived guar
 
 ### [1–24D](1-24.md)
 
-[1D](1-24.md#1d) · [2D](1-24.md#2d) · [3D](1-24.md#3d) · [4D](1-24.md#4d) · [5D](1-24.md#5d) · [6D](1-24.md#6d) · [7D](1-24.md#7d) · [8D](1-24.md#8d) · [9D](1-24.md#9d) · [10D](1-24.md#10d) · [11D](1-24.md#11d) · [12D](1-24.md#12d)
+[1D](1-24.md#1d) &ensp; [2D](1-24.md#2d) &ensp; [3D](1-24.md#3d) &ensp; [4D](1-24.md#4d) &ensp; [5D](1-24.md#5d) &ensp; [6D](1-24.md#6d) &ensp; [7D](1-24.md#7d) &ensp; [8D](1-24.md#8d) &ensp; [9D](1-24.md#9d) &ensp; [10D](1-24.md#10d) &ensp; [11D](1-24.md#11d) &ensp; [12D](1-24.md#12d)
 
-[13D](1-24.md#13d) · [14D](1-24.md#14d) · [15D](1-24.md#15d) · [16D](1-24.md#16d) · [17D](1-24.md#17d) · [18D](1-24.md#18d) · [19D](1-24.md#19d) · [20D](1-24.md#20d) · [21D](1-24.md#21d) · [22D](1-24.md#22d) · [23D](1-24.md#23d) · [24D](1-24.md#24d)
+[13D](1-24.md#13d) &ensp; [14D](1-24.md#14d) &ensp; [15D](1-24.md#15d) &ensp; [16D](1-24.md#16d) &ensp; [17D](1-24.md#17d) &ensp; [18D](1-24.md#18d) &ensp; [19D](1-24.md#19d) &ensp; [20D](1-24.md#20d) &ensp; [21D](1-24.md#21d) &ensp; [22D](1-24.md#22d) &ensp; [23D](1-24.md#23d) &ensp; [24D](1-24.md#24d)
 
 ### [25–48D](25-48.md)
 
-[25D](25-48.md#25d) · [26D](25-48.md#26d) · [27D](25-48.md#27d) · [28D](25-48.md#28d) · [29D](25-48.md#29d) · [30D](25-48.md#30d) · [31D](25-48.md#31d) · [32D](25-48.md#32d) · [33D](25-48.md#33d) · [34D](25-48.md#34d) · [35D](25-48.md#35d) · [36D](25-48.md#36d)
+[25D](25-48.md#25d) &ensp; [26D](25-48.md#26d) &ensp; [27D](25-48.md#27d) &ensp; [28D](25-48.md#28d) &ensp; [29D](25-48.md#29d) &ensp; [30D](25-48.md#30d) &ensp; [31D](25-48.md#31d) &ensp; [32D](25-48.md#32d) &ensp; [33D](25-48.md#33d) &ensp; [34D](25-48.md#34d) &ensp; [35D](25-48.md#35d) &ensp; [36D](25-48.md#36d)
 
-[37D](25-48.md#37d) · [38D](25-48.md#38d) · [39D](25-48.md#39d) · [40D](25-48.md#40d) · [41D](25-48.md#41d) · [42D](25-48.md#42d) · [43D](25-48.md#43d) · [44D](25-48.md#44d) · [45D](25-48.md#45d) · [46D](25-48.md#46d) · [47D](25-48.md#47d) · [48D](25-48.md#48d)
+[37D](25-48.md#37d) &ensp; [38D](25-48.md#38d) &ensp; [39D](25-48.md#39d) &ensp; [40D](25-48.md#40d) &ensp; [41D](25-48.md#41d) &ensp; [42D](25-48.md#42d) &ensp; [43D](25-48.md#43d) &ensp; [44D](25-48.md#44d) &ensp; [45D](25-48.md#45d) &ensp; [46D](25-48.md#46d) &ensp; [47D](25-48.md#47d) &ensp; [48D](25-48.md#48d)
 
 ### [49–72D](49-72.md)
 
-[49D](49-72.md#49d) · [50D](49-72.md#50d) · [51D](49-72.md#51d) · [52D](49-72.md#52d) · [53D](49-72.md#53d) · [54D](49-72.md#54d) · [55D](49-72.md#55d) · [56D](49-72.md#56d) · [57D](49-72.md#57d) · [58D](49-72.md#58d) · [59D](49-72.md#59d) · [60D](49-72.md#60d)
+[49D](49-72.md#49d) &ensp; [50D](49-72.md#50d) &ensp; [51D](49-72.md#51d) &ensp; [52D](49-72.md#52d) &ensp; [53D](49-72.md#53d) &ensp; [54D](49-72.md#54d) &ensp; [55D](49-72.md#55d) &ensp; [56D](49-72.md#56d) &ensp; [57D](49-72.md#57d) &ensp; [58D](49-72.md#58d) &ensp; [59D](49-72.md#59d) &ensp; [60D](49-72.md#60d)
 
-[61D](49-72.md#61d) · [62D](49-72.md#62d) · [63D](49-72.md#63d) · [64D](49-72.md#64d) · [65D](49-72.md#65d) · [66D](49-72.md#66d) · [67D](49-72.md#67d) · [68D](49-72.md#68d) · [69D](49-72.md#69d) · [70D](49-72.md#70d) · [71D](49-72.md#71d) · [72D](49-72.md#72d)
+[61D](49-72.md#61d) &ensp; [62D](49-72.md#62d) &ensp; [63D](49-72.md#63d) &ensp; [64D](49-72.md#64d) &ensp; [65D](49-72.md#65d) &ensp; [66D](49-72.md#66d) &ensp; [67D](49-72.md#67d) &ensp; [68D](49-72.md#68d) &ensp; [69D](49-72.md#69d) &ensp; [70D](49-72.md#70d) &ensp; [71D](49-72.md#71d) &ensp; [72D](49-72.md#72d)
 
 ### [73–96D](73-96.md)
 
-[73D](73-96.md#73d) · [74D](73-96.md#74d) · [75D](73-96.md#75d) · [76D](73-96.md#76d) · [77D](73-96.md#77d) · [78D](73-96.md#78d) · [79D](73-96.md#79d) · [80D](73-96.md#80d) · [81D](73-96.md#81d) · [82D](73-96.md#82d) · [83D](73-96.md#83d) · [84D](73-96.md#84d)
+[73D](73-96.md#73d) &ensp; [74D](73-96.md#74d) &ensp; [75D](73-96.md#75d) &ensp; [76D](73-96.md#76d) &ensp; [77D](73-96.md#77d) &ensp; [78D](73-96.md#78d) &ensp; [79D](73-96.md#79d) &ensp; [80D](73-96.md#80d) &ensp; [81D](73-96.md#81d) &ensp; [82D](73-96.md#82d) &ensp; [83D](73-96.md#83d) &ensp; [84D](73-96.md#84d)
 
-[85D](73-96.md#85d) · [86D](73-96.md#86d) · [87D](73-96.md#87d) · [88D](73-96.md#88d) · [89D](73-96.md#89d) · [90D](73-96.md#90d) · [91D](73-96.md#91d) · [92D](73-96.md#92d) · [93D](73-96.md#93d) · [94D](73-96.md#94d) · [95D](73-96.md#95d) · [96D](73-96.md#96d)
+[85D](73-96.md#85d) &ensp; [86D](73-96.md#86d) &ensp; [87D](73-96.md#87d) &ensp; [88D](73-96.md#88d) &ensp; [89D](73-96.md#89d) &ensp; [90D](73-96.md#90d) &ensp; [91D](73-96.md#91d) &ensp; [92D](73-96.md#92d) &ensp; [93D](73-96.md#93d) &ensp; [94D](73-96.md#94d) &ensp; [95D](73-96.md#95d) &ensp; [96D](73-96.md#96d)
 
 ## All dimensions
 

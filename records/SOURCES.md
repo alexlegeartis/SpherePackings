@@ -1,6 +1,6 @@
 # Counting changes in sphere packing density
 
-[Results](README.md) · [Dated references](REFERENCES.md) · [Full history](chronology.csv) · [Git and external inputs](reports.csv)
+[Results](README.md) &emsp; [Dated references](REFERENCES.md) &emsp; [Full history](chronology.csv) &emsp; [Git and external inputs](reports.csv)
 
 ## Scope and dates
 
@@ -12,7 +12,7 @@ The archive reconstructs progress from the sources we could identify. Early resu
 |:--|:--|
 | Start | An elementary construction with no date attached |
 | Year or date | Publication, preprint, dated report or general theorem |
-| By | A source documents the result by this date, with possible earlier use |
+| Documented | The cited evidence has this date. The result may be older. |
 | Inputs | A retrospective deduction from the listed ingredients. The year dates the input, even when the calculation was made in 2026 |
 | Bold contributor | A strict increase after the project started on 10 November 2026 |
 
@@ -69,7 +69,7 @@ The repository starts on [10 November](https://github.com/alexlegeartis/SpherePa
 * **53D.** The [classical Rogers comparison](../research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md) is stronger than the Blichfeldt estimate in the lattice catalog. We fold this recalculation into the opening bound. The [explicit section](../research/adaptive_layers_20261115/SECTION53_PROOF.md) earns the first increase.
 * **55D.** The [2024 thesis](https://infoscience.epfl.ch/record/307330/files/EPFL_TH10417.pdf) prints a larger figure, but the stated lattice has a norm-6 period. The [correction](../research/tilted55_20261116/PROOF.md#external-source-correction) withdraws the earlier minimum-10 argument. We count strict increases above the repaired comparison. Four of those increases remained below the disputed printed number. The [Barnes–Wall section](../research/bw64_layers_20261212/SECTIONS.md) on 12 December finally exceeded it.
 * **66D.** The [rhombus-cluster calculation](../research/mw64_rhombus66_20261205/) is dated 5 December. It survived in a local working copy and entered Git on 29 December. Its +0.9092% belongs between the 4 and 12 December results. This is a date of recorded work, with no claim of public release on the 5th.
-* **88D and 89D.** [Sakamoto’s 88D construction](https://arxiv.org/abs/2609.15633v2) ties the earlier BCS density. The [25 December 89D lattice](../research/mw92_dual_20261212/) remains below the leading periodic packing. Neither changes the unrestricted record.
+* **88D and 89D.** [Sakamoto’s 88D construction (v2)](https://arxiv.org/abs/2609.15633v2) ties the earlier BCS density. The [25 December 89D lattice](../research/mw92_dual_20261212/) remains below the leading periodic packing. Neither changes the unrestricted record.
 
 ## Updating the history
 

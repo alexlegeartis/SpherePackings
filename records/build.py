@@ -7,6 +7,7 @@ from datetime import date
 import io
 
 from chart import draw
+from references import source_link
 from history import contributor
 from history import (DIMS, END, HERE, REPO, START, check_releases, density, gain,
                      opening_bounds, percent, replay, rows)
@@ -24,7 +25,7 @@ def jump(d):
 
 
 def nav(dims):
-    return " · ".join(jump(d) for d in dims)
+    return " &ensp; ".join(jump(d) for d in dims)
 
 
 def dates():
@@ -55,12 +56,12 @@ def comparison(q, low, high):
 
 def description(e):
     if e.kind == "race":
-        return f"[{e.method}]({e.source}) · [{e.key[:7]}]({REPO}/commit/{e.key})"
+        return f"[{e.method}]({e.source}) ([{e.key[:7]}]({REPO}/commit/{e.key}))"
     if e.kind == "product":
         powers = Counter(map(int, e.key.split("+")))
         factors = [jump(d) if n == 1 else f"({jump(d)})<sup>{n}</sup>"
                    for d, n in powers.items()]
-        return f"[Product]({e.source}) · " + " × ".join(factors)
+        return f"[Product]({e.source}) " + " × ".join(factors)
     if e.kind in ("formula", "start"):
         return f"[{e.method}]({e.source})"
     names = {
@@ -82,7 +83,7 @@ def time_label(e):
     if e.kind in ("derived", "product"):
         return f"{e.when} inputs"
     if e.kind == "witness":
-        return f"by {e.when}"
+        return f"Documented {e.when}"
     return e.when or "Start"
 
 
@@ -98,19 +99,19 @@ def transitions(steps, high):
 
 
 def timeline(archive, dims, opening, high):
-    links = "[Overview](README.md) · [Sources](REFERENCES.md) · [How to read the dates](SOURCES.md) · [CSV](chronology.csv)"
+    links = "[Overview](README.md) &emsp; [Sources](REFERENCES.md) &emsp; [How to read the dates](SOURCES.md) &emsp; [CSV](chronology.csv)"
     out = [f"# Sphere packing lower bounds in {dims.start}–{dims.stop-1}D", "", links, "",
            "Δ is the fraction of space occupied by the balls. Each gain uses the previous row. "
            "The first race gain is shown as a range when the old source gives only an interval.", "",
-           "**Inputs** marks the date of the ingredients for a later calculation. **By** gives a documented checkpoint. "
+           "**Inputs** marks the date of the ingredients for a later calculation. **Documented** dates the cited evidence. The result may be older. "
            "The grid, products and other deductions carry no historical priority claim. "
            "The race starts on " + START + ". Times in the CSV use Moscow time.", "",
            nav(dims[:12]), "", nav(dims[12:]), ""]
     for d in dims:
         steps = archive[d]
         changes = sum(e.kind == "race" for e in steps)
-        out.extend([f"## {d}D", "", f"[Lattice lower](LATTICE-LOWER.md#{d}d) · "
-                    f"[Lattice upper](LATTICE-UPPER.md#{d}d) · [General upper](UPPER.md#{d}d)", ""])
+        out.extend([f"## {d}D", "", f"[Lattice lower](LATTICE-LOWER.md#{d}d) &emsp; "
+                    f"[Lattice upper](LATTICE-UPPER.md#{d}d) &emsp; [General upper](UPPER.md#{d}d)", ""])
         if d == 3:
             out += ["[Hales traces the pyramid arrangement](https://assets.cambridge.org/97805216/17703/excerpt/9780521617703_excerpt.pdf) "
                     "to a formula for counting a finite stack in the Āryabhaṭīya around 499 CE. "
@@ -118,7 +119,7 @@ def timeline(archive, dims, opening, high):
                     "The first two references concern finite piles and receive no separate density gain.", ""]
         if changes:
             delta = comparison(steps[-1].q, opening[d], high[d])
-            out.extend([f"**{delta}** over the opening comparison · {changes} race "
+            out.extend([f"**{delta}** over the opening comparison in {changes} race "
                         f"{'increase' if changes == 1 else 'increases'}", ""])
         out += ["| Date | Occupied Δ at least | Gain | Source or contributor | Construction |",
                 "|:--|--:|--:|:--|:--|"]
@@ -155,25 +156,26 @@ def references(archive):
         for e in steps:
             used[e.key].append(d)
     out = ["# Dated sources for sphere packing lower bounds", "",
-           "[Timelines](README.md) · [Method and exceptions](SOURCES.md) · [Input data](literature.csv)", "",
+           "[Timelines](README.md) &emsp; [Method and exceptions](SOURCES.md) &emsp; [Input data](literature.csv)", "",
            "The dimension links lead to strict increases in this reconstruction. "
-           "An input date belongs to the underlying construction. A witness gives a date by which the result is documented. "
+           "An input date belongs to the underlying construction. A witness dates the surviving evidence. The result may be older. "
            "The general existence bounds and product calculations are described [separately](SOURCES.md#existence-bounds).", ""]
     for r in rows("literature.csv"):
         key = r["id"]
+        source = source_link(r["kind"].capitalize() + " source", r["source"])
         out.extend([f'<a id="{key}"></a>', "",
-                    f'### {r["date"]} · {r["credit"]} · {r["method"]}', "",
-                    f'[{r["kind"].capitalize()} source]({r["source"]}) · {nav(used[key]) or "No strict increase"}', "",
+                    f'### {r["credit"]}, {r["method"]} ({r["date"]})', "",
+                    f'{source} &emsp; {nav(used[key]) or "No strict increase"}', "",
                     r["note"], ""])
     return "\n".join(out)
 
 
 def overview(archive, opening, high, totals, ranking):
     out = ["# Sphere packing lower bounds in dimensions 1–96", "",
-           "[Lattice lower bounds](LATTICE-LOWER.md) · [Lattice upper bounds](LATTICE-UPPER.md) · "
+           "[Lattice lower bounds](LATTICE-LOWER.md) &emsp; [Lattice upper bounds](LATTICE-UPPER.md) &emsp; "
            "[Unrestricted upper bounds](UPPER.md)", "",
-           "[By dimension](#by-dimension) · [Dated sources](REFERENCES.md) · [Chronology (CSV)](chronology.csv) · "
-           "[Counting rules](SOURCES.md) · [Current catalog](../LOWER_BOUNDS_1_96.md)", "",
+           "[By dimension](#by-dimension) &emsp; [Dated sources](REFERENCES.md) &emsp; [Chronology (CSV)](chronology.csv) &emsp; "
+           "[Counting rules](SOURCES.md) &emsp; [Current catalog](../LOWER_BOUNDS_1_96.md)", "",
            f"From {dates()}, the archive records **{sum(row[1] for row in totals)} strict increases** "
            f"in **{len(ranking)} dimensions**. Each compares the occupied fraction with the best earlier "
            "unrestricted lower bound in the archive. A new lattice counts when it also improves that bound.", "",
@@ -186,7 +188,7 @@ def overview(archive, opening, high, totals, ranking):
     out += ["", "A dimension can change hands. For instance, both small project improvements in "
             f"{jump(11)} count before Cohn’s alternating slabs. The {jump(26)} replay gives Kummer one "
             f"increase. Matching Vardy in {jump(30)} contributes none. Gains across dimensions are never added.", "",
-            "[Race inputs and evidence](reports.csv) · [Dates, withdrawals and ties](SOURCES.md#decisions-on-individual-results)", "",
+            "[Race inputs and evidence](reports.csv) &emsp; [Dates, withdrawals and ties](SOURCES.md#decisions-on-individual-results)", "",
             "## Largest gains by dimension", "",
             "| Dimension | Opening Δ | Latest Δ | Relative gain |",
             "|:--|--:|--:|--:|"]

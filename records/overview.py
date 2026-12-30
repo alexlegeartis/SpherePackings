@@ -9,6 +9,7 @@ from decimal import Decimal, ROUND_CEILING, ROUND_FLOOR, localcontext
 from posixpath import normpath
 
 from build import path
+from references import source_link
 from history import (DIMS, END, PROJECT, Q, ROOT, START, Step, V2, contributor,
                      data, density, gain, literature, opening_bounds)
 import lattice
@@ -59,8 +60,8 @@ SERIES = (
            "replace the earlier cyclic results in 13–15D and 17–23D. "
            "Only lattice-specific advances enter the rankings and project shares.\n\n"
            "**49–96D** also show general bounds that apply to every lattice. "
-           "Gain and gap closed use [Zubrilina’s 26 October 2026 table]"
-           "(https://arxiv.org/pdf/2610.35830#page=7) in 32 dimensions. "
+           "Gain and gap closed use [Zubrilina v1, Table 1]"
+           "(https://arxiv.org/pdf/2610.35830v1#page=7) in 32 dimensions. "
            "We omit percentages when the preceding entry dates to 1958 or 1979. "
            "The stronger [50D research certificate](research/lattice50_independent_20261117/) "
            "is listed separately from the registered bounds."),
@@ -92,14 +93,14 @@ def citation(old, archive):
         # Credit the source for the large factor, not for our later product.
         factor = int(old.key.split("+")[0])
         parent = next(e for e in reversed(archive[factor]) if e.when <= old.when)
-        return f"{parent.credit} · {old.method}", parent.source
+        return f"{parent.credit}, {old.method}", parent.source
     author = {
-        "gsec": "Gabriele Nebe · Γ₇₂ section",
-        "bcssec": "Bos, Conway & Sloane · BCS88 section",
-        "qsec": f"Quebbemann · Q{old.d}",
+        "gsec": "Gabriele Nebe, Γ₇₂ section",
+        "bcssec": "Bos, Conway & Sloane, BCS88 section",
+        "qsec": f"Quebbemann, Q{old.d}",
         "kl": "Shioda / Cohn–Zhao",
         "rogers": "Shioda / Rogers",
-        "repair": "Leterrier · repaired lamination",
+        "repair": "Leterrier, repaired lamination",
     }.get(getattr(old, "key", None), old.credit.removesuffix(" inputs"))
     return author, old.source
 
@@ -216,14 +217,28 @@ def target(source):
 def stamp(e):
     if len(e.when) == 7:
         label = date.fromisoformat(e.when+"-01").strftime("%b %Y")
-    elif e.when < "2026" or len(e.when) < 10:
+    elif len(e.when) < 10:
         label = e.when[:4]
     else:
         label = date.fromisoformat(e.when[:10]).strftime("%d %b %Y").lstrip("0")
     if e.kind in ("product", "derived"):
         return f"{label} inputs"
-    if e.kind in ("reported", "witness") or (e.kind == "optimum" and e.when >= START):
-        return f"by {label}"
+    if e.kind == "witness":
+        if e.key == "let":
+            return "1999 table, 2022 construction"
+        if e.key == "dsw":
+            return f"Table 1 ({label})"
+        role = {"e60": "Communication", "old": "Third edition",
+                "elkies": "Catalogue reference", "bos": "Preprint cited"}.get(e.key, "Documented")
+        return f"{role} {label}"
+    if e.kind in ("reported", "table") and "arxiv.org/" in e.source:
+        return f"{e.method} ({label})" if e.method.startswith("Table ") else label
+    if e.kind == "reported" or (e.kind == "optimum" and e.when >= START):
+        if e.source == upper.SNAPSHOT or (e.kind == "optimum" and e.d == 4):
+            return f"Cohn table ({label})"
+        if "github.com/" in e.source:
+            return f"Snapshot {label}"
+        return f"Documented {label}"
     return label
 
 
@@ -269,31 +284,33 @@ def table_row(spec, d, row):
         "kp": "KP₃₆", "old": f"D{d}", "mw": f"MW{d}", "mw64": "MW₆₄",
         "ne64": "Ne₆₄", "bcs": "BCS96", "bn": "L₈₀ section",
     }.get(getattr(old, "key", None))
-    label = f"{method} · {row.author}" if method else contributor(row.author)
+    label = f"{row.author}, {method}" if method else contributor(row.author)
+    if label == "V. I. Levenshtein":
+        label += " via Cohn & Elkies"
     if old.credit == PROJECT:
-        label += " · general"
-    previous = f"{prior}<br>[{label}]({target(row.source)}) · {stamp(old)}"
+        label += " (general)"
+    previous = f"{prior}<br>{source_link(label, target(row.source))}<br>{stamp(old)}"
 
     def best(e):
         v = value(e, digits)
         return f"**{v}**" if e.q == last.q else v
 
     inherited = not is_project(spec, new)
-    method = "General · " + new.method if inherited else new.method
-    project = f"{best(new)}<br>[{method}]({target(new.source)}) · {stamp(new)}"
+    method = new.method + " (general)" if inherited else new.method
+    project = f"{best(new)}<br>[{method}]({target(new.source)})<br>{stamp(new)}"
     if inherited and d == 50:
         # Preserve the audit's research-only status and its strict safe endpoint.
         audit = data("lattice50_independent_20261117/exact_result.json")
         bound = Q(audit["safe_upper"])
         assert audit["status"] == "PASS" and audit["dimension"] == d and bound < last.q
-        project += (f"<br>[Research only · &lt;{number(bound, 9, ROUND_CEILING)}]"
-                    "(research/lattice50_independent_20261117/AUDIT.md) · 17 Nov 2026")
+        project += (f"<br>[&lt;{number(bound, 9, ROUND_CEILING)} (research only)]"
+                    "(research/lattice50_independent_20261117/AUDIT.md)<br>17 Nov 2026")
     if ext is None:
         external = "—"
     elif ext == old:
         external = prior + "<br>At start"
     else:
-        external = f"{best(ext)}<br>[{ext.credit}]({target(ext.source)}) · {stamp(ext)}"
+        external = f"{best(ext)}<br>{source_link(ext.credit, target(ext.source))}<br>{stamp(ext)}"
     dimension = f"[{d}]({spec.link(d)})"
     if row.floor is not None:
         lower_page = path(d) if spec.scope == upper.ALL else "LATTICE-LOWER.md"
@@ -317,9 +334,10 @@ def section(spec, archive, rows):
                 for steps in archive.values() for e in steps)
     csv = {"general-lower": "chronology", "general-upper": "upper"}.get(name, name)
     out.extend(["", f"## {spec.title}", "",
-                f"**{count} project improvements in {len(direct)} dimensions** · "
-                f"{held} still leading · [Contributors](records/{spec.page}#contributors) · "
-                f"[Full history](records/{spec.page}#by-dimension) · [CSV](records/{csv}.csv) · "
+                f"**{count} project improvements in {len(direct)} dimensions** "
+                f"({held} still leading)", "",
+                f"[Contributors](records/{spec.page}#contributors) &emsp; "
+                f"[Full history](records/{spec.page}#by-dimension) &emsp; [CSV](records/{csv}.csv) &emsp; "
                 f"[Shares by dimension](records/{name}-shares.csv)", "",
                 spec.notes, "",
                 f"[![{spec.title} by dimension and largest percentage changes]"
@@ -330,14 +348,14 @@ def section(spec, archive, rows):
         cols.append("Gap closed")
     out += ["| " + " | ".join(cols) + " |", "|--:|:--|:--|:--|" + "--:|"*(len(cols)-4)]
     out.extend(table_row(spec, d, r) for d, r in rows.items())
-    out.extend(["", "[Back to top](#sphere-packing-density-bounds-and-constructions) · "
+    out.extend(["", "[Back to top](#sphere-packing-density-bounds-and-constructions) &emsp; "
                 "[All four bounds by dimension](BOUNDS.md)", ""])
     return "\n".join(out).strip()
 
 
 def catalog(archives):
     out = ["# Sphere packing bounds by dimension", "",
-           "[Project comparisons](README.md) · [Evidence and dates](records/METHODS.md)", "",
+           "[Project comparisons](README.md) &emsp; [Evidence and dates](records/METHODS.md)", "",
            f"Latest archived values through {date.fromisoformat(END):%d %B %Y}. "
            "Select any value for its history. **Bold pairs** show an optimum as a truncated "
            "decimal. Elsewhere lower bounds round down and upper bounds round up.", "",

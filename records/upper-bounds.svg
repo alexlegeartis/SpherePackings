@@ -6,7 +6,7 @@
 <text x="42" y="48" text-anchor="start" font-size="35" fill="#122335" font-weight="bold">Sphere packing upper bounds in dimensions 1–96</text>
 <text x="1340" y="46" text-anchor="end" font-size="22" fill="#4d647c">Through 29 December 2026</text>
 <path d="M42 67H1350" stroke="#122335"/>
-<text x="43" y="102" text-anchor="start" font-size="22" fill="#122335" font-weight="bold">Occupied fraction Δ   ·   logarithmic scale</text>
+<text x="43" y="102" text-anchor="start" font-size="22" fill="#122335" font-weight="bold">Occupied fraction Δ (log scale)</text>
 <text x="878" y="102" text-anchor="start" font-size="22" fill="#b22e22" font-weight="bold">●  All packings</text>
 <text x="1080" y="102" text-anchor="start" font-size="22" fill="#006c69" font-weight="bold">◆  Lattices</text>
 <text x="1240" y="102" text-anchor="start" font-size="22" fill="#4d647c" font-weight="bold">●  Equal</text>
@@ -318,7 +318,7 @@
 <rect x="1300" y="604.00" width="8" height="0.00" fill="#006c69"/>
 <rect x="1313" y="604.00" width="8" height="0.00" fill="#006c69"/>
 <rect x="1326" y="604.00" width="8" height="0.00" fill="#006c69"/>
-<text x="760" y="555" text-anchor="start" font-size="22" fill="#006c69" font-weight="bold">Largest difference in 11D  ·  41.61%</text>
+<text x="760" y="555" text-anchor="start" font-size="22" fill="#006c69" font-weight="bold">Largest difference in 11D (41.61%)</text>
 <text x="77" y="610" text-anchor="end" font-size="17" fill="#4d647c">0%</text>
 <path d="M87 604H1340" stroke="#cdd9e4"/>
 <text x="77" y="570" text-anchor="end" font-size="17" fill="#4d647c">20%</text>

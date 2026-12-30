@@ -87,11 +87,18 @@ class SeriesTests(unittest.TestCase):
         for name, contents in files.items():
             self.assertEqual((history.HERE / name).read_text(), contents)
         block = files["../README.md"].split(overview.BEGIN)[1].split(overview.END_MARK)[0]
+        self.assertNotIn("·", block)
+        self.assertNotRegex(block, r"\bby \d")
+        for label, url in re.findall(r"\[([^\]]+)\]\((https://arxiv\.org/[^)]+)\)", block):
+            revision = re.search(r"v\d+(?=#|$)", url)
+            self.assertIsNotNone(revision, url)
+            self.assertIn(revision[0], label)
         self.assertEqual(block.count("!["), 4)
         self.assertEqual(block.count("| Starting record | This project | Best external | Gain | Project share |"), 4)
         for spec, count in zip(overview.SERIES, [55, 91, 49, 83], strict=True):
             figure = spec.name+"-comparison.svg"
             ElementTree.fromstring(files[figure])
+            self.assertNotIn("·", files[figure])
             heading = "## "+spec.title
             body = block.split(heading+"\n")[1].split("\n## ")[0]
             self.assertIn(f"(records/{figure})\n\n| n", body)
@@ -100,16 +107,16 @@ class SeriesTests(unittest.TestCase):
             for line in rows:
                 cells = line.split(" | ")
                 self.assertEqual(len(cells), 6 if spec.higher else 7)
-                self.assertRegex(cells[1], r"\]\(.+\) · .*?(19|20)\d\d")
+                self.assertRegex(cells[1], r"\]\(.+\)<br>.*?(19|20)\d\d")
                 self.assertIn("2026", cells[2])
                 self.assertTrue(any("**" in cell for cell in cells[2:4]))
                 self.assertNotIn(overview.PROJECT, line)
                 d = int(cells[0].split("[")[1].split("]")[0])
                 if spec.name == "lattice-upper" and d >= 49:
-                    self.assertIn("General ·", cells[2])
+                    self.assertIn("(general)", cells[2])
                     self.assertIn("Josef Urban", cells[3])
                     self.assertEqual(cells[5], "—")
-                    self.assertEqual("Research only" in cells[2], d == 50)
+                    self.assertEqual("research only" in cells[2], d == 50)
                     if "Zubrilina" in cells[1]:
                         self.assertIn("26 Oct 2026", cells[1])
                         self.assertIn("%", cells[4])
