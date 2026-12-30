@@ -1,19 +1,23 @@
 """Build the four project comparisons and the separate full density catalog."""
 
+from collections import defaultdict
+import csv
+from io import StringIO
 from dataclasses import dataclass
 from datetime import date
 from decimal import Decimal, ROUND_CEILING, ROUND_FLOOR, localcontext
 from posixpath import normpath
 
 from build import path
-from history import DIMS, END, Q, ROOT, START, Step, density, gain, opening_bounds
+from history import (DIMS, END, PROJECT, Q, ROOT, START, Step, V2, contributor,
+                     density, gain, literature, opening_bounds)
 import lattice
 import upper
 from project_chart import draw
 
 BEGIN = "<!-- density-overview:start -->"
 END_MARK = "<!-- density-overview:end -->"
-PROJECT = "Alexey Kravatskiy"
+
 
 
 @dataclass(frozen=True)
@@ -43,9 +47,9 @@ SERIES = (
            "[Mario Kummer](records/25-48.md#26d) holds the latest bound. "
            "Our 30D lattice matched Vardy’s general record and counts only in the lattice table."),
     Series("general-upper", "General upper bounds", "UPPER.md", 16,
-           "Above 48D the last external bounds in the archive before our work date to 1958 or 1979. "
-           "Those percentages span a long gap in the historical record. The chart ranks 4–48D only. "
-           "[Numerical estimates from 2020](NUMERICAL_BENCHMARKS49_96.md) are excluded. "
+           "The first comparisons in 37–96D go back to Rogers (1958) or Levenshtein (1979). "
+           "We show the values but omit percentages and rankings for those gaps. "
+           "[Numerical estimates from 2020](NUMERICAL_BENCHMARKS49_96.md) stay outside the record chain. "
            "Urban subsequently improved all 48 of our 49–96D bounds."),
     Series("lattice-lower", "Lattice-only lower bounds", "LATTICE-LOWER.md", 30,
            "Each comparison uses lattices on both sides. For instance, the earlier 29D lattice "
@@ -63,11 +67,14 @@ class Comparison:
     result: Step | upper.Bound
     latest: Step | upper.Bound
     prior_high: Q
-    percent: Decimal
+    percent: Decimal | None
     gap: Decimal | None
     floor: Q | None
     author: str
     source: str
+    external: Step | upper.Bound | None
+    amounts: dict[str, Decimal]
+    shares: dict[str, Decimal]
 
 
 def dec(q):
@@ -91,33 +98,101 @@ def citation(old, archive):
     return author, old.source
 
 
+def is_project(spec, e):
+    return e.credit == PROJECT and e.when >= START and (
+        e.kind == "race" if spec.higher else e.scope == spec.scope)
+
+
+def contributions(spec, chain, start):
+    """Add changes in occupied fraction, never percentages or squared densities."""
+    amounts = defaultdict(Decimal)
+    before = start
+    for e in chain:
+        who = contributor(e.credit)
+        if spec.higher:
+            # Rationalize the difference of the two square roots.
+            delta = dec((e.q - before) * V2[e.d]) / (
+                dec(e.q * V2[e.d]).sqrt() + dec(before * V2[e.d]).sqrt())
+        else:
+            delta = dec(before - e.q)
+            if e.scope != spec.scope:
+                who = "General · " + who
+        assert delta > 0
+        amounts[who] += delta
+        before = e.q
+    total = sum(amounts.values())
+    shares = {who: 100 * q / total for who, q in amounts.items()}
+    assert abs(sum(shares.values())-100) < Decimal("1e-50")
+    return dict(amounts), shares
+
+
 def comparisons(spec, archive, lower):
     high = None
+    alternatives = defaultdict(list)
     if spec.higher:
         _, high = lattice.bounds() if spec.scope == upper.LAT else opening_bounds()
+        for e in lattice.lattice_sources() if spec.scope == upper.LAT else literature():
+            if e.kind in ("published", "witness"):
+                alternatives[e.d].append(e)
+    else:
+        # Keep outside certificates even if their release missed the record.
+        for e in upper.reports():
+            if e.credit != PROJECT and e.scope in (upper.ALL, spec.scope):
+                alternatives[e.d].append(e)
     result = {}
     for d, steps in archive.items():
-        ours = [i for i, e in enumerate(steps) if e.credit == PROJECT and e.when >= START
-                and (e.kind == "race" if spec.higher else e.scope == spec.scope)]
+        ours = [i for i, e in enumerate(steps) if is_project(spec, e)]
         if not ours:
             continue
-        i = ours[-1]
-        new = steps[i]
-        # Never charge an intermediate project result as an external predecessor.
-        old = next(e for e in reversed(steps[:i]) if e.credit != PROJECT)
-        if spec.higher:
-            denominator = max(old.q, high[d])
-            pct = gain(new.q/denominator)
-            gap = floor = None
-        else:
-            denominator = old.q
-            pct = dec(100 * (old.q-new.q) / old.q)
-            floor = Q(density(d, lower[d][-1].q))
-            gap = dec(100 * (old.q-new.q) / (old.q-floor))
-            assert 0 < gap <= 100
-        assert pct > 0
-        result[d] = Comparison(old, new, steps[-1], denominator, pct, gap, floor, *citation(old, archive))
+        first = ours[0]
+        old, new = steps[first-1], steps[ours[-1]]
+        # A product or section inferred here is not a separate outside submission.
+        choices = [e for e in steps if e.credit != PROJECT and
+                   e.kind not in {"derived", "product", "start", "formula"}]
+        external = (max if spec.higher else min)(choices + alternatives[d],
+                                                key=lambda e: e.q, default=None)
+        start = max(old.q, high[d]) if spec.higher else old.q
+        # The archive has no intermediate comparison here. Do not rank the jump.
+        sparse = spec.name == "general-upper" and old.when in {"1958", "1979"}
+        gap = floor = pct = None
+        amounts, shares = {}, {}
+        with localcontext() as ctx:
+            ctx.prec = 70
+            if not spec.higher:
+                floor = Q(density(d, lower[d][-1].q))
+            if not sparse:
+                if spec.higher:
+                    pct = gain(new.q/start)
+                else:
+                    pct = dec(100 * (start-new.q) / start)
+                    gap = dec(100 * (start-new.q) / (start-floor))
+                    assert 0 < gap <= 100
+                assert pct > 0
+                amounts, shares = contributions(spec, steps[first:], start)
+        result[d] = Comparison(old, new, steps[-1], start, pct, gap, floor,
+                               *citation(old, archive), external, amounts, shares)
     return result
+
+
+def participation(rows):
+    raw = StringIO()
+    writer = csv.writer(raw, lineterminator="\n")
+    writer.writerow(["dimension", "first_comparison", "project_best", "external_best",
+                     "latest", "project_gain_percent", "gap_closed_percent",
+                     "contributor", "density_change_magnitude", "share_percent", "basis"])
+    for d, r in rows.items():
+        previous = value(r.previous, 18)
+        basis = "archived"
+        if r.prior_high != r.previous.q:
+            previous = number(Q(density(d, r.prior_high)), 18, ROUND_CEILING)
+            basis = "high endpoint"
+        common = [d, previous, value(r.result, 18), value(r.external, 18) if r.external else "",
+                  value(r.latest, 18), r.percent, r.gap]
+        if not r.shares:
+            writer.writerow([*common, "", "", "", "historical gap"])
+        for who, amount in r.amounts.items():
+            writer.writerow([*common, who, f"{amount:.16g}", f"{r.shares[who]:.16g}", basis])
+    return raw.getvalue()
 
 
 def target(source):
@@ -153,6 +228,8 @@ def value(e, digits):
 
 
 def percent(p):
+    if p is None:
+        return "—"
     if p < Decimal("0.0001"):
         return f"{p:.4e}%"
     return f"{p:,.6f}".rstrip("0").rstrip(".")+"%"
@@ -162,7 +239,9 @@ def table_row(spec, d, row):
     old, new, last = row.previous, row.result, row.latest
     # Keep additional digits where ordinary table precision would hide a change.
     digits = 12
-    while digits < 18 and value(old, digits) == value(new, digits):
+    ext = row.external
+    while digits < 18 and any(e and e.q != new.q and value(e, digits) == value(new, digits)
+                              for e in (old, ext)):
         digits += 1
     prior = value(old, digits)
     if row.prior_high != old.q:
@@ -174,17 +253,29 @@ def table_row(spec, d, row):
         "kp": "KP₃₆", "old": f"D{d}", "mw": f"MW{d}", "mw64": "MW₆₄",
         "ne64": "Ne₆₄", "bcs": "BCS96", "bn": "L₈₀ section",
     }.get(getattr(old, "key", None))
-    label = f"{method} · {row.author}" if method else row.author
+    label = f"{method} · {row.author}" if method else contributor(row.author)
+    if old.credit == PROJECT:
+        label += " · general"
     previous = f"{prior}<br>[{label}]({target(row.source)}) · {stamp(old)}"
-    project = f"**{value(new, digits)}**<br>[{new.method}]({target(new.source)}) · {stamp(new)}"
-    if last != new:
-        project += f"<br>Later · [{last.credit}]({target(last.source)}) · {stamp(last)} · {value(last, digits)}"
+
+    def best(e):
+        v = value(e, digits)
+        return f"**{v}**" if e.q == last.q else v
+
+    project = f"{best(new)}<br>[{new.method}]({target(new.source)}) · {stamp(new)}"
+    if ext is None:
+        external = "—"
+    elif ext == old:
+        external = prior + "<br>At start"
+    else:
+        external = f"{best(ext)}<br>[{ext.credit}]({target(ext.source)}) · {stamp(ext)}"
     dimension = f"[{d}]({spec.link(d)})"
     if row.floor is not None:
         lower_page = path(d) if spec.scope == upper.ALL else "LATTICE-LOWER.md"
         dimension += f"<br>[{number(row.floor, 5, ROUND_FLOOR)}](records/{lower_page}#{d}d)"
-    cells = [dimension, previous, project, f"**{percent(row.percent)}**"]
-    if row.gap is not None:
+    cells = [dimension, previous, project, external, percent(row.percent),
+             percent(row.shares.get("This project"))]
+    if not spec.higher:
         cells.append(percent(row.gap))
     return "| " + " | ".join(cells) + " |"
 
@@ -195,23 +286,23 @@ def section(spec, archive, rows):
               "general-upper": ["registered-results"],
               "lattice-lower": ["lattice-only-lower-bounds-in-1d96d"]}
     out = [f'<a id="{anchor}"></a>' for anchor in labels.get(name, [])]
-    held = sum(r.latest == r.result for r in rows.values())
-    count = sum(e.credit == PROJECT and e.when >= START and
-                (e.kind == "race" if spec.higher else e.scope == spec.scope)
+    held = sum(r.latest.q == r.result.q for r in rows.values())
+    count = sum(is_project(spec, e)
                 for steps in archive.values() for e in steps)
     csv = {"general-lower": "chronology", "general-upper": "upper"}.get(name, name)
     out.extend(["", f"## {spec.title}", "",
                 f"**{count} project improvements in {len(rows)} dimensions** · "
                 f"{held} still leading · [Contributors](records/{spec.page}#contributors) · "
-                f"[Full history](records/{spec.page}#by-dimension) · [CSV](records/{csv}.csv)", "",
+                f"[Full history](records/{spec.page}#by-dimension) · [CSV](records/{csv}.csv) · "
+                f"[Shares by dimension](records/{name}-shares.csv)", "",
                 spec.notes, "",
                 f"[![{spec.title} by dimension and largest percentage changes]"
                 f"(records/{name}-comparison.svg)](records/{name}-comparison.svg)", ""])
-    if spec.higher:
-        out += ["| n | Previous lower bound | Our lower bound | Increase |", "|--:|:--|:--|--:|"]
-    else:
-        out += ["| n / lower | Previous upper bound | Our upper bound | Reduction | Gap closed |",
-                "|--:|:--|:--|--:|--:|"]
+    cols = ["n" if spec.higher else "n / lower", "Starting record", "This project",
+            "Best external", "Gain", "Project share"]
+    if not spec.higher:
+        cols.append("Gap closed")
+    out += ["| " + " | ".join(cols) + " |", "|--:|:--|:--|:--|" + "--:|"*(len(cols)-4)]
     out.extend(table_row(spec, d, r) for d, r in rows.items())
     out.extend(["", "[Back to top](#sphere-packing-density-bounds-and-constructions) · "
                 "[All four bounds by dimension](BOUNDS.md)", ""])
@@ -250,6 +341,7 @@ def outputs(*archives):
     for spec, a in zip(SERIES, archives, strict=True):
         rows = comparisons(spec, a, archives[0] if spec.scope == upper.ALL else archives[2])
         sections.append(section(spec, a, rows))
+        files[f"{spec.name}-shares.csv"] = participation(rows)
         files[f"{spec.name}-comparison.svg"] = draw(spec, a, rows)
     files["../README.md"] = before + "\n\n".join([BEGIN, *sections, END_MARK]) + after
     return files

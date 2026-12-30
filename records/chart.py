@@ -3,6 +3,7 @@
 from html import escape
 from math import log10
 
+from history import contributor
 from history import DIMS, END, START, V2, gain
 
 INK = "#122335"
@@ -128,7 +129,7 @@ def draw(archive, opening, totals, ranking, *, lattice=False):
         col = RED if i == 0 else TEAL
         if i % 2 == 0:
             rect(912, pos - 26, 519, 37, "#f2f5f8")
-        text(920, pos, who, 20, col, bold=True)
+        text(920, pos, contributor(who), 20, col, bold=True)
         for left, val in ((1180, n), (1292, dims), (1427, final)):
             text(left, pos, val, 20, col, "end", True)
     line(912, 246 + len(totals)*39, 1431, 246 + len(totals)*39, SLATE)

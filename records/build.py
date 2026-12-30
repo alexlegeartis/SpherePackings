@@ -7,6 +7,7 @@ from datetime import date
 import io
 
 from chart import draw
+from history import contributor
 from history import (DIMS, END, HERE, REPO, START, check_releases, density, gain,
                      opening_bounds, percent, replay, rows)
 
@@ -181,7 +182,7 @@ def overview(archive, opening, high, totals, ranking):
            "| Contributor | Increases | Dimensions improved | Dimensions still leading |",
            "|:--|--:|--:|--:|"]
     for who, count, dims, held in totals:
-        out.append(f"| {who} | {count} | {dims} | {held} |")
+        out.append(f"| {contributor(who)} | {count} | {dims} | {held} |")
     out += ["", "A dimension can change hands. For instance, both small project improvements in "
             f"{jump(11)} count before Cohn’s alternating slabs. The {jump(26)} replay gives Kummer one "
             f"increase. Matching Vardy in {jump(30)} contributes none. Gains across dimensions are never added.", "",

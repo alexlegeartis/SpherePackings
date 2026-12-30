@@ -5,22 +5,23 @@ from html import escape
 from math import log10
 
 from chart import GRID, INK, LINE, SLATE, TEAL, RED
-from history import DIMS, END, V2, density
+from participation import panel
+from history import DIMS, END, PROJECT, V2, density
 
 
 def draw(spec, archive, rows):
     color = {"general-lower": TEAL, "general-upper": RED,
              "lattice-lower": "#235d9c", "lattice-upper": "#85405d"}[spec.name]
     change = "increase" if spec.higher else "reduction"
-    rank_limit = 48 if spec.name == "general-upper" else 96
-    ranking = sorted((d for d in rows if d <= rank_limit), key=lambda d: -rows[d].percent)
+    rank_limit = max(d for d, r in rows.items() if r.percent is not None)
+    ranking = sorted((d for d in rows if rows[d].percent is not None), key=lambda d: -rows[d].percent)
     svg = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="780" viewBox="0 0 1440 780" '
+        '<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="CANVAS" viewBox="0 0 1440 CANVAS" '
         'role="img" aria-labelledby="title description">',
         f'<title id="title">{escape(spec.title)} in dimensions 1–96</title>',
         f'<desc id="description">Latest occupied fractions as of {END}. The largest project '
         f'{change} through {rank_limit}D is in {ranking[0]}D. See the table for sources.</desc>',
-        '<rect width="1440" height="780" fill="white"/>',
+        '<rect width="1440" height="CANVAS" fill="white"/>',
         """<g font-family="'Times New Roman','Liberation Serif',serif">""",
     ]
 
@@ -92,9 +93,9 @@ def draw(spec, archive, rows):
 
     # Keep the insets clear of the curve at both vertical scales.
     rect(120, 385, 497, 279)
-    suffix = " · 4–48D" if rank_limit == 48 else ""
+    suffix = " · 4–36D" if spec.name == "general-upper" else ""
     text(143, 419, f"Largest {change}s"+suffix, 27, color, bold=True)
-    text(143, 449, "Project vs. earlier external bound", 21, SLATE)
+    text(143, 449, "This project vs. starting record", 21, SLATE)
     for i, d in enumerate(ranking[:5]):
         v = 483+38*i
         p = rows[d].percent
@@ -109,11 +110,12 @@ def draw(spec, archive, rows):
     rect(853, 135, 545, 202)
     text(878, 172, f"{d}D  ·  {row.percent:.6g}% {change}", 27, color, bold=True)
     line(878, 186, 1374, 186, INK)
-    for i, (who, e) in enumerate([(row.author, row.previous), ("This project", row.result)]):
+    for i, (who, e) in enumerate([("General bound" if row.author == PROJECT else row.author, row.previous), ("This project", row.result)]):
         value = float(density(d, e.q)) if spec.higher else float(e.q)
         label = f"{value:.9g}"
         text(878, 218+i*41, f"{who} ({e.when[:4]})", 22, SLATE if not i else INK)
         text(1373, 218+i*41, label, 22, color if i else SLATE, "end", True)
     line(878, 275, 1374, 275)
     text(878, 308, row.result.method, 21, INK)
-    return "\n".join(svg + ["</g>", "</svg>", ""])
+    height = panel(rows, color, text, line, rect)
+    return "\n".join(svg + ["</g>", "</svg>", ""]).replace("CANVAS", str(height))

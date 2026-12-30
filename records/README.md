@@ -12,7 +12,7 @@ From 10 November 2026 through 29 December 2026, the archive records **200 strict
 
 | Contributor | Increases | Dimensions improved | Dimensions still leading |
 |:--|--:|--:|--:|
-| Alexey Kravatskiy | 198 | 55 | 54 |
+| This project | 198 | 55 | 54 |
 | Henry Cohn | 1 | 1 | 1 |
 | Mario Kummer | 1 | 1 | 1 |
 

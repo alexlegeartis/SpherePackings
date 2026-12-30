@@ -11,6 +11,7 @@ import lattice
 import overview
 import upper
 from build import dates, export, path, scoreboard, time_label, transitions
+from history import contributor
 from history import DIMS, Q, START, data, density, percent
 
 NAV = ("[General lower](README.md) · [Lattice lower](LATTICE-LOWER.md) · "
@@ -38,7 +39,7 @@ def index(a, scope):
     for d, steps in a.items():
         e = steps[-1]
         q = decimal(e.q) if scope else density(d, e.q)
-        value = f"[{d}D](#{d}d) | {q} | {e.when[:10] or 'Start'} | {e.credit or 'Elementary'}"
+        value = f"[{d}D](#{d}d) | {q} | {e.when[:10] or 'Start'} | {contributor(e.credit) or 'Elementary'}"
         lines.append(f"| {value} | {len(steps)-1} |")
     return lines
 
@@ -61,7 +62,7 @@ def lower_page(a, high, totals, ranking):
            "![Occupied fractions and relative gains for lattices](lattice-lower.svg)", "",
            "## Contributors", "",
            "| Contributor | Increases | Dimensions | Still leading |", "|:--|--:|--:|--:|",
-           *(f"| {who} | {count} | {dim} | {held} |" for who, count, dim, held in totals), "",
+           *(f"| {contributor(who)} | {count} | {dim} | {held} |" for who, count, dim, held in totals), "",
            "## Largest gains by dimension", "",
            "Conservative changes from the opening lattice bound. Products use the date of their latest input.", "",
            "| Dimension | Increase |", "|--:|--:|"]
@@ -114,7 +115,7 @@ def upper_page(a, scope, name):
             "|:--|--:|--:|--:|"]
     for who, ds in sorted(counts.items(), key=lambda it: -len(it[1])):
         held = sum(a[d][-1].credit == who and a[d][-1].scope == scope for d in set(ds))
-        out.append(f"| {who} | {len(ds)} | {len(set(ds))} | {held} |")
+        out.append(f"| {contributor(who)} | {len(ds)} | {len(set(ds))} | {held} |")
     out += ["", "## Largest reductions by dimension", "",
             "From the first to the last recorded upper bound **within the race**. "
             "This avoids attributing decades of missing intermediate steps to a single contributor. "

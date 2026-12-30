@@ -41,6 +41,13 @@ class Step:
     key: str
 
 
+PROJECT = "Alexey Kravatskiy"
+
+
+def contributor(credit):
+    return "This project" if credit == PROJECT else credit
+
+
 def rows(name):
     with (HERE / name).open(encoding="utf-8", newline="") as src:
         return list(csv.DictReader(src))
@@ -173,7 +180,7 @@ def reports(filename="reports.csv"):
         link = f'{REPO}/{kind}/{sha}/{r["evidence"]}'
         date = r.get("date_override") or timestamps()[sha]
         assert START <= date[:10] <= END and date <= timestamps()[sha], r
-        yield Step(int(r["dimension"]), date, "race", r.get("credit", "Alexey Kravatskiy"), r["method"],
+        yield Step(int(r["dimension"]), date, "race", r.get("credit", PROJECT), r["method"],
                    Q(r["center_squared"]), link, sha)
 
 

@@ -88,7 +88,7 @@ class SeriesTests(unittest.TestCase):
             self.assertEqual((history.HERE / name).read_text(), contents)
         block = files["../README.md"].split(overview.BEGIN)[1].split(overview.END_MARK)[0]
         self.assertEqual(block.count("!["), 4)
-        self.assertEqual(block.count("| Previous "), 4)
+        self.assertEqual(block.count("| Starting record | This project | Best external | Gain | Project share |"), 4)
         for spec, count in zip(overview.SERIES, [55, 91, 49, 35], strict=True):
             figure = spec.name+"-comparison.svg"
             ElementTree.fromstring(files[figure])
@@ -99,10 +99,16 @@ class SeriesTests(unittest.TestCase):
             self.assertEqual(len(rows), count)
             for line in rows:
                 cells = line.split(" | ")
-                self.assertEqual(len(cells), 4 if spec.higher else 5)
+                self.assertEqual(len(cells), 6 if spec.higher else 7)
                 self.assertRegex(cells[1], r"\]\(.+\) · .*?(19|20)\d\d")
                 self.assertIn("2026", cells[2])
-                self.assertIn("%", cells[3])
+                self.assertTrue(any("**" in cell for cell in cells[2:4]))
+                self.assertNotIn(overview.PROJECT, line)
+                if spec.name == "general-upper" and int(cells[0].split("[")[1].split("]")[0]) > 36:
+                    self.assertEqual(cells[4:6], ["—", "—"])
+                else:
+                    self.assertIn("%", cells[4])
+                    self.assertIn("%", cells[5])
         for url in re.findall(r"\]\(([^)]+)\)", block):
             if url.startswith("https://"):
                 continue
@@ -126,16 +132,32 @@ class SeriesTests(unittest.TestCase):
         self.assertGreater(lower[60].prior_high, lower[60].previous.q)
         self.assertEqual(lower[76].percent, 1500)
         self.assertIn("Nebe", lower[76].author)
-        self.assertEqual(general_upper[16].previous.credit, "Josef Urban")
+        self.assertIsNone(lower[76].external)
+        self.assertEqual(lower[31].external.credit, "Conway & Sloane")
+        self.assertEqual(general_upper[16].previous.credit, "Tutunov et al.")
+        self.assertEqual(general_upper[16].external.credit, "Josef Urban")
+        self.assertAlmostEqual(float(general_upper[16].shares["This project"]), 15.198956, 5)
+        self.assertAlmostEqual(float(general_upper[16].percent), 10.009350, 5)
+        self.assertFalse(general_upper[37].shares)
+        self.assertLess(lower[11].shares["This project"], 1e-6)
         self.assertEqual(general_upper[49].latest.credit, "Josef Urban")
-        self.assertEqual(lattice_upper[23].previous.credit, "Nina Zubrilina")
+        self.assertEqual(lattice_upper[23].external.credit, "Nina Zubrilina")
         self.assertEqual(lattice_upper[23].result.q, Q("0.00223789998585768"))
         self.assertNotIn(49, lattice_upper)
         for group in (lower, general_upper, lattice_lower, lattice_upper):
             for row in group.values():
-                self.assertNotEqual(row.previous.credit, overview.PROJECT)
+                if row.previous.credit == overview.PROJECT:
+                    self.assertIs(group, lattice_upper)
+                    self.assertEqual(row.previous.scope, upper.ALL)
+                if row.external:
+                    self.assertNotEqual(row.external.credit, overview.PROJECT)
+                else:
+                    self.assertEqual(row.latest, row.result)
                 self.assertEqual(row.result.credit, overview.PROJECT)
-                self.assertGreater(row.percent, 0)
+                if row.percent is not None:
+                    self.assertGreater(row.percent, 0)
+                    self.assertAlmostEqual(float(sum(row.shares.values())), 100)
+                    self.assertGreater(row.shares["This project"], 0)
                 if row.gap is not None:
                     self.assertLessEqual(row.gap, 100)
 
