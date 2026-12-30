@@ -1,6 +1,8 @@
-# Sphere-packing density bounds and constructions
+<a id="sphere-packing-density-bounds-and-constructions"></a>
 
-[Bounds in 1–96D](BOUNDS.md) &emsp; [Research catalog](research/CATALOG.md) &emsp; [Reproduce a result](REPRODUCIBILITY.md) &emsp; [Archive](archive/README.md)
+# Low-Hanging Spheres II: New Lower and Upper Bounds on Sphere Packing Density Obtained by Frontier AI Models
+
+[Bounds in 1–96D](BOUNDS.md) &emsp; [Research catalog](research/CATALOG.md) &emsp; [Reproduce a result](REPRODUCIBILITY.md) &emsp; [Archive](archive/README.md) &emsp; [Part I · Kissing numbers](https://github.com/alexlegeartis/KissingNumbers)
 
 [General lower](#general-lower-bounds) &emsp; [General upper](#general-upper-bounds) &emsp; [Lattice lower](#lattice-only-lower-bounds) &emsp; [Lattice upper](#lattice-only-upper-bounds)
 
@@ -817,13 +819,14 @@ The [lattice replay](verifications/lattice/replay.py), individual packing constr
 
 ## Citation
 
-Alexey Kravatskiy (2026). *Sphere-packing density: lower and upper bounds for unrestricted and lattice packings*. [GitHub](https://github.com/alexlegeartis/SpherePackings).
+> A. Kravatskiy. *Low-Hanging Spheres II: New Lower and Upper Bounds on Sphere Packing Density Obtained by Frontier AI Models*. Version 2026.12.31, 31 December 2026. [GitHub](https://github.com/alexlegeartis/SpherePackings).
 
 [CITATION.cff](CITATION.cff) &emsp; [BibTeX](CITATION.bib). Include the commit for the result you use.
 
 ## AI-assisted development
 
-The author worked with **ChatGPT Pro (GPT-6)** and **OpenAI Codex** to search
+Alexey Kravatskiy set the research goals and chose which problems to pursue.
+He worked with **ChatGPT Pro (GPT-6)** and **OpenAI Codex** to search
 for dense packings, derive upper bounds for unrestricted and lattice packings,
 write verification code and document the results. The Codex models included
 **Astra 6**, **Astra 6.2**, **Astra 6.3**, **Sol 6.1** and **Sol 6.2**.

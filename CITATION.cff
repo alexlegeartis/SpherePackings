@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use these bounds or this verification code, please cite this repository."
-title: "Sphere-packing density: lower and upper bounds for unrestricted and lattice packings"
+title: "Low-Hanging Spheres II: New Lower and Upper Bounds on Sphere Packing Density Obtained by Frontier AI Models"
 type: software
 authors:
   - family-names: Kravatskiy
@@ -10,13 +10,16 @@ authors:
       Intelligence), Moscow, Russia
 repository-code: "https://github.com/alexlegeartis/SpherePackings"
 url: "https://github.com/alexlegeartis/SpherePackings"
+version: "2026.12.31"
+date-released: "2026-12-31"
 preferred-citation:
   type: generic
-  title: "Sphere-packing density: lower and upper bounds for unrestricted and lattice packings"
+  title: "Low-Hanging Spheres II: New Lower and Upper Bounds on Sphere Packing Density Obtained by Frontier AI Models"
   authors:
     - family-names: Kravatskiy
       given-names: Alexey
   year: 2026
+  version: "2026.12.31"
   url: "https://github.com/alexlegeartis/SpherePackings"
 keywords:
   - sphere packing
