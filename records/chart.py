@@ -13,13 +13,14 @@ LINE = "#94a9be"
 GRID = "#cdd9e4"
 
 
-def draw(archive, opening, totals, ranking):
+def draw(archive, opening, totals, ranking, *, lattice=False):
+    title = ("Lattice" if lattice else "Sphere") + " packing lower bounds in dimensions 1–96"
     current = {d: archive[d][-1] for d in DIMS}
     count = sum(row[1] for row in totals)
     svg = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="930" viewBox="0 0 1500 930" '
         'role="img" aria-labelledby="title description">',
-        '<title id="title">Sphere packing lower bounds in dimensions 1–96</title>',
+        f'<title id="title">{title}</title>',
         f'<desc id="description">Occupied fractions on a log scale, {START} through {END}. '
         f'{count} strict advances in {len(ranking)} dimensions. See records/README.md for the data.</desc>',
         '<rect width="1500" height="930" fill="white"/>',
@@ -56,7 +57,7 @@ def draw(archive, opening, totals, ranking):
             return SLATE
         return RED if current[d].credit == totals[0][0] else TEAL
 
-    text(46, 54, "Sphere packing lower bounds in dimensions 1–96", 38, bold=True)
+    text(46, 54, title, 38, bold=True)
     text(1454, 51, f"{START[8:]} November – {END[8:]} December {END[:4]}", 23, SLATE, "end")
     line(46, 76, 1454, 76, width=1.6)
     text(47, 115, "Occupied fraction Δ  ·  logarithmic scale", 23, bold=True)
@@ -64,6 +65,8 @@ def draw(archive, opening, totals, ranking):
     text(600, 115, "Opening bound", 21, SLATE)
     for left, col, txt in ((803, SLATE, "Unchanged"), (986, RED, "Project improvement"),
                            (1261, TEAL, "Cohn or Kummer")):
+        if lattice and col == TEAL:
+            continue
         dot(left, 108, col)
         text(left + 16, 115, txt, 21, col)
     super_digits = str.maketrans("0123456789-", "⁰¹²³⁴⁵⁶⁷⁸⁹⁻")
@@ -129,6 +132,65 @@ def draw(archive, opening, totals, ranking):
         for left, val in ((1180, n), (1292, dims), (1427, final)):
             text(left, pos, val, 20, col, "end", True)
     line(912, 246 + len(totals)*39, 1431, 246 + len(totals)*39, SLATE)
-    text(47, 913, "Unrestricted packings  ·  strict gains only", 18, SLATE)
+    text(47, 913, ("Lattice" if lattice else "Unrestricted") + " packings  ·  strict gains only", 18, SLATE)
     text(1454, 913, "Sources and calculation in records/", 18, SLATE, "end")
+    return "\n".join(svg + ["</g>", "</svg>", ""])
+
+
+def ceilings(general, restricted):
+    """Compare the two upper envelopes, with the ratio below the log plot."""
+    svg = [
+        '<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="670" viewBox="0 0 1400 670" '
+        'role="img" aria-labelledby="title description">',
+        '<title id="title">Sphere packing upper bounds, dimensions 1–96</title>',
+        f'<desc id="description">Occupied fractions through {END}. The lower panel shows how '
+        'much tighter the lattice ceiling is relative to the general ceiling.</desc>',
+        '<rect width="1400" height="670" fill="white"/>',
+        """<g font-family="'Times New Roman','Liberation Serif',serif">""",
+    ]
+
+    def text(x, y, value, size=20, color=INK, anchor="start", bold=False):
+        weight = ' font-weight="bold"' if bold else ''
+        svg.append(f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-size="{size}"'
+                   f' fill="{color}"{weight}>{escape(str(value))}</text>')
+
+    def x(d):
+        return 95+13*(d-1)
+
+    text(42, 48, "Sphere packing upper bounds in dimensions 1–96", 35, bold=True)
+    text(1340, 46, "Through 29 December 2026", 22, SLATE, "end")
+    svg.append(f'<path d="M42 67H1350" stroke="{INK}"/>')
+    text(43, 102, "Occupied fraction Δ   ·   logarithmic scale", 22, bold=True)
+    text(878, 102, "●  All packings", 22, RED, bold=True)
+    text(1080, 102, "◆  Lattices", 22, TEAL, bold=True)
+    text(1240, 102, "●  Equal", 22, SLATE, bold=True)
+    for k in range(0, 15, 2):
+        y = 131 + 22*k
+        text(77, y+6, f"10⁻{str(k).translate(str.maketrans('0123456789','⁰¹²³⁴⁵⁶⁷⁸⁹'))}" if k else "1",
+             18, SLATE, "end")
+        svg.append(f'<path d="M87 {y}H1340" stroke="{GRID}" stroke-dasharray="3 3"/>')
+    for archive, color in [(general, RED), (restricted, TEAL)]:
+        ys = {d: 131-22*log10(archive[d][-1].q) for d in DIMS}
+        path = " ".join(f"{x(d)},{ys[d]:.2f}" for d in DIMS)
+        svg.append(f'<polyline points="{path}" fill="none" stroke="{color}" stroke-width="1.7"/>')
+        for d, y in ys.items():
+            same = general[d][-1].q == restricted[d][-1].q
+            if same or archive is general:
+                svg.append(f'<circle cx="{x(d)}" cy="{y:.2f}" r="4.3" fill="{SLATE if same else RED}"/>')
+            else:
+                svg.append(f'<path d="M{x(d)} {y-5:.2f}l5 5 -5 5 -5 -5Z" fill="{TEAL}"/>')
+    gaps = {d: 100*(1-restricted[d][-1].q/general[d][-1].q) for d in DIMS}
+    text(92, 495, "Reduction from restricting to lattices", 22, bold=True)
+    text(1338, 495, "Same upper bound in 49–96D", 21, SLATE, "end")
+    for d, p in gaps.items():
+        h = float(p)*2
+        svg.append(f'<rect x="{x(d)-4}" y="{604-h:.2f}" width="8" height="{h:.2f}" fill="{TEAL}"/>')
+    d = max(gaps, key=gaps.get)
+    text(760, 555, f"Largest difference in {d}D  ·  {float(gaps[d]):.2f}%", 22, TEAL, bold=True)
+    for p in (0, 20, 40):
+        text(77, 610-2*p, f"{p}%", 17, SLATE, "end")
+        svg.append(f'<path d="M87 {604-2*p}H1340" stroke="{GRID}"/>')
+    for d in [1, *range(4, 97, 4)]:
+        text(x(d), 630, d, 18, INK, "middle")
+    text(705, 658, "Dimension", 20, INK, "middle")
     return "\n".join(svg + ["</g>", "</svg>", ""])

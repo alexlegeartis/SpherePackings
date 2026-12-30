@@ -4,8 +4,8 @@ This repository collects sphere packings, density bounds and reproducible proofs
 
 | Packing class | Lower bounds and constructions | Upper bounds and proofs |
 | --- | --- | --- |
-| Unrestricted | [1–96D catalog](LOWER_BOUNDS_1_96.md) · [History by dimension](records/README.md#by-dimension) · [Project gains](#general-lower-bounds) | [4–7, 9–23 and 25–48D](#general-upper-bounds) · [49–96D certificates](research/two_shells_20261225/BOUNDS.md#4958d-compared-with-earlier-certificates) |
-| Lattice only | [1–48D](LATTICE_LOWER_BOUNDS_1_48.md) · [49–96D](LATTICE_LOWER_BOUNDS_49_96.md) · [Project gains](#lattice-only-lower-bounds) | [9–48D catalog](LATTICE_RESULTS.md) · [Benchmark comparison](#lattice-only-upper-bounds) |
+| Unrestricted | [1–96D catalog](LOWER_BOUNDS_1_96.md) · [History by dimension](records/README.md#by-dimension) · [Project gains](#general-lower-bounds) | [History](records/UPPER.md) · [4–7, 9–23 and 25–48D](#general-upper-bounds) · [49–96D certificates](research/two_shells_20261225/BOUNDS.md#4958d-compared-with-earlier-certificates) |
+| Lattice only | [History](records/LATTICE-LOWER.md) · [1–48D](LATTICE_LOWER_BOUNDS_1_48.md) · [49–96D](LATTICE_LOWER_BOUNDS_49_96.md) · [Project gains](#lattice-only-lower-bounds) | [History](records/LATTICE-UPPER.md) · [9–48D catalog](LATTICE_RESULTS.md) · [Benchmark comparison](#lattice-only-upper-bounds) |
 
 [Recent updates](#recent-updates) · [Reproduce](#reproduce) · [History](HISTORY.md) · [Research index](research/README.md) · [Citation](#citation)
 
@@ -33,8 +33,13 @@ The 25 December table listed the exact unrestricted density **π²/16 in 4D** an
 
 ## Recent updates
 
+[All four histories, 1–96D](records/README.md) include source links, exact comparison data and contributor totals. The [upper comparison](records/UPPER.md) distinguishes unrestricted results from lattice-specific results.
+
+![Comparison of lattice and unrestricted upper bounds](records/upper-bounds.svg)
+
 | Date in 2026 | Dimensions | Result |
 | --- | --- | --- |
+| 29 Dec | 13–15, 17–23 | [Joint classes](research/cyclic_lattice_20261229/joint_classes/) improve ten lattice upper bounds again, including **0.00223789998585768** in 23D. |
 | 29 Dec | 9–13, 15–16, 19–23, 25–37, 40–43 | [Weighted stars and a wider 16D taper](research/deep_poles_20261229/) improve 29 upper bounds. The largest reductions are 3.43154% in 35D and 2.79519% in 34D. |
 | 29 Dec | 16 | [The first 16D certificate and joint refit](research/origin16_20261229/) lower the unrestricted bound by **2.464915%** from 28 December and **0.00499668%** from Urban’s exact quotient. |
 | 29 Dec | 13–23 | [Cyclic kernels](research/cyclic_lattice_20261229/PROOF.md) lower ten lattice upper bounds in 13–15D and 17–23D. The 16D entry now gives [Urban’s exact optimum](https://github.com/JUrban/hl-bw16-optimality/blob/6ed79913de70222b8ecdb5f67316003f019eb290/papers/lattice.pdf). |
@@ -140,6 +145,8 @@ The [history by dimension](records/README.md#by-dimension) follows each bound fr
 
 ## General upper bounds
 
+[History in 1–96D](records/UPPER.md) · [CSV](records/upper.csv). Above 48D, [Urban’s 26 December table](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) improves all 48 entries from the [25 December project release](research/two_shells_20261225/BOUNDS.md). The history includes these external reports.
+
 [42 unrestricted bounds](research/deep_poles_20261229/BOUNDS.md) · [Proof and dual comparisons](research/deep_poles_20261229/METHODS.md) · [Machine-readable results](research/deep_poles_20261229/results.json) · [28 December table](research/wide_stars_20261228/BOUNDS.md)
 
 In 16D we widened the range over which triangles share the contribution of a long edge. A [dual certificate](research/deep_poles_20261229/METHODS.md#what-can-the-preceding-local-data-achieve) shows why the change matters. With the [preceding local data](research/origin16_20261229/), even a joint refit of the center vector and radial polynomial through degree 195 leaves the quotient above **0.02242722**.
@@ -217,6 +224,10 @@ The 4–7D proofs use Li’s cropped-cell bounds. The [9D certificate](research/
 
 ## Lattice-only lower bounds
 
+[History by dimension](records/LATTICE-LOWER.md) · [Contributor totals](records/LATTICE-LOWER.md#contributors) · [CSV](records/lattice-lower.csv)
+
+![Lattice packing lower bounds and percentage increases](records/lattice-lower.svg)
+
 The [1–48D](LATTICE_LOWER_BOUNDS_1_48.md) and [49–96D](LATTICE_LOWER_BOUNDS_49_96.md) catalogs give exact center densities. In 29D the unrestricted packing has center density 1, above the lattice value √(2/3). In 38D one lattice achieves both lower bounds.
 
 <!-- lattice-lower-1-96:start -->
@@ -293,6 +304,8 @@ optimality or exhaustive historical priority.
 
 <!-- lattice-upper-20261116:start -->
 ## Lattice-only upper bounds
+
+[History in 1–96D](records/LATTICE-UPPER.md) · [CSV](records/lattice-upper.csv). The [joint class certificates](research/cyclic_lattice_20261229/joint_classes/) supersede the ten 13–15D and 17–23D cyclic entries in the comparison below. The comparison preserves its original benchmark and release.
 
 Across [Zubrilina’s 36 benchmark dimensions](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md), the catalog gives **35 smaller upper bounds** and ties the exact **24D** optimum. The largest reduction is **20.969379% in 17D**.
 

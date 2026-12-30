@@ -1,6 +1,8 @@
 # Sphere-packing research history
 
-[Lower bounds by dimension, 1–96D](records/README.md#by-dimension) · [Historical sources](records/REFERENCES.md) · [Contributor totals](records/README.md#contributors)
+[Lattice lower](records/LATTICE-LOWER.md) · [Lattice upper](records/LATTICE-UPPER.md) · [Unrestricted upper](records/UPPER.md)
+
+[Unrestricted lower bounds by dimension, 1–96D](records/README.md#by-dimension) · [Historical sources](records/REFERENCES.md) · [Contributor totals](records/README.md#contributors)
 
 [Current tables](README.md) · [December](#december-2026) · [November](#november-2026) · [Limits of construction methods](#limits-of-construction-methods) · [Earlier certificates](#earlier-certificates)
 

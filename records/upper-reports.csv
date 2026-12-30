@@ -1,0 +1,967 @@
+date,scope,dimension,upper,kind,credit,method,source
+1929,general,3,.835,table,Blichfeldt,Historical survey,https://annals.math.princeton.edu/supplemental/2005/162-3/p01/proof_kepler.pdf#page=22
+1947,general,3,.828,table,Rankin,Historical survey,https://annals.math.princeton.edu/supplemental/2005/162-3/p01/proof_kepler.pdf#page=22
+1986,general,3,.77844,table,Lindsey,Historical survey,https://annals.math.princeton.edu/supplemental/2005/162-3/p01/proof_kepler.pdf#page=22
+1988,general,3,.77836,table,Muder,Historical survey,https://annals.math.princeton.edu/supplemental/2005/162-3/p01/proof_kepler.pdf#page=22
+1993,general,3,.7731,table,Muder,Historical survey,https://annals.math.princeton.edu/supplemental/2005/162-3/p01/proof_kepler.pdf#page=22
+2014,general,4,0.644422,table,"de Laat, de Oliveira Filho & Vallentin",Semidefinite programming,https://arxiv.org/abs/1206.2608
+2014,general,5,0.523263,table,"de Laat, de Oliveira Filho & Vallentin",Semidefinite programming,https://arxiv.org/abs/1206.2608
+2014,general,6,0.416611,table,"de Laat, de Oliveira Filho & Vallentin",Semidefinite programming,https://arxiv.org/abs/1206.2608
+2014,general,7,0.326921,table,"de Laat, de Oliveira Filho & Vallentin",Semidefinite programming,https://arxiv.org/abs/1206.2608
+2014,general,9,0.194451,table,"de Laat, de Oliveira Filho & Vallentin",Semidefinite programming,https://arxiv.org/abs/1206.2608
+2022,general,4,0.636108,table,"Cohn, de Laat & Salmon",Three-point bounds,https://arxiv.org/abs/2206.15373
+2022,general,5,0.512646,table,"Cohn, de Laat & Salmon",Three-point bounds,https://arxiv.org/abs/2206.15373
+2022,general,6,0.410304,table,"Cohn, de Laat & Salmon",Three-point bounds,https://arxiv.org/abs/2206.15373
+2022,general,7,0.321148,table,"Cohn, de Laat & Salmon",Three-point bounds,https://arxiv.org/abs/2206.15373
+2022,general,9,0.191121,table,"Cohn, de Laat & Salmon",Three-point bounds,https://arxiv.org/abs/2206.15373
+2022,general,10,0.143411,table,"Cohn, de Laat & Salmon",Three-point bounds,https://arxiv.org/abs/2206.15373
+2022,general,11,0.106726,table,"Cohn, de Laat & Salmon",Three-point bounds,https://arxiv.org/abs/2206.15373
+2022,general,12,0.079712,table,"Cohn, de Laat & Salmon",Three-point bounds,https://arxiv.org/abs/2206.15373
+2022,general,13,0.060165,table,"Cohn, de Laat & Salmon",Three-point bounds,https://arxiv.org/abs/2206.15373
+2022,general,14,0.045062,table,"Cohn, de Laat & Salmon",Three-point bounds,https://arxiv.org/abs/2206.15373
+2022,general,15,0.033757,table,"Cohn, de Laat & Salmon",Three-point bounds,https://arxiv.org/abs/2206.15373
+2022,general,16,0.024995,table,"Cohn, de Laat & Salmon",Three-point bounds,https://arxiv.org/abs/2206.15373
+2025-12-08,general,4,0.63610277,table,Tutunov et al.,Table 1,https://arxiv.org/abs/2512.04829
+2025-12-08,general,6,0.4102905,table,Tutunov et al.,Table 1,https://arxiv.org/abs/2512.04829
+2025-12-08,general,7,0.32111475,table,Tutunov et al.,Table 1,https://arxiv.org/abs/2512.04829
+2025-12-08,general,9,0.19099063,table,Tutunov et al.,Table 1,https://arxiv.org/abs/2512.04829
+2025-12-08,general,10,0.14340271,table,Tutunov et al.,Table 1,https://arxiv.org/abs/2512.04829
+2025-12-08,general,11,0.10672201,table,Tutunov et al.,Table 1,https://arxiv.org/abs/2512.04829
+2025-12-08,general,12,0.0797066,table,Tutunov et al.,Table 1,https://arxiv.org/abs/2512.04829
+2025-12-08,general,13,0.06012103,table,Tutunov et al.,Table 1,https://arxiv.org/abs/2512.04829
+2025-12-08,general,14,0.04501031,table,Tutunov et al.,Table 1,https://arxiv.org/abs/2512.04829
+2025-12-08,general,15,0.03372585,table,Tutunov et al.,Table 1,https://arxiv.org/abs/2512.04829
+2025-12-08,general,16,0.02492121,table,Tutunov et al.,Table 1,https://arxiv.org/abs/2512.04829
+2025-12-08,general,5,0.5122645,table,Tutunov et al.,Table 1,https://arxiv.org/abs/2512.04829
+2026-10,lattice,10,.132492965,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=6
+2026-10,lattice,11,.0949892088,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=6
+2026-10,lattice,12,.0680145536,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=6
+2026-10,lattice,13,.0488231948,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=6
+2026-10,lattice,49,2.91698991e-7,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,50,2.03458140e-7,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,51,1.42487373e-7,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,52,1.00209490e-7,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,53,7.07065699e-8,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,54,4.97631903e-8,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,55,3.48109436e-8,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,56,2.44093782e-8,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,57,1.71634335e-8,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,62,2.74632309e-9,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,63,1.89257793e-9,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,64,1.29978772e-9,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,65,8.92325642e-10,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,66,6.13061198e-10,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,67,4.21802530e-10,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,68,2.90120314e-10,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,69,2.00732130e-10,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,70,1.38650284e-10,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,71,9.60867646e-11,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,72,6.66598519e-11,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,73,4.62232194e-11,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,74,3.18709121e-11,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,75,2.19646063e-11,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,83,1.08926359e-12,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,84,7.47188544e-13,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,85,5.10524957e-13,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,86,3.48807350e-13,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,87,2.38928356e-13,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,88,1.63824494e-13,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,89,1.12348125e-13,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,90,7.71724614e-14,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,91,5.30260966e-14,reported,Nina Zubrilina,Table 1,https://arxiv.org/pdf/2610.35830#page=7
+2026-10,lattice,14,.0352392080,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,15,.0256118267,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,16,.0187461206,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,17,.0138839313,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,18,.0103704834,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,19,.00782447361,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,20,.00595808443,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,21,.00456045297,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,22,.00348596988,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,23,.00264134013,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,25,.00132930810,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,26,.000915119176,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,27,.000631342154,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,28,.000437000598,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,29,.000303842544,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,30,.000212402597,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,31,.000149408588,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,32,.000105764483,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,33,.0000755167890,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,34,.0000543081491,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,35,.0000393266737,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,36,.0000286680609,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,37,.0000209981537,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,38,.0000152662254,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,39,.0000109486830,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,40,.00000782816106,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,43,.00000270203239,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,44,.00000186230595,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,45,.00000128034519,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,46,.000000880676408,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,47,.000000607126117,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-10,lattice,48,.000000419948220,reported,Nina Zubrilina,Table 1,https://arxiv.org/html/2610.35830v1#S4.T1
+2026-11-10 19:39:48,general,20,0.006979502,project,Alexey Kravatskiy,dim20,e4564b68d550ce0dd48cb27de831f3a47ca7e15a:RESULTS.json
+2026-11-10 19:39:48,general,48,4.13385739314e-7,project,Alexey Kravatskiy,dim48,e4564b68d550ce0dd48cb27de831f3a47ca7e15a:RESULTS.json
+2026-11-10 20:39:22,general,19,0.009618351,project,Alexey Kravatskiy,dim19,3bdea5e04862b8e63030ac15f1b9d6d477081e38:RESULTS.json
+2026-11-10 20:43:53,general,21,0.005149554,project,Alexey Kravatskiy,dim21,46e6220f5e7b04159c46bbc097202c2684ce8309:RESULTS.json
+2026-11-10 20:51:40,general,4,0.635766243,project,Alexey Kravatskiy,dim4,7f9fe6afb952c162b76fd17dae737330b6fcb640:RESULTS.json
+2026-11-10 21:05:38,general,5,0.511534153,project,Alexey Kravatskiy,dim5,4aa8eb5f4e15ae3ad9e3ab59f8abaffef5dcacd2:RESULTS.json
+2026-11-10 21:09:23,general,4,0.634526023,project,Alexey Kravatskiy,dim4/refinement_p4,e3a46b2809fb389081ac7e1fe4548676c945c90d:RESULTS.json
+2026-11-10 21:13:43,general,5,0.510584101,project,Alexey Kravatskiy,dim5/refinement_pd2,2956f3c45dbbccdbbf9f621af22c14ca41edf84b:RESULTS.json
+2026-11-10 21:44:13,general,4,0.633430327,project,Alexey Kravatskiy,dim4/refinement_p6,85e395353a937369e5cff6400f66337967812270:RESULTS.json
+2026-11-10 21:44:13,general,5,0.510522525,project,Alexey Kravatskiy,dim5/refinement_p4,85e395353a937369e5cff6400f66337967812270:RESULTS.json
+2026-11-11 01:23:23,general,4,0.633428734445,project,Alexey Kravatskiy,origin_slack,34355eb703974ba9795846c6d67daf28af2cee73:RESULTS.json
+2026-11-11 01:23:23,general,5,0.510501094478,project,Alexey Kravatskiy,origin_slack,34355eb703974ba9795846c6d67daf28af2cee73:RESULTS.json
+2026-11-11 01:23:23,general,19,0.009618343139,project,Alexey Kravatskiy,origin_slack,34355eb703974ba9795846c6d67daf28af2cee73:RESULTS.json
+2026-11-11 01:23:23,general,20,0.006979497272,project,Alexey Kravatskiy,origin_slack,34355eb703974ba9795846c6d67daf28af2cee73:RESULTS.json
+2026-11-11 01:23:23,general,21,0.005149549312,project,Alexey Kravatskiy,origin_slack,34355eb703974ba9795846c6d67daf28af2cee73:RESULTS.json
+2026-11-11 02:45:02,general,18,0.013408931,project,Alexey Kravatskiy,dim18,43333b924d0d9be7eefee5e4b4f0523702e0b3aa:RESULTS.json
+2026-11-11 10:02:51,general,17,0.018335552,project,Alexey Kravatskiy,dim17,f8098124c0d14880e853aa3f36696b87eb1b4ef3:RESULTS.json
+2026-11-11 10:02:51,general,18,0.013284728,project,Alexey Kravatskiy,dim18/refinement_cyclic,f8098124c0d14880e853aa3f36696b87eb1b4ef3:RESULTS.json
+2026-11-11 11:17:23,general,19,0.009557491,project,Alexey Kravatskiy,dim19/refinement_cyclic,5c125f9c5dc4cf2149b32c08853a4c38e505897e:RESULTS.json
+2026-11-11 11:17:23,general,20,0.006977702,project,Alexey Kravatskiy,dim20/refinement_cyclic,5c125f9c5dc4cf2149b32c08853a4c38e505897e:RESULTS.json
+2026-11-11 11:38:32,general,17,0.018204096,project,Alexey Kravatskiy,dim17/refinement_repaired,01517691a12594e07e64d92d6068be97cf54acce:RESULTS.json
+2026-11-11 11:38:32,general,18,0.013224473,project,Alexey Kravatskiy,cyclic_origin_slack,01517691a12594e07e64d92d6068be97cf54acce:RESULTS.json
+2026-11-11 11:38:32,general,19,0.009521000,project,Alexey Kravatskiy,cyclic_origin_slack,01517691a12594e07e64d92d6068be97cf54acce:RESULTS.json
+2026-11-11 11:38:32,general,20,0.006936042,project,Alexey Kravatskiy,cyclic_origin_slack,01517691a12594e07e64d92d6068be97cf54acce:RESULTS.json
+2026-11-11 14:01:56,general,6,0.410189987,project,Alexey Kravatskiy,dim6,da01621f0d089a570e2b9ad60b81bae743c38bc6:RESULTS.json
+2026-11-11 14:01:56,general,45,0.000001311423575,project,Alexey Kravatskiy,dim45,da01621f0d089a570e2b9ad60b81bae743c38bc6:RESULTS.json
+2026-11-11 14:01:56,general,46,0.000000914882847,project,Alexey Kravatskiy,dim46,da01621f0d089a570e2b9ad60b81bae743c38bc6:RESULTS.json
+2026-11-11 14:01:56,general,47,0.000000616879891,project,Alexey Kravatskiy,dim47,da01621f0d089a570e2b9ad60b81bae743c38bc6:RESULTS.json
+2026-11-11 15:00:04,general,6,0.409135399,project,Alexey Kravatskiy,dim6/refinement_mixture99,a20f6d4eea1d7673577c111e60b45e0ffa3f8a14:RESULTS.json
+2026-11-11 15:32:21,general,5,0.510129239,project,Alexey Kravatskiy,dim5/refinement_guarded,2d74a6ef6b5248ee6c27e96ace972d49b819d0d8:RESULTS.json
+2026-11-11 15:32:21,general,6,0.409128533,project,Alexey Kravatskiy,dim6/refinement_patch5,2d74a6ef6b5248ee6c27e96ace972d49b819d0d8:RESULTS.json
+2026-11-11 15:32:21,general,7,0.320584772,project,Alexey Kravatskiy,dim7,2d74a6ef6b5248ee6c27e96ace972d49b819d0d8:RESULTS.json
+2026-11-11 15:32:21,general,44,0.000001842868599,project,Alexey Kravatskiy,dim44,2d74a6ef6b5248ee6c27e96ace972d49b819d0d8:RESULTS.json
+2026-11-11 16:35:46,general,5,0.509953498,project,Alexey Kravatskiy,dim5/refinement_spherical_lens,9bf99dc74a0089916bf7b33b0ad47c81e2129003:RESULTS.json
+2026-11-11 17:58:58,general,41,0.000005243057366,project,Alexey Kravatskiy,dim41,52fa554550baeda541745ba1cc1ee46d96755858:RESULTS.json
+2026-11-11 17:58:58,general,42,0.000003677844262,project,Alexey Kravatskiy,dim42,52fa554550baeda541745ba1cc1ee46d96755858:RESULTS.json
+2026-11-11 17:58:58,general,43,0.000002629078004,project,Alexey Kravatskiy,dim43,52fa554550baeda541745ba1cc1ee46d96755858:RESULTS.json
+2026-11-11 19:01:56,general,25,0.001375214329,project,Alexey Kravatskiy,dim25,c263c8569df5cae14097e52e9d519f02ee6d0288:RESULTS.json
+2026-11-11 19:01:56,general,28,0.0004827696028,project,Alexey Kravatskiy,dim28,c263c8569df5cae14097e52e9d519f02ee6d0288:RESULTS.json
+2026-11-11 19:01:56,general,32,0.0001249158969,project,Alexey Kravatskiy,dim32,c263c8569df5cae14097e52e9d519f02ee6d0288:RESULTS.json
+2026-11-11 19:01:56,general,34,0.00006394047941,project,Alexey Kravatskiy,dim34,c263c8569df5cae14097e52e9d519f02ee6d0288:RESULTS.json
+2026-11-11 19:01:56,general,36,0.00003121945691,project,Alexey Kravatskiy,dim36,c263c8569df5cae14097e52e9d519f02ee6d0288:RESULTS.json
+2026-11-11 19:01:56,general,38,0.00001511771069,project,Alexey Kravatskiy,dim38,c263c8569df5cae14097e52e9d519f02ee6d0288:RESULTS.json
+2026-11-11 19:01:56,general,39,0.00001064953048,project,Alexey Kravatskiy,dim39,c263c8569df5cae14097e52e9d519f02ee6d0288:RESULTS.json
+2026-11-11 19:01:56,general,40,0.000007516663425,project,Alexey Kravatskiy,dim40,c263c8569df5cae14097e52e9d519f02ee6d0288:RESULTS.json
+2026-11-11 19:27:35,general,22,0.003653383161,project,Alexey Kravatskiy,dim22,d19687742d10f0e5c458e351ec624eed8beffe2b:RESULTS.json
+2026-11-11 19:27:35,general,23,0.002642540089,project,Alexey Kravatskiy,dim23,d19687742d10f0e5c458e351ec624eed8beffe2b:RESULTS.json
+2026-11-11 19:27:35,general,26,0.0009746292767,project,Alexey Kravatskiy,dim26,d19687742d10f0e5c458e351ec624eed8beffe2b:RESULTS.json
+2026-11-11 19:27:35,general,27,0.0006864321082,project,Alexey Kravatskiy,dim27,d19687742d10f0e5c458e351ec624eed8beffe2b:RESULTS.json
+2026-11-11 19:41:18,general,29,0.0003420173821,project,Alexey Kravatskiy,dim29,ce35de0111ea1f3d0e2c9ed60f33eacbbab5c028:RESULTS.json
+2026-11-11 19:41:18,general,30,0.0002454113168,project,Alexey Kravatskiy,dim30,ce35de0111ea1f3d0e2c9ed60f33eacbbab5c028:RESULTS.json
+2026-11-11 19:41:18,general,31,0.0001763894399,project,Alexey Kravatskiy,dim31,ce35de0111ea1f3d0e2c9ed60f33eacbbab5c028:RESULTS.json
+2026-11-11 19:41:18,general,33,0.00009009682341,project,Alexey Kravatskiy,dim33,ce35de0111ea1f3d0e2c9ed60f33eacbbab5c028:RESULTS.json
+2026-11-11 19:41:18,general,35,0.00004463661144,project,Alexey Kravatskiy,dim35,ce35de0111ea1f3d0e2c9ed60f33eacbbab5c028:RESULTS.json
+2026-11-11 19:41:18,general,37,0.00002171160843,project,Alexey Kravatskiy,dim37,ce35de0111ea1f3d0e2c9ed60f33eacbbab5c028:RESULTS.json
+2026-11-11 19:54:28,general,21,0.004985977000,project,Alexey Kravatskiy,dim21/refinement_gaussian,51451f7cc72546350d1d5a371223534a2f1651ab:RESULTS.json
+2026-11-11 20:47:05,general,46,0.000000897267583,project,Alexey Kravatskiy,dim46/refinement_angular,4d9b16746a69e2abe7a530b48333f431d3912f93:RESULTS.json
+2026-11-11 20:47:05,general,47,0.0000006117584752,project,Alexey Kravatskiy,dim47/refinement_angular,4d9b16746a69e2abe7a530b48333f431d3912f93:RESULTS.json
+2026-11-11 20:54:59,general,46,0.0000008868492132,project,Alexey Kravatskiy,dim46/refinement_joint,979af4440e269d560b2e6c600aafdd1b177158db:RESULTS.json
+2026-11-11 20:54:59,general,47,0.0000006010083731,project,Alexey Kravatskiy,dim47/refinement_joint,979af4440e269d560b2e6c600aafdd1b177158db:RESULTS.json
+2026-11-11 21:29:29,general,46,0.0000008803541044,project,Alexey Kravatskiy,dim46/refinement_degree47,3f0ab3f6f48f38fa3f4786f796d7c62be5ca07f0:RESULTS.json
+2026-11-11 21:29:29,general,47,0.0000005998306274,project,Alexey Kravatskiy,dim47/refinement_degree47,3f0ab3f6f48f38fa3f4786f796d7c62be5ca07f0:RESULTS.json
+2026-11-11 21:36:23,general,46,0.0000008777229084,project,Alexey Kravatskiy,dim46/refinement_extended_pair,dced16f5d2f52c512bbc0bf840d5ed53628a9135:RESULTS.json
+2026-11-11 21:47:21,general,15,0.033671603,project,Alexey Kravatskiy,dim15,c8afc19f517756066c38fa3d19a064d6f392725c:RESULTS.json
+2026-11-11 22:11:18,general,11,0.106638997,project,Alexey Kravatskiy,dim11,0643818168f138d046860f4d7be7cfbf14ecb799:RESULTS.json
+2026-11-11 22:11:18,general,12,0.079503107,project,Alexey Kravatskiy,dim12,0643818168f138d046860f4d7be7cfbf14ecb799:RESULTS.json
+2026-11-11 22:11:18,general,13,0.059905026,project,Alexey Kravatskiy,dim13,0643818168f138d046860f4d7be7cfbf14ecb799:RESULTS.json
+2026-11-11 22:11:18,general,14,0.045003383,project,Alexey Kravatskiy,dim14,0643818168f138d046860f4d7be7cfbf14ecb799:RESULTS.json
+2026-11-12 01:01:50,general,16,0.024920988,project,Alexey Kravatskiy,dim16,043b11949c629d2fe977db14f29ce174653c4068:RESULTS.json
+2026-11-12 09:59:10,general,10,0.143330282,project,Alexey Kravatskiy,dim10,dbac499d63a3ba5c0800e2393ca645e01ae7b997:RESULTS.json
+2026-11-12 09:59:10,general,16,0.024920883,project,Alexey Kravatskiy,dim16_reconstruction_minB,dbac499d63a3ba5c0800e2393ca645e01ae7b997:RESULTS.json
+2026-11-12 11:23:10,general,16,0.024900975,project,Alexey Kravatskiy,dim16/widened_reconstruction,d5f0c94e488f7fb718d3ae21b888af34b5b6185e:RESULTS.json
+2026-11-12 11:27:29,general,9,0.190941549,project,Alexey Kravatskiy,dim9,f62ece31d3e899196049d1f839dbac955237abb7:RESULTS.json
+2026-11-12 11:41:11,general,9,0.190926892,project,Alexey Kravatskiy,dim9,91600503b04b879a1da206144032562446fd6f08:RESULTS.json
+2026-11-14 16:39:55,general,45,0.000001287489137,project,Alexey Kravatskiy,dim45/refinement_radial20261114,91634cc96ece5d03a76297edb11e47dc7ed03a9d:RESULTS.json
+2026-11-14 16:39:55,general,46,0.0000008756454737,project,Alexey Kravatskiy,dim46/refinement_radial20261114,91634cc96ece5d03a76297edb11e47dc7ed03a9d:RESULTS.json
+2026-11-14 16:39:55,general,47,0.0000005972403006,project,Alexey Kravatskiy,dim47/refinement_radial20261114,91634cc96ece5d03a76297edb11e47dc7ed03a9d:RESULTS.json
+2026-11-15,general,4,.629521681653,reported,Kevin Li,Voronoi bound,https://github.com/Felpix-Studios/sphere-packing/tree/bb97550ba47ad92bacfee567843888be16895a23
+2026-11-15 00:15:16,general,22,0.0036110963151,project,Alexey Kravatskiy,dim22/refinement_profile20261114,187124532a7e1e33d157e59906b2b9eb83e053df:RESULTS.json
+2026-11-15 00:15:16,general,25,0.0013610778702,project,Alexey Kravatskiy,dim25/refinement_profile20261114,187124532a7e1e33d157e59906b2b9eb83e053df:RESULTS.json
+2026-11-15 00:15:16,general,32,0.00012275970214,project,Alexey Kravatskiy,dim32/refinement_profile20261114,187124532a7e1e33d157e59906b2b9eb83e053df:RESULTS.json
+2026-11-15 00:15:16,general,35,0.000043910920037,project,Alexey Kravatskiy,dim35/refinement_profile20261114,187124532a7e1e33d157e59906b2b9eb83e053df:RESULTS.json
+2026-11-15 00:15:16,general,36,0.000030494904754,project,Alexey Kravatskiy,dim36/refinement_profile20261114,187124532a7e1e33d157e59906b2b9eb83e053df:RESULTS.json
+2026-11-15 00:15:16,general,37,0.000020942659247,project,Alexey Kravatskiy,dim37/refinement_profile20261114,187124532a7e1e33d157e59906b2b9eb83e053df:RESULTS.json
+2026-11-15 00:15:16,general,38,0.000014518201854,project,Alexey Kravatskiy,dim38/refinement_profile20261114,187124532a7e1e33d157e59906b2b9eb83e053df:RESULTS.json
+2026-11-15 00:15:16,general,39,0.000010220070761,project,Alexey Kravatskiy,dim39/refinement_profile20261114,187124532a7e1e33d157e59906b2b9eb83e053df:RESULTS.json
+2026-11-15 00:15:16,general,40,0.0000073056578108,project,Alexey Kravatskiy,dim40/refinement_profile20261114,187124532a7e1e33d157e59906b2b9eb83e053df:RESULTS.json
+2026-11-15 00:15:16,general,41,0.0000051253080589,project,Alexey Kravatskiy,dim41/refinement_profile20261114,187124532a7e1e33d157e59906b2b9eb83e053df:RESULTS.json
+2026-11-15 00:15:16,general,42,0.0000036195942903,project,Alexey Kravatskiy,dim42/refinement_profile20261114,187124532a7e1e33d157e59906b2b9eb83e053df:RESULTS.json
+2026-11-15 00:15:16,general,43,0.0000026096189902,project,Alexey Kravatskiy,dim43/refinement_profile20261114,187124532a7e1e33d157e59906b2b9eb83e053df:RESULTS.json
+2026-11-15 00:15:16,general,44,0.0000018326064498,project,Alexey Kravatskiy,dim44/refinement_profile20261114,187124532a7e1e33d157e59906b2b9eb83e053df:RESULTS.json
+2026-11-15 00:15:16,general,45,0.0000012656297919,project,Alexey Kravatskiy,dim45/refinement_profile20261114,187124532a7e1e33d157e59906b2b9eb83e053df:RESULTS.json
+2026-11-15 00:15:16,general,46,8.7124499791E-7,project,Alexey Kravatskiy,dim46/refinement_profile20261114,187124532a7e1e33d157e59906b2b9eb83e053df:RESULTS.json
+2026-11-15 00:15:16,general,47,5.9376953797E-7,project,Alexey Kravatskiy,dim47/refinement_profile20261114,187124532a7e1e33d157e59906b2b9eb83e053df:RESULTS.json
+2026-11-15 01:35:53,general,23,0.0026135387307,project,Alexey Kravatskiy,dim23/refinement_combined20261115,d9de615177a2c86296d5082df8c2f564981a2d63:RESULTS.json
+2026-11-15 01:35:53,general,26,0.00096119384303,project,Alexey Kravatskiy,dim26/refinement_combined20261115,d9de615177a2c86296d5082df8c2f564981a2d63:RESULTS.json
+2026-11-15 01:35:53,general,27,0.00067374055912,project,Alexey Kravatskiy,dim27/refinement_combined20261115,d9de615177a2c86296d5082df8c2f564981a2d63:RESULTS.json
+2026-11-15 01:35:53,general,28,0.00047150169673,project,Alexey Kravatskiy,dim28/refinement_combined20261115,d9de615177a2c86296d5082df8c2f564981a2d63:RESULTS.json
+2026-11-15 01:35:53,general,29,0.00033304558168,project,Alexey Kravatskiy,dim29/refinement_combined20261115,d9de615177a2c86296d5082df8c2f564981a2d63:RESULTS.json
+2026-11-15 01:35:53,general,30,0.00023902870636,project,Alexey Kravatskiy,dim30/refinement_combined20261115,d9de615177a2c86296d5082df8c2f564981a2d63:RESULTS.json
+2026-11-15 01:35:53,general,31,0.00017253058506,project,Alexey Kravatskiy,dim31/refinement_combined20261115,d9de615177a2c86296d5082df8c2f564981a2d63:RESULTS.json
+2026-11-15 01:35:53,general,33,0.000089087196692,project,Alexey Kravatskiy,dim33/refinement_combined20261115,d9de615177a2c86296d5082df8c2f564981a2d63:RESULTS.json
+2026-11-15 01:35:53,general,34,0.000063254198663,project,Alexey Kravatskiy,dim34/refinement_combined20261115,d9de615177a2c86296d5082df8c2f564981a2d63:RESULTS.json
+2026-11-15 10:28:17,general,4,0.629520189662,project,Alexey Kravatskiy,dim4/refinement_energy20261115,6e7990802b8e045a78e3f54c99669d5fe9b5c437:RESULTS.json
+2026-11-15 11:57:55,general,17,0.018140145562,project,Alexey Kravatskiy,dim17/refinement_larger20261115,6e6aaef684a42ed9720cd09387486f84bc6070eb:RESULTS.json
+2026-11-15 11:57:55,general,18,0.013077495192,project,Alexey Kravatskiy,dim18/refinement_larger20261115,6e6aaef684a42ed9720cd09387486f84bc6070eb:RESULTS.json
+2026-11-15 11:57:55,general,19,0.0093653907401,project,Alexey Kravatskiy,dim19/refinement_larger20261115,6e6aaef684a42ed9720cd09387486f84bc6070eb:RESULTS.json
+2026-11-15 11:57:55,general,20,0.0067425778508,project,Alexey Kravatskiy,dim20/refinement_larger20261115,6e6aaef684a42ed9720cd09387486f84bc6070eb:RESULTS.json
+2026-11-15 11:57:55,general,21,0.0049104292815,project,Alexey Kravatskiy,dim21/refinement_larger20261115,6e6aaef684a42ed9720cd09387486f84bc6070eb:RESULTS.json
+2026-11-15 11:57:55,general,48,4.0843570355E-7,project,Alexey Kravatskiy,dim48/refinement_larger20261115,6e6aaef684a42ed9720cd09387486f84bc6070eb:RESULTS.json
+2026-11-16 14:37:34,lattice,14,0.034712755778,project,Alexey Kravatskiy,lattice/dim14,906c60499868d6e85fcd172262e9aefc91b61164:LATTICE_RESULTS.json
+2026-11-16 14:37:34,lattice,15,0.025511135431,project,Alexey Kravatskiy,lattice/dim15,906c60499868d6e85fcd172262e9aefc91b61164:LATTICE_RESULTS.json
+2026-11-16 14:37:34,lattice,16,0.018655117428,project,Alexey Kravatskiy,lattice/dim16,906c60499868d6e85fcd172262e9aefc91b61164:LATTICE_RESULTS.json
+2026-11-16 14:37:34,lattice,18,0.010343803448,project,Alexey Kravatskiy,lattice/dim18,906c60499868d6e85fcd172262e9aefc91b61164:LATTICE_RESULTS.json
+2026-11-16 14:58:24,lattice,17,0.013832417384,project,Alexey Kravatskiy,lattice/dim17,e15ce914d5f5ece25c5fe990c437314351dcfc74:LATTICE_RESULTS.json
+2026-11-16 14:58:24,lattice,19,0.007808430327,project,Alexey Kravatskiy,lattice/dim19,e15ce914d5f5ece25c5fe990c437314351dcfc74:LATTICE_RESULTS.json
+2026-11-16 15:07:47,lattice,26,0.000907209997,project,Alexey Kravatskiy,lattice/dim26,6e665adbeb4fe107ca3c9961a76742248b910eae:LATTICE_RESULTS.json
+2026-11-16 15:07:47,lattice,32,0.000104134823,project,Alexey Kravatskiy,lattice/dim32,6e665adbeb4fe107ca3c9961a76742248b910eae:LATTICE_RESULTS.json
+2026-11-16 15:21:37,lattice,25,0.001325232433,project,Alexey Kravatskiy,lattice/dim25,d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9:LATTICE_RESULTS.json
+2026-11-16 15:21:37,lattice,27,0.000622938953,project,Alexey Kravatskiy,lattice/dim27,d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9:LATTICE_RESULTS.json
+2026-11-16 15:21:37,lattice,28,0.000429639101,project,Alexey Kravatskiy,lattice/dim28,d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9:LATTICE_RESULTS.json
+2026-11-16 15:21:37,lattice,29,0.000298025039,project,Alexey Kravatskiy,lattice/dim29,d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9:LATTICE_RESULTS.json
+2026-11-16 15:21:37,lattice,30,0.000207932946,project,Alexey Kravatskiy,lattice/dim30,d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9:LATTICE_RESULTS.json
+2026-11-16 15:21:37,lattice,31,0.000146087217,project,Alexey Kravatskiy,lattice/dim31,d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9:LATTICE_RESULTS.json
+2026-11-16 15:21:37,lattice,33,0.000073827123,project,Alexey Kravatskiy,lattice/dim33,d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9:LATTICE_RESULTS.json
+2026-11-16 15:21:37,lattice,34,0.000053148401,project,Alexey Kravatskiy,lattice/dim34,d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9:LATTICE_RESULTS.json
+2026-11-16 15:21:37,lattice,35,0.000038509364,project,Alexey Kravatskiy,lattice/dim35,d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9:LATTICE_RESULTS.json
+2026-11-16 15:21:37,lattice,36,0.000028235617,project,Alexey Kravatskiy,lattice/dim36,d22fe6e111ba290b9690ffed1fc64dc43f7c2ef9:LATTICE_RESULTS.json
+2026-11-16 15:31:26,lattice,20,0.005954630716,project,Alexey Kravatskiy,lattice/dim20,969122e5d0ff49bfcca48b9b137b29a26885dafc:LATTICE_RESULTS.json
+2026-11-16 15:31:26,lattice,21,0.004557959175,project,Alexey Kravatskiy,lattice/dim21,969122e5d0ff49bfcca48b9b137b29a26885dafc:LATTICE_RESULTS.json
+2026-11-16 15:31:26,lattice,22,0.003482932334,project,Alexey Kravatskiy,lattice/dim22,969122e5d0ff49bfcca48b9b137b29a26885dafc:LATTICE_RESULTS.json
+2026-11-16 15:31:26,lattice,32,0.000102834508,project,Alexey Kravatskiy,lattice/dim32_multiwindow,969122e5d0ff49bfcca48b9b137b29a26885dafc:LATTICE_RESULTS.json
+2026-11-16 15:53:29,lattice,32,0.000101511777,project,Alexey Kravatskiy,lattice/dim32_threewindow,2ab1e27eb262f518df9304c8f79a9359e96c29d0:LATTICE_RESULTS.json
+2026-11-16 15:53:29,lattice,35,0.000037664745,project,Alexey Kravatskiy,lattice/dim35_threewindow,2ab1e27eb262f518df9304c8f79a9359e96c29d0:LATTICE_RESULTS.json
+2026-11-16 15:53:29,lattice,36,0.000027428605,project,Alexey Kravatskiy,lattice/dim36_threewindow,2ab1e27eb262f518df9304c8f79a9359e96c29d0:LATTICE_RESULTS.json
+2026-11-16 16:04:58,lattice,37,0.000020580470,project,Alexey Kravatskiy,lattice/dim37,eb8492c4515e7abfcdecb7448b3ae43a9d1dbe93:LATTICE_RESULTS.json
+2026-11-16 16:18:27,lattice,45,0.000001263630,project,Alexey Kravatskiy,lattice/dim45,800da5d7ae36f4d3bb4df85b4a3b8cde7213cc85:LATTICE_RESULTS.json
+2026-11-16 16:18:27,lattice,46,0.000000868002,project,Alexey Kravatskiy,lattice/dim46,800da5d7ae36f4d3bb4df85b4a3b8cde7213cc85:LATTICE_RESULTS.json
+2026-11-16 16:18:27,lattice,47,0.000000591010,project,Alexey Kravatskiy,lattice/dim47,800da5d7ae36f4d3bb4df85b4a3b8cde7213cc85:LATTICE_RESULTS.json
+2026-11-16 16:18:27,lattice,48,0.000000408175,project,Alexey Kravatskiy,lattice/dim48,800da5d7ae36f4d3bb4df85b4a3b8cde7213cc85:LATTICE_RESULTS.json
+2026-11-16 17:26:50,lattice,23,0.002608401581,project,Alexey Kravatskiy,lattice/dim23,107d86d8d1c5c4e029ef10845b22519738592620:LATTICE_RESULTS.json
+2026-11-16 20:05:28,lattice,38,0.000013234279694,project,Alexey Kravatskiy,lattice/dim38,4ebab628a90d5b474a709e9a0f014216040ebfe5:LATTICE_RESULTS.json
+2026-11-16 20:12:52,lattice,39,0.000009086501484,project,Alexey Kravatskiy,lattice/dim39,c6f6ea00ae142908066d7d71b370673bda2fe061:LATTICE_RESULTS.json
+2026-11-16 20:12:52,lattice,40,0.000006887626280,project,Alexey Kravatskiy,lattice/dim40,c6f6ea00ae142908066d7d71b370673bda2fe061:LATTICE_RESULTS.json
+2026-11-16 20:56:30,lattice,38,0.000013058679142,project,Alexey Kravatskiy,lattice/dim38_tight,701f0ca1f0bcc877e6d903d65909ca443c049c81:LATTICE_RESULTS.json
+2026-11-16 20:56:30,lattice,39,0.000009068287259,project,Alexey Kravatskiy,lattice/dim39_tight,701f0ca1f0bcc877e6d903d65909ca443c049c81:LATTICE_RESULTS.json
+2026-11-16 20:56:30,lattice,40,0.000006869691783,project,Alexey Kravatskiy,lattice/dim40_tight,701f0ca1f0bcc877e6d903d65909ca443c049c81:LATTICE_RESULTS.json
+2026-11-16 20:56:30,lattice,41,0.000004531256243,project,Alexey Kravatskiy,lattice/dim41,701f0ca1f0bcc877e6d903d65909ca443c049c81:LATTICE_RESULTS.json
+2026-11-16 20:56:30,lattice,42,0.000003571509824,project,Alexey Kravatskiy,lattice/dim42,701f0ca1f0bcc877e6d903d65909ca443c049c81:LATTICE_RESULTS.json
+2026-11-16 20:56:30,lattice,43,0.000002566728865,project,Alexey Kravatskiy,lattice/dim43,701f0ca1f0bcc877e6d903d65909ca443c049c81:LATTICE_RESULTS.json
+2026-11-16 20:56:30,lattice,44,0.000001783944991,project,Alexey Kravatskiy,lattice/dim44,701f0ca1f0bcc877e6d903d65909ca443c049c81:LATTICE_RESULTS.json
+2026-11-16 21:02:16,lattice,42,0.000003536520866,project,Alexey Kravatskiy,lattice/dim42_own,5172e39aa146a60fecc8a0d3b1bd5f6a5a76625f:LATTICE_RESULTS.json
+2026-11-16 21:52:13,lattice,48,0.000000358368032,project,Alexey Kravatskiy,lattice/dim48_cyclic,146c9cedb5a24ecbad7fd9060ef52704e3d8b682:LATTICE_RESULTS.json
+2026-11-16 21:57:59,lattice,45,0.000001185930816,project,Alexey Kravatskiy,lattice/dim45_cyclic,a8b6885bc802b9311a06e8a7723ea40e7135bd4c:LATTICE_RESULTS.json
+2026-11-16 21:57:59,lattice,46,0.000000788007416,project,Alexey Kravatskiy,lattice/dim46_cyclic,a8b6885bc802b9311a06e8a7723ea40e7135bd4c:LATTICE_RESULTS.json
+2026-11-16 21:57:59,lattice,47,0.000000527909479,project,Alexey Kravatskiy,lattice/dim47_cyclic,a8b6885bc802b9311a06e8a7723ea40e7135bd4c:LATTICE_RESULTS.json
+2026-11-16 22:31:00,lattice,37,0.000018573668945,project,Alexey Kravatskiy,lattice/dim37_cyclic_strong,20b638f5d5b0bf00a2a4ce8d70c4e062517a502e:LATTICE_RESULTS.json
+2026-11-16 22:31:00,lattice,48,0.000000354687644,project,Alexey Kravatskiy,lattice/dim48_cyclic_strong,20b638f5d5b0bf00a2a4ce8d70c4e062517a502e:LATTICE_RESULTS.json
+2026-11-17 09:55:02,lattice,36,0.000027402464246,project,Alexey Kravatskiy,lattice/rank_two_20261117,2316dea3859d7161de5715ed723226a98494726c:LATTICE_RESULTS.json
+2026-11-17 09:55:02,lattice,37,0.000018560390957,project,Alexey Kravatskiy,lattice/rank_two_20261117,2316dea3859d7161de5715ed723226a98494726c:LATTICE_RESULTS.json
+2026-11-17 09:55:02,lattice,38,0.00001271981515,project,Alexey Kravatskiy,lattice/rank_two_20261117,2316dea3859d7161de5715ed723226a98494726c:LATTICE_RESULTS.json
+2026-11-17 09:55:02,lattice,39,0.000008763069958,project,Alexey Kravatskiy,lattice/rank_two_20261117,2316dea3859d7161de5715ed723226a98494726c:LATTICE_RESULTS.json
+2026-11-17 09:55:02,lattice,40,0.000006159890437,project,Alexey Kravatskiy,lattice/rank_two_20261117,2316dea3859d7161de5715ed723226a98494726c:LATTICE_RESULTS.json
+2026-11-17 09:55:02,lattice,41,0.000004493661175,project,Alexey Kravatskiy,lattice/rank_two_20261117,2316dea3859d7161de5715ed723226a98494726c:LATTICE_RESULTS.json
+2026-11-17 09:55:02,lattice,42,0.000003521717941,project,Alexey Kravatskiy,lattice/rank_two_20261117,2316dea3859d7161de5715ed723226a98494726c:LATTICE_RESULTS.json
+2026-11-17 09:55:02,lattice,43,0.000002554917283,project,Alexey Kravatskiy,lattice/rank_two_20261117,2316dea3859d7161de5715ed723226a98494726c:LATTICE_RESULTS.json
+2026-11-17 09:55:02,lattice,44,0.000001779651377,project,Alexey Kravatskiy,lattice/rank_two_20261117,2316dea3859d7161de5715ed723226a98494726c:LATTICE_RESULTS.json
+2026-11-17 09:55:02,lattice,45,0.000001180784470,project,Alexey Kravatskiy,lattice/rank_two_20261117,2316dea3859d7161de5715ed723226a98494726c:LATTICE_RESULTS.json
+2026-11-17 09:55:02,lattice,46,0.0000007858622654,project,Alexey Kravatskiy,lattice/rank_two_20261117,2316dea3859d7161de5715ed723226a98494726c:LATTICE_RESULTS.json
+2026-11-17 14:38:38,lattice,47,0.0000005186745468,project,Alexey Kravatskiy,lattice/rank_two_20261117,bdc9f8f682ffd167cfbd24322597508ef74e32d9:LATTICE_RESULTS.json
+2026-11-17 14:38:38,lattice,48,0.0000003499004606,project,Alexey Kravatskiy,lattice/rank_two_20261117,bdc9f8f682ffd167cfbd24322597508ef74e32d9:LATTICE_RESULTS.json
+2026-11-17 10:50:31,general,45,1.2613300683e-6,project,Alexey Kravatskiy,general_angular_20261117,af863e2014561e060af7ee2b0eecffc468f4eca3:RESULTS.json
+2026-11-17 10:50:31,general,48,4.0691468600e-7,project,Alexey Kravatskiy,general_angular_20261117,af863e2014561e060af7ee2b0eecffc468f4eca3:RESULTS.json
+2026-11-17 13:12:57,general,49,2.85041752e-7,project,Alexey Kravatskiy,High-dimensional certificate,ea47f9541a3d3189fa6ae57df9e3668a63942c88:NUMERICAL_BENCHMARKS49_96.md
+2026-11-17 13:12:57,general,50,2.04993038e-7,project,Alexey Kravatskiy,High-dimensional certificate,ea47f9541a3d3189fa6ae57df9e3668a63942c88:NUMERICAL_BENCHMARKS49_96.md
+2026-11-17 13:36:12,general,51,1.52983244e-7,project,Alexey Kravatskiy,High-dimensional certificate,6ee2108b9a1eedecd2d2c2c69f10667a224c1fa5:NUMERICAL_BENCHMARKS49_96.md
+2026-11-17 13:36:12,general,52,1.06516626e-7,project,Alexey Kravatskiy,High-dimensional certificate,6ee2108b9a1eedecd2d2c2c69f10667a224c1fa5:NUMERICAL_BENCHMARKS49_96.md
+2026-11-17 13:48:24,general,53,7.40755520e-8,project,Alexey Kravatskiy,High-dimensional certificate,0a0109cf41f85de071ad44e7c6a66cba99161cbd:NUMERICAL_BENCHMARKS49_96.md
+2026-11-17 14:33:42,lattice,46,7.766101459E-7,project,Alexey Kravatskiy,lattice/compact_matrix46_new_20261117,eefc950fefe85cddbf0a7589f9926248a3bd006f:LATTICE_RESULTS.json
+2026-11-17 15:44:50,lattice,44,0.000001776548487,project,Alexey Kravatskiy,lattice/compact_matrix44_45_20261117,a21f4e26d84c60c28d0a296ac7074202f119f03f:LATTICE_RESULTS.json
+2026-11-17 15:44:50,lattice,45,0.0000011735752753,project,Alexey Kravatskiy,lattice/compact_matrix44_45_20261117,a21f4e26d84c60c28d0a296ac7074202f119f03f:LATTICE_RESULTS.json
+2026-11-17 15:48:41,general,50,1.99548924e-7,project,Alexey Kravatskiy,High-dimensional certificate,4d0fa612175ac0502cb744ab02b8e13e4258dfc0:NUMERICAL_BENCHMARKS49_96.md
+2026-11-17 16:09:30,lattice,38,0.000012713806752,project,Alexey Kravatskiy,lattice/collinear38_40_20261117,d2e55b3cd56c553beeb1d635aac5dbfd26b887dd:LATTICE_RESULTS.json
+2026-11-17 16:09:30,lattice,39,0.000008757804412,project,Alexey Kravatskiy,lattice/collinear38_40_20261117,d2e55b3cd56c553beeb1d635aac5dbfd26b887dd:LATTICE_RESULTS.json
+2026-11-17 16:09:30,lattice,40,0.000006157949542,project,Alexey Kravatskiy,lattice/collinear38_40_20261117,d2e55b3cd56c553beeb1d635aac5dbfd26b887dd:LATTICE_RESULTS.json
+2026-11-17 17:21:07,lattice,45,1.1728551765e-6,project,Alexey Kravatskiy,lattice/compact_power6_45_48_20261117,e52d0af923eff3e6ae21eb1aad620b75a5e8af26:LATTICE_RESULTS.json
+2026-11-17 17:21:07,lattice,46,7.721596228e-7,project,Alexey Kravatskiy,lattice/compact_power6_45_48_20261117,e52d0af923eff3e6ae21eb1aad620b75a5e8af26:LATTICE_RESULTS.json
+2026-11-17 17:21:07,lattice,47,5.130033534e-7,project,Alexey Kravatskiy,lattice/compact_power6_45_48_20261117,e52d0af923eff3e6ae21eb1aad620b75a5e8af26:LATTICE_RESULTS.json
+2026-11-17 17:21:07,lattice,48,3.4559190288e-7,project,Alexey Kravatskiy,lattice/compact_power6_45_48_20261117,e52d0af923eff3e6ae21eb1aad620b75a5e8af26:LATTICE_RESULTS.json
+2026-11-17 17:58:12,general,52,9.7440293e-8,project,Alexey Kravatskiy,High-dimensional certificate,79e197b2c0fbd68490271cc134986a0da98f082b:NUMERICAL_BENCHMARKS49_96.md
+2026-11-17 18:28:03,general,51,1.39812853e-7,project,Alexey Kravatskiy,High-dimensional certificate,a62f2c891071b2c1ff7fb988414f5a3e6afaa49c:NUMERICAL_BENCHMARKS49_96.md
+2026-11-17 18:38:12,general,53,6.8841195e-8,project,Alexey Kravatskiy,High-dimensional certificate,87ee8e70b9f66a999b4aa7eb50130b6fbd8ae55e:NUMERICAL_BENCHMARKS49_96.md
+2026-11-17 18:45:46,general,54,4.8695034e-8,project,Alexey Kravatskiy,High-dimensional certificate,3a536d18c754a7c52e818670fd7f1a5d14472f42:NUMERICAL_BENCHMARKS49_96.md
+2026-11-17 18:58:01,lattice,43,0.0000025363822051,project,Alexey Kravatskiy,lattice/compact_power6_adapted_20261117,40bacdac39fabc5e827dfe7972adbfdb8054788e:LATTICE_RESULTS.json
+2026-11-17 18:58:01,lattice,44,0.0000017676809433,project,Alexey Kravatskiy,lattice/compact_power6_adapted_20261117,40bacdac39fabc5e827dfe7972adbfdb8054788e:LATTICE_RESULTS.json
+2026-11-17 19:06:24,general,51,1.38612634e-7,project,Alexey Kravatskiy,High-dimensional certificate,6caf1ed66e4b2eafe5246a9cf308f77719be2bb9:NUMERICAL_BENCHMARKS49_96.md
+2026-11-17 20:14:25,lattice,40,0.0000059777359372,project,Alexey Kravatskiy,lattice/compact_power6_40_42_20261117,023a5a2e7cba40ba5ed09d4a49de2893e6f0aa9e:LATTICE_RESULTS.json
+2026-11-17 20:14:25,lattice,41,0.0000043927514316,project,Alexey Kravatskiy,lattice/compact_power6_40_42_20261117,023a5a2e7cba40ba5ed09d4a49de2893e6f0aa9e:LATTICE_RESULTS.json
+2026-11-17 20:14:25,lattice,42,0.000003473037643,project,Alexey Kravatskiy,lattice/compact_power6_40_42_20261117,023a5a2e7cba40ba5ed09d4a49de2893e6f0aa9e:LATTICE_RESULTS.json
+2026-11-17 20:32:59,general,51,1.37781396e-7,project,Alexey Kravatskiy,High-dimensional certificate,fb0b396b62da5c9de068333dc4a153bbff45332a:NUMERICAL_BENCHMARKS49_96.md
+2026-11-17 20:32:59,general,52,9.6610185e-8,project,Alexey Kravatskiy,High-dimensional certificate,fb0b396b62da5c9de068333dc4a153bbff45332a:NUMERICAL_BENCHMARKS49_96.md
+2026-11-17 20:32:59,general,57,1.5718326e-8,project,Alexey Kravatskiy,High-dimensional certificate,fb0b396b62da5c9de068333dc4a153bbff45332a:NUMERICAL_BENCHMARKS49_96.md
+2026-11-17 21:42:20,lattice,37,0.000018268708324,project,Alexey Kravatskiy,lattice/compact_power6_37_39_20261117,803fc28b246f44629835af45b872ff7f3dcddf1c:LATTICE_RESULTS.json
+2026-11-17 21:42:20,lattice,38,0.0000123521549304,project,Alexey Kravatskiy,lattice/compact_power6_37_39_20261117,803fc28b246f44629835af45b872ff7f3dcddf1c:LATTICE_RESULTS.json
+2026-11-17 21:42:20,lattice,39,0.0000084799401622,project,Alexey Kravatskiy,lattice/compact_power6_37_39_20261117,803fc28b246f44629835af45b872ff7f3dcddf1c:LATTICE_RESULTS.json
+2026-11-17 21:46:43,general,58,1.073633e-8,project,Alexey Kravatskiy,High-dimensional certificate,34f59648d034e92a52768c95af96221a8f589ac9:NUMERICAL_BENCHMARKS49_96.md
+2026-11-17 23:32:31,lattice,36,0.00002727705,project,Alexey Kravatskiy,lattice/compact_restriction36_20261117,2a44384c27f5b50d8385e0c38305b36c8bd29e8a:LATTICE_RESULTS.json
+2026-11-18 00:40:33,general,51,1.37012082e-7,project,Alexey Kravatskiy,High-dimensional certificate,1b95e843f074417369fe054a00c3a4dc007db098:NUMERICAL_BENCHMARKS49_96.md
+2026-11-18 19:01:32,general,17,0.018035045894,project,Alexey Kravatskiy,dim17/refinement_broad20261118,9a9851887da20ca75825342bfb09e8ab031f4153:RESULTS.json
+2026-11-18 19:01:32,general,18,0.012944843717,project,Alexey Kravatskiy,dim18/refinement_broad20261118,9a9851887da20ca75825342bfb09e8ab031f4153:RESULTS.json
+2026-11-18 19:01:32,general,19,0.0092288097048,project,Alexey Kravatskiy,dim19/refinement_broad20261118,9a9851887da20ca75825342bfb09e8ab031f4153:RESULTS.json
+2026-11-18 19:01:32,general,20,0.0066415952331,project,Alexey Kravatskiy,dim20/refinement_broad20261118,9a9851887da20ca75825342bfb09e8ab031f4153:RESULTS.json
+2026-11-18 19:01:32,general,21,0.0048577138817,project,Alexey Kravatskiy,dim21/refinement_broad20261118,9a9851887da20ca75825342bfb09e8ab031f4153:RESULTS.json
+2026-11-18 19:01:32,general,22,0.0035915037512,project,Alexey Kravatskiy,dim22/refinement_broad20261118,9a9851887da20ca75825342bfb09e8ab031f4153:RESULTS.json
+2026-11-18 19:01:32,general,23,0.0026052022978,project,Alexey Kravatskiy,dim23/refinement_broad20261118,9a9851887da20ca75825342bfb09e8ab031f4153:RESULTS.json
+2026-11-22,lattice,14,169984398087502876851/5000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,15,1006556630612739000177/40000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,16,75107213411597376064562155125497778319881867695845087664195846836675190855154047387690906327301464213168904398684782726670246837230442060845147323065034646429705581287445904898270060531960242126426984546622541983577760407494570898850654989174655163/4358733036389683872551124128862066455276633303726259213300918421150693508632449959548125844472372985464147110707288147335245185725996067777473830169640286056109654257003839008940430687554917017452910866747690582016000000000000000000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,17,2725247678620912140311/200000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,18,1276226174580710577047/125000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,19,76312827957449064955623/10000000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,20,181652332700022964217/31250000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,21,4409193414859492185613/1000000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,22,3330067294110580827843/1000000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,23,22968774562790877353124593519630912902436267/9090909090916991603246905395844000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,25,12865580466895762001978425190229579147732443000143703/10000000000000000000000000000000000000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,26,2172775734534251719448857730546790102411011874588221/2500000000000000000000000000000000000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,27,90717801174146231556663169725557586369435102875221/156250000000000000000000000000000000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,28,489812757259085540259001389373394505476336014065689/1250000000000000000000000000000000000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,29,2718578529994260506715005871754635683019658915414971/10000000000000000000000000000000000000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,30,1891460625267456118098855870014067172642808631408177/10000000000000000000000000000000000000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,31,1354296069791112377790981476395495339895409370591189/10000000000000000000000000000000000000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,32,149807656450027/1562500000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,33,367262484367290293/5000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,34,659568817840078801/12500000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,35,749390141373266889/20000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,36,2714588225649163623/100000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,37,182455629730586984141148615676056825798352869641063/10000000000000000000000000000000000000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,38,1234290484423536589/100000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,39,84768372418329309/10000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,40,59759954762954402418298332555135227749626290109161/10000000000000000000000000000000000000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,41,43915395007280125409759224691073144358210723349217/10000000000000000000000000000000000000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,42,69447092217223047750454552741277409612799/19999999999997295398227899867489200000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,43,50719762187950081/20000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,44,17667499405165533284253891472504490468268994546271/10000000000000000000000000000000000000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,45,1465903277743663420447618540466620476304008641999/1250000000000000000000000000000000000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,46,964709280719565426963161310366119187350016693231/1250000000000000000000000000000000000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,47,1281814083299547783202893534508528418647767141523/2500000000000000000000000000000000000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22,lattice,48,269770033143760319347039232282149976717539612884283261057646552534420696329539/781250000000181970763163104337968750000000000000000000000000000000000000000000000000,reported,Nina Zubrilina,Pinned lattice benchmark,https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/comparison.json
+2026-11-22 19:33:04,lattice,14,1062401638125582479852683/31250000000000000000000000,project,Alexey Kravatskiy,New exact replay,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,15,12581954611351038550882523/500000000000000000000000000,project,Alexey Kravatskiy,New exact replay,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,17,27252476770541476719613687717/2000000000000000000000000000000,project,Alexey Kravatskiy,Superlattice follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,18,1020979021930188741773/100000000000000000000000,project,Alexey Kravatskiy,Superlattice follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,20,581287464029041537565371422621/100000000000000000000000000000000,project,Alexey Kravatskiy,Superlattice follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,21,44091934123105448397823027303/10000000000000000000000000000000,project,Alexey Kravatskiy,Superlattice follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,22,166503364641141627388422745603/50000000000000000000000000000000,project,Alexey Kravatskiy,Superlattice follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,25,2573113388899980261/2000000000000000000000,project,Alexey Kravatskiy,Angular follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,26,2172506097193294747/2500000000000000000000,project,Alexey Kravatskiy,Angular follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,27,5804875247073615033/10000000000000000000000,project,Alexey Kravatskiy,Angular follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,28,1958994121113100679/5000000000000000000000,project,Alexey Kravatskiy,Angular follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,29,2718573994663781847/10000000000000000000000,project,Alexey Kravatskiy,Angular follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,30,1891457703446318563/10000000000000000000000,project,Alexey Kravatskiy,Angular follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,31,677069904297044953/5000000000000000000000,project,Alexey Kravatskiy,Angular follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,32,239672485770420627/2500000000000000000000,project,Alexey Kravatskiy,Angular follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,33,734453250082503981/10000000000000000000000,project,Alexey Kravatskiy,Angular follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,34,16486992800863483/312500000000000000000,project,Alexey Kravatskiy,Angular follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,35,374650450434542721/10000000000000000000000,project,Alexey Kravatskiy,Angular follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,36,6786469901155145606751/250000000000000000000000000,project,Alexey Kravatskiy,New exact replay,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,37,18240473897953853607/1000000000000000000000000,project,Alexey Kravatskiy,Angular follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,38,123421888282022774971680867539/10000000000000000000000000000000000,project,Alexey Kravatskiy,Reciprocal and angular follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,39,42384152066025109084167008557/5000000000000000000000000000000000,project,Alexey Kravatskiy,Reciprocal and angular follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,40,59759954747923372601959632709135227749626290109161/10000000000000000000000000000000000000000000000000000000,project,Alexey Kravatskiy,Reciprocal and angular follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,41,43915394964222208569669053120073144358210723349217/10000000000000000000000000000000000000000000000000000000,project,Alexey Kravatskiy,Reciprocal and angular follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,42,868088652588940665330910663190331113045719578291674835530557/249999999999966192477848748343615000000000000000000000000000000000,project,Alexey Kravatskiy,Reciprocal and angular follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,43,25359881069348761410666975141/10000000000000000000000000000000000,project,Alexey Kravatskiy,Reciprocal and angular follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,44,176674999351898063208560249890132066932464313427614057453918965693516406537/100000002999996186311658470000000000000000000000000000000000000000000000000000000,project,Alexey Kravatskiy,Reciprocal and angular follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,45,1465903242485814572898083167216620476304008641999/1250000000000000000000000000000000000000000000000000000,project,Alexey Kravatskiy,Reciprocal and angular follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,46,964709264983564139281021335616119187350016693231/1250000000000000000000000000000000000000000000000000000,project,Alexey Kravatskiy,Reciprocal and angular follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,47,1281814070217425283527786710258528418647767141523/2500000000000000000000000000000000000000000000000000000,project,Alexey Kravatskiy,Reciprocal and angular follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:33:04,lattice,48,269770032030439975273674191479375305736513619586602131532380927534420696329539/781250000000181970763163104337968750000000000000000000000000000000000000000000000000,project,Alexey Kravatskiy,Reciprocal and angular follow-up,d25a57dc203f34128d33118fbc6d97c110441342:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:39:01,lattice,19,953910349468033952954517/125000000000000000000000000,project,Alexey Kravatskiy,New exact replay,7a90360529884ecfc131ab8653f3c3cae721f16b:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:39:01,lattice,23,1263282600952376197131043/500000000000000000000000000,project,Alexey Kravatskiy,New exact replay,7a90360529884ecfc131ab8653f3c3cae721f16b:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 19:46:47,lattice,16,3446286468307828932762819/200000000000000000000000000,project,Alexey Kravatskiy,New exact replay,c4cf23f58ff9b1ea4cdd4b5002238703dbf3fe4a:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 20:07:13,lattice,13,1938308187034216599175610249080434948747631558063745548640908654353425672594782295910832620159064548024528104274198225734169503291283355914863139028178533765154468216707826727260336291501670862571618221367843493646317252469861462507861454139725884791865678477987736844909564905880400230419863592337861693298042286213997838482455110871614478882853457934875270043579479737733259854915436071982740880522649258755257958892736334884826260496587707991594429362209538803452313073923291143082478471209178123485969903633301631156731056890410325049114247327832965145433914324781242474899403443098408706728122692334127789083245558006746044679028942165395593062633070379089/46124372350443132346403081960543179259752067041661555473367850514955321808689967168043979282793415293210890860359265014915039526211258099744201980166570923140530037534794692403199877937159069570603966719540044050468234355881963482768706307322454257216367895043444046569744888965612756587358842617596694894717044088524805309543749451787072592022801138090331980380366366940801138761506826864051029641834278308520327716076082420547102513806989900422432878104645651474143106513197396190552194500374696255327340452732091398190900735525265158515695016232893360714854686767455395944676061330475394921184305796923520203831562152184812923140119058302539075609302709305344,project,Alexey Kravatskiy,Perfect determinant and Farey neighbors,8cd04dbe9fea63506a469c2848871fc85ac33650:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 20:19:17,lattice,38,15369432168796963/1250000000000000000000,project,Alexey Kravatskiy,Joint Fourier and plane certificate,c72791791f84898be409597ac988e60f8da78870:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 20:36:14,lattice,36,2714585264881152449406623/100000000000000000000000000000,project,Alexey Kravatskiy,Joint spatial and radial moments,fba3eaa0ae73fa6ad44570d899955fcd3a645a21:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 20:36:14,lattice,37,1818025053030711279/100000000000000000000000,project,Alexey Kravatskiy,Joint Fourier and plane certificate,fba3eaa0ae73fa6ad44570d899955fcd3a645a21:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 20:36:14,lattice,39,211322841788534357/25000000000000000000000,project,Alexey Kravatskiy,Joint Fourier and plane certificate,fba3eaa0ae73fa6ad44570d899955fcd3a645a21:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 20:48:50,lattice,25,643273041871596094944685337/500000000000000000000000000000,project,Alexey Kravatskiy,Poisson counts in short-vector windows,1e31a27062afe6426263d3af4201fe0f85fc86fd:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 20:48:50,lattice,31,135410497501983337616757649/1000000000000000000000000000000,project,Alexey Kravatskiy,Poisson counts in short-vector windows,1e31a27062afe6426263d3af4201fe0f85fc86fd:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 20:48:50,lattice,32,95866360403730692795236277/1000000000000000000000000000000,project,Alexey Kravatskiy,Poisson counts in short-vector windows,1e31a27062afe6426263d3af4201fe0f85fc86fd:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 20:48:50,lattice,37,908821227019451653/50000000000000000000000,project,Alexey Kravatskiy,Joint Fourier and plane certificate,1e31a27062afe6426263d3af4201fe0f85fc86fd:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 20:48:50,lattice,42,173301867749294093/50000000000000000000000,project,Alexey Kravatskiy,Joint Fourier and plane certificate,1e31a27062afe6426263d3af4201fe0f85fc86fd:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-22 20:48:50,lattice,48,34510710122965769/100000000000000000000000,project,Alexey Kravatskiy,Joint Fourier and plane certificate,1e31a27062afe6426263d3af4201fe0f85fc86fd:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-30 01:04:29,general,55,3.63329064e-8,project,Alexey Kravatskiy,High-dimensional certificate,06ca5fea8349d78d88f797548a3914e619c70baa:NUMERICAL_BENCHMARKS49_96.md
+2026-11-30 01:04:29,general,56,2.36711274e-8,project,Alexey Kravatskiy,High-dimensional certificate,06ca5fea8349d78d88f797548a3914e619c70baa:NUMERICAL_BENCHMARKS49_96.md
+2026-11-30 05:05:23,lattice,48,34507530298811410697/100000000000000000000000000,project,Alexey Kravatskiy,Signed weighted-plane Schur and radial moments,d418af7b4561f99e5533bef7c14879f3f7fc2d9b:LATTICE_UPPER_BOUNDS_9_48.json
+2026-11-30,general,4,.6280711452321331,reported,Kevin Li,Truncated Voronoi cells,https://github.com/Felpix-Studios/sphere-packing/tree/9f99d46e7a8e2e9417181bc82629c93f575b9539/preprints
+2026-11-30,general,5,.5044372990232062,reported,Kevin Li,Truncated Voronoi cells,https://github.com/Felpix-Studios/sphere-packing/tree/9f99d46e7a8e2e9417181bc82629c93f575b9539/preprints
+2026-11-30,general,6,.4003405502506179,reported,Kevin Li,Truncated Voronoi cells,https://github.com/Felpix-Studios/sphere-packing/tree/9f99d46e7a8e2e9417181bc82629c93f575b9539/preprints
+2026-11-30,general,7,.3187413919584358,reported,Kevin Li,Truncated Voronoi cells,https://github.com/Felpix-Studios/sphere-packing/tree/9f99d46e7a8e2e9417181bc82629c93f575b9539/preprints
+2026-11-30 17:31:40,general,4,.628067445,project,Alexey Kravatskiy,Exterior volume,463e93409120d502b4d16634cbcd773c7b079c85:research/voronoi_exterior_4_7_20261130/README.md
+2026-11-30 17:31:40,general,5,.5044372990232055,project,Alexey Kravatskiy,Exterior volume,463e93409120d502b4d16634cbcd773c7b079c85:research/voronoi_exterior_4_7_20261130/README.md
+2026-11-30 17:31:40,general,6,.400340550238716,project,Alexey Kravatskiy,Exterior volume,463e93409120d502b4d16634cbcd773c7b079c85:research/voronoi_exterior_4_7_20261130/README.md
+2026-11-30 17:31:40,general,7,.318741391215996,project,Alexey Kravatskiy,Exterior volume,463e93409120d502b4d16634cbcd773c7b079c85:research/voronoi_exterior_4_7_20261130/README.md
+2026-11-30 20:51:09,general,4,.628067239,project,Alexey Kravatskiy,Sign graph,ddea625b1effb9bc918b8182e978d084a724e64b:research/d4-sign-graph-credit-20261130/README.md
+2026-11-30 21:25:41,general,4,.628063960,project,Alexey Kravatskiy,Adaptive cones,931d57317bb089f8f905a41d31cdc54d35a13444:research/d4-adaptive-exterior-20261130/README.md
+2026-11-30 21:52:35,general,4,.628063471,project,Alexey Kravatskiy,Exterior wedges,7ba5ce07b186a913b7ca147ce87f79d5c61ed761:research/d4-full-width-exterior-20261130/README.md
+2026-11-30 22:28:38,general,5,.504437299023126,project,Alexey Kravatskiy,Delaunay hinge,46bd543f0408f61d613f1ddb76ca729c1910b1ad:research/delaunay-hinge-5-7-20261130/README.md
+2026-11-30 22:28:38,general,6,.400340550228628,project,Alexey Kravatskiy,Delaunay hinge,46bd543f0408f61d613f1ddb76ca729c1910b1ad:research/delaunay-hinge-5-7-20261130/README.md
+2026-11-30 22:28:38,general,7,.318741391165762,project,Alexey Kravatskiy,Delaunay hinge,46bd543f0408f61d613f1ddb76ca729c1910b1ad:research/delaunay-hinge-5-7-20261130/README.md
+2026-12-01 20:10:44,lattice,44,4306183601912714469143585761171370497788186007534885411248242055774640250781221392702552279733417604091727358157/2437350604700982862420310623481425472948200847661108395967692795466957297781210917024826740837956406799614439587840000,project,Alexey Kravatskiy,Joint radial and origin refit,3ae325f039b2ad142e89207adfde3fc547ebc71d:LATTICE_UPPER_BOUNDS_9_48.json
+2026-12-02,general,4,.627861660809877,reported,Kevin Li,Full bound,https://github.com/Felpix-Studios/sphere-packing/tree/c575eb63575aa1634cbf98afc3a47627136a9fce/preprints
+2026-12-02 07:33:15,general,6,.400340460063,project,Alexey Kravatskiy,Voronoi flags,96eb06f892727a9d4271f1f301156319c2507f51:research/voronoi_flags_6_7_20261202/README.md
+2026-12-02 07:33:15,general,7,.318634446,project,Alexey Kravatskiy,Voronoi flags,96eb06f892727a9d4271f1f301156319c2507f51:research/voronoi_flags_6_7_20261202/README.md
+2026-12-02 08:00:25,general,4,.627824700,project,Alexey Kravatskiy,Ridge-weighted flags,634c795f6241216534d6af0da18ff0680c4bff8f:research/d4-ridge-weighted-flags-20261202/README.md
+2026-12-02 08:29:11,general,5,.5044372990011,project,Alexey Kravatskiy,Ridge transfer,d4590ad08eb26d8a3bdee4c075510f06f7b0b30c:research/d5-sharp-square-hinge-20261202/README.md
+2026-12-02 18:09:16,general,48,4.0691468564e-7,project,Alexey Kravatskiy,Reciprocal rank,c6ffa509e0764c305d018e80cb9a8a823cdcb689:research/dim48-reciprocal-rank-debit-20261202/README.md
+2026-12-12,general,10,0.14324016750753729,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,11,0.10655615310453395,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,12,0.079338981799903743,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,13,0.059832321740113964,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,14,0.044920990700147184,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,15,0.03366570281594973,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,17,0.017983487021387343,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,18,0.012916004536069451,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,19,0.009204001372399186,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,20,0.006608033199864762,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,21,0.0048269547436143234,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,22,0.0035749080323955644,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,23,0.002590955680626855,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,25,0.0013556056015463784,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,26,0.00095501130600064818,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,27,0.00066922392322419288,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,28,0.00046727334769384223,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,29,0.00033080070520263215,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,30,0.0002375505559620455,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,31,0.00017210433404915676,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,32,0.00012240261849164762,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,33,8.9011136917210458e-05,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,34,6.3176178910404876e-05,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,35,4.3737859362565522e-05,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,36,3.0413299963300233e-05,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,37,2.0887999118893652e-05,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,38,1.4502605201565657e-05,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,39,1.0211376552808777e-05,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,40,7.304083869094317e-06,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,41,5.124813726776019e-06,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,42,3.6171520503231894e-06,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,43,2.6024976073872626e-06,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,44,1.8263411402778424e-06,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,45,1.2602037663717817e-06,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,46,8.7122467624031644e-07,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,47,5.91529137029874e-07,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12,general,48,4.066849937192801e-07,reported,C. Kremer,Replayed endpoints,https://github.com/calistra-labs/calistra-math-proofs/blob/ce0972911c3149c4efeb72734eaef8a7f498ef2e/sphere-packing-upper-bounds/replay_endpoints.tsv
+2026-12-12 00:26:17,general,9,0.190916108069910,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,10,0.143021592988076,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,11,0.105613776195562,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,12,0.0784925629073958,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,13,0.0593742705544596,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,14,0.0447140474158536,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,15,0.0335653558245324,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,16,0.0248878471037211,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,17,0.0179049393745855,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,18,0.0128257670241295,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,19,0.00911355296137446,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,20,0.00654215497544804,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,21,0.00478444951862646,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,22,0.00355511100789803,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,23,0.00257848464455465,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,25,0.00134958777139999,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,26,0.000949367890527997,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,27,0.000662358184409341,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,28,0.000461445411224693,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,29,0.000325497810416987,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,30,0.000234292449847463,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,31,0.000170022876913461,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,32,0.000121163313076409,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,33,0.0000882857443147647,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,34,0.0000628173094882608,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,35,0.0000435001934964583,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,36,0.0000301668840899418,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,37,0.0000206556272249825,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,38,0.0000142963815166758,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,39,0.0000100650622678509,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,40,0.00000721316614188342,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,41,0.00000506541822761746,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,42,0.00000357569256772577,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,43,0.00000258046931885615,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,44,0.00000181476527968031,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,45,0.00000125184668547461,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,46,8.60777912687993E-7,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,47,5.84600189998077E-7,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-12 00:26:17,general,48,4.01976281343870E-7,project,Alexey Kravatskiy,Compact cyclic profiles,fff6cd448438a4db5b5e8137ad06a9f82a808b31:RESULTS.json
+2026-12-14,general,4,.6278220686657682,reported,K. Hashimoto,Voronoi flags,https://doi.org/10.5281/zenodo.25161938
+2026-12-14,general,5,.5044372989922310,reported,K. Hashimoto,Voronoi flags,https://doi.org/10.5281/zenodo.25161938
+2026-12-14,general,6,.4003404371814636,reported,K. Hashimoto,Voronoi flags,https://doi.org/10.5281/zenodo.25161938
+2026-12-14,general,7,.3186119621983869,reported,K. Hashimoto,Voronoi flags,https://doi.org/10.5281/zenodo.25161938
+2026-12-14 11:25:00,general,6,.400340437136745,project,Alexey Kravatskiy,Full flag exterior,bc7af701916ea94df3ca0179e261832dfab3b8da:research/d6-full-flag-exterior-20261214/README.md
+2026-12-14 11:28:25,general,7,.318601781967,project,Alexey Kravatskiy,Sliced flags,74ae0a7953d4a7995205fe51b68d6be64c76a878:research/d7-sliced-flag-exterior-20261214/README.md
+2026-12-14 11:32:02,general,4,.627821923471,project,Alexey Kravatskiy,Coupled flags,115f8226d432f3e69a2060631d74b771a08309f0:research/d4-d5-coupled-flag-exterior-20261214/README.md
+2026-12-14 11:32:02,general,5,.504437298991825,project,Alexey Kravatskiy,Coupled flags,115f8226d432f3e69a2060631d74b771a08309f0:research/d4-d5-coupled-flag-exterior-20261214/README.md
+2026-12-14 11:34:20,general,6,.400340361025,project,Alexey Kravatskiy,Coupled hinge,7ae20d70bfe94a27d5ec1da5a053fac5feb99541:research/d6-coupled-hinge-exterior-20261214/README.md
+2026-12-25,general,5,0.5044372988368534,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,6,0.4003400174053491,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,7,0.3163739550000000,reported,janahesse580,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,9,0.1908785198608480,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,10,0.1430208453022719,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,11,0.1056137215472722,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,12,0.0784909532310062,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,13,0.0593729883579519,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,14,0.0447130655693415,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,15,0.0335636222522763,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,16,0.0248399723468723,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,17,0.0179044158270535,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,18,0.0128256679334108,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,19,0.0091134747277497,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,20,0.0065421408478048,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,21,0.0047843948200308,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,22,0.0035550010334378,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,23,0.0025784010942145,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,25,0.0013495853735080,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,26,0.0009493112866898,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,27,0.0006623498229394,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,28,0.0004614340089666,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,29,0.0003254931495314,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,30,0.0002342872634659,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,31,0.0001700206684918,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,32,0.0001211622761787,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,33,0.0000882848437828,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,34,0.0000628169112170,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,35,0.0000434987298520,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,36,0.0000301665529687,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,37,0.0000206552844072,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,38,0.0000142960956618,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,39,0.0000100649232055,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,40,0.0000072130951749,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,41,0.0000050653250958,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,42,0.0000035756373140,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,43,0.0000025804450186,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,44,0.0000018147418753,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,45,0.0000012518291111,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,46,0.0000008607525539,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,47,0.0000005845928504,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25,general,48,0.0000004019703773,reported,K. Hashimoto,Cohn listing,../research/cohn_listing_20261225/snapshot.json
+2026-12-25 13:23:13,general,10,0.14302032081054,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,11,0.10561206745997,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,12,0.078490677498893,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,13,0.059372896184626,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,14,0.044712837799444,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,15,0.033563113304715,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,17,0.017904210556946,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,18,0.012824668600422,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,19,0.0091123239363646,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,20,0.0065412374738680,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,21,0.0047840212324075,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,22,0.0035548423733578,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,23,0.0025783641353966,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,25,0.0013495210233864,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,26,0.00094930111767525,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,27,0.00066225435013888,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,28,0.00046135767289499,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,29,0.00032543385591127,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,30,0.00023426339295284,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,31,0.00017000408615702,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,32,0.00012115156639695,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,33,0.000088282953174019,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,34,0.000062813070666176,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,35,0.000043495474841074,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,36,0.000030160748296316,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,37,0.000020649963325255,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,38,0.000014292440418013,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,39,0.000010063081734714,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,40,0.0000072117275704649,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,41,0.0000050643932356437,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,42,0.0000035751542101370,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,43,0.0000025803177919447,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,44,0.0000018146418892315,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,45,0.0000012516714731979,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,46,8.6055159302857e-7,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,47,5.8444330336989e-7,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,48,4.0187441985795e-7,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,49,2.8167811780730e-7,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,50,1.9869811059559e-7,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,52,9.5755869716741e-8,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,53,6.7809740227016e-8,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,54,4.8105291428909e-8,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,55,3.3132940774938e-8,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,56,2.2871937743489e-8,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,57,1.5479966955530e-8,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,58,1.0552813363469e-8,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,59,7.3282765499189e-9,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,60,5.1221588630566e-9,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,61,3.5077141131131e-9,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,62,2.4068726355220e-9,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,63,1.6740856081035e-9,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,64,1.1770843135336e-9,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,65,8.2353017175882e-10,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,66,5.6705233648556e-10,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,67,3.9084919072707e-10,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,68,2.6389406820265e-10,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,69,1.8101813549241e-10,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,70,1.2617081281937e-10,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,71,8.6048451344950e-11,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,72,5.8342525222756e-11,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,73,3.9821525254572e-11,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,74,2.7548643649822e-11,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,75,1.9313711792017e-11,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,76,1.3465304140596e-11,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,77,9.2521712602236e-12,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,78,6.3789296469212e-12,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,79,4.3177877844347e-12,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,80,2.9815745203495e-12,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,81,2.0456876553047e-12,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,82,1.3808625186824e-12,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,83,9.2878321138787e-13,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,84,6.3180021886094e-13,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,85,4.3556674301570e-13,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,86,3.0523472274526e-13,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,87,2.1260651875426e-13,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,88,1.4547814466889e-13,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,89,1.0045440785919e-13,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,90,6.8314247343082e-14,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,91,4.7314100472493e-14,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,92,3.1999699014867e-14,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,93,2.1490208408667e-14,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,94,1.4358250208428e-14,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,95,9.7306590869864e-15,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:23:13,general,96,6.6967238232496e-15,project,Alexey Kravatskiy,One and two shells,98b7a811b7d90c672592afa1bf0e49ee647305c8:research/two_shells_20261225/results.json
+2026-12-25 13:47:31,general,37,.000020584246696046,project,Alexey Kravatskiy,Nested neighbor counts,d29ef48316d5f60a5631c506e8d6ad4559164c43:research/nested_counts_37_20261225/README.md
+2026-12-25 14:17:28,general,5,.504437298798732,project,Alexey Kravatskiy,Vertex transfer,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/vertex_transfer_20261225/README.md
+2026-12-25 14:17:28,general,6,.400339961750010,project,Alexey Kravatskiy,Vertex transfer,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/vertex_transfer_20261225/README.md
+2026-12-25 14:17:28,general,7,.316373915453256,project,Alexey Kravatskiy,Vertex transfer,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/vertex_transfer_20261225/README.md
+2026-12-25 14:17:28,general,9,0.19086870306497,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,10,0.14300690695111,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,11,0.10560041153493,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,12,0.078482275242838,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,13,0.059331876059181,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,14,0.044669042489582,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,15,0.033519037039921,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,16,0.024823434732586,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,17,0.017879666307010,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,18,0.012811897779432,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,19,0.0091081645584671,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,20,0.0065392682818308,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,21,0.0047815953862369,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,22,0.0035524081622935,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,23,0.0025775278930675,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,25,0.0013489703957119,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,26,0.00094837603032953,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,27,0.00066169405429881,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,28,0.00046116718919889,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,29,0.00032536775815244,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,30,0.00023406920799230,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,31,0.00016974955419763,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,32,0.00012092142815397,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,33,0.000087947070311677,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,34,0.000062550261041083,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,35,0.000043338772768605,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,36,0.000030083898414414,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,37,0.000020583889674533,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,38,0.000014280085121900,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,39,0.000010053444303767,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,40,0.0000072001078752723,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,41,0.0000050551631853672,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,42,0.0000035751515251007,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,43,0.0000025803158205358,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,44,0.0000018146402891869,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,45,0.0000012516705897198,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,46,8.6055079245584e-7,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,47,5.8444288154964e-7,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-25 14:17:28,general,48,4.0187411230123e-7,project,Alexey Kravatskiy,Contact layers,3619fffba8c2b20c930a7688fb7e2aeaf7bc402a:research/contact_layers_20261225/results.json
+2026-12-26 00:07:25,general,12,0.078455106391018,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,13,0.059287313054665,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,14,0.044617491034291,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,15,0.03342540666095,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,16,0.024777733677955,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,17,0.017857218589094,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,18,0.012802052297991,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,19,0.0091055894433995,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,20,0.0065380111696348,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,21,0.004780656947051,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,22,0.0035498243344088,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,23,0.0025772852685321,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,25,0.0013482342629177,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,26,0.00094694112264328,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,27,0.00066145465380962,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,28,0.00046105932637594,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,29,0.00032525199062241,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,30,0.00023395607036801,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,31,0.00016950601727267,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,32,0.00012067644979913,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,33,0.000087694948418758,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,34,0.000062394433812924,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,35,0.000043248906301944,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,36,0.000030032204246368,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,37,0.000020565830858465,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,38,0.000014271450828633,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,39,0.00001003926430294,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,40,0.0000071863133383327,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,41,0.0000050441439833076,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,42,0.0000035587525191872,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,43,0.0000025641713245759,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,44,0.0000017987593325276,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,45,0.0000012454657220579,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,46,8.5979800635856E-7,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,47,5.8403584726432E-7,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26 00:07:25,general,48,4.0127412251366E-7,project,Alexey Kravatskiy,Weighted stars,f9bbca3fdd4734ee73628494690a8cec1e111622:research/weighted_stars_20261225/results.json
+2026-12-26,general,5,0.504437297706625,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,5,0.504159633315426,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,6,0.400339769586546,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,6,0.400173342585461,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,7,0.316363789524426,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,7,0.316145076917318,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,9,0.19086844934556,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,9,0.18761974898640,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,10,0.14300677094204,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,10,0.13870888553164,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,11,0.10560022210202,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,11,0.10355271998089,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,12,0.076917641232861,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,13,0.057352176301297,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,14,0.042696740930665,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,15,0.031660613446898,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,16,0.023275950043737,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,17,0.017543005503117,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,18,0.012713389942494,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,19,0.0090957727584408,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,20,0.0065296679566665,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,21,0.0047729960518464,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,22,0.0035462447082691,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,23,0.0025772616191231,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,23,0.0025753134150165,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,25,0.0013477336287271,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,27,0.00066088440355304,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,28,0.00046053899049060,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,29,0.00032467386847914,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,30,0.00023351169929317,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,31,0.00016944436967467,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,37,0.000020543755831271,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,38,0.000014246260955368,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,39,0.000010025414241495,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,40,0.0000071810004532722,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,46,8.5877321428436E-7,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,47,5.8368581576808E-7,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,47,5.8256212386510E-7,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,48,4.0073049476568E-7,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,49,2.8164384829307E-7,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,49,2.816430780707203E-7,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,50,1.9867976967681E-7,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,50,1.986791958752341E-7,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,51,1.3700591277309E-7,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,51,1.370058858577721E-7,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,52,9.5755739920054E-8,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,52,9.575553831969712E-8,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,53,6.7809632406472E-8,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,53,6.780953774778048E-8,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,54,4.8105201091803E-8,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,54,4.810515387450792E-8,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,55,3.3132871020662E-8,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,55,3.313284050435348E-8,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,56,2.2871884012266E-8,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,56,2.287185317043879E-8,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,57,1.5479926320975E-8,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,57,1.547989414338278E-8,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,58,1.0552783218088E-8,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,58,1.055275755767953E-8,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,59,7.3282526639776E-9,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,59,7.328234706601726E-9,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,60,5.1221397636345E-9,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,60,5.122126787086943E-9,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,61,3.5076998232519E-9,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,61,3.507689815816313E-9,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,62,2.4068624212344E-9,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,62,2.406854501232551E-9,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,63,1.6740773266866E-9,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,63,1.674071713124593E-9,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,64,1.1770775715287E-9,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,64,1.177074583141239E-9,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,65,8.2352463098158E-10,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,65,8.235221629556606E-10,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,66,5.6704813949354E-10,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,66,5.670462354892737E-10,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,67,3.9084600317315E-10,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,67,3.908443893340992E-10,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,68,2.6389178667907E-10,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,68,2.638904148203967E-10,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,69,1.8101654464723E-10,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,69,1.810155778281082E-10,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,70,1.2616957772574E-10,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,70,1.261688437097026E-10,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,71,8.6047520761163E-11,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,71,8.604692090432053E-11,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,72,5.8336483546387E-11,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,72,5.833591700920165E-11,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,73,3.9821069827264E-11,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,73,3.982074523612701E-11,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,74,2.7548277888008E-11,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,74,2.754802992393555E-11,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,75,1.9313428472348E-11,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,75,1.931325699872270E-11,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,76,1.3465070542751E-11,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,76,1.346493221395480E-11,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,77,9.2519904765738E-12,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,77,9.251884903057620E-12,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,78,6.3788268495215E-12,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,78,6.378709474421039E-12,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,79,4.3176864781447E-12,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,79,4.317629368991592E-12,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,80,2.9814971951610E-12,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,80,2.981454787335759E-12,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,81,2.0456402123205E-12,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,81,2.045595727934214E-12,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,82,1.3808226353465E-12,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,82,1.380790887478656E-12,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,83,9.2875015816729E-13,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,83,9.287330881923875E-13,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,84,6.3177614252206E-13,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,84,6.317639962083664E-13,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,85,4.3554769983458E-13,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,85,4.355383548221370E-13,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,86,3.0522022970050E-13,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,86,3.052134344108692E-13,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,87,2.1259459045817E-13,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,87,2.125890452743010E-13,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,88,1.4546899089286E-13,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,88,1.454647888943243E-13,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,89,1.0044710868998E-13,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,89,1.004437627906464E-13,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,90,6.8309058761239E-14,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,90,6.830667606233349E-14,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,91,4.7310027710775E-14,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,91,4.730807246989388E-14,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,92,3.1996893942630E-14,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,92,3.199559069401771E-14,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,93,2.1487601077859E-14,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,93,2.148645027245124E-14,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,94,1.4356779571166E-14,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,94,1.435607204959935E-14,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,95,9.7296991232832E-15,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,95,9.729198082809935E-15,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,96,6.6959895259123E-15,reported,Josef Urban,First sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-26,general,96,6.695637479965450E-15,reported,Josef Urban,Second sprint,https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv
+2026-12-28 10:30:05,general,5,0.5041593560254094,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,6,0.4001728223184940,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,7,0.3161419217797720,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,9,0.1875350926174887,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,10,0.1387083867853542,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,11,0.1035404839707872,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,12,0.07691431992624738,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,13,0.05732543201780953,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,14,0.04266371158663210,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,15,0.03165680284547461,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,16,0.02327039735895243,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,17,0.01752463019438733,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,18,0.01270657706113393,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,19,0.009094556792913448,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,20,0.006528818787544860,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,21,0.004772788730741803,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,22,0.003545851563473538,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,23,0.002575223088586520,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,25,0.001347392700081694,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,26,0.0009461731139819323,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,27,0.0006607944880288227,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,28,0.0004604985654467691,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,29,0.0003246563114530708,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,30,0.0002335048837802364,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,31,0.0001693223416942673,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,32,0.0001205518688839303,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,33,0.00008763638763706411,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,34,0.00006236179378378135,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,35,0.00004321438277889603,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,36,0.00002999166084159271,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,37,0.00002053929536160968,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,38,0.00001424348911682374,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,39,0.00001001725856442233,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,40,0.000007173705682390543,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,41,0.000005037085863004593,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,42,0.000003552337384603808,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,43,0.000002561970413455653,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,44,0.000001797746879936255,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,45,0.000001244464801685802,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,46,0.0000008587299614480057,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,47,0.0000005824821387805991,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 10:30:05,general,48,0.0000004004279487472346,project,Alexey Kravatskiy,Variable poles,b76d4054ba2272d660c0a43422dbd170b28962b5:research/variable_poles_20261228/results.json
+2026-12-28 11:20:53,general,9,0.18745188968463117,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,11,0.10353188004590141,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,12,0.07685158860584616,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,13,0.0571307093127397,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,14,0.042454331704267795,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,15,0.031385773303529096,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,16,0.02299401389997333,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,17,0.01679173787977562,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,18,0.012241406414753036,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,19,0.00891112613944252,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,20,0.006425865574394826,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,21,0.004668375560450084,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,22,0.0034394250153066542,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,23,0.0025390145429818136,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,25,0.0013274077879742495,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,26,0.0009194780679741729,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,27,0.0006443254103363216,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,28,0.00045374554169476264,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,29,0.0003204325259476493,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,30,0.00022581198910495684,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,31,0.00016131475599756606,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,32,0.0001141362598535908,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,33,0.00008122418919806597,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,34,0.00005908037016986775,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-28 11:20:53,general,35,0.000042282203344323706,project,Alexey Kravatskiy,Wide stars,927a6a78760f16a88e0ab9e46193cec56ac3073c:research/wide_stars_20261228/results.json
+2026-12-29,general,16,.0224283516313014,reported,Josef Urban,16D follow-up,https://github.com/JUrban/sp2/tree/1c2859a5cce0ea4d6d034d2df13ee5efffece8cf/followup/general16/flat
+2026-12-29 11:29:42,lattice,13,2008573139258067/50000000000000000,project,Alexey Kravatskiy,Cyclic kernels and Poisson summation,b6949f3e411806df534e706a6b1d9d36602d4c71:LATTICE_UPPER_BOUNDS_9_48.json
+2026-12-29 11:29:42,lattice,14,2835323918213151/100000000000000000,project,Alexey Kravatskiy,Cyclic kernels and Poisson summation,b6949f3e411806df534e706a6b1d9d36602d4c71:LATTICE_UPPER_BOUNDS_9_48.json
+2026-12-29 11:29:42,lattice,15,2029585832862073/100000000000000000,project,Alexey Kravatskiy,Cyclic kernels and Poisson summation,b6949f3e411806df534e706a6b1d9d36602d4c71:LATTICE_UPPER_BOUNDS_9_48.json
+2026-12-29 11:29:42,lattice,17,27008860006169/2500000000000000,project,Alexey Kravatskiy,Cyclic kernels and Poisson summation,b6949f3e411806df534e706a6b1d9d36602d4c71:LATTICE_UPPER_BOUNDS_9_48.json
+2026-12-29 11:29:42,lattice,18,101464154178213/12500000000000000,project,Alexey Kravatskiy,Cyclic kernels and Poisson summation,b6949f3e411806df534e706a6b1d9d36602d4c71:LATTICE_UPPER_BOUNDS_9_48.json
+2026-12-29 11:29:42,lattice,19,618964935369609/100000000000000000,project,Alexey Kravatskiy,Cyclic kernels and Poisson summation,b6949f3e411806df534e706a6b1d9d36602d4c71:LATTICE_UPPER_BOUNDS_9_48.json
+2026-12-29 11:29:42,lattice,20,244471357310577/50000000000000000,project,Alexey Kravatskiy,Cyclic kernels and Poisson summation,b6949f3e411806df534e706a6b1d9d36602d4c71:LATTICE_UPPER_BOUNDS_9_48.json
+2026-12-29 11:29:42,lattice,21,193085801450757/50000000000000000,project,Alexey Kravatskiy,Cyclic kernels and Poisson summation,b6949f3e411806df534e706a6b1d9d36602d4c71:LATTICE_UPPER_BOUNDS_9_48.json
+2026-12-29 11:29:42,lattice,22,294606457118747/100000000000000000,project,Alexey Kravatskiy,Cyclic kernels and Poisson summation,b6949f3e411806df534e706a6b1d9d36602d4c71:LATTICE_UPPER_BOUNDS_9_48.json
+2026-12-29 11:29:42,lattice,23,226492540743003/100000000000000000,project,Alexey Kravatskiy,Cyclic kernels and Poisson summation,b6949f3e411806df534e706a6b1d9d36602d4c71:LATTICE_UPPER_BOUNDS_9_48.json
+2026-12-29 11:52:58,lattice,15,1014570978537441/50000000000000000,project,Alexey Kravatskiy,Cyclic kernels and Poisson summation,c64fdba8b8416befcf281e60df83f4c1c2fb416f:LATTICE_UPPER_BOUNDS_9_48.json
+2026-12-29 11:52:58,lattice,17,1076890078527797/100000000000000000,project,Alexey Kravatskiy,Cyclic kernels and Poisson summation,c64fdba8b8416befcf281e60df83f4c1c2fb416f:LATTICE_UPPER_BOUNDS_9_48.json
+2026-12-29 11:52:58,lattice,23,22620571391373/10000000000000000,project,Alexey Kravatskiy,Cyclic kernels and Poisson summation,c64fdba8b8416befcf281e60df83f4c1c2fb416f:LATTICE_UPPER_BOUNDS_9_48.json
+2026-12-29 12:03:34,general,16,0.0224272309574409,project,Alexey Kravatskiy,Origin mass,556d89dffee2a1f686795932f75504204311aa33:research/origin16_20261229/results.json
+2026-12-29 12:03:34,general,9,0.18744837561093391,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,10,0.13870799782499693,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,11,0.10350234616460792,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,12,0.07685085419690607,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,13,0.05713014806050366,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,15,0.03138565371199509,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,16,0.0224267588047227,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,19,0.008902014661062855,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,20,0.0064258490341088026,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,21,0.004668347045566807,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,22,0.003438906300451565,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,23,0.0025389839485126403,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,25,0.001324838366960337,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,26,0.0009185703338207607,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,27,0.0006442614964121234,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,28,0.00045372736532995917,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,29,0.00032036774455480676,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,30,0.0002257885024067392,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,31,0.00016117638720043975,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,32,0.000114039059580914,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,33,8.04609108558966e-05,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,34,5.742896193928152e-05,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,35,4.083127214677401e-05,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,36,2.9573795674112998e-05,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,37,2.0526803336286137e-05,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,40,7.173443334260202e-06,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,41,5.0366596826466974e-06,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,42,3.552311559879539e-06,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 12:03:34,general,43,2.5619590118324507e-06,project,Alexey Kravatskiy,Deep poles,556d89dffee2a1f686795932f75504204311aa33:research/deep_poles_20261229/results.json
+2026-12-29 13:27:43,lattice,13,0.03901594730502210,project,Alexey Kravatskiy,Joint class constraints,0fb586d534203a10802c2623ae2e11f4ce9c804f:research/cyclic_lattice_20261229/joint_classes/results.csv
+2026-12-29 13:27:43,lattice,14,0.02781820207340788,project,Alexey Kravatskiy,Joint class constraints,0fb586d534203a10802c2623ae2e11f4ce9c804f:research/cyclic_lattice_20261229/joint_classes/results.csv
+2026-12-29 13:27:43,lattice,15,0.02011817275081022,project,Alexey Kravatskiy,Joint class constraints,0fb586d534203a10802c2623ae2e11f4ce9c804f:research/cyclic_lattice_20261229/joint_classes/results.csv
+2026-12-29 13:27:43,lattice,17,0.01044989720605097,project,Alexey Kravatskiy,Joint class constraints,0fb586d534203a10802c2623ae2e11f4ce9c804f:research/cyclic_lattice_20261229/joint_classes/results.csv
+2026-12-29 13:27:43,lattice,18,0.00763832266598294,project,Alexey Kravatskiy,Joint class constraints,0fb586d534203a10802c2623ae2e11f4ce9c804f:research/cyclic_lattice_20261229/joint_classes/results.csv
+2026-12-29 13:27:43,lattice,19,0.00577196462784263,project,Alexey Kravatskiy,Joint class constraints,0fb586d534203a10802c2623ae2e11f4ce9c804f:research/cyclic_lattice_20261229/joint_classes/results.csv
+2026-12-29 13:27:43,lattice,20,0.00450321931630677,project,Alexey Kravatskiy,Joint class constraints,0fb586d534203a10802c2623ae2e11f4ce9c804f:research/cyclic_lattice_20261229/joint_classes/results.csv
+2026-12-29 13:27:43,lattice,21,0.00356334859319333,project,Alexey Kravatskiy,Joint class constraints,0fb586d534203a10802c2623ae2e11f4ce9c804f:research/cyclic_lattice_20261229/joint_classes/results.csv
+2026-12-29 13:27:43,lattice,22,0.00283682461887777,project,Alexey Kravatskiy,Joint class constraints,0fb586d534203a10802c2623ae2e11f4ce9c804f:research/cyclic_lattice_20261229/joint_classes/results.csv
+2026-12-29 13:27:43,lattice,23,0.00223789998585768,project,Alexey Kravatskiy,Joint class constraints,0fb586d534203a10802c2623ae2e11f4ce9c804f:research/cyclic_lattice_20261229/joint_classes/results.csv

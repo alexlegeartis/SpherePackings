@@ -117,12 +117,12 @@ def product(date, left, right):
                 left.q * right.q, "SOURCES.md#products", "+".join(map(str, factors)))
 
 
-def historical():
+def historical(events=None):
     # For equal dates take the best direct evidence first, then form
     # products. A product can use a smaller product from the same date.
     archive = {d: [Step(d, "", "start", "", "Simple cubic grid", Q(1, 4**d),
                         "SOURCES.md#starting-point", "grid")] for d in DIMS}
-    events = list(literature())
+    events = list(literature() if events is None else events)
     e_hi = sum(Q(1, factorial(k)) for k in range(31)) + Q(1, 30 * factorial(30))
     for d in range(2, 97):
         bounds = [("1905", "Hermann Minkowski", 1, "minkowski"),
@@ -158,8 +158,8 @@ def timestamps():
     return result
 
 
-def reports():
-    reports = rows("reports.csv")
+def reports(filename="reports.csv"):
+    reports = rows(filename)
     objects = []
     for r in reports:
         path = r["evidence"].split("#")[0].rstrip("/")
@@ -171,9 +171,9 @@ def reports():
         sha = r["commit"]
         assert kind in ("tree", "blob"), (r["evidence"], sha)
         link = f'{REPO}/{kind}/{sha}/{r["evidence"]}'
-        date = r["date_override"] or timestamps()[sha]
+        date = r.get("date_override") or timestamps()[sha]
         assert START <= date[:10] <= END and date <= timestamps()[sha], r
-        yield Step(int(r["dimension"]), date, "race", r["credit"], r["method"],
+        yield Step(int(r["dimension"]), date, "race", r.get("credit", "Alexey Kravatskiy"), r["method"],
                    Q(r["center_squared"]), link, sha)
 
 

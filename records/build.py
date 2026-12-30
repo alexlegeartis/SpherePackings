@@ -108,7 +108,8 @@ def timeline(archive, dims, opening, high):
     for d in dims:
         steps = archive[d]
         changes = sum(e.kind == "race" for e in steps)
-        out.extend([f"## {d}D", ""])
+        out.extend([f"## {d}D", "", f"[Lattice lower](LATTICE-LOWER.md#{d}d) · "
+                    f"[Lattice upper](LATTICE-UPPER.md#{d}d) · [General upper](UPPER.md#{d}d)", ""])
         if d == 3:
             out += ["[Hales traces the pyramid arrangement](https://assets.cambridge.org/97805216/17703/excerpt/9780521617703_excerpt.pdf) "
                     "to a formula for counting a finite stack in the Āryabhaṭīya around 499 CE. "
@@ -168,6 +169,8 @@ def references(archive):
 
 def overview(archive, opening, high, totals, ranking):
     out = ["# Sphere packing lower bounds in dimensions 1–96", "",
+           "[Lattice lower bounds](LATTICE-LOWER.md) · [Lattice upper bounds](LATTICE-UPPER.md) · "
+           "[Unrestricted upper bounds](UPPER.md)", "",
            "[By dimension](#by-dimension) · [Dated sources](REFERENCES.md) · [Chronology (CSV)](chronology.csv) · "
            "[Counting rules](SOURCES.md) · [Current catalog](../LOWER_BOUNDS_1_96.md)", "",
            f"From {dates()}, the archive records **{sum(row[1] for row in totals)} strict increases** "
@@ -231,7 +234,11 @@ if __name__ == "__main__":
         parser.error("verification needs Python assertions enabled")
     archive = replay()
     n = check_releases(archive)
-    for name, content in outputs(archive).items():
+    import series
+
+    files = outputs(archive)
+    files.update(series.outputs(archive))
+    for name, content in files.items():
         target = HERE / name
         if args.write:
             target.write_bytes(content.encode())

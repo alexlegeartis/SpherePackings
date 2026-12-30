@@ -1,6 +1,8 @@
 # Lattice-only results
 
-## Current lattice upper bounds in dimensions 9–48
+[History in 1–96D](records/LATTICE-UPPER.md) · [Latest ten improvements in 13–15D and 17–23D](research/cyclic_lattice_20261229/joint_classes/). These supersede the cyclic bounds in the comparison below.
+
+## Lattice upper bounds in dimensions 9–48 before the joint class update
 
 These bounds apply to every full-rank lattice packing in the stated dimension. They tighten **35 of 36** rows in N. Zubrilina’s *Lattice sphere-packing density bounds through dimension 48*, with equality in **24D**. The largest reduction against that benchmark is **20.969379% in 17D**. [Benchmark and pinned revision](https://github.com/AstroNinja389/sphere-packings/blob/7b63ee2094b7489aea3da83349c547c8da4cb388/proofs/COMPARISON.md) · [Machine-readable bounds](LATTICE_UPPER_BOUNDS_9_48.json)
 

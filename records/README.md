@@ -1,5 +1,7 @@
 # Sphere packing lower bounds in dimensions 1–96
 
+[Lattice lower bounds](LATTICE-LOWER.md) · [Lattice upper bounds](LATTICE-UPPER.md) · [Unrestricted upper bounds](UPPER.md)
+
 [By dimension](#by-dimension) · [Dated sources](REFERENCES.md) · [Chronology (CSV)](chronology.csv) · [Counting rules](SOURCES.md) · [Current catalog](../LOWER_BOUNDS_1_96.md)
 
 From 10 November 2026 through 29 December 2026, the archive records **200 strict increases** in **56 dimensions**. Each compares the occupied fraction with the best earlier unrestricted lower bound in the archive. A new lattice counts when it also improves that bound.
