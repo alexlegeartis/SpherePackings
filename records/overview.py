@@ -298,7 +298,7 @@ def table_row(spec, d, row):
     if ext is None:
         external = "—"
     elif ext == old:
-        external = prior + "<br>At start"
+        external = previous
     else:
         external = f"{best(ext)}<br>{source_link(ext.credit, target(ext.source))}<br>{stamp(ext)}"
     dimension = f"[{d}]({spec.link(d)})"

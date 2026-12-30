@@ -110,7 +110,10 @@ class SeriesTests(unittest.TestCase):
             for line in rows:
                 cells = line.split(" | ")
                 self.assertEqual(len(cells), 6 if spec.higher else 7)
-                self.assertRegex(cells[1], r"\]\(.+\)<br>.*?(19|20)\d\d")
+                citation = r"\]\(.+\)<br>.*?(19|20)\d\d"
+                self.assertRegex(cells[1], citation)
+                if cells[3] != "—":
+                    self.assertRegex(cells[3], citation)
                 self.assertIn("2026", cells[2])
                 self.assertTrue(any("**" in cell for cell in cells[2:4]))
                 self.assertNotIn(overview.PROJECT, line)
