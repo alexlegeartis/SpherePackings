@@ -19,9 +19,10 @@ def ranges(dims):
 
 def panel(rows, color, text, line, rect):
     """Render a compact three-column key and return the final canvas height."""
-    mixed = [(d, r.shares) for d, r in rows.items() if len(r.shares) > 1]
-    solo = [d for d, r in rows.items() if len(r.shares) == 1]
-    missing = [d for d, r in rows.items() if not r.shares]
+    recent = [(d, r.shares) for d, r in rows.items() if not r.classical_start]
+    mixed = [(d, shares) for d, shares in recent if len(shares) > 1]
+    solo = [d for d, shares in recent if len(shares) == 1]
+    historical = [d for d, r in rows.items() if r.classical_start]
     line(43, 780, 1395, 780, INK, 1.5)
     text(43, 820, "Share of progress since the first project improvement", 28, bold=True)
     if mixed:
@@ -40,8 +41,7 @@ def panel(rows, color, text, line, rect):
         keys = dict(zip(groups, [color, *palette]))
         x = 43
         for who in groups:
-            label = {"General · This project": "General bound",
-                     "S. Ma · LLMCoSolver": "Ma", "Y. Yu · LoopOPT": "Yu"}.get(who, who)
+            label = "General bound" if who == "This project (general)" else who
             if x+len(label)*11+58 > 1400:
                 x, y = 43, y+31
             rect(x, y-15, 17, 17, keys[who])
@@ -71,8 +71,8 @@ def panel(rows, color, text, line, rect):
              21, color, bold=True)
         text(386, y, ranges(solo), 21, INK)
         y += 33
-    if missing:
-        text(43, y, "Historical gaps (no percentage)", 21, SLATE, bold=True)
-        text(386, y, ranges(missing), 21, SLATE)
+    if historical:
+        text(43, y, ranges(historical)+"D", 21, SLATE, bold=True)
+        text(145, y, "See the table for shares measured from the 1958 and 1979 bounds.", 21, SLATE)
         y += 33
     return y+7

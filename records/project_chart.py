@@ -14,8 +14,10 @@ def draw(spec, archive, rows):
     color = {"general-lower": TEAL, "general-upper": RED,
              "lattice-lower": "#235d9c", "lattice-upper": "#85405d"}[spec.name]
     change = "increase" if spec.higher else "reduction"
-    rank_limit = max(d for d, r in rows.items() if r.percent is not None)
-    ranking = sorted((d for d in rows if rows[d].percent is not None), key=lambda d: -rows[d].percent)
+    # Keep the full curve, but don't rank a drop across decades as a recent gain.
+    ranked = [d for d, r in rows.items() if not r.classical_start]
+    rank_limit = max(ranked)
+    ranking = sorted(ranked, key=lambda d: -rows[d].percent)
     svg = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="CANVAS" viewBox="0 0 1440 CANVAS" '
         'role="img" aria-labelledby="title description">',
@@ -94,7 +96,7 @@ def draw(spec, archive, rows):
 
     # Keep the insets clear of the curve at both vertical scales.
     rect(120, 385, 497, 279)
-    suffix = " in 4–36D" if spec.name == "general-upper" else ""
+    suffix = f" in {min(ranked)}–{rank_limit}D" if len(ranked) != len(rows) else ""
     text(143, 419, f"Largest {change}s"+suffix, 27, color, bold=True)
     text(143, 449, "This project vs. starting record", 21, SLATE)
     for i, d in enumerate(ranking[:5]):

@@ -89,6 +89,9 @@ class SeriesTests(unittest.TestCase):
         block = files["../README.md"].split(overview.BEGIN)[1].split(overview.END_MARK)[0]
         self.assertNotIn("·", block)
         self.assertNotRegex(block, r"\bby \d")
+        self.assertNotRegex(block, r"\bTable \d")
+        self.assertIn("Largest reductions in 4–36D", files["general-upper-comparison.svg"])
+        self.assertNotIn("no percentage", files["general-upper-comparison.svg"])
         for label, url in re.findall(r"\[([^\]]+)\]\((https://arxiv\.org/[^)]+)\)", block):
             revision = re.search(r"v\d+(?=#|$)", url)
             self.assertIsNotNone(revision, url)
@@ -112,22 +115,20 @@ class SeriesTests(unittest.TestCase):
                 self.assertTrue(any("**" in cell for cell in cells[2:4]))
                 self.assertNotIn(overview.PROJECT, line)
                 d = int(cells[0].split("[")[1].split("]")[0])
+                for metric in cells[4:]:
+                    self.assertIn("%", metric)
+                if spec.name == "general-upper":
+                    self.assertEqual("†" in cells[1], d >= 37)
                 if spec.name == "lattice-upper" and d >= 49:
                     self.assertIn("(general)", cells[2])
                     self.assertIn("Josef Urban", cells[3])
-                    self.assertEqual(cells[5], "—")
+                    self.assertIn("%<br>general", cells[5])
                     self.assertEqual("research only" in cells[2], d == 50)
+                    self.assertEqual("†" in cells[1], "Zubrilina" not in cells[1])
                     if "Zubrilina" in cells[1]:
                         self.assertIn("26 Oct 2026", cells[1])
-                        self.assertIn("%", cells[4])
-                        self.assertIn("%", cells[6])
-                    else:
-                        self.assertEqual(cells[4:], ["—", "—", "— |"])
-                elif spec.name == "general-upper" and d > 36:
-                    self.assertEqual(cells[4:6], ["—", "—"])
                 else:
-                    self.assertIn("%", cells[4])
-                    self.assertIn("%", cells[5])
+                    self.assertNotIn("<br>general", cells[5])
         for url in re.findall(r"\]\(([^)]+)\)", block):
             if url.startswith("https://"):
                 continue
@@ -157,24 +158,27 @@ class SeriesTests(unittest.TestCase):
         self.assertEqual(general_upper[16].external.credit, "Josef Urban")
         self.assertAlmostEqual(float(general_upper[16].shares["This project"]), 15.198956, 5)
         self.assertAlmostEqual(float(general_upper[16].percent), 10.009350, 5)
-        self.assertFalse(general_upper[37].shares)
+        self.assertAlmostEqual(float(general_upper[37].percent), 48.776685, 5)
+        self.assertAlmostEqual(float(general_upper[37].shares["This project"]), 99.605666, 5)
+        self.assertAlmostEqual(float(general_upper[37].gap), 49.423909, 5)
         self.assertLess(lower[11].shares["This project"], 1e-6)
         self.assertEqual(general_upper[49].latest.credit, "Josef Urban")
         self.assertEqual(lattice_upper[23].external.credit, "Nina Zubrilina")
         self.assertEqual(lattice_upper[23].result.q, Q("0.00223789998585768"))
         inherited = {d for d, r in lattice_upper.items() if r.result.scope == upper.ALL}
         self.assertEqual(inherited, set(range(49, 97)))
-        self.assertEqual(sum(lattice_upper[d].percent is not None for d in inherited), 32)
+        self.assertEqual(sum(lattice_upper[d].classical_start for d in inherited), 16)
         for d in inherited:
             row = lattice_upper[d]
             self.assertEqual(row.latest, general_upper[d].latest)
             self.assertEqual(row.result, general_upper[d].result)
             self.assertEqual(row.floor, Q(history.density(d, self.lower[d][-1].q)))
-            self.assertFalse(row.shares)
-            self.assertFalse(row.amounts)
+            self.assertNotIn("This project", row.shares)
+            self.assertGreater(row.shares[overview.INHERITED_PROJECT], 0)
         self.assertEqual(lattice_upper[49].previous.credit, "Nina Zubrilina")
         self.assertAlmostEqual(float(lattice_upper[49].percent), 3.435347, 5)
-        self.assertIsNone(lattice_upper[96].percent)
+        self.assertAlmostEqual(float(lattice_upper[49].shares[overview.INHERITED_PROJECT]), 99.651551, 5)
+        self.assertEqual(lattice_upper[96].percent, general_upper[96].percent)
         for group in (lower, general_upper, lattice_lower, lattice_upper):
             for row in group.values():
                 if row.previous.credit == overview.PROJECT:
@@ -185,13 +189,36 @@ class SeriesTests(unittest.TestCase):
                 else:
                     self.assertEqual(row.latest, row.result)
                 self.assertEqual(row.result.credit, overview.PROJECT)
-                if row.percent is not None:
-                    self.assertGreater(row.percent, 0)
-                    if group is not lattice_upper or row.result.scope == upper.LAT:
-                        self.assertAlmostEqual(float(sum(row.shares.values())), 100)
-                        self.assertGreater(row.shares["This project"], 0)
+                self.assertGreater(row.percent, 0)
+                self.assertAlmostEqual(float(sum(row.shares.values())), 100)
+                if group is not lattice_upper or row.result.scope == upper.LAT:
+                    self.assertGreater(row.shares["This project"], 0)
                 if row.gap is not None:
                     self.assertLessEqual(row.gap, 100)
+
+    def test_upper_shares_from_strict_steps(self):
+        for name, archive, low in [("general-upper", self.all, self.generic),
+                                   ("lattice-upper", self.lat, self.lower)]:
+            with (history.HERE / (name+"-shares.csv")).open() as src:
+                rows = list(csv.DictReader(src))
+            for d, steps in archive.items():
+                inherited = name == "lattice-upper" and d >= 49
+                scope = upper.ALL if inherited or name == "general-upper" else upper.LAT
+                indices = [i for i, e in enumerate(steps) if e.credit == history.PROJECT and e.scope == scope]
+                if not indices:
+                    continue
+                start = steps[indices[0]-1].q
+                best = steps[indices[-1]].q
+                floor = Q(history.density(d, low[d][-1].q))
+                decrease = sum(steps[i-1].q-steps[i].q for i in indices)
+                who = "This project (general)" if inherited else "This project"
+                row, = [r for r in rows if int(r["dimension"]) == d and r["contributor"] == who]
+                for column, exact in [
+                    ("project_gain_percent", 100*(start-best)/start),
+                    ("gap_closed_percent", 100*(start-best)/(start-floor)),
+                    ("share_percent", 100*decrease/(start-steps[-1].q)),
+                ]:
+                    self.assertLess(abs(Q(row[column])/exact - 1), Q("1e-14"), (name, d, column))
 
     def test_catalog(self):
         block = (history.ROOT / "BOUNDS.md").read_text()

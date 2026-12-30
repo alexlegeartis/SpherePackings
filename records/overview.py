@@ -18,7 +18,7 @@ from project_chart import draw
 
 BEGIN = "<!-- density-overview:start -->"
 END_MARK = "<!-- density-overview:end -->"
-
+INHERITED_PROJECT = "This project (general)"
 
 
 @dataclass(frozen=True)
@@ -48,8 +48,9 @@ SERIES = (
            "[Mario Kummer](records/25-48.md#26d) holds the latest bound. "
            "Our 30D lattice matched Vardy’s general record and counts only in the lattice table."),
     Series("general-upper", "General upper bounds", "UPPER.md", 16,
-           "The first comparisons in 37–96D go back to Rogers (1958) or Levenshtein (1979). "
-           "We show the values but omit percentages and rankings for those gaps. "
+           "**37–96D (†)** start with Rogers (1958) or Levenshtein (1979). "
+           "Shares include the first recorded drop from that bound and may overstate our contribution "
+           "if intermediate results are missing. The chart ranks gains and shows shares for 4–36D. "
            "[Numerical estimates from 2020](NUMERICAL_BENCHMARKS49_96.md) stay outside the record chain. "
            "Urban subsequently improved all 48 of our 49–96D bounds."),
     Series("lattice-lower", "Lattice-only lower bounds", "LATTICE-LOWER.md", 30,
@@ -58,11 +59,11 @@ SERIES = (
     Series("lattice-upper", "Lattice-only upper bounds", "LATTICE-UPPER.md", 23,
            "The ten [joint class certificates](research/cyclic_lattice_20261229/joint_classes/) "
            "replace the earlier cyclic results in 13–15D and 17–23D. "
-           "Only lattice-specific advances enter the rankings and project shares.\n\n"
-           "**49–96D** also show general bounds that apply to every lattice. "
-           "Gain and gap closed use [Zubrilina v1, Table 1]"
-           "(https://arxiv.org/pdf/2610.35830v1#page=7) in 32 dimensions. "
-           "We omit percentages when the preceding entry dates to 1958 or 1979. "
+           "Only lattice-specific advances enter the rankings.\n\n"
+           "**49–96D** show how much general results lowered the lattice bound. "
+           "Shares marked *general* use the lattice history, starting with "
+           "[Zubrilina v1](https://arxiv.org/pdf/2610.35830v1#page=7) in 32 dimensions. "
+           "In the other 16 (†), the first recorded drop spans decades and may include missing steps. "
            "The stronger [50D research certificate](research/lattice50_independent_20261117/) "
            "is listed separately from the registered bounds."),
 )
@@ -74,7 +75,7 @@ class Comparison:
     result: Step | upper.Bound
     latest: Step | upper.Bound
     prior_high: Q
-    percent: Decimal | None
+    percent: Decimal
     gap: Decimal | None
     floor: Q | None
     author: str
@@ -82,6 +83,10 @@ class Comparison:
     external: Step | upper.Bound | None
     amounts: dict[str, Decimal]
     shares: dict[str, Decimal]
+
+    @property
+    def classical_start(self):
+        return isinstance(self.previous, upper.Bound) and self.previous.when in {"1958", "1979"}
 
 
 def dec(q):
@@ -123,7 +128,7 @@ def contributions(spec, chain, start):
         else:
             delta = dec(before - e.q)
             if e.scope != spec.scope:
-                who = "General · " + who
+                who += " (general)"
         assert delta > 0
         amounts[who] += delta
         before = e.q
@@ -163,24 +168,20 @@ def comparisons(spec, archive, lower):
         external = (max if spec.higher else min)(choices + alternatives[d],
                                                 key=lambda e: e.q, default=None)
         start = max(old.q, high[d]) if spec.higher else old.q
-        # The archive has no intermediate comparison here. Do not rank the jump.
-        sparse = not spec.higher and old.when in {"1958", "1979"}
-        gap = floor = pct = None
-        amounts, shares = {}, {}
+        gap = floor = None
         with localcontext() as ctx:
             ctx.prec = 70
-            if not spec.higher:
+            if spec.higher:
+                pct = gain(new.q/start)
+            else:
                 floor = Q(density(d, lower[d][-1].q))
-            if not sparse:
-                if spec.higher:
-                    pct = gain(new.q/start)
-                else:
-                    pct = dec(100 * (start-new.q) / start)
-                    gap = dec(100 * (start-new.q) / (start-floor))
-                    assert 0 < gap <= 100
-                assert pct > 0
-                if is_project(spec, new):
-                    amounts, shares = contributions(spec, steps[first:], start)
+                pct = dec(100 * (start-new.q) / start)
+                gap = dec(100 * (start-new.q) / (start-floor))
+                assert 0 < gap <= 100
+            assert pct > 0
+            # Even an inherited certificate can lower the lattice ceiling.
+            # Replay that chain from its own baseline and keep the scope in the credit.
+            amounts, shares = contributions(spec, steps[first:], start)
         result[d] = Comparison(old, new, steps[-1], start, pct, gap, floor,
                                *citation(old, archive), external, amounts, shares)
     return result
@@ -194,17 +195,14 @@ def participation(spec, rows):
                      "contributor", "density_change_magnitude", "share_percent", "basis"])
     for d, r in rows.items():
         previous = value(r.previous, 18)
-        basis = "archived"
+        basis = "historical gap" if r.classical_start else "archived"
         if r.prior_high != r.previous.q:
             previous = number(Q(density(d, r.prior_high)), 18, ROUND_CEILING)
             basis = "high endpoint"
         common = [d, previous, value(r.result, 18), value(r.external, 18) if r.external else "",
                   value(r.latest, 18), r.percent, r.gap]
-        if not r.shares:
-            basis = "historical gap" if r.percent is None else "archived"
-            if not is_project(spec, r.result):
-                basis = "inherited general bound, " + basis
-            writer.writerow([*common, "", "", "", basis])
+        if not is_project(spec, r.result):
+            basis = "inherited general bound, " + basis
         for who, amount in r.amounts.items():
             writer.writerow([*common, who, f"{amount:.16g}", f"{r.shares[who]:.16g}", basis])
     return raw.getvalue()
@@ -223,22 +221,14 @@ def stamp(e):
         label = date.fromisoformat(e.when[:10]).strftime("%d %b %Y").lstrip("0")
     if e.kind in ("product", "derived"):
         return f"{label} inputs"
+    if "arxiv.org/" in e.source:
+        return label
     if e.kind == "witness":
         if e.key == "let":
             return "1999 table, 2022 construction"
-        if e.key == "dsw":
-            return f"Table 1 ({label})"
         role = {"e60": "Communication", "old": "Third edition",
                 "elkies": "Catalogue reference", "bos": "Preprint cited"}.get(e.key, "Documented")
         return f"{role} {label}"
-    if e.kind in ("reported", "table") and "arxiv.org/" in e.source:
-        return f"{e.method} ({label})" if e.method.startswith("Table ") else label
-    if e.kind == "reported" or (e.kind == "optimum" and e.when >= START):
-        if e.source == upper.SNAPSHOT or (e.kind == "optimum" and e.d == 4):
-            return f"Cohn table ({label})"
-        if "github.com/" in e.source:
-            return f"Snapshot {label}"
-        return f"Documented {label}"
     return label
 
 
@@ -259,8 +249,6 @@ def value(e, digits):
 
 
 def percent(p):
-    if p is None:
-        return "—"
     if p < Decimal("0.0001"):
         return f"{p:.4e}%"
     return f"{p:,.6f}".rstrip("0").rstrip(".")+"%"
@@ -290,6 +278,8 @@ def table_row(spec, d, row):
     if old.credit == PROJECT:
         label += " (general)"
     previous = f"{prior}<br>{source_link(label, target(row.source))}<br>{stamp(old)}"
+    if row.classical_start:
+        previous += "†"
 
     def best(e):
         v = value(e, digits)
@@ -315,8 +305,9 @@ def table_row(spec, d, row):
     if row.floor is not None:
         lower_page = path(d) if spec.scope == upper.ALL else "LATTICE-LOWER.md"
         dimension += f"<br>[{number(row.floor, 5, ROUND_FLOOR)}](records/{lower_page}#{d}d)"
-    cells = [dimension, previous, project, external, percent(row.percent),
-             percent(row.shares.get("This project"))]
+    share = (percent(row.shares[INHERITED_PROJECT]) + "<br>general" if inherited
+             else percent(row.shares["This project"]))
+    cells = [dimension, previous, project, external, percent(row.percent), share]
     if not spec.higher:
         cells.append(percent(row.gap))
     return "| " + " | ".join(cells) + " |"
