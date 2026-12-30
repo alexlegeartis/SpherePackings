@@ -7,12 +7,12 @@
 <text x="1395.0" y="50.0" fill="#4d647c" text-anchor="end" font-size="24">29 December 2026</text>
 <path d="M43.0 73.0L1395.0 73.0" stroke="#122335" stroke-width="1.6"/>
 <text x="43.0" y="111.0" fill="#122335" text-anchor="start" font-size="24" font-weight="bold">Occupied fraction Δ (log scale)</text>
-<circle cx="600.0" cy="103.0" r="5.1" fill="#85405d" stroke="#85405d" stroke-width="2.3"/>
-<text x="617.0" y="111.0" fill="#85405d" text-anchor="start" font-size="22" font-weight="bold">This project</text>
-<circle cx="835.0" cy="103.0" r="5.1" fill="white" stroke="#85405d" stroke-width="2.3"/>
-<text x="852.0" y="111.0" fill="#85405d" text-anchor="start" font-size="22" font-weight="bold">Later result by others</text>
+<circle cx="450.0" cy="103.0" r="5.1" fill="#85405d" stroke="#85405d" stroke-width="2.3"/>
+<text x="467.0" y="111.0" fill="#85405d" text-anchor="start" font-size="22" font-weight="bold">This project</text>
+<circle cx="650.0" cy="103.0" r="5.1" fill="white" stroke="#85405d" stroke-width="2.3"/>
+<text x="667.0" y="111.0" fill="#85405d" text-anchor="start" font-size="22" font-weight="bold">Josef Urban (16D)</text>
 <circle cx="1170.0" cy="103.0" r="5.1" fill="#798da0" stroke="#798da0" stroke-width="2.3"/>
-<text x="1187.0" y="111.0" fill="#4d647c" text-anchor="start" font-size="22" font-weight="bold">Other bounds</text>
+<text x="1187.0" y="111.0" fill="#4d647c" text-anchor="start" font-size="22" font-weight="bold">Reference bounds</text>
 <text x="86.0" y="149.0" fill="#4d647c" text-anchor="end" font-size="21">1</text>
 <path d="M98.0 142.0L1394.0 142.0" stroke="#cdd9e4" stroke-width="1" stroke-dasharray="4 5"/>
 <text x="86.0" y="221.0" fill="#4d647c" text-anchor="end" font-size="21">10⁻²</text>
@@ -404,144 +404,144 @@
 <rect x="434.0" y="843" width="17.00" height="17" fill="#d39936"/>
 <text x="460.0" y="858.0" fill="#122335" text-anchor="start" font-size="21">Josef Urban</text>
 <rect x="608.5" y="843" width="17.00" height="17" fill="#42877b"/>
-<text x="634.5" y="858.0" fill="#122335" text-anchor="start" font-size="21">General bound</text>
+<text x="634.5" y="858.0" fill="#122335" text-anchor="start" font-size="21">This project (general)</text>
 <text x="86.0" y="895.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">14D</text>
-<rect x="100" y="881" width="242.15" height="15" fill="#85405d"/>
-<rect x="342.15" y="881" width="25.85" height="15" fill="#4079aa"/>
+<rect x="100.000000000" y="881" width="242.14706134" height="15" fill="#85405d"><title>14D — This project, 90.3534%</title></rect>
+<rect x="342.147061340" y="881" width="25.8529386598" height="15" fill="#4079aa"><title>14D — Nina Zubrilina, 9.64662%</title></rect>
 <text x="460.0" y="895.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">90.35%</text>
 <text x="86.0" y="925.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">15D</text>
-<rect x="100" y="911" width="251.06" height="15" fill="#85405d"/>
-<rect x="351.06" y="911" width="16.94" height="15" fill="#4079aa"/>
+<rect x="100.000000000" y="911" width="251.06138842" height="15" fill="#85405d"><title>15D — This project, 93.6796%</title></rect>
+<rect x="351.061388420" y="911" width="16.9386115804" height="15" fill="#4079aa"><title>15D — Nina Zubrilina, 6.32038%</title></rect>
 <text x="460.0" y="925.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">93.68%</text>
 <text x="86.0" y="955.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">16D</text>
-<rect x="100" y="941" width="6.04" height="15" fill="#85405d"/>
-<rect x="106.04" y="941" width="94.49" height="15" fill="#4079aa"/>
-<rect x="200.53" y="941" width="167.47" height="15" fill="#d39936"/>
+<rect x="100.000000000" y="941" width="6.03989961402" height="15" fill="#85405d"><title>16D — This project, 2.25369%</title></rect>
+<rect x="106.039899614" y="941" width="94.4902777587" height="15" fill="#4079aa"><title>16D — Nina Zubrilina, 35.2576%</title></rect>
+<rect x="200.530177373" y="941" width="167.469822627" height="15" fill="#d39936"><title>16D — Josef Urban, 62.4887%</title></rect>
 <text x="460.0" y="955.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">2.25%</text>
 <text x="86.0" y="985.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">17D</text>
-<rect x="100" y="971" width="251.91" height="15" fill="#85405d"/>
-<rect x="351.91" y="971" width="16.09" height="15" fill="#4079aa"/>
+<rect x="100.000000000" y="971" width="251.909312474" height="15" fill="#85405d"><title>17D — This project, 93.9960%</title></rect>
+<rect x="351.909312474" y="971" width="16.0906875262" height="15" fill="#4079aa"><title>17D — Nina Zubrilina, 6.00399%</title></rect>
 <text x="460.0" y="985.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">94.00%</text>
 <text x="86.0" y="1015.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">18D</text>
-<rect x="100" y="1001" width="254.86" height="15" fill="#85405d"/>
-<rect x="354.86" y="1001" width="13.14" height="15" fill="#4079aa"/>
+<rect x="100.000000000" y="1001" width="254.856408074" height="15" fill="#85405d"><title>18D — This project, 95.0957%</title></rect>
+<rect x="354.856408074" y="1001" width="13.1435919256" height="15" fill="#4079aa"><title>18D — Nina Zubrilina, 4.90433%</title></rect>
 <text x="460.0" y="1015.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">95.10%</text>
 <text x="86.0" y="1045.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">19D</text>
-<rect x="100" y="1031" width="244.87" height="15" fill="#85405d"/>
-<rect x="344.87" y="1031" width="23.13" height="15" fill="#4079aa"/>
+<rect x="100.000000000" y="1031" width="244.869510054" height="15" fill="#85405d"><title>19D — This project, 91.3692%</title></rect>
+<rect x="344.869510054" y="1031" width="23.1304899462" height="15" fill="#4079aa"><title>19D — Nina Zubrilina, 8.63078%</title></rect>
 <text x="460.0" y="1045.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">91.37%</text>
 <text x="86.0" y="1075.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">20D</text>
-<rect x="100" y="1061" width="241.89" height="15" fill="#85405d"/>
-<rect x="341.89" y="1061" width="26.11" height="15" fill="#4079aa"/>
+<rect x="100.000000000" y="1061" width="241.887182877" height="15" fill="#85405d"><title>20D — This project, 90.2564%</title></rect>
+<rect x="341.887182877" y="1061" width="26.1128171231" height="15" fill="#4079aa"><title>20D — Nina Zubrilina, 9.74359%</title></rect>
 <text x="460.0" y="1075.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">90.26%</text>
 <text x="86.0" y="1105.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">21D</text>
-<rect x="100" y="1091" width="228.01" height="15" fill="#85405d"/>
-<rect x="328.01" y="1091" width="39.99" height="15" fill="#4079aa"/>
+<rect x="100.000000000" y="1091" width="228.014994774" height="15" fill="#85405d"><title>21D — This project, 85.0802%</title></rect>
+<rect x="328.014994774" y="1091" width="39.9850052262" height="15" fill="#4079aa"><title>21D — Nina Zubrilina, 14.9198%</title></rect>
 <text x="460.0" y="1105.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">85.08%</text>
 <text x="86.0" y="1135.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">22D</text>
-<rect x="100" y="1121" width="204.89" height="15" fill="#85405d"/>
-<rect x="304.89" y="1121" width="63.11" height="15" fill="#4079aa"/>
+<rect x="100.000000000" y="1121" width="204.889579045" height="15" fill="#85405d"><title>22D — This project, 76.4513%</title></rect>
+<rect x="304.889579045" y="1121" width="63.110420955" height="15" fill="#4079aa"><title>22D — Nina Zubrilina, 23.5487%</title></rect>
 <text x="460.0" y="1135.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">76.45%</text>
 <text x="86.0" y="1165.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">23D</text>
-<rect x="100" y="1151" width="209.61" height="15" fill="#85405d"/>
-<rect x="309.61" y="1151" width="56.10" height="15" fill="#4079aa"/>
-<rect x="365.72" y="1151" width="2.28" height="15" fill="#42877b"/>
+<rect x="100.000000000" y="1151" width="209.613718237" height="15" fill="#85405d"><title>23D — This project, 78.2141%</title></rect>
+<rect x="309.613718237" y="1151" width="56.1037485863" height="15" fill="#4079aa"><title>23D — Nina Zubrilina, 20.9342%</title></rect>
+<rect x="365.717466823" y="1151" width="2.28253317682" height="15" fill="#42877b"><title>23D — This project (general), 0.851691%</title></rect>
 <text x="460.0" y="1165.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">78.21%</text>
 <text x="86.0" y="1195.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">25D</text>
-<rect x="100" y="1181" width="25.62" height="15" fill="#85405d"/>
-<rect x="125.62" y="1181" width="242.38" height="15" fill="#4079aa"/>
+<rect x="100.000000000" y="1181" width="25.6181752294" height="15" fill="#85405d"><title>25D — This project, 9.55902%</title></rect>
+<rect x="125.618175229" y="1181" width="242.381824771" height="15" fill="#4079aa"><title>25D — Nina Zubrilina, 90.4410%</title></rect>
 <text x="460.0" y="1195.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">9.56%</text>
 <text x="86.0" y="1225.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">26D</text>
-<rect x="100" y="1211" width="46.59" height="15" fill="#85405d"/>
-<rect x="146.59" y="1211" width="221.41" height="15" fill="#4079aa"/>
+<rect x="100.000000000" y="1211" width="46.5897031968" height="15" fill="#85405d"><title>26D — This project, 17.3842%</title></rect>
+<rect x="146.589703197" y="1211" width="221.410296803" height="15" fill="#4079aa"><title>26D — Nina Zubrilina, 82.6158%</title></rect>
 <text x="460.0" y="1225.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">17.38%</text>
 <text x="550.0" y="895.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">27D</text>
-<rect x="564" y="881" width="44.84" height="15" fill="#85405d"/>
-<rect x="608.84" y="881" width="223.16" height="15" fill="#4079aa"/>
+<rect x="564.000000000" y="881" width="44.8449600763" height="15" fill="#85405d"><title>27D — This project, 16.7332%</title></rect>
+<rect x="608.844960076" y="881" width="223.155039924" height="15" fill="#4079aa"><title>27D — Nina Zubrilina, 83.2668%</title></rect>
 <text x="924.0" y="895.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">16.73%</text>
 <text x="550.0" y="925.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">28D</text>
-<rect x="564" y="911" width="43.95" height="15" fill="#85405d"/>
-<rect x="607.95" y="911" width="224.05" height="15" fill="#4079aa"/>
+<rect x="564.000000000" y="911" width="43.9507411915" height="15" fill="#85405d"><title>28D — This project, 16.3995%</title></rect>
+<rect x="607.950741191" y="911" width="224.049258809" height="15" fill="#4079aa"><title>28D — Nina Zubrilina, 83.6005%</title></rect>
 <text x="924.0" y="925.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">16.40%</text>
 <text x="550.0" y="955.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">29D</text>
-<rect x="564" y="941" width="48.75" height="15" fill="#85405d"/>
-<rect x="612.75" y="941" width="219.25" height="15" fill="#4079aa"/>
+<rect x="564.000000000" y="941" width="48.7480331758" height="15" fill="#85405d"><title>29D — This project, 18.1896%</title></rect>
+<rect x="612.748033176" y="941" width="219.251966824" height="15" fill="#4079aa"><title>29D — Nina Zubrilina, 81.8104%</title></rect>
 <text x="924.0" y="955.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">18.19%</text>
 <text x="550.0" y="985.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">30D</text>
-<rect x="564" y="971" width="51.51" height="15" fill="#85405d"/>
-<rect x="615.51" y="971" width="216.49" height="15" fill="#4079aa"/>
+<rect x="564.000000000" y="971" width="51.5093821938" height="15" fill="#85405d"><title>30D — This project, 19.2199%</title></rect>
+<rect x="615.509382194" y="971" width="216.490617806" height="15" fill="#4079aa"><title>30D — Nina Zubrilina, 80.7801%</title></rect>
 <text x="924.0" y="985.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">19.22%</text>
 <text x="550.0" y="1015.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">31D</text>
-<rect x="564" y="1001" width="63.96" height="15" fill="#85405d"/>
-<rect x="627.96" y="1001" width="204.04" height="15" fill="#4079aa"/>
+<rect x="564.000000000" y="1001" width="63.9550635851" height="15" fill="#85405d"><title>31D — This project, 23.8638%</title></rect>
+<rect x="627.955063585" y="1001" width="204.044936415" height="15" fill="#4079aa"><title>31D — Nina Zubrilina, 76.1362%</title></rect>
 <text x="924.0" y="1015.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">23.86%</text>
 <text x="550.0" y="1045.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">32D</text>
-<rect x="564" y="1031" width="115.43" height="15" fill="#85405d"/>
-<rect x="679.43" y="1031" width="152.57" height="15" fill="#4079aa"/>
+<rect x="564.000000000" y="1031" width="115.430966125" height="15" fill="#85405d"><title>32D — This project, 43.0713%</title></rect>
+<rect x="679.430966125" y="1031" width="152.569033875" height="15" fill="#4079aa"><title>32D — Nina Zubrilina, 56.9287%</title></rect>
 <text x="924.0" y="1045.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">43.07%</text>
 <text x="550.0" y="1075.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">33D</text>
-<rect x="564" y="1061" width="219.53" height="15" fill="#85405d"/>
-<rect x="783.53" y="1061" width="48.47" height="15" fill="#4079aa"/>
+<rect x="564.000000000" y="1061" width="219.531958888" height="15" fill="#85405d"><title>33D — This project, 81.9149%</title></rect>
+<rect x="783.531958888" y="1061" width="48.4680411116" height="15" fill="#4079aa"><title>33D — Nina Zubrilina, 18.0851%</title></rect>
 <text x="924.0" y="1075.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">81.91%</text>
 <text x="550.0" y="1105.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">34D</text>
-<rect x="564" y="1091" width="201.79" height="15" fill="#85405d"/>
-<rect x="765.79" y="1091" width="66.21" height="15" fill="#4079aa"/>
+<rect x="564.000000000" y="1091" width="201.786386371" height="15" fill="#85405d"><title>34D — This project, 75.2934%</title></rect>
+<rect x="765.786386371" y="1091" width="66.2136136295" height="15" fill="#4079aa"><title>34D — Nina Zubrilina, 24.7066%</title></rect>
 <text x="924.0" y="1105.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">75.29%</text>
 <text x="550.0" y="1135.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">35D</text>
-<rect x="564" y="1121" width="239.89" height="15" fill="#85405d"/>
-<rect x="803.89" y="1121" width="28.11" height="15" fill="#4079aa"/>
+<rect x="564.000000000" y="1121" width="239.893553844" height="15" fill="#85405d"><title>35D — This project, 89.5125%</title></rect>
+<rect x="803.893553844" y="1121" width="28.1064461563" height="15" fill="#4079aa"><title>35D — Nina Zubrilina, 10.4875%</title></rect>
 <text x="924.0" y="1135.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">89.51%</text>
 <text x="550.0" y="1165.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">36D</text>
-<rect x="564" y="1151" width="244.91" height="15" fill="#85405d"/>
-<rect x="808.91" y="1151" width="23.09" height="15" fill="#4079aa"/>
+<rect x="564.000000000" y="1151" width="244.90660576" height="15" fill="#85405d"><title>36D — This project, 91.3831%</title></rect>
+<rect x="808.906605760" y="1151" width="23.0933942401" height="15" fill="#4079aa"><title>36D — Nina Zubrilina, 8.61694%</title></rect>
 <text x="924.0" y="1165.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">91.38%</text>
 <text x="550.0" y="1195.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">37D</text>
-<rect x="564" y="1181" width="265.76" height="15" fill="#85405d"/>
-<rect x="829.76" y="1181" width="2.24" height="15" fill="#4079aa"/>
+<rect x="564.000000000" y="1181" width="265.757618311" height="15" fill="#85405d"><title>37D — This project, 99.1632904147%</title></rect>
+<rect x="829.757618311" y="1181" width="2.24238168853" height="15" fill="#4079aa"><title>37D — Nina Zubrilina, 0.836710%</title></rect>
 <text x="924.0" y="1195.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">99.16%</text>
 <text x="550.0" y="1225.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">38D</text>
-<rect x="564" y="1211" width="266.88" height="15" fill="#85405d"/>
-<rect x="830.88" y="1211" width="1.12" height="15" fill="#4079aa"/>
+<rect x="564.000000000" y="1211" width="266.884657383" height="15" fill="#85405d"><title>38D — This project, 99.5838273818%</title></rect>
+<rect x="830.884657383" y="1211" width="1.11534261687" height="15" fill="#4079aa"><title>38D — Nina Zubrilina, 0.416173%</title></rect>
 <text x="924.0" y="1225.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">99.58%</text>
 <text x="1014.0" y="895.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">39D</text>
-<rect x="1028" y="881" width="267.53" height="15" fill="#85405d"/>
-<rect x="1295.53" y="881" width="0.47" height="15" fill="#4079aa"/>
+<rect x="1028.000000000" y="881" width="267.529423466" height="15" fill="#85405d"><title>39D — This project, 99.8244117410%</title></rect>
+<rect x="1295.529423466" y="881" width="0.470576534104" height="15" fill="#4079aa"><title>39D — Nina Zubrilina, 0.175588%</title></rect>
 <text x="1388.0" y="895.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">99.82%</text>
 <text x="1014.0" y="925.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">40D</text>
-<rect x="1028" y="911" width="267.65" height="15" fill="#85405d"/>
-<rect x="1295.65" y="911" width="0.35" height="15" fill="#4079aa"/>
+<rect x="1028.000000000" y="911" width="267.649201523" height="15" fill="#85405d"><title>40D — This project, 99.8691050459%</title></rect>
+<rect x="1295.649201523" y="911" width="0.35079847702" height="15" fill="#4079aa"><title>40D — Nina Zubrilina, 0.130895%</title></rect>
 <text x="1388.0" y="925.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">99.87%</text>
 <text x="1014.0" y="955.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">41D</text>
-<rect x="1028" y="941" width="267.56" height="15" fill="#85405d"/>
-<rect x="1295.56" y="941" width="0.44" height="15" fill="#4079aa"/>
+<rect x="1028.000000000" y="941" width="267.55735706" height="15" fill="#85405d"><title>41D — This project, 99.8348347239%</title></rect>
+<rect x="1295.557357060" y="941" width="0.442642939888" height="15" fill="#4079aa"><title>41D — Nina Zubrilina, 0.165165%</title></rect>
 <text x="1388.0" y="955.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">99.83%</text>
 <text x="1014.0" y="985.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">42D</text>
-<rect x="1028" y="971" width="266.81" height="15" fill="#85405d"/>
-<rect x="1294.81" y="971" width="1.19" height="15" fill="#4079aa"/>
+<rect x="1028.000000000" y="971" width="266.807916994" height="15" fill="#85405d"><title>42D — This project, 99.5551929081%</title></rect>
+<rect x="1294.807916994" y="971" width="1.19208300629" height="15" fill="#4079aa"><title>42D — Nina Zubrilina, 0.444807%</title></rect>
 <text x="1388.0" y="985.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">99.56%</text>
 <text x="1014.0" y="1015.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">43D</text>
-<rect x="1028" y="1001" width="266.57" height="15" fill="#85405d"/>
-<rect x="1294.57" y="1001" width="1.43" height="15" fill="#4079aa"/>
+<rect x="1028.000000000" y="1001" width="266.565579502" height="15" fill="#85405d"><title>43D — This project, 99.4647684708%</title></rect>
+<rect x="1294.565579502" y="1001" width="1.43442049837" height="15" fill="#4079aa"><title>43D — Nina Zubrilina, 0.535232%</title></rect>
 <text x="1388.0" y="1015.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">99.46%</text>
 <text x="1014.0" y="1045.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">44D</text>
-<rect x="1028" y="1031" width="264.21" height="15" fill="#85405d"/>
-<rect x="1292.21" y="1031" width="3.79" height="15" fill="#4079aa"/>
+<rect x="1028.000000000" y="1031" width="264.21145575" height="15" fill="#85405d"><title>44D — This project, 98.5864%</title></rect>
+<rect x="1292.211455750" y="1031" width="3.78854425012" height="15" fill="#4079aa"><title>44D — Nina Zubrilina, 1.41364%</title></rect>
 <text x="1388.0" y="1045.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">98.59%</text>
 <text x="1014.0" y="1075.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">45D</text>
-<rect x="1028" y="1061" width="267.62" height="15" fill="#85405d"/>
-<rect x="1295.62" y="1061" width="0.38" height="15" fill="#4079aa"/>
+<rect x="1028.000000000" y="1061" width="267.617633999" height="15" fill="#85405d"><title>45D — This project, 99.8573261189%</title></rect>
+<rect x="1295.617633999" y="1061" width="0.382366001313" height="15" fill="#4079aa"><title>45D — Nina Zubrilina, 0.142674%</title></rect>
 <text x="1388.0" y="1075.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">99.86%</text>
 <text x="1014.0" y="1105.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">46D</text>
-<rect x="1028" y="1091" width="266.94" height="15" fill="#85405d"/>
-<rect x="1294.94" y="1091" width="1.06" height="15" fill="#4079aa"/>
+<rect x="1028.000000000" y="1091" width="266.943388873" height="15" fill="#85405d"><title>46D — This project, 99.6057421170%</title></rect>
+<rect x="1294.943388873" y="1091" width="1.05661112651" height="15" fill="#4079aa"><title>46D — Nina Zubrilina, 0.394258%</title></rect>
 <text x="1388.0" y="1105.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">99.61%</text>
 <text x="1014.0" y="1135.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">47D</text>
-<rect x="1028" y="1121" width="267.08" height="15" fill="#85405d"/>
-<rect x="1295.08" y="1121" width="0.92" height="15" fill="#4079aa"/>
+<rect x="1028.000000000" y="1121" width="267.081621536" height="15" fill="#85405d"><title>47D — This project, 99.6573214686%</title></rect>
+<rect x="1295.081621536" y="1121" width="0.918378464167" height="15" fill="#4079aa"><title>47D — Nina Zubrilina, 0.342679%</title></rect>
 <text x="1388.0" y="1135.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">99.66%</text>
 <text x="1014.0" y="1165.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">48D</text>
-<rect x="1028" y="1151" width="266.79" height="15" fill="#85405d"/>
-<rect x="1294.79" y="1151" width="1.21" height="15" fill="#4079aa"/>
+<rect x="1028.000000000" y="1151" width="266.789183756" height="15" fill="#85405d"><title>48D — This project, 99.5482028940%</title></rect>
+<rect x="1294.789183756" y="1151" width="1.21081624399" height="15" fill="#4079aa"><title>48D — Nina Zubrilina, 0.451797%</title></rect>
 <text x="1388.0" y="1165.0" fill="#85405d" text-anchor="end" font-size="20" font-weight="bold">99.55%</text>
 <text x="43.0" y="1262.0" fill="#85405d" text-anchor="start" font-size="21" font-weight="bold">100% this project (1 dimension)</text>
 <text x="386.0" y="1262.0" fill="#122335" text-anchor="start" font-size="21">13</text>

@@ -10,7 +10,7 @@
 <circle cx="850.0" cy="103.0" r="5.1" fill="#235d9c" stroke="#235d9c" stroke-width="2.3"/>
 <text x="867.0" y="111.0" fill="#235d9c" text-anchor="start" font-size="22" font-weight="bold">This project</text>
 <circle cx="1170.0" cy="103.0" r="5.1" fill="#798da0" stroke="#798da0" stroke-width="2.3"/>
-<text x="1187.0" y="111.0" fill="#4d647c" text-anchor="start" font-size="22" font-weight="bold">Other bounds</text>
+<text x="1187.0" y="111.0" fill="#4d647c" text-anchor="start" font-size="22" font-weight="bold">Reference bounds</text>
 <text x="86.0" y="149.0" fill="#4d647c" text-anchor="end" font-size="21">1</text>
 <path d="M98.0 142.0L1394.0 142.0" stroke="#cdd9e4" stroke-width="1" stroke-dasharray="4 5"/>
 <text x="86.0" y="222.5" fill="#4d647c" text-anchor="end" font-size="21">10⁻³</text>

@@ -7,12 +7,12 @@
 <text x="1395.0" y="50.0" fill="#4d647c" text-anchor="end" font-size="24">29 December 2026</text>
 <path d="M43.0 73.0L1395.0 73.0" stroke="#122335" stroke-width="1.6"/>
 <text x="43.0" y="111.0" fill="#122335" text-anchor="start" font-size="24" font-weight="bold">Occupied fraction Δ (log scale)</text>
-<circle cx="600.0" cy="103.0" r="5.1" fill="#006c69" stroke="#006c69" stroke-width="2.3"/>
-<text x="617.0" y="111.0" fill="#006c69" text-anchor="start" font-size="22" font-weight="bold">This project</text>
-<circle cx="835.0" cy="103.0" r="5.1" fill="white" stroke="#006c69" stroke-width="2.3"/>
-<text x="852.0" y="111.0" fill="#006c69" text-anchor="start" font-size="22" font-weight="bold">Later result by others</text>
+<circle cx="450.0" cy="103.0" r="5.1" fill="#006c69" stroke="#006c69" stroke-width="2.3"/>
+<text x="467.0" y="111.0" fill="#006c69" text-anchor="start" font-size="22" font-weight="bold">This project</text>
+<circle cx="650.0" cy="103.0" r="5.1" fill="white" stroke="#006c69" stroke-width="2.3"/>
+<text x="667.0" y="111.0" fill="#006c69" text-anchor="start" font-size="22" font-weight="bold">Henry Cohn (11D)</text>
 <circle cx="1170.0" cy="103.0" r="5.1" fill="#798da0" stroke="#798da0" stroke-width="2.3"/>
-<text x="1187.0" y="111.0" fill="#4d647c" text-anchor="start" font-size="22" font-weight="bold">Other bounds</text>
+<text x="1187.0" y="111.0" fill="#4d647c" text-anchor="start" font-size="22" font-weight="bold">Reference bounds</text>
 <text x="86.0" y="149.0" fill="#4d647c" text-anchor="end" font-size="21">1</text>
 <path d="M98.0 142.0L1394.0 142.0" stroke="#cdd9e4" stroke-width="1" stroke-dasharray="4 5"/>
 <text x="86.0" y="222.5" fill="#4d647c" text-anchor="end" font-size="21">10⁻³</text>
@@ -402,8 +402,8 @@
 <rect x="228.0" y="843" width="17.00" height="17" fill="#4079aa"/>
 <text x="254.0" y="858.0" fill="#122335" text-anchor="start" font-size="21">Henry Cohn</text>
 <text x="86.0" y="895.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">11D</text>
-<rect x="100" y="881" width="0.00" height="15" fill="#006c69"/>
-<rect x="100.0" y="881" width="268.00" height="15" fill="#4079aa"/>
+<rect x="100.000000000" y="881" width="3.62788554112e-08" height="15" fill="#006c69"><title>11D — This project, 1.35369e-8%</title></rect>
+<rect x="100.000000036" y="881" width="267.999999964" height="15" fill="#4079aa"><title>11D — Henry Cohn, 99.9999999865%</title></rect>
 <text x="460.0" y="895.0" fill="#006c69" text-anchor="end" font-size="20" font-weight="bold">&lt;0.01%</text>
 <text x="43.0" y="932.0" fill="#006c69" text-anchor="start" font-size="21" font-weight="bold">100% this project (54 dimensions)</text>
 <text x="386.0" y="932.0" fill="#122335" text-anchor="start" font-size="21">14, 29, 31, 33–38, 49–71, 73–79, 81–91, 93–96</text>

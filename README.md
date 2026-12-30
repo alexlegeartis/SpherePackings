@@ -21,7 +21,7 @@ Density Δ measures the fraction of space occupied by congruent balls. **Higher*
 
 **198 project improvements in 55 dimensions** (54 still leading)
 
-[Contributors](records/README.md#contributors) &emsp; [Full history](records/README.md#by-dimension) &emsp; [CSV](records/chronology.csv) &emsp; [Shares by dimension](records/general-lower-shares.csv)
+[Contributors](records/README.md#contributors) &emsp; [Full history](records/README.md#by-dimension) &emsp; [CSV](records/chronology.csv) &emsp; [Shares by dimension](#general-lower-shares) &emsp; [Shares CSV](records/general-lower-shares.csv)
 
 In 11D, Henry Cohn later improved our packing. In 26D, [Mario Kummer](records/25-48.md#26d) holds the latest bound. Our 30D lattice matched Vardy’s general record and counts only in the lattice table.
 
@@ -85,6 +85,20 @@ In 11D, Henry Cohn later improved our packing. In 26D, [Mario Kummer](records/25
 | [95](records/73-96.md#95d) | 3.98071737750e-22<br>[Tetsuji Shioda, 92D × 3D](https://doi.org/10.2307/2374791)<br>1991 inputs | **3.18457390200e-21**<br>[MW92 cyclic-phase lattice](https://github.com/alexlegeartis/SpherePackings/blob/66043aed2269b272ab83b21ce10a4a72789f14a7/research/mw92_cyclic_93_96_20261128/README.md)<br>28 Nov 2026 | — | 700% | 100% |
 | [96](records/73-96.md#96d) | 2.79502329482e-22<br>[Bos, Conway & Sloane, BCS96](https://doi.org/10.1112/S0025579300012262)<br>1982 | **1.14918432202e-21**<br>[MW92 cyclic-phase lattice](https://github.com/alexlegeartis/SpherePackings/blob/66043aed2269b272ab83b21ce10a4a72789f14a7/research/mw92_cyclic_93_96_20261128/README.md)<br>28 Nov 2026 | 2.79502329482e-22<br>[Bos, Conway & Sloane, BCS96](https://doi.org/10.1112/S0025579300012262)<br>1982 | 311.153755% | 100% |
 
+<a id="general-lower-shares"></a>
+
+<details>
+<summary>Show contributions by dimension</summary>
+
+These dimensions have at least two contributors. Shares count strict changes from the starting record. Select a dimension to see the individual steps.
+
+| Dimension | Contributor or team | Increase in Δ | Share |
+|--:|:--|--:|--:|
+| **[11D](records/1-24.md#11d)** | Henry Cohn | 0.0001149966 | 99.9999999865% |
+|  | This project | 1.556696e-14 | 1.3537e-8% |
+
+</details>
+
 [Back to top](#sphere-packing-density-bounds-and-constructions) &emsp; [All four bounds by dimension](BOUNDS.md)
 
 <a id="registered-results"></a>
@@ -93,7 +107,7 @@ In 11D, Henry Cohn later improved our packing. In 26D, [Mario Kummer](records/25
 
 **455 project improvements in 91 dimensions** (42 still leading)
 
-[Contributors](records/UPPER.md#contributors) &emsp; [Full history](records/UPPER.md#by-dimension) &emsp; [CSV](records/upper.csv) &emsp; [Shares by dimension](records/general-upper-shares.csv)
+[Contributors](records/UPPER.md#contributors) &emsp; [Full history](records/UPPER.md#by-dimension) &emsp; [CSV](records/upper.csv) &emsp; [Shares by dimension](#general-upper-shares) &emsp; [Shares CSV](records/general-upper-shares.csv)
 
 **37–96D (†)** start with Rogers (1958) or Levenshtein (1979). Shares include the first recorded drop from that bound and may overstate our contribution if intermediate results are missing. The chart ranks gains and shows shares for 4–36D. [Numerical estimates from 2020](NUMERICAL_BENCHMARKS49_96.md) stay outside the record chain. Urban subsequently improved all 48 of our 49–96D bounds.
 
@@ -193,6 +207,274 @@ In 11D, Henry Cohn later improved our packing. In 26D, [Mario Kummer](records/25
 | [95](records/UPPER.md#95d)<br>[3.1845e-21](records/73-96.md#95d) | 1.81965885411e-13<br>[C. A. Rogers](research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md)<br>1958† | 9.73065908699e-15<br>[One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json)<br>25 Dec 2026 | **9.72919808281e-15**<br>[Josef Urban](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv)<br>26 Dec 2026 | 94.652482% | 99.999152% | 94.652483% |
 | [96](records/UPPER.md#96d)<br>[1.1491e-21](records/73-96.md#96d) | 1.29036167460e-13<br>[V. I. Levenshtein via Cohn & Elkies v3](https://arxiv.org/pdf/math/0110009v3#page=12)<br>1979† | 6.69672382325e-15<br>[One and two shells](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json)<br>25 Dec 2026 | **6.69563747997e-15**<br>[Josef Urban](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv)<br>26 Dec 2026 | 94.810196% | 99.999112% | 94.810197% |
 
+<a id="general-upper-shares"></a>
+
+<details>
+<summary>Show contributions by dimension</summary>
+
+These dimensions have at least two contributors. Shares count strict changes from the starting record. Select a dimension to see the individual steps.
+
+| Dimension | Contributor or team | Decrease in Δ | Share |
+|--:|:--|--:|--:|
+| **[4D](records/UPPER.md#4d)** | Kevin Li / M. Jaswal | 0.01097165 | 56.98819% |
+|  | Kevin Li | 0.005557907 | 28.868505% |
+|  | This project | 0.002720308 | 14.129638% |
+|  | K. Hashimoto | 0.000002631334 | 0.013667% |
+| **[5D](records/UPPER.md#5d)** | Kevin Li | 0.005516199 | 68.058001% |
+|  | This project | 0.002311279 | 28.516204% |
+|  | Josef Urban | 0.0002776655 | 3.425793% |
+|  | K. Hashimoto | 1.638406e-10 | 2.0214e-6% |
+| **[6D](records/UPPER.md#6d)** | Kevin Li | 0.008787983 | 86.857706% |
+|  | This project | 0.001162709 | 11.491859% |
+|  | Josef Urban | 0.0001666192 | 1.646812% |
+|  | K. Hashimoto | 3.665012e-7 | 0.003622% |
+| **[7D](records/UPPER.md#7d)** | janahesse580 | 0.002227827 | 44.799998% |
+|  | Kevin Li | 0.001843380 | 37.069047% |
+|  | This project | 0.0006502989 | 13.077043% |
+|  | Josef Urban | 0.0002288385 | 4.601778% |
+|  | K. Hashimoto | 0.00002248380 | 0.452133% |
+| **[9D](records/UPPER.md#9d)** | Josef Urban | 0.003248954 | 91.719954% |
+|  | This project | 0.0002557121 | 7.218908% |
+|  | K. Hashimoto | 0.00003758821 | 1.061138% |
+| **[10D](records/UPPER.md#10d)** | Josef Urban | 0.004298021 | 91.550265% |
+|  | This project | 0.0003058286 | 6.51432% |
+|  | C. Kremer | 0.00009011449 | 1.919489% |
+|  | K. Hashimoto | 7.476858e-7 | 0.015926% |
+| **[11D](records/UPPER.md#11d)** | Josef Urban | 0.002047692 | 63.599545% |
+|  | This project | 0.001089074 | 33.825697% |
+|  | C. Kremer | 0.00008284390 | 2.57306% |
+|  | K. Hashimoto | 5.464829e-8 | 0.001697% |
+| **[12D](records/UPPER.md#12d)** | Josef Urban | 0.001537465 | 53.837605% |
+|  | This project | 0.001152546 | 40.358836% |
+|  | C. Kremer | 0.0001641252 | 5.747192% |
+|  | K. Hashimoto | 0.000001609676 | 0.056366% |
+| **[13D](records/UPPER.md#13d)** | Josef Urban | 0.001935137 | 64.701208% |
+|  | This project | 0.0009817587 | 32.825058% |
+|  | C. Kremer | 0.00007270426 | 2.430864% |
+|  | K. Hashimoto | 0.000001282197 | 0.04287% |
+| **[14D](records/UPPER.md#14d)** | Josef Urban | 0.001920750 | 75.147356% |
+|  | This project | 0.0005518540 | 21.590717% |
+|  | C. Kremer | 0.00008239230 | 3.223513% |
+|  | K. Hashimoto | 9.818465e-7 | 0.038414% |
+| **[15D](records/UPPER.md#15d)** | Josef Urban | 0.001764793 | 75.412188% |
+|  | This project | 0.0005677693 | 24.261611% |
+|  | C. Kremer | 0.000005900184 | 0.252123% |
+|  | K. Hashimoto | 0.000001733572 | 0.074078% |
+| **[16D](records/UPPER.md#16d)** | Josef Urban | 0.002067446 | 82.881794% |
+|  | This project | 0.0003791305 | 15.198956% |
+|  | K. Hashimoto | 0.00004787476 | 1.91925% |
+| **[17D](records/UPPER.md#17d)** | This project | 0.001380982 | 79.036217% |
+|  | Josef Urban | 0.0003142131 | 17.983008% |
+|  | C. Kremer | 0.00005155887 | 2.950812% |
+|  | K. Hashimoto | 5.235475e-7 | 0.029964% |
+| **[18D](records/UPPER.md#18d)** | This project | 0.001197529 | 91.057865% |
+|  | Josef Urban | 0.00008866236 | 6.741722% |
+|  | C. Kremer | 0.00002883918 | 2.192878% |
+|  | K. Hashimoto | 9.909072e-8 | 0.007535% |
+| **[19D](records/UPPER.md#19d)** | This project | 0.0009479939 | 96.468571% |
+|  | C. Kremer | 0.00002480833 | 2.524514% |
+|  | Josef Urban | 0.000009816685 | 0.998953% |
+|  | K. Hashimoto | 7.823362e-8 | 0.007961% |
+| **[20D](records/UPPER.md#20d)** | This project | 0.0007207412 | 94.503535% |
+|  | C. Kremer | 0.00003356203 | 4.400651% |
+|  | Josef Urban | 0.000008343213 | 1.093962% |
+|  | K. Hashimoto | 1.412764e-8 | 0.001852% |
+| **[21D](records/UPPER.md#21d)** | This project | 0.0005086261 | 92.967524% |
+|  | C. Kremer | 0.00003075914 | 5.622207% |
+|  | Josef Urban | 0.000007660895 | 1.400271% |
+|  | K. Hashimoto | 5.469860e-8 | 0.009998% |
+| **[22D](records/UPPER.md#22d)** | This project | 0.0003167539 | 93.981317% |
+|  | C. Kremer | 0.00001659572 | 4.923973% |
+|  | Josef Urban | 0.000003579626 | 1.06208% |
+|  | K. Hashimoto | 1.099745e-7 | 0.03263% |
+| **[23D](records/UPPER.md#23d)** | This project | 0.0001731821 | 91.39663% |
+|  | C. Kremer | 0.00001424662 | 7.518633% |
+|  | Josef Urban | 0.000001971854 | 1.040643% |
+|  | K. Hashimoto | 8.355034e-8 | 0.044094% |
+| **[25D](records/UPPER.md#25d)** | This project | 0.00008662507 | 93.547218% |
+|  | C. Kremer | 0.000005472269 | 5.909553% |
+|  | Josef Urban | 5.006342e-7 | 0.540639% |
+|  | K. Hashimoto | 2.397892e-9 | 0.00259% |
+| **[26D](records/UPPER.md#26d)** | This project | 0.00009459374 | 93.812395% |
+|  | C. Kremer | 0.000006182537 | 6.131469% |
+|  | K. Hashimoto | 5.660384e-8 | 0.056136% |
+| **[27D](records/UPPER.md#27d)** | This project | 0.00008286065 | 94.207043% |
+|  | C. Kremer | 0.000004516636 | 5.135114% |
+|  | Josef Urban | 5.702503e-7 | 0.648337% |
+|  | K. Hashimoto | 8.361470e-9 | 0.009506% |
+| **[28D](records/UPPER.md#28d)** | This project | 0.00006685757 | 93.353473% |
+|  | C. Kremer | 0.000004228349 | 5.904059% |
+|  | Josef Urban | 5.203359e-7 | 0.726547% |
+|  | K. Hashimoto | 1.140226e-8 | 0.015921% |
+| **[29D](records/UPPER.md#29d)** | This project | 0.00005334435 | 94.96607% |
+|  | C. Kremer | 0.000002244876 | 3.996433% |
+|  | Josef Urban | 5.781221e-7 | 1.0292% |
+|  | K. Hashimoto | 4.660886e-9 | 0.008298% |
+| **[30D](records/UPPER.md#30d)** | This project | 0.00004192811 | 95.604442% |
+|  | C. Kremer | 0.000001478150 | 3.370478% |
+|  | Josef Urban | 4.443711e-7 | 1.013255% |
+|  | K. Hashimoto | 5.186382e-9 | 0.011826% |
+| **[31D](records/UPPER.md#31d)** | This project | 0.00003127689 | 98.457182% |
+|  | C. Kremer | 4.262510e-7 | 1.341805% |
+|  | Josef Urban | 6.164760e-8 | 0.194062% |
+|  | K. Hashimoto | 2.208422e-9 | 0.006952% |
+| **[32D](records/UPPER.md#32d)** | This project | 0.00002356878 | 98.503273% |
+|  | C. Kremer | 3.570836e-7 | 1.492394% |
+|  | K. Hashimoto | 1.036898e-9 | 0.004334% |
+| **[33D](records/UPPER.md#33d)** | This project | 0.00001805676 | 99.575596% |
+|  | C. Kremer | 7.605977e-8 | 0.419438% |
+|  | K. Hashimoto | 9.005320e-10 | 0.004966% |
+| **[34D](records/UPPER.md#34d)** | This project | 0.00001291541 | 99.396498% |
+|  | C. Kremer | 7.801975e-8 | 0.600437% |
+|  | K. Hashimoto | 3.982713e-10 | 0.003065% |
+| **[35D](records/UPPER.md#35d)** | This project | 0.000009273161 | 98.152729% |
+|  | C. Kremer | 1.730607e-7 | 1.831779% |
+|  | K. Hashimoto | 1.463644e-9 | 0.015492% |
+| **[36D](records/UPPER.md#36d)** | This project | 0.000006228292 | 98.701538% |
+|  | C. Kremer | 8.160479e-8 | 1.293215% |
+|  | K. Hashimoto | 3.311212e-10 | 0.005247% |
+| **[37D](records/UPPER.md#37d)**† | This project | 0.00001946928 | 99.605666% |
+|  | C. Kremer | 5.466013e-8 | 0.279643% |
+|  | Josef Urban | 2.207503e-8 | 0.112937% |
+|  | K. Hashimoto | 3.428178e-10 | 0.001754% |
+| **[38D](records/UPPER.md#38d)**† | This project | 0.00001475488 | 99.722408% |
+|  | Josef Urban | 2.518987e-8 | 0.170248% |
+|  | C. Kremer | 1.559665e-8 | 0.105412% |
+|  | K. Hashimoto | 2.858549e-10 | 0.001932% |
+| **[39D](records/UPPER.md#39d)**† | This project | 0.00001099139 | 99.794051% |
+|  | Josef Urban | 1.385006e-8 | 0.125749% |
+|  | C. Kremer | 8.694208e-9 | 0.078937% |
+|  | K. Hashimoto | 1.390624e-10 | 0.001263% |
+| **[40D](records/UPPER.md#40d)**† | This project | 0.000008042640 | 99.913563% |
+|  | Josef Urban | 5.312885e-9 | 0.066002% |
+|  | C. Kremer | 1.573942e-9 | 0.019553% |
+|  | K. Hashimoto | 7.096698e-11 | 0.000882% |
+| **[41D](records/UPPER.md#41d)**† | This project | 0.000005975695 | 99.99017% |
+|  | C. Kremer | 4.943321e-10 | 0.008272% |
+|  | K. Hashimoto | 9.313182e-11 | 0.001558% |
+| **[42D](records/UPPER.md#42d)**† | This project | 0.000004408307 | 99.943378% |
+|  | C. Kremer | 2.442240e-9 | 0.055369% |
+|  | K. Hashimoto | 5.525373e-11 | 0.001253% |
+| **[43D](records/UPPER.md#43d)**† | This project | 0.000003185960 | 99.776215% |
+|  | C. Kremer | 7.121383e-9 | 0.223024% |
+|  | K. Hashimoto | 2.430026e-11 | 0.000761% |
+| **[44D](records/UPPER.md#44d)**† | This project | 0.000002353291 | 99.733482% |
+|  | C. Kremer | 6.265310e-9 | 0.265527% |
+|  | K. Hashimoto | 2.340438e-11 | 0.000992% |
+| **[45D](records/UPPER.md#45d)**† | This project | 0.000001756202 | 99.934909% |
+|  | C. Kremer | 1.126302e-9 | 0.064091% |
+|  | K. Hashimoto | 1.757437e-11 | 0.001% |
+| **[46D](records/UPPER.md#46d)**† | This project | 0.000001306734 | 99.918147% |
+|  | Josef Urban | 1.024792e-9 | 0.07836% |
+|  | K. Hashimoto | 2.535879e-11 | 0.001939% |
+|  | C. Kremer | 2.032167e-11 | 0.001554% |
+| **[47D](records/UPPER.md#47d)**† | This project | 9.768318e-7 | 99.620473% |
+|  | C. Kremer | 2.240401e-9 | 0.228483% |
+|  | Josef Urban | 1.473723e-9 | 0.150295% |
+|  | K. Hashimoto | 7.339598e-12 | 0.000749% |
+| **[48D](records/UPPER.md#48d)**† | This project | 7.259900e-7 | 99.892783% |
+|  | Josef Urban | 5.436277e-10 | 0.074801% |
+|  | C. Kremer | 2.296919e-10 | 0.031605% |
+|  | K. Hashimoto | 5.904044e-12 | 0.000812% |
+| **[49D](records/UPPER.md#49d)**† | This project | 5.309009e-7 | 99.9934% |
+|  | Josef Urban | 3.503974e-11 | 0.0066% |
+| **[50D](records/UPPER.md#50d)**† | This project | 3.868629e-7 | 99.995111% |
+|  | Josef Urban | 1.891472e-11 | 0.004889% |
+| **[51D](records/UPPER.md#51d)**† | This project | 2.848063e-7 | 99.997824% |
+|  | Josef Urban | 6.196142e-12 | 0.002176% |
+| **[52D](records/UPPER.md#52d)**† | This project | 2.080047e-7 | 99.999841% |
+|  | Josef Urban | 3.313970e-13 | 0.000159% |
+| **[53D](records/UPPER.md#53d)**† | This project | 1.508631e-7 | 99.999866% |
+|  | Josef Urban | 2.024792e-13 | 0.000134% |
+| **[54D](records/UPPER.md#54d)**† | This project | 1.092645e-7 | 99.999874% |
+|  | Josef Urban | 1.375544e-13 | 0.000126% |
+| **[55D](records/UPPER.md#55d)**† | This project | 8.008498e-8 | 99.999875% |
+|  | Josef Urban | 1.002706e-13 | 0.000125% |
+| **[56D](records/UPPER.md#56d)**† | This project | 5.855745e-8 | 99.999856% |
+|  | Josef Urban | 8.457305e-14 | 0.000144% |
+| **[57D](records/UPPER.md#57d)**† | This project | 4.306957e-8 | 99.999831% |
+|  | Josef Urban | 7.281215e-14 | 0.000169% |
+| **[58D](records/UPPER.md#58d)**† | This project | 3.153402e-8 | 99.999823% |
+|  | Josef Urban | 5.580579e-14 | 0.000177% |
+| **[59D](records/UPPER.md#59d)**† | This project | 2.291671e-8 | 99.999817% |
+|  | Josef Urban | 4.184332e-14 | 0.000183% |
+| **[60D](records/UPPER.md#60d)**† | This project | 1.660728e-8 | 99.999807% |
+|  | Josef Urban | 3.207597e-14 | 0.000193% |
+| **[61D](records/UPPER.md#61d)**† | This project | 1.209986e-8 | 99.999799% |
+|  | Josef Urban | 2.429730e-14 | 0.000201% |
+| **[62D](records/UPPER.md#62d)**† | This project | 8.800838e-9 | 99.999794% |
+|  | Josef Urban | 1.813429e-14 | 0.000206% |
+| **[63D](records/UPPER.md#63d)**† | This project | 6.372222e-9 | 99.999782% |
+|  | Josef Urban | 1.389498e-14 | 0.000218% |
+| **[64D](records/UPPER.md#64d)**† | This project | 4.598255e-9 | 99.999788% |
+|  | Josef Urban | 9.730392e-15 | 0.000212% |
+| **[65D](records/UPPER.md#65d)**† | This project | 3.320878e-9 | 99.999759% |
+|  | Josef Urban | 8.008803e-15 | 0.000241% |
+| **[66D](records/UPPER.md#66d)**† | This project | 2.406355e-9 | 99.999746% |
+|  | Josef Urban | 6.100996e-15 | 0.000254% |
+| **[67D](records/UPPER.md#67d)**† | This project | 1.741979e-9 | 99.999724% |
+|  | Josef Urban | 4.801393e-15 | 0.000276% |
+| **[68D](records/UPPER.md#68d)**† | This project | 1.265676e-9 | 99.999711% |
+|  | Josef Urban | 3.653382e-15 | 0.000289% |
+| **[69D](records/UPPER.md#69d)**† | This project | 9.157063e-10 | 99.999721% |
+|  | Josef Urban | 2.557664e-15 | 0.000279% |
+| **[70D](records/UPPER.md#70d)**† | This project | 6.600465e-10 | 99.999702% |
+|  | Josef Urban | 1.969110e-15 | 0.000298% |
+| **[71D](records/UPPER.md#71d)**† | This project | 4.774683e-10 | 99.999679% |
+|  | Josef Urban | 1.530441e-15 | 0.000321% |
+| **[72D](records/UPPER.md#72d)**† | This project | 3.454818e-10 | 99.998087% |
+|  | Josef Urban | 6.608214e-15 | 0.001913% |
+| **[73D](records/UPPER.md#73d)**† | This project | 2.495138e-10 | 99.999687% |
+|  | Josef Urban | 7.800184e-16 | 0.000313% |
+| **[74D](records/UPPER.md#74d)**† | This project | 1.797211e-10 | 99.999659% |
+|  | Josef Urban | 6.137259e-16 | 0.000341% |
+| **[75D](records/UPPER.md#75d)**† | This project | 1.291423e-10 | 99.999648% |
+|  | Josef Urban | 4.547933e-16 | 0.000352% |
+| **[76D](records/UPPER.md#76d)**† | This project | 9.284828e-11 | 99.999599% |
+|  | Josef Urban | 3.719266e-16 | 0.000401% |
+| **[77D](records/UPPER.md#77d)**† | This project | 6.686992e-11 | 99.999572% |
+|  | Josef Urban | 2.863572e-16 | 0.000428% |
+| **[78D](records/UPPER.md#78d)**† | This project | 4.811717e-11 | 99.999542% |
+|  | Josef Urban | 2.201725e-16 | 0.000458% |
+| **[79D](records/UPPER.md#79d)**† | This project | 3.469028e-11 | 99.999543% |
+|  | Josef Urban | 1.584154e-16 | 0.000457% |
+| **[80D](records/UPPER.md#80d)**† | This project | 2.493610e-11 | 99.99952% |
+|  | Josef Urban | 1.197330e-16 | 0.00048% |
+| **[81D](records/UPPER.md#81d)**† | This project | 1.793184e-11 | 99.999487% |
+|  | Josef Urban | 9.192737e-17 | 0.000513% |
+| **[82D](records/UPPER.md#82d)**† | This project | 1.291278e-11 | 99.999445% |
+|  | Josef Urban | 7.163120e-17 | 0.000555% |
+| **[83D](records/UPPER.md#83d)**† | This project | 9.296719e-12 | 99.999461% |
+|  | Josef Urban | 5.012320e-17 | 0.000539% |
+| **[84D](records/UPPER.md#84d)**† | This project | 6.682420e-12 | 99.999458% |
+|  | Josef Urban | 3.622265e-17 | 0.000542% |
+| **[85D](records/UPPER.md#85d)**† | This project | 4.795551e-12 | 99.999408% |
+|  | Josef Urban | 2.838819e-17 | 0.000592% |
+| **[86D](records/UPPER.md#86d)**† | This project | 3.435572e-12 | 99.99938% |
+|  | Josef Urban | 2.128833e-17 | 0.00062% |
+| **[87D](records/UPPER.md#87d)**† | This project | 2.462134e-12 | 99.99929% |
+|  | Josef Urban | 1.747348e-17 | 0.00071% |
+| **[88D](records/UPPER.md#88d)**† | This project | 1.766773e-12 | 99.999244% |
+|  | Josef Urban | 1.335577e-17 | 0.000756% |
+| **[89D](records/UPPER.md#89d)**† | This project | 1.266506e-12 | 99.99916% |
+|  | Josef Urban | 1.064507e-17 | 0.00084% |
+| **[90D](records/UPPER.md#90d)**† | This project | 9.087343e-13 | 99.999167% |
+|  | Josef Urban | 7.571281e-18 | 0.000833% |
+| **[91D](records/UPPER.md#91d)**† | This project | 6.509609e-13 | 99.999074% |
+|  | Josef Urban | 6.028003e-18 | 0.000926% |
+| **[92D](records/UPPER.md#92d)**† | This project | 4.669859e-13 | 99.99912% |
+|  | Josef Urban | 4.108321e-18 | 0.00088% |
+| **[93D](records/UPPER.md#93d)**† | This project | 3.350445e-13 | 99.998878% |
+|  | Josef Urban | 3.758136e-18 | 0.001122% |
+| **[94D](records/UPPER.md#94d)**† | This project | 2.403651e-13 | 99.999094% |
+|  | Josef Urban | 2.178159e-18 | 0.000906% |
+| **[95D](records/UPPER.md#95d)**† | This project | 1.722352e-13 | 99.999152% |
+|  | Josef Urban | 1.461004e-18 | 0.000848% |
+| **[96D](records/UPPER.md#96d)**† | This project | 1.223394e-13 | 99.999112% |
+|  | Josef Urban | 1.086343e-18 | 0.000888% |
+
+</details>
+
 [Back to top](#sphere-packing-density-bounds-and-constructions) &emsp; [All four bounds by dimension](BOUNDS.md)
 
 <a id="lattice-only-lower-bounds-in-1d96d"></a>
@@ -201,7 +483,7 @@ In 11D, Henry Cohn later improved our packing. In 26D, [Mario Kummer](records/25
 
 **149 project improvements in 49 dimensions** (49 still leading)
 
-[Contributors](records/LATTICE-LOWER.md#contributors) &emsp; [Full history](records/LATTICE-LOWER.md#by-dimension) &emsp; [CSV](records/lattice-lower.csv) &emsp; [Shares by dimension](records/lattice-lower-shares.csv)
+[Contributors](records/LATTICE-LOWER.md#contributors) &emsp; [Full history](records/LATTICE-LOWER.md#by-dimension) &emsp; [CSV](records/lattice-lower.csv) &emsp; [Shares CSV](records/lattice-lower-shares.csv)
 
 Each comparison uses lattices on both sides. For instance, the earlier 29D lattice was Bacher’s, while Vardy’s packing sets the general comparison.
 
@@ -265,7 +547,7 @@ Each comparison uses lattices on both sides. For instance, the earlier 29D latti
 
 **150 project improvements in 35 dimensions** (34 still leading)
 
-[Contributors](records/LATTICE-UPPER.md#contributors) &emsp; [Full history](records/LATTICE-UPPER.md#by-dimension) &emsp; [CSV](records/lattice-upper.csv) &emsp; [Shares by dimension](records/lattice-upper-shares.csv)
+[Contributors](records/LATTICE-UPPER.md#contributors) &emsp; [Full history](records/LATTICE-UPPER.md#by-dimension) &emsp; [CSV](records/lattice-upper.csv) &emsp; [Shares by dimension](#lattice-upper-shares) &emsp; [Shares CSV](records/lattice-upper-shares.csv)
 
 The ten [joint class certificates](research/cyclic_lattice_20261229/joint_classes/) replace the earlier cyclic results in 13–15D and 17–23D. Only lattice-specific advances enter the rankings.
 
@@ -358,6 +640,184 @@ The ten [joint class certificates](research/cyclic_lattice_20261229/joint_classe
 | [94](records/LATTICE-UPPER.md#94d)<br>[1.0137e-20](records/LATTICE-LOWER.md#94d) | 2.54723378225e-13<br>[C. A. Rogers](research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md)<br>1958† | 1.43582502085e-14<br>[One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json)<br>25 Dec 2026 | **1.43560720496e-14**<br>[Josef Urban](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv)<br>26 Dec 2026 | 94.363199% | 99.999094%<br>general | 94.363203% |
 | [95](records/LATTICE-UPPER.md#95d)<br>[3.1845e-21](records/LATTICE-LOWER.md#95d) | 1.81965885411e-13<br>[C. A. Rogers](research/covering_and_deep_cosets_20261115/SECTIONS_PROOF.md)<br>1958† | 9.73065908699e-15<br>[One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json)<br>25 Dec 2026 | **9.72919808281e-15**<br>[Josef Urban](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv)<br>26 Dec 2026 | 94.652482% | 99.999152%<br>general | 94.652483% |
 | [96](records/LATTICE-UPPER.md#96d)<br>[1.1491e-21](records/LATTICE-LOWER.md#96d) | 1.29036167460e-13<br>[V. I. Levenshtein via Cohn & Elkies v3](https://arxiv.org/pdf/math/0110009v3#page=12)<br>1979† | 6.69672382325e-15<br>[One and two shells (general)](https://github.com/alexlegeartis/SpherePackings/blob/98b7a811b7d90c672592afa1bf0e49ee647305c8/research/two_shells_20261225/results.json)<br>25 Dec 2026 | **6.69563747997e-15**<br>[Josef Urban](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv)<br>26 Dec 2026 | 94.810196% | 99.999112%<br>general | 94.810197% |
+
+<a id="lattice-upper-shares"></a>
+
+<details>
+<summary>Show contributions by dimension</summary>
+
+These dimensions have at least two contributors. Shares count strict changes from the starting record. Select a dimension to see the individual steps.
+
+| Dimension | Contributor or team | Decrease in Δ | Share |
+|--:|:--|--:|--:|
+| **[14D](records/LATTICE-UPPER.md#14d)** | This project | 0.006705130 | 90.353381% |
+|  | Nina Zubrilina | 0.0007158762 | 9.646619% |
+| **[15D](records/LATTICE-UPPER.md#15d)** | This project | 0.005146434 | 93.679623% |
+|  | Nina Zubrilina | 0.0003472197 | 6.320377% |
+| **[16D](records/LATTICE-UPPER.md#16d)** | Josef Urban | 0.002523268 | 62.48874% |
+|  | Nina Zubrilina | 0.001423685 | 35.257566% |
+|  | This project | 0.00009100317 | 2.253694% |
+| **[17D](records/LATTICE-UPPER.md#17d)** | This project | 0.003227855 | 93.996012% |
+|  | Nina Zubrilina | 0.0002061790 | 6.003988% |
+| **[18D](records/LATTICE-UPPER.md#18d)** | This project | 0.002598167 | 95.095675% |
+|  | Nina Zubrilina | 0.0001339941 | 4.904325% |
+| **[19D](records/LATTICE-UPPER.md#19d)** | This project | 0.001875361 | 91.36922% |
+|  | Nina Zubrilina | 0.0001771475 | 8.63078% |
+| **[20D](records/LATTICE-UPPER.md#20d)** | This project | 0.001313109 | 90.256412% |
+|  | Nina Zubrilina | 0.0001417561 | 9.743588% |
+| **[21D](records/LATTICE-UPPER.md#21d)** | This project | 0.0008483386 | 85.080222% |
+|  | Nina Zubrilina | 0.0001487658 | 14.919778% |
+| **[22D](records/LATTICE-UPPER.md#22d)** | This project | 0.0004962802 | 76.451335% |
+|  | Nina Zubrilina | 0.0001528650 | 23.548665% |
+| **[23D](records/LATTICE-UPPER.md#23d)** | This project | 0.0002938024 | 78.214074% |
+|  | Nina Zubrilina | 0.00007863710 | 20.934235% |
+|  | This project (general) | 0.000003199283 | 0.851691% |
+| **[25D](records/LATTICE-UPPER.md#25d)** | Nina Zubrilina | 0.00003867439 | 90.440979% |
+|  | This project | 0.000004087630 | 9.559021% |
+| **[26D](records/LATTICE-UPPER.md#26d)** | Nina Zubrilina | 0.00003809970 | 82.615782% |
+|  | This project | 0.000008017034 | 17.384218% |
+| **[27D](records/LATTICE-UPPER.md#27d)** | Nina Zubrilina | 0.00004234503 | 83.266806% |
+|  | This project | 0.000008509604 | 16.733194% |
+| **[28D](records/LATTICE-UPPER.md#28d)** | Nina Zubrilina | 0.00003778890 | 83.60047% |
+|  | This project | 0.000007412879 | 16.39953% |
+| **[29D](records/LATTICE-UPPER.md#29d)** | Nina Zubrilina | 0.00002616719 | 81.810435% |
+|  | This project | 0.000005817959 | 18.189565% |
+| **[30D](records/LATTICE-UPPER.md#30d)** | Nina Zubrilina | 0.00001878688 | 80.780081% |
+|  | This project | 0.000004469943 | 19.219919% |
+| **[31D](records/LATTICE-UPPER.md#31d)** | Nina Zubrilina | 0.00001065761 | 76.13617% |
+|  | This project | 0.000003340480 | 23.86383% |
+| **[32D](records/LATTICE-UPPER.md#32d)** | Nina Zubrilina | 0.000005634877 | 56.928744% |
+|  | This project | 0.000004263246 | 43.071256% |
+| **[33D](records/LATTICE-UPPER.md#33d)** | This project | 0.000001696838 | 81.91491% |
+|  | Nina Zubrilina | 3.746261e-7 | 18.08509% |
+| **[34D](records/LATTICE-UPPER.md#34d)** | This project | 0.000001166877 | 75.293428% |
+|  | Nina Zubrilina | 3.828956e-7 | 24.706572% |
+| **[35D](records/LATTICE-UPPER.md#35d)** | This project | 0.000001666391 | 89.51252% |
+|  | Nina Zubrilina | 1.952379e-7 | 10.48748% |
+| **[36D](records/LATTICE-UPPER.md#36d)** | This project | 0.000001391041 | 91.383062% |
+|  | Nina Zubrilina | 1.311677e-7 | 8.616938% |
+| **[37D](records/LATTICE-UPPER.md#37d)** | This project | 0.000002743089 | 99.16329% |
+|  | Nina Zubrilina | 2.314535e-8 | 0.83671% |
+| **[38D](records/LATTICE-UPPER.md#38d)** | This project | 0.000002213406 | 99.583827% |
+|  | Nina Zubrilina | 9.250086e-9 | 0.416173% |
+| **[39D](records/LATTICE-UPPER.md#39d)** | This project | 0.000001764054 | 99.824412% |
+|  | Nina Zubrilina | 3.102920e-9 | 0.175588% |
+| **[40D](records/LATTICE-UPPER.md#40d)** | This project | 0.000001327922 | 99.869105% |
+|  | Nina Zubrilina | 1.740461e-9 | 0.130895% |
+| **[41D](records/LATTICE-UPPER.md#41d)** | This project | 7.325566e-7 | 99.834835% |
+|  | Nina Zubrilina | 1.211931e-9 | 0.165165% |
+| **[42D](records/LATTICE-UPPER.md#42d)** | This project | 1.528739e-7 | 99.555193% |
+|  | Nina Zubrilina | 6.830321e-10 | 0.444807% |
+| **[43D](records/LATTICE-UPPER.md#43d)** | This project | 7.323679e-8 | 99.464768% |
+|  | Nina Zubrilina | 3.940957e-10 | 0.535232% |
+| **[44D](records/LATTICE-UPPER.md#44d)** | This project | 6.492774e-8 | 98.586364% |
+|  | Nina Zubrilina | 9.310028e-10 | 1.413636% |
+| **[45D](records/LATTICE-UPPER.md#45d)** | This project | 9.277464e-8 | 99.857326% |
+|  | Nina Zubrilina | 1.325543e-10 | 0.142674% |
+| **[46D](records/LATTICE-UPPER.md#46d)** | This project | 9.908539e-8 | 99.605742% |
+|  | Nina Zubrilina | 3.921982e-10 | 0.394258% |
+| **[47D](records/LATTICE-UPPER.md#47d)** | This project | 8.076619e-8 | 99.657321% |
+|  | Nina Zubrilina | 2.777201e-10 | 0.342679% |
+| **[48D](records/LATTICE-UPPER.md#48d)** | This project | 6.307414e-8 | 99.548203% |
+|  | Nina Zubrilina | 2.862605e-10 | 0.451797% |
+| **[49D](records/LATTICE-UPPER.md#49d)** | This project (general) | 1.002087e-8 | 99.651551% |
+|  | Josef Urban (general) | 3.503974e-11 | 0.348449% |
+| **[50D](records/LATTICE-UPPER.md#50d)** | This project (general) | 4.760029e-9 | 99.604207% |
+|  | Josef Urban (general) | 1.891472e-11 | 0.395793% |
+| **[51D](records/LATTICE-UPPER.md#51d)** | This project (general) | 5.475291e-9 | 99.886962% |
+|  | Josef Urban (general) | 6.196142e-12 | 0.113038% |
+| **[52D](records/LATTICE-UPPER.md#52d)** | This project (general) | 4.453620e-9 | 99.992559% |
+|  | Josef Urban (general) | 3.313970e-13 | 0.007441% |
+| **[53D](records/LATTICE-UPPER.md#53d)** | This project (general) | 2.896830e-9 | 99.993011% |
+|  | Josef Urban (general) | 2.024792e-13 | 0.006989% |
+| **[54D](records/LATTICE-UPPER.md#54d)** | This project (general) | 1.657899e-9 | 99.991704% |
+|  | Josef Urban (general) | 1.375544e-13 | 0.008296% |
+| **[55D](records/LATTICE-UPPER.md#55d)** | This project (general) | 1.678003e-9 | 99.994025% |
+|  | Josef Urban (general) | 1.002706e-13 | 0.005975% |
+| **[56D](records/LATTICE-UPPER.md#56d)** | This project (general) | 1.537440e-9 | 99.994499% |
+|  | Josef Urban (general) | 8.457305e-14 | 0.005501% |
+| **[57D](records/LATTICE-UPPER.md#57d)** | This project (general) | 1.683467e-9 | 99.995675% |
+|  | Josef Urban (general) | 7.281215e-14 | 0.004325% |
+| **[58D](records/LATTICE-UPPER.md#58d)**† | This project (general) | 3.153402e-8 | 99.999823% |
+|  | Josef Urban (general) | 5.580579e-14 | 0.000177% |
+| **[59D](records/LATTICE-UPPER.md#59d)**† | This project (general) | 2.291671e-8 | 99.999817% |
+|  | Josef Urban (general) | 4.184332e-14 | 0.000183% |
+| **[60D](records/LATTICE-UPPER.md#60d)**† | This project (general) | 1.660728e-8 | 99.999807% |
+|  | Josef Urban (general) | 3.207597e-14 | 0.000193% |
+| **[61D](records/LATTICE-UPPER.md#61d)**† | This project (general) | 1.209986e-8 | 99.999799% |
+|  | Josef Urban (general) | 2.429730e-14 | 0.000201% |
+| **[62D](records/LATTICE-UPPER.md#62d)** | This project (general) | 3.394505e-10 | 99.994658% |
+|  | Josef Urban (general) | 1.813429e-14 | 0.005342% |
+| **[63D](records/LATTICE-UPPER.md#63d)** | This project (general) | 2.184923e-10 | 99.993641% |
+|  | Josef Urban (general) | 1.389498e-14 | 0.006359% |
+| **[64D](records/LATTICE-UPPER.md#64d)** | This project (general) | 1.227034e-10 | 99.992071% |
+|  | Josef Urban (general) | 9.730392e-15 | 0.007929% |
+| **[65D](records/LATTICE-UPPER.md#65d)** | This project (general) | 6.879547e-11 | 99.98836% |
+|  | Josef Urban (general) | 8.008803e-15 | 0.01164% |
+| **[66D](records/LATTICE-UPPER.md#66d)** | This project (general) | 4.600886e-11 | 99.986741% |
+|  | Josef Urban (general) | 6.100996e-15 | 0.013259% |
+| **[67D](records/LATTICE-UPPER.md#67d)** | This project (general) | 3.095334e-11 | 99.984491% |
+|  | Josef Urban (general) | 4.801393e-15 | 0.015509% |
+| **[68D](records/LATTICE-UPPER.md#68d)** | This project (general) | 2.622625e-11 | 99.986072% |
+|  | Josef Urban (general) | 3.653382e-15 | 0.013928% |
+| **[69D](records/LATTICE-UPPER.md#69d)** | This project (general) | 1.971399e-11 | 99.987028% |
+|  | Josef Urban (general) | 2.557664e-15 | 0.012972% |
+| **[70D](records/LATTICE-UPPER.md#70d)** | This project (general) | 1.247947e-11 | 99.984224% |
+|  | Josef Urban (general) | 1.969110e-15 | 0.015776% |
+| **[71D](records/LATTICE-UPPER.md#71d)** | This project (general) | 1.003831e-11 | 99.984756% |
+|  | Josef Urban (general) | 1.530441e-15 | 0.015244% |
+| **[72D](records/LATTICE-UPPER.md#72d)** | This project (general) | 8.317327e-12 | 99.920612% |
+|  | Josef Urban (general) | 6.608214e-15 | 0.079388% |
+| **[73D](records/LATTICE-UPPER.md#73d)** | This project (general) | 6.401694e-12 | 99.987817% |
+|  | Josef Urban (general) | 7.800184e-16 | 0.012183% |
+| **[74D](records/LATTICE-UPPER.md#74d)** | This project (general) | 4.322268e-12 | 99.985803% |
+|  | Josef Urban (general) | 6.137259e-16 | 0.014197% |
+| **[75D](records/LATTICE-UPPER.md#75d)** | This project (general) | 2.650895e-12 | 99.982847% |
+|  | Josef Urban (general) | 4.547933e-16 | 0.017153% |
+| **[76D](records/LATTICE-UPPER.md#76d)**† | This project (general) | 9.284828e-11 | 99.999599% |
+|  | Josef Urban (general) | 3.719266e-16 | 0.000401% |
+| **[77D](records/LATTICE-UPPER.md#77d)**† | This project (general) | 6.686992e-11 | 99.999572% |
+|  | Josef Urban (general) | 2.863572e-16 | 0.000428% |
+| **[78D](records/LATTICE-UPPER.md#78d)**† | This project (general) | 4.811717e-11 | 99.999542% |
+|  | Josef Urban (general) | 2.201725e-16 | 0.000458% |
+| **[79D](records/LATTICE-UPPER.md#79d)**† | This project (general) | 3.469028e-11 | 99.999543% |
+|  | Josef Urban (general) | 1.584154e-16 | 0.000457% |
+| **[80D](records/LATTICE-UPPER.md#80d)**† | This project (general) | 2.493610e-11 | 99.99952% |
+|  | Josef Urban (general) | 1.197330e-16 | 0.00048% |
+| **[81D](records/LATTICE-UPPER.md#81d)**† | This project (general) | 1.793184e-11 | 99.999487% |
+|  | Josef Urban (general) | 9.192737e-17 | 0.000513% |
+| **[82D](records/LATTICE-UPPER.md#82d)**† | This project (general) | 1.291278e-11 | 99.999445% |
+|  | Josef Urban (general) | 7.163120e-17 | 0.000555% |
+| **[83D](records/LATTICE-UPPER.md#83d)** | This project (general) | 1.604804e-13 | 99.968777% |
+|  | Josef Urban (general) | 5.012320e-17 | 0.031223% |
+| **[84D](records/LATTICE-UPPER.md#84d)** | This project (general) | 1.153883e-13 | 99.968618% |
+|  | Josef Urban (general) | 3.622265e-17 | 0.031382% |
+| **[85D](records/LATTICE-UPPER.md#85d)** | This project (general) | 7.495821e-14 | 99.962142% |
+|  | Josef Urban (general) | 2.838819e-17 | 0.037858% |
+| **[86D](records/LATTICE-UPPER.md#86d)** | This project (general) | 4.357263e-14 | 99.951167% |
+|  | Josef Urban (general) | 2.128833e-17 | 0.048833% |
+| **[87D](records/LATTICE-UPPER.md#87d)** | This project (general) | 2.632184e-14 | 99.93366% |
+|  | Josef Urban (general) | 1.747348e-17 | 0.06634% |
+| **[88D](records/LATTICE-UPPER.md#88d)** | This project (general) | 1.834635e-14 | 99.927255% |
+|  | Josef Urban (general) | 1.335577e-17 | 0.072745% |
+| **[89D](records/LATTICE-UPPER.md#89d)** | This project (general) | 1.189372e-14 | 99.910578% |
+|  | Josef Urban (general) | 1.064507e-17 | 0.089422% |
+| **[90D](records/LATTICE-UPPER.md#90d)** | This project (general) | 8.858214e-15 | 99.914601% |
+|  | Josef Urban (general) | 7.571281e-18 | 0.085399% |
+| **[91D](records/LATTICE-UPPER.md#91d)** | This project (general) | 5.711996e-15 | 99.894579% |
+|  | Josef Urban (general) | 6.028003e-18 | 0.105421% |
+| **[92D](records/LATTICE-UPPER.md#92d)**† | This project (general) | 4.669859e-13 | 99.99912% |
+|  | Josef Urban (general) | 4.108321e-18 | 0.00088% |
+| **[93D](records/LATTICE-UPPER.md#93d)**† | This project (general) | 3.350445e-13 | 99.998878% |
+|  | Josef Urban (general) | 3.758136e-18 | 0.001122% |
+| **[94D](records/LATTICE-UPPER.md#94d)**† | This project (general) | 2.403651e-13 | 99.999094% |
+|  | Josef Urban (general) | 2.178159e-18 | 0.000906% |
+| **[95D](records/LATTICE-UPPER.md#95d)**† | This project (general) | 1.722352e-13 | 99.999152% |
+|  | Josef Urban (general) | 1.461004e-18 | 0.000848% |
+| **[96D](records/LATTICE-UPPER.md#96d)**† | This project (general) | 1.223394e-13 | 99.999112% |
+|  | Josef Urban (general) | 1.086343e-18 | 0.000888% |
+
+</details>
 
 [Back to top](#sphere-packing-density-bounds-and-constructions) &emsp; [All four bounds by dimension](BOUNDS.md)
 

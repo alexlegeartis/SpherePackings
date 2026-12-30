@@ -5,7 +5,7 @@ from html import escape
 from math import log10
 
 from chart import GRID, INK, LINE, SLATE, TEAL, RED
-from participation import panel
+from participation import panel, ranges
 from references import reference
 from history import DIMS, END, PROJECT, V2, density
 
@@ -38,7 +38,11 @@ def draw(spec, archive, rows):
         svg.append(f'<path d="M{x1:.1f} {y1:.1f}L{x2:.1f} {y2:.1f}" stroke="{stroke}" '
                    f'stroke-width="{width}"{rule}/>')
 
-    def rect(x, y, width, height, fill="white"):
+    def rect(x, y, width, height, fill="white", title=None):
+        if title:
+            svg.append(f'<rect x="{x:.9f}" y="{y}" width="{width:.12g}" height="{height}" fill="{fill}">'
+                       f'<title>{escape(title)}</title></rect>')
+            return
         svg.append(f'<rect x="{x}" y="{y}" width="{width:.2f}" height="{height}" fill="{fill}"/>')
 
     def dot(x, y, style):
@@ -60,11 +64,16 @@ def draw(spec, archive, rows):
     text(1395, 50, date.fromisoformat(END).strftime("%d %B %Y"), 24, SLATE, "end")
     line(43, 73, 1395, 73, INK, 1.6)
     text(43, 111, "Occupied fraction Δ (log scale)", 24, bold=True)
-    keys = [("leading", "This project"), ("later", "Later result by others"), ("other", "Other bounds")]
-    if all(r.result == r.latest for r in rows.values()):
-        keys.pop(1)
-    positions = (600, 835, 1170) if len(keys) == 3 else (850, 1170)
-    for pos, (style, label) in zip(positions, keys, strict=True):
+    later = {}
+    for d, row in rows.items():
+        if row.latest != row.result:
+            later.setdefault(row.latest.credit, []).append(d)
+    keys = [(450 if later else 850, "leading", "This project")]
+    if later:
+        names = ", ".join(f"{who} ({ranges(dims)}D)" for who, dims in later.items())
+        keys.append((650, "later", names))
+    keys.append((1170, "other", "Reference bounds"))
+    for pos, style, label in keys:
         dot(pos, 103, style)
         text(pos+17, 111, label, 22, SLATE if style == "other" else color, bold=True)
 

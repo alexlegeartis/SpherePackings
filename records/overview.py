@@ -313,6 +313,27 @@ def table_row(spec, d, row):
     return "| " + " | ".join(cells) + " |"
 
 
+def breakdown(spec, rows):
+    """Show every credited decrease or increase, including subpixel bar segments."""
+    mixed = [(d, r) for d, r in rows.items() if len(r.amounts) > 1]
+    if not mixed:
+        return []
+    change = "Increase" if spec.higher else "Decrease"
+    out = ["", f'<a id="{spec.name}-shares"></a>', "", "<details>",
+           "<summary>Show contributions by dimension</summary>", "",
+           "These dimensions have at least two contributors. Shares count strict changes from the starting record. "
+           "Select a dimension to see the individual steps.", "",
+           f"| Dimension | Contributor or team | {change} in Δ | Share |", "|--:|:--|--:|--:|"]
+    for d, row in mixed:
+        link = f"**[{d}D]({spec.link(d)})**" + ("†" if row.classical_start else "")
+        for who in sorted(row.shares, key=row.shares.get, reverse=True):
+            p = row.shares[who]
+            share = f"{p:.10f}%" if p > Decimal("99.999999") else percent(p)
+            out.append(f"| {link} | {who} | {row.amounts[who]:.7g} | {share} |")
+            link = ""
+    return [*out, "", "</details>"]
+
+
 def section(spec, archive, rows):
     name = spec.name
     labels = {"general-lower": ["packing-constructions-lower-bounds", "packing-11d"],
@@ -324,12 +345,14 @@ def section(spec, archive, rows):
     count = sum(is_project(spec, e)
                 for steps in archive.values() for e in steps)
     csv = {"general-lower": "chronology", "general-upper": "upper"}.get(name, name)
+    details = breakdown(spec, rows)
+    shares_link = f"[Shares by dimension](#{name}-shares) &emsp; " if details else ""
     out.extend(["", f"## {spec.title}", "",
                 f"**{count} project improvements in {len(direct)} dimensions** "
                 f"({held} still leading)", "",
                 f"[Contributors](records/{spec.page}#contributors) &emsp; "
                 f"[Full history](records/{spec.page}#by-dimension) &emsp; [CSV](records/{csv}.csv) &emsp; "
-                f"[Shares by dimension](records/{name}-shares.csv)", "",
+                f"{shares_link}[Shares CSV](records/{name}-shares.csv)", "",
                 spec.notes, "",
                 f"[![{spec.title} by dimension and largest percentage changes]"
                 f"(records/{name}-comparison.svg)](records/{name}-comparison.svg)", ""])
@@ -339,6 +362,7 @@ def section(spec, archive, rows):
         cols.append("Gap closed")
     out += ["| " + " | ".join(cols) + " |", "|--:|:--|:--|:--|" + "--:|"*(len(cols)-4)]
     out.extend(table_row(spec, d, r) for d, r in rows.items())
+    out.extend(details)
     out.extend(["", "[Back to top](#sphere-packing-density-bounds-and-constructions) &emsp; "
                 "[All four bounds by dimension](BOUNDS.md)", ""])
     return "\n".join(out).strip()

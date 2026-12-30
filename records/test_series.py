@@ -10,6 +10,7 @@ import chart
 import history
 import lattice
 import overview
+from participation import colors
 import series
 import upper
 from classical import simplex, levenshtein96
@@ -140,6 +141,28 @@ class SeriesTests(unittest.TestCase):
             self.assertTrue(dest.exists(), url)
             if re.fullmatch(r"\d+d", fragment):
                 self.assertIn("## "+fragment.upper()+"\n", dest.read_text())
+
+    def test_named_contributions(self):
+        self.assertEqual(len(set(colors(32, "#b22e22"))), 32)
+        block = (history.ROOT / "README.md").read_text()
+        for spec in overview.SERIES:
+            chart = ElementTree.parse(history.HERE / (spec.name + "-comparison.svg"))
+            labels = {el.text for el in chart.findall(".//{*}text")}
+            self.assertNotIn("Others", labels)
+            segments = [el.text for el in chart.findall(".//{*}rect/{*}title")]
+            groups = {}
+            with (history.HERE / (spec.name + "-shares.csv")).open() as src:
+                for row in csv.DictReader(src):
+                    groups.setdefault(row["dimension"], []).append(row)
+            for d, credits in groups.items():
+                if len(credits) == 1:
+                    continue
+                for row in credits:
+                    name = row["contributor"]
+                    self.assertIn(f"| {name} |", block)
+                    if row["basis"] == "archived":
+                        self.assertIn(name, labels)
+                        self.assertTrue(any(t.startswith(f"{d}D — {name}, ") for t in segments))
 
     def test_external_comparisons(self):
         lower, general_upper, lattice_lower, lattice_upper = [

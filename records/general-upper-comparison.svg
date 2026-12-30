@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1272" viewBox="0 0 1440 1272" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1387" viewBox="0 0 1440 1387" role="img" aria-labelledby="title description">
 <title id="title">General upper bounds in dimensions 1–96</title>
 <desc id="description">Latest occupied fractions as of 2026-12-29. The largest project reduction through 36D is in 35D. See the table for sources.</desc>
-<rect width="1440" height="1272" fill="white"/>
+<rect width="1440" height="1387" fill="white"/>
 <g font-family="'Times New Roman','Liberation Serif',serif">
 <text x="43.0" y="52.0" fill="#122335" text-anchor="start" font-size="38" font-weight="bold">General upper bounds in dimensions 1–96</text>
 <text x="1395.0" y="50.0" fill="#4d647c" text-anchor="end" font-size="24">29 December 2026</text>
 <path d="M43.0 73.0L1395.0 73.0" stroke="#122335" stroke-width="1.6"/>
 <text x="43.0" y="111.0" fill="#122335" text-anchor="start" font-size="24" font-weight="bold">Occupied fraction Δ (log scale)</text>
-<circle cx="600.0" cy="103.0" r="5.1" fill="#b22e22" stroke="#b22e22" stroke-width="2.3"/>
-<text x="617.0" y="111.0" fill="#b22e22" text-anchor="start" font-size="22" font-weight="bold">This project</text>
-<circle cx="835.0" cy="103.0" r="5.1" fill="white" stroke="#b22e22" stroke-width="2.3"/>
-<text x="852.0" y="111.0" fill="#b22e22" text-anchor="start" font-size="22" font-weight="bold">Later result by others</text>
+<circle cx="450.0" cy="103.0" r="5.1" fill="#b22e22" stroke="#b22e22" stroke-width="2.3"/>
+<text x="467.0" y="111.0" fill="#b22e22" text-anchor="start" font-size="22" font-weight="bold">This project</text>
+<circle cx="650.0" cy="103.0" r="5.1" fill="white" stroke="#b22e22" stroke-width="2.3"/>
+<text x="667.0" y="111.0" fill="#b22e22" text-anchor="start" font-size="22" font-weight="bold">Kevin Li / M. Jaswal (4D), Josef Urban (49–96D)</text>
 <circle cx="1170.0" cy="103.0" r="5.1" fill="#798da0" stroke="#798da0" stroke-width="2.3"/>
-<text x="1187.0" y="111.0" fill="#4d647c" text-anchor="start" font-size="22" font-weight="bold">Other bounds</text>
+<text x="1187.0" y="111.0" fill="#4d647c" text-anchor="start" font-size="22" font-weight="bold">Reference bounds</text>
 <text x="86.0" y="149.0" fill="#4d647c" text-anchor="end" font-size="21">1</text>
 <path d="M98.0 142.0L1394.0 142.0" stroke="#cdd9e4" stroke-width="1" stroke-dasharray="4 5"/>
 <text x="86.0" y="221.0" fill="#4d647c" text-anchor="end" font-size="21">10⁻²</text>
@@ -397,198 +397,217 @@
 <path d="M43.0 780.0L1395.0 780.0" stroke="#122335" stroke-width="1.5"/>
 <text x="43.0" y="820.0" fill="#122335" text-anchor="start" font-size="28" font-weight="bold">Share of progress since the first project improvement</text>
 <text x="1395.0" y="819.0" fill="#4d647c" text-anchor="end" font-size="21">Project share shown beside each bar</text>
-<rect x="43" y="843" width="17.00" height="17" fill="#b22e22"/>
-<text x="69.0" y="858.0" fill="#122335" text-anchor="start" font-size="21" font-weight="bold">This project</text>
-<rect x="228.0" y="843" width="17.00" height="17" fill="#4079aa"/>
-<text x="254.0" y="858.0" fill="#122335" text-anchor="start" font-size="21">K. Hashimoto</text>
-<rect x="413.0" y="843" width="17.00" height="17" fill="#d39936"/>
-<text x="439.0" y="858.0" fill="#122335" text-anchor="start" font-size="21">C. Kremer</text>
-<rect x="566.5" y="843" width="17.00" height="17" fill="#42877b"/>
-<text x="592.5" y="858.0" fill="#122335" text-anchor="start" font-size="21">Josef Urban</text>
-<rect x="741.0" y="843" width="17.00" height="17" fill="#8764a7"/>
-<text x="767.0" y="858.0" fill="#122335" text-anchor="start" font-size="21">Kevin Li</text>
-<rect x="884.0" y="843" width="17.00" height="17" fill="#98a6b7"/>
-<text x="910.0" y="858.0" fill="#122335" text-anchor="start" font-size="21">Others</text>
-<text x="86.0" y="895.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">4D</text>
-<rect x="100" y="881" width="37.87" height="15" fill="#b22e22"/>
-<rect x="137.87" y="881" width="0.04" height="15" fill="#4079aa"/>
-<rect x="137.9" y="881" width="77.37" height="15" fill="#8764a7"/>
-<rect x="215.27" y="881" width="152.73" height="15" fill="#98a6b7"/>
-<text x="460.0" y="895.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">14.13%</text>
-<text x="86.0" y="925.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">5D</text>
-<rect x="100" y="911" width="76.42" height="15" fill="#b22e22"/>
-<rect x="176.42" y="911" width="0.00" height="15" fill="#4079aa"/>
-<rect x="176.42" y="911" width="9.18" height="15" fill="#42877b"/>
-<rect x="185.6" y="911" width="182.40" height="15" fill="#8764a7"/>
-<text x="460.0" y="925.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">28.52%</text>
-<text x="86.0" y="955.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">6D</text>
-<rect x="100" y="941" width="30.80" height="15" fill="#b22e22"/>
-<rect x="130.8" y="941" width="0.01" height="15" fill="#4079aa"/>
-<rect x="130.81" y="941" width="4.41" height="15" fill="#42877b"/>
-<rect x="135.22" y="941" width="232.78" height="15" fill="#8764a7"/>
-<text x="460.0" y="955.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">11.49%</text>
-<text x="86.0" y="985.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">7D</text>
-<rect x="100" y="971" width="35.05" height="15" fill="#b22e22"/>
-<rect x="135.05" y="971" width="1.21" height="15" fill="#4079aa"/>
-<rect x="136.26" y="971" width="12.33" height="15" fill="#42877b"/>
-<rect x="148.59" y="971" width="99.35" height="15" fill="#8764a7"/>
-<rect x="247.94" y="971" width="120.06" height="15" fill="#98a6b7"/>
-<text x="460.0" y="985.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">13.08%</text>
-<text x="86.0" y="1015.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">9D</text>
-<rect x="100" y="1001" width="19.35" height="15" fill="#b22e22"/>
-<rect x="119.35" y="1001" width="2.84" height="15" fill="#4079aa"/>
-<rect x="122.19" y="1001" width="245.81" height="15" fill="#42877b"/>
-<text x="460.0" y="1015.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">7.22%</text>
-<text x="86.0" y="1045.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">10D</text>
-<rect x="100" y="1031" width="17.46" height="15" fill="#b22e22"/>
-<rect x="117.46" y="1031" width="0.04" height="15" fill="#4079aa"/>
-<rect x="117.5" y="1031" width="5.14" height="15" fill="#d39936"/>
-<rect x="122.65" y="1031" width="245.35" height="15" fill="#42877b"/>
-<text x="460.0" y="1045.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">6.51%</text>
-<text x="86.0" y="1075.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">11D</text>
-<rect x="100" y="1061" width="90.65" height="15" fill="#b22e22"/>
-<rect x="190.65" y="1061" width="0.00" height="15" fill="#4079aa"/>
-<rect x="190.66" y="1061" width="6.90" height="15" fill="#d39936"/>
-<rect x="197.55" y="1061" width="170.45" height="15" fill="#42877b"/>
-<text x="460.0" y="1075.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">33.83%</text>
-<text x="86.0" y="1105.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">12D</text>
-<rect x="100" y="1091" width="108.16" height="15" fill="#b22e22"/>
-<rect x="208.16" y="1091" width="0.15" height="15" fill="#4079aa"/>
-<rect x="208.31" y="1091" width="15.40" height="15" fill="#d39936"/>
-<rect x="223.72" y="1091" width="144.28" height="15" fill="#42877b"/>
-<text x="460.0" y="1105.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">40.36%</text>
-<text x="86.0" y="1135.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">13D</text>
-<rect x="100" y="1121" width="87.97" height="15" fill="#b22e22"/>
-<rect x="187.97" y="1121" width="0.11" height="15" fill="#4079aa"/>
-<rect x="188.09" y="1121" width="6.51" height="15" fill="#d39936"/>
-<rect x="194.6" y="1121" width="173.40" height="15" fill="#42877b"/>
-<text x="460.0" y="1135.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">32.83%</text>
-<text x="86.0" y="1165.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">14D</text>
-<rect x="100" y="1151" width="57.86" height="15" fill="#b22e22"/>
-<rect x="157.86" y="1151" width="0.10" height="15" fill="#4079aa"/>
-<rect x="157.97" y="1151" width="8.64" height="15" fill="#d39936"/>
-<rect x="166.61" y="1151" width="201.39" height="15" fill="#42877b"/>
-<text x="460.0" y="1165.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">21.59%</text>
-<text x="86.0" y="1195.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">15D</text>
-<rect x="100" y="1181" width="65.02" height="15" fill="#b22e22"/>
-<rect x="165.02" y="1181" width="0.20" height="15" fill="#4079aa"/>
-<rect x="165.22" y="1181" width="0.68" height="15" fill="#d39936"/>
-<rect x="165.9" y="1181" width="202.10" height="15" fill="#42877b"/>
-<text x="460.0" y="1195.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">24.26%</text>
-<text x="550.0" y="895.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">16D</text>
-<rect x="564" y="881" width="40.73" height="15" fill="#b22e22"/>
-<rect x="604.73" y="881" width="5.14" height="15" fill="#4079aa"/>
-<rect x="609.88" y="881" width="222.12" height="15" fill="#42877b"/>
-<text x="924.0" y="895.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">15.20%</text>
-<text x="550.0" y="925.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">17D</text>
-<rect x="564" y="911" width="211.82" height="15" fill="#b22e22"/>
-<rect x="775.82" y="911" width="0.08" height="15" fill="#4079aa"/>
-<rect x="775.9" y="911" width="7.91" height="15" fill="#d39936"/>
-<rect x="783.81" y="911" width="48.19" height="15" fill="#42877b"/>
-<text x="924.0" y="925.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">79.04%</text>
-<text x="550.0" y="955.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">18D</text>
-<rect x="564" y="941" width="244.04" height="15" fill="#b22e22"/>
-<rect x="808.04" y="941" width="0.02" height="15" fill="#4079aa"/>
-<rect x="808.06" y="941" width="5.88" height="15" fill="#d39936"/>
-<rect x="813.93" y="941" width="18.07" height="15" fill="#42877b"/>
-<text x="924.0" y="955.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">91.06%</text>
-<text x="550.0" y="985.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">19D</text>
-<rect x="564" y="971" width="258.54" height="15" fill="#b22e22"/>
-<rect x="822.54" y="971" width="0.02" height="15" fill="#4079aa"/>
-<rect x="822.56" y="971" width="6.77" height="15" fill="#d39936"/>
-<rect x="829.32" y="971" width="2.68" height="15" fill="#42877b"/>
-<text x="924.0" y="985.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">96.47%</text>
-<text x="550.0" y="1015.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">20D</text>
-<rect x="564" y="1001" width="253.27" height="15" fill="#b22e22"/>
-<rect x="817.27" y="1001" width="0.00" height="15" fill="#4079aa"/>
-<rect x="817.27" y="1001" width="11.79" height="15" fill="#d39936"/>
-<rect x="829.07" y="1001" width="2.93" height="15" fill="#42877b"/>
-<text x="924.0" y="1015.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">94.50%</text>
-<text x="550.0" y="1045.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">21D</text>
-<rect x="564" y="1031" width="249.15" height="15" fill="#b22e22"/>
-<rect x="813.15" y="1031" width="0.03" height="15" fill="#4079aa"/>
-<rect x="813.18" y="1031" width="15.07" height="15" fill="#d39936"/>
-<rect x="828.25" y="1031" width="3.75" height="15" fill="#42877b"/>
-<text x="924.0" y="1045.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">92.97%</text>
-<text x="550.0" y="1075.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">22D</text>
-<rect x="564" y="1061" width="251.87" height="15" fill="#b22e22"/>
-<rect x="815.87" y="1061" width="0.09" height="15" fill="#4079aa"/>
-<rect x="815.96" y="1061" width="13.20" height="15" fill="#d39936"/>
-<rect x="829.15" y="1061" width="2.85" height="15" fill="#42877b"/>
-<text x="924.0" y="1075.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">93.98%</text>
-<text x="550.0" y="1105.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">23D</text>
-<rect x="564" y="1091" width="244.94" height="15" fill="#b22e22"/>
-<rect x="808.94" y="1091" width="0.12" height="15" fill="#4079aa"/>
-<rect x="809.06" y="1091" width="20.15" height="15" fill="#d39936"/>
-<rect x="829.21" y="1091" width="2.79" height="15" fill="#42877b"/>
-<text x="924.0" y="1105.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">91.40%</text>
-<text x="550.0" y="1135.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">25D</text>
-<rect x="564" y="1121" width="250.71" height="15" fill="#b22e22"/>
-<rect x="814.71" y="1121" width="0.01" height="15" fill="#4079aa"/>
-<rect x="814.71" y="1121" width="15.84" height="15" fill="#d39936"/>
-<rect x="830.55" y="1121" width="1.45" height="15" fill="#42877b"/>
-<text x="924.0" y="1135.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">93.55%</text>
-<text x="550.0" y="1165.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">26D</text>
-<rect x="564" y="1151" width="251.42" height="15" fill="#b22e22"/>
-<rect x="815.42" y="1151" width="0.15" height="15" fill="#4079aa"/>
-<rect x="815.57" y="1151" width="16.43" height="15" fill="#d39936"/>
-<text x="924.0" y="1165.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">93.81%</text>
-<text x="550.0" y="1195.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">27D</text>
-<rect x="564" y="1181" width="252.47" height="15" fill="#b22e22"/>
-<rect x="816.47" y="1181" width="0.03" height="15" fill="#4079aa"/>
-<rect x="816.5" y="1181" width="13.76" height="15" fill="#d39936"/>
-<rect x="830.26" y="1181" width="1.74" height="15" fill="#42877b"/>
-<text x="924.0" y="1195.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">94.21%</text>
-<text x="1014.0" y="895.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">28D</text>
-<rect x="1028" y="881" width="250.19" height="15" fill="#b22e22"/>
-<rect x="1278.19" y="881" width="0.04" height="15" fill="#4079aa"/>
-<rect x="1278.23" y="881" width="15.82" height="15" fill="#d39936"/>
-<rect x="1294.05" y="881" width="1.95" height="15" fill="#42877b"/>
-<text x="1388.0" y="895.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">93.35%</text>
-<text x="1014.0" y="925.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">29D</text>
-<rect x="1028" y="911" width="254.51" height="15" fill="#b22e22"/>
-<rect x="1282.51" y="911" width="0.02" height="15" fill="#4079aa"/>
-<rect x="1282.53" y="911" width="10.71" height="15" fill="#d39936"/>
-<rect x="1293.24" y="911" width="2.76" height="15" fill="#42877b"/>
-<text x="1388.0" y="925.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">94.97%</text>
-<text x="1014.0" y="955.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">30D</text>
-<rect x="1028" y="941" width="256.22" height="15" fill="#b22e22"/>
-<rect x="1284.22" y="941" width="0.03" height="15" fill="#4079aa"/>
-<rect x="1284.25" y="941" width="9.03" height="15" fill="#d39936"/>
-<rect x="1293.28" y="941" width="2.72" height="15" fill="#42877b"/>
-<text x="1388.0" y="955.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">95.60%</text>
-<text x="1014.0" y="985.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">31D</text>
-<rect x="1028" y="971" width="263.87" height="15" fill="#b22e22"/>
-<rect x="1291.87" y="971" width="0.02" height="15" fill="#4079aa"/>
-<rect x="1291.88" y="971" width="3.60" height="15" fill="#d39936"/>
-<rect x="1295.48" y="971" width="0.52" height="15" fill="#42877b"/>
-<text x="1388.0" y="985.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">98.46%</text>
-<text x="1014.0" y="1015.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">32D</text>
-<rect x="1028" y="1001" width="263.99" height="15" fill="#b22e22"/>
-<rect x="1291.99" y="1001" width="0.01" height="15" fill="#4079aa"/>
-<rect x="1292.0" y="1001" width="4.00" height="15" fill="#d39936"/>
-<text x="1388.0" y="1015.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">98.50%</text>
-<text x="1014.0" y="1045.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">33D</text>
-<rect x="1028" y="1031" width="266.86" height="15" fill="#b22e22"/>
-<rect x="1294.86" y="1031" width="0.01" height="15" fill="#4079aa"/>
-<rect x="1294.88" y="1031" width="1.12" height="15" fill="#d39936"/>
-<text x="1388.0" y="1045.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">99.58%</text>
-<text x="1014.0" y="1075.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">34D</text>
-<rect x="1028" y="1061" width="266.38" height="15" fill="#b22e22"/>
-<rect x="1294.38" y="1061" width="0.01" height="15" fill="#4079aa"/>
-<rect x="1294.39" y="1061" width="1.61" height="15" fill="#d39936"/>
-<text x="1388.0" y="1075.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">99.40%</text>
-<text x="1014.0" y="1105.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">35D</text>
-<rect x="1028" y="1091" width="263.05" height="15" fill="#b22e22"/>
-<rect x="1291.05" y="1091" width="0.04" height="15" fill="#4079aa"/>
-<rect x="1291.09" y="1091" width="4.91" height="15" fill="#d39936"/>
-<text x="1388.0" y="1105.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">98.15%</text>
-<text x="1014.0" y="1135.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">36D</text>
-<rect x="1028" y="1121" width="264.52" height="15" fill="#b22e22"/>
-<rect x="1292.52" y="1121" width="0.01" height="15" fill="#4079aa"/>
-<rect x="1292.53" y="1121" width="3.47" height="15" fill="#d39936"/>
-<text x="1388.0" y="1135.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">98.70%</text>
-<text x="43.0" y="1232.0" fill="#4d647c" text-anchor="start" font-size="21" font-weight="bold">37–96D</text>
-<text x="145.0" y="1232.0" fill="#4d647c" text-anchor="start" font-size="21">See the table for shares measured from the 1958 and 1979 bounds.</text>
+<text x="43.0" y="858.0" fill="#4d647c" text-anchor="start" font-size="19">Contributor or team</text>
+<text x="465.0" y="858.0" fill="#4d647c" text-anchor="end" font-size="19">Dimensions</text>
+<path d="M43.0 867.0L465.0 867.0" stroke="#94a9be" stroke-width="1"/>
+<rect x="43" y="879" width="17.00" height="17" fill="#b22e22"/>
+<text x="69.0" y="894.0" fill="#122335" text-anchor="start" font-size="21" font-weight="bold">This project</text>
+<text x="465.0" y="894.0" fill="#4d647c" text-anchor="end" font-size="19">4–7, 9–23, 25–36</text>
+<rect x="43" y="908" width="17.00" height="17" fill="#4079aa"/>
+<text x="69.0" y="923.0" fill="#122335" text-anchor="start" font-size="21">K. Hashimoto</text>
+<text x="465.0" y="923.0" fill="#4d647c" text-anchor="end" font-size="19">4–7, 9–23, 25–36</text>
+<rect x="43" y="937" width="17.00" height="17" fill="#d39936"/>
+<text x="69.0" y="952.0" fill="#122335" text-anchor="start" font-size="21">C. Kremer</text>
+<text x="465.0" y="952.0" fill="#4d647c" text-anchor="end" font-size="19">10–15, 17–23, 25–36</text>
+<text x="507.0" y="858.0" fill="#4d647c" text-anchor="start" font-size="19">Contributor or team</text>
+<text x="929.0" y="858.0" fill="#4d647c" text-anchor="end" font-size="19">Dimensions</text>
+<path d="M507.0 867.0L929.0 867.0" stroke="#94a9be" stroke-width="1"/>
+<rect x="507" y="879" width="17.00" height="17" fill="#42877b"/>
+<text x="533.0" y="894.0" fill="#122335" text-anchor="start" font-size="21">Josef Urban</text>
+<text x="929.0" y="894.0" fill="#4d647c" text-anchor="end" font-size="19">5–7, 9–23, 25, 27–31</text>
+<rect x="507" y="908" width="17.00" height="17" fill="#8764a7"/>
+<text x="533.0" y="923.0" fill="#122335" text-anchor="start" font-size="21">Kevin Li</text>
+<text x="929.0" y="923.0" fill="#4d647c" text-anchor="end" font-size="19">4–7</text>
+<text x="971.0" y="858.0" fill="#4d647c" text-anchor="start" font-size="19">Contributor or team</text>
+<text x="1393.0" y="858.0" fill="#4d647c" text-anchor="end" font-size="19">Dimensions</text>
+<path d="M971.0 867.0L1393.0 867.0" stroke="#94a9be" stroke-width="1"/>
+<rect x="971" y="879" width="17.00" height="17" fill="#5d942e"/>
+<text x="997.0" y="894.0" fill="#122335" text-anchor="start" font-size="21">Kevin Li / M. Jaswal</text>
+<text x="1393.0" y="894.0" fill="#4d647c" text-anchor="end" font-size="19">4</text>
+<rect x="971" y="908" width="17.00" height="17" fill="#c74c78"/>
+<text x="997.0" y="923.0" fill="#122335" text-anchor="start" font-size="21">janahesse580</text>
+<text x="1393.0" y="923.0" fill="#4d647c" text-anchor="end" font-size="19">7</text>
+<path d="M43.0 975.0L1395.0 975.0" stroke="#94a9be" stroke-width="1"/>
+<text x="86.0" y="1010.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">4D</text>
+<rect x="100.000000000" y="996" width="37.8674290456" height="15" fill="#b22e22"><title>4D — This project, 14.1296%</title></rect>
+<rect x="137.867429046" y="996" width="0.0366288928586" height="15" fill="#4079aa"><title>4D — K. Hashimoto, 0.0136675%</title></rect>
+<rect x="137.904057938" y="996" width="77.3675927032" height="15" fill="#8764a7"><title>4D — Kevin Li, 28.8685%</title></rect>
+<rect x="215.271650642" y="996" width="152.728349358" height="15" fill="#5d942e"><title>4D — Kevin Li / M. Jaswal, 56.9882%</title></rect>
+<text x="460.0" y="1010.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">14.13%</text>
+<text x="86.0" y="1040.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">5D</text>
+<rect x="100.000000000" y="1026" width="76.4234254094" height="15" fill="#b22e22"><title>5D — This project, 28.5162%</title></rect>
+<rect x="176.423425409" y="1026" width="5.41745846066e-06" height="15" fill="#4079aa"><title>5D — K. Hashimoto, 0.00000202144%</title></rect>
+<rect x="176.423430827" y="1026" width="9.18112617855" height="15" fill="#42877b"><title>5D — Josef Urban, 3.42579%</title></rect>
+<rect x="185.604557005" y="1026" width="182.395442995" height="15" fill="#8764a7"><title>5D — Kevin Li, 68.0580%</title></rect>
+<text x="460.0" y="1040.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">28.52%</text>
+<text x="86.0" y="1070.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">6D</text>
+<rect x="100.000000000" y="1056" width="30.7981824684" height="15" fill="#b22e22"><title>6D — This project, 11.4919%</title></rect>
+<rect x="130.798182468" y="1056" width="0.00970799043895" height="15" fill="#4079aa"><title>6D — K. Hashimoto, 0.00362238%</title></rect>
+<rect x="130.807890459" y="1056" width="4.41345707037" height="15" fill="#42877b"><title>6D — Josef Urban, 1.64681%</title></rect>
+<rect x="135.221347529" y="1056" width="232.778652471" height="15" fill="#8764a7"><title>6D — Kevin Li, 86.8577%</title></rect>
+<text x="460.0" y="1070.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">11.49%</text>
+<text x="86.0" y="1100.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">7D</text>
+<rect x="100.000000000" y="1086" width="35.0464746707" height="15" fill="#b22e22"><title>7D — This project, 13.0770%</title></rect>
+<rect x="135.046474671" y="1086" width="1.21171666614" height="15" fill="#4079aa"><title>7D — K. Hashimoto, 0.452133%</title></rect>
+<rect x="136.258191337" y="1086" width="12.3327661675" height="15" fill="#42877b"><title>7D — Josef Urban, 4.60178%</title></rect>
+<rect x="148.590957504" y="1086" width="99.3450465732" height="15" fill="#8764a7"><title>7D — Kevin Li, 37.0690%</title></rect>
+<rect x="247.936004078" y="1086" width="120.063995922" height="15" fill="#c74c78"><title>7D — janahesse580, 44.8000%</title></rect>
+<text x="460.0" y="1100.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">13.08%</text>
+<text x="86.0" y="1130.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">9D</text>
+<rect x="100.000000000" y="1116" width="19.3466746476" height="15" fill="#b22e22"><title>9D — This project, 7.21891%</title></rect>
+<rect x="119.346674648" y="1116" width="2.84384996733" height="15" fill="#4079aa"><title>9D — K. Hashimoto, 1.06114%</title></rect>
+<rect x="122.190524615" y="1116" width="245.809475385" height="15" fill="#42877b"><title>9D — Josef Urban, 91.7200%</title></rect>
+<text x="460.0" y="1130.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">7.22%</text>
+<text x="86.0" y="1160.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">10D</text>
+<rect x="100.000000000" y="1146" width="17.4583777774" height="15" fill="#b22e22"><title>10D — This project, 6.51432%</title></rect>
+<rect x="117.458377777" y="1146" width="0.0426820192654" height="15" fill="#4079aa"><title>10D — K. Hashimoto, 0.0159261%</title></rect>
+<rect x="117.501059797" y="1146" width="5.14423101561" height="15" fill="#d39936"><title>10D — C. Kremer, 1.91949%</title></rect>
+<rect x="122.645290812" y="1146" width="245.354709188" height="15" fill="#42877b"><title>10D — Josef Urban, 91.5503%</title></rect>
+<text x="460.0" y="1160.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">6.51%</text>
+<text x="86.0" y="1190.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">11D</text>
+<rect x="100.000000000" y="1176" width="90.6528683111" height="15" fill="#b22e22"><title>11D — This project, 33.8257%</title></rect>
+<rect x="190.652868311" y="1176" width="0.00454884187144" height="15" fill="#4079aa"><title>11D — K. Hashimoto, 0.00169733%</title></rect>
+<rect x="190.657417153" y="1176" width="6.89580189734" height="15" fill="#d39936"><title>11D — C. Kremer, 2.57306%</title></rect>
+<rect x="197.553219050" y="1176" width="170.44678095" height="15" fill="#42877b"><title>11D — Josef Urban, 63.5995%</title></rect>
+<text x="460.0" y="1190.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">33.83%</text>
+<text x="86.0" y="1220.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">12D</text>
+<rect x="100.000000000" y="1206" width="108.161680781" height="15" fill="#b22e22"><title>12D — This project, 40.3588%</title></rect>
+<rect x="208.161680781" y="1206" width="0.151061509727" height="15" fill="#4079aa"><title>12D — K. Hashimoto, 0.0563662%</title></rect>
+<rect x="208.312742290" y="1206" width="15.4024751006" height="15" fill="#d39936"><title>12D — C. Kremer, 5.74719%</title></rect>
+<rect x="223.715217391" y="1206" width="144.284782609" height="15" fill="#42877b"><title>12D — Josef Urban, 53.8376%</title></rect>
+<text x="460.0" y="1220.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">40.36%</text>
+<text x="86.0" y="1250.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">13D</text>
+<rect x="100.000000000" y="1236" width="87.9711552951" height="15" fill="#b22e22"><title>13D — This project, 32.8251%</title></rect>
+<rect x="187.971155295" y="1236" width="0.114892085684" height="15" fill="#4079aa"><title>13D — K. Hashimoto, 0.0428702%</title></rect>
+<rect x="188.086047381" y="1236" width="6.51471440318" height="15" fill="#d39936"><title>13D — C. Kremer, 2.43086%</title></rect>
+<rect x="194.600761784" y="1236" width="173.399238216" height="15" fill="#42877b"><title>13D — Josef Urban, 64.7012%</title></rect>
+<text x="460.0" y="1250.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">32.83%</text>
+<text x="86.0" y="1280.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">14D</text>
+<rect x="100.000000000" y="1266" width="57.8631221187" height="15" fill="#b22e22"><title>14D — This project, 21.5907%</title></rect>
+<rect x="157.863122119" y="1266" width="0.102948787039" height="15" fill="#4079aa"><title>14D — K. Hashimoto, 0.0384137%</title></rect>
+<rect x="157.966070906" y="1266" width="8.63901559627" height="15" fill="#d39936"><title>14D — C. Kremer, 3.22351%</title></rect>
+<rect x="166.605086502" y="1266" width="201.394913498" height="15" fill="#42877b"><title>14D — Josef Urban, 75.1474%</title></rect>
+<text x="460.0" y="1280.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">21.59%</text>
+<text x="86.0" y="1310.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">15D</text>
+<rect x="100.000000000" y="1296" width="65.0211172068" height="15" fill="#b22e22"><title>15D — This project, 24.2616%</title></rect>
+<rect x="165.021117207" y="1296" width="0.198529228944" height="15" fill="#4079aa"><title>15D — K. Hashimoto, 0.0740781%</title></rect>
+<rect x="165.219646436" y="1296" width="0.675690895493" height="15" fill="#d39936"><title>15D — C. Kremer, 0.252123%</title></rect>
+<rect x="165.895337331" y="1296" width="202.104662669" height="15" fill="#42877b"><title>15D — Josef Urban, 75.4122%</title></rect>
+<text x="460.0" y="1310.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">24.26%</text>
+<text x="550.0" y="1010.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">16D</text>
+<rect x="564.000000000" y="996" width="40.7332016424" height="15" fill="#b22e22"><title>16D — This project, 15.1990%</title></rect>
+<rect x="604.733201642" y="996" width="5.14359024533" height="15" fill="#4079aa"><title>16D — K. Hashimoto, 1.91925%</title></rect>
+<rect x="609.876791888" y="996" width="222.123208112" height="15" fill="#42877b"><title>16D — Josef Urban, 82.8818%</title></rect>
+<text x="924.0" y="1010.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">15.20%</text>
+<text x="550.0" y="1040.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">17D</text>
+<rect x="564.000000000" y="1026" width="211.817060806" height="15" fill="#b22e22"><title>17D — This project, 79.0362%</title></rect>
+<rect x="775.817060806" y="1026" width="0.0803024843709" height="15" fill="#4079aa"><title>17D — K. Hashimoto, 0.0299636%</title></rect>
+<rect x="775.897363290" y="1026" width="7.90817511133" height="15" fill="#d39936"><title>17D — C. Kremer, 2.95081%</title></rect>
+<rect x="783.805538402" y="1026" width="48.1944615982" height="15" fill="#42877b"><title>17D — Josef Urban, 17.9830%</title></rect>
+<text x="924.0" y="1040.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">79.04%</text>
+<text x="550.0" y="1070.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">18D</text>
+<rect x="564.000000000" y="1056" width="244.035079433" height="15" fill="#b22e22"><title>18D — This project, 91.0579%</title></rect>
+<rect x="808.035079433" y="1056" width="0.02019292975" height="15" fill="#4079aa"><title>18D — K. Hashimoto, 0.00753468%</title></rect>
+<rect x="808.055272363" y="1056" width="5.8769132187" height="15" fill="#d39936"><title>18D — C. Kremer, 2.19288%</title></rect>
+<rect x="813.932185582" y="1056" width="18.067814418" height="15" fill="#42877b"><title>18D — Josef Urban, 6.74172%</title></rect>
+<text x="924.0" y="1070.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">91.06%</text>
+<text x="550.0" y="1100.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">19D</text>
+<rect x="564.000000000" y="1086" width="258.535770973" height="15" fill="#b22e22"><title>19D — This project, 96.4686%</title></rect>
+<rect x="822.535770973" y="1086" width="0.0213357804044" height="15" fill="#4079aa"><title>19D — K. Hashimoto, 0.00796111%</title></rect>
+<rect x="822.557106754" y="1086" width="6.7656986868" height="15" fill="#d39936"><title>19D — C. Kremer, 2.52451%</title></rect>
+<rect x="829.322805440" y="1086" width="2.6771945595" height="15" fill="#42877b"><title>19D — Josef Urban, 0.998953%</title></rect>
+<text x="924.0" y="1100.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">96.47%</text>
+<text x="550.0" y="1130.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">20D</text>
+<rect x="564.000000000" y="1116" width="253.269472761" height="15" fill="#b22e22"><title>20D — This project, 94.5035%</title></rect>
+<rect x="817.269472761" y="1116" width="0.00496447380931" height="15" fill="#4079aa"><title>20D — K. Hashimoto, 0.00185242%</title></rect>
+<rect x="817.274437235" y="1116" width="11.7937459315" height="15" fill="#d39936"><title>20D — C. Kremer, 4.40065%</title></rect>
+<rect x="829.068183167" y="1116" width="2.93181683335" height="15" fill="#42877b"><title>20D — Josef Urban, 1.09396%</title></rect>
+<text x="924.0" y="1130.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">94.50%</text>
+<text x="550.0" y="1160.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">21D</text>
+<rect x="564.000000000" y="1146" width="249.152964629" height="15" fill="#b22e22"><title>21D — This project, 92.9675%</title></rect>
+<rect x="813.152964629" y="1146" width="0.0267943742977" height="15" fill="#4079aa"><title>21D — K. Hashimoto, 0.00999790%</title></rect>
+<rect x="813.179759003" y="1146" width="15.0675140559" height="15" fill="#d39936"><title>21D — C. Kremer, 5.62221%</title></rect>
+<rect x="828.247273059" y="1146" width="3.75272694099" height="15" fill="#42877b"><title>21D — Josef Urban, 1.40027%</title></rect>
+<text x="924.0" y="1160.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">92.97%</text>
+<text x="550.0" y="1190.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">22D</text>
+<rect x="564.000000000" y="1176" width="251.869929771" height="15" fill="#b22e22"><title>22D — This project, 93.9813%</title></rect>
+<rect x="815.869929771" y="1176" width="0.0874472682185" height="15" fill="#4079aa"><title>22D — K. Hashimoto, 0.0326296%</title></rect>
+<rect x="815.957377040" y="1176" width="13.1962482065" height="15" fill="#d39936"><title>22D — C. Kremer, 4.92397%</title></rect>
+<rect x="829.153625246" y="1176" width="2.84637475379" height="15" fill="#42877b"><title>22D — Josef Urban, 1.06208%</title></rect>
+<text x="924.0" y="1190.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">93.98%</text>
+<text x="550.0" y="1220.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">23D</text>
+<rect x="564.000000000" y="1206" width="244.942968196" height="15" fill="#b22e22"><title>23D — This project, 91.3966%</title></rect>
+<rect x="808.942968196" y="1206" width="0.118170798988" height="15" fill="#4079aa"><title>23D — K. Hashimoto, 0.0440936%</title></rect>
+<rect x="809.061138995" y="1206" width="20.1499375251" height="15" fill="#d39936"><title>23D — C. Kremer, 7.51863%</title></rect>
+<rect x="829.211076520" y="1206" width="2.78892348023" height="15" fill="#42877b"><title>23D — Josef Urban, 1.04064%</title></rect>
+<text x="924.0" y="1220.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">91.40%</text>
+<text x="550.0" y="1250.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">25D</text>
+<rect x="564.000000000" y="1236" width="250.706543124" height="15" fill="#b22e22"><title>25D — This project, 93.5472%</title></rect>
+<rect x="814.706543124" y="1236" width="0.0069398752552" height="15" fill="#4079aa"><title>25D — K. Hashimoto, 0.00258951%</title></rect>
+<rect x="814.713483000" y="1236" width="15.8376031854" height="15" fill="#d39936"><title>25D — C. Kremer, 5.90955%</title></rect>
+<rect x="830.551086185" y="1236" width="1.44891381503" height="15" fill="#42877b"><title>25D — Josef Urban, 0.540639%</title></rect>
+<text x="924.0" y="1250.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">93.55%</text>
+<text x="550.0" y="1280.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">26D</text>
+<rect x="564.000000000" y="1266" width="251.417217482" height="15" fill="#b22e22"><title>26D — This project, 93.8124%</title></rect>
+<rect x="815.417217482" y="1266" width="0.15044525495" height="15" fill="#4079aa"><title>26D — K. Hashimoto, 0.0561363%</title></rect>
+<rect x="815.567662737" y="1266" width="16.4323372627" height="15" fill="#d39936"><title>26D — C. Kremer, 6.13147%</title></rect>
+<text x="924.0" y="1280.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">93.81%</text>
+<text x="550.0" y="1310.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">27D</text>
+<rect x="564.000000000" y="1296" width="252.474874055" height="15" fill="#b22e22"><title>27D — This project, 94.2070%</title></rect>
+<rect x="816.474874055" y="1296" width="0.0254772453755" height="15" fill="#4079aa"><title>27D — K. Hashimoto, 0.00950643%</title></rect>
+<rect x="816.500351300" y="1296" width="13.7621066393" height="15" fill="#d39936"><title>27D — C. Kremer, 5.13511%</title></rect>
+<rect x="830.262457939" y="1296" width="1.73754206076" height="15" fill="#42877b"><title>27D — Josef Urban, 0.648337%</title></rect>
+<text x="924.0" y="1310.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">94.21%</text>
+<text x="1014.0" y="1010.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">28D</text>
+<rect x="1028.000000000" y="996" width="250.187306846" height="15" fill="#b22e22"><title>28D — This project, 93.3535%</title></rect>
+<rect x="1278.187306846" y="996" width="0.0426683203502" height="15" fill="#4079aa"><title>28D — K. Hashimoto, 0.0159210%</title></rect>
+<rect x="1278.229975166" y="996" width="15.822879096" height="15" fill="#d39936"><title>28D — C. Kremer, 5.90406%</title></rect>
+<rect x="1294.052854262" y="996" width="1.94714573765" height="15" fill="#42877b"><title>28D — Josef Urban, 0.726547%</title></rect>
+<text x="1388.0" y="1010.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">93.35%</text>
+<text x="1014.0" y="1040.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">29D</text>
+<rect x="1028.000000000" y="1026" width="254.509067232" height="15" fill="#b22e22"><title>29D — This project, 94.9661%</title></rect>
+<rect x="1282.509067232" y="1026" width="0.0222373641357" height="15" fill="#4079aa"><title>29D — K. Hashimoto, 0.00829752%</title></rect>
+<rect x="1282.531304597" y="1026" width="10.7104400516" height="15" fill="#d39936"><title>29D — C. Kremer, 3.99643%</title></rect>
+<rect x="1293.241744648" y="1026" width="2.75825535187" height="15" fill="#42877b"><title>29D — Josef Urban, 1.02920%</title></rect>
+<text x="1388.0" y="1040.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">94.97%</text>
+<text x="1014.0" y="1070.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">30D</text>
+<rect x="1028.000000000" y="1056" width="256.219904102" height="15" fill="#b22e22"><title>30D — This project, 95.6044%</title></rect>
+<rect x="1284.219904102" y="1056" width="0.0316936365836" height="15" fill="#4079aa"><title>30D — K. Hashimoto, 0.0118260%</title></rect>
+<rect x="1284.251597739" y="1056" width="9.03287985266" height="15" fill="#d39936"><title>30D — C. Kremer, 3.37048%</title></rect>
+<rect x="1293.284477591" y="1056" width="2.71552240867" height="15" fill="#42877b"><title>30D — Josef Urban, 1.01325%</title></rect>
+<text x="1388.0" y="1070.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">95.60%</text>
+<text x="1014.0" y="1100.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">31D</text>
+<rect x="1028.000000000" y="1086" width="263.865246944" height="15" fill="#b22e22"><title>31D — This project, 98.4572%</title></rect>
+<rect x="1291.865246944" y="1086" width="0.0186311920514" height="15" fill="#4079aa"><title>31D — K. Hashimoto, 0.00695194%</title></rect>
+<rect x="1291.883878136" y="1086" width="3.59603629387" height="15" fill="#d39936"><title>31D — C. Kremer, 1.34180%</title></rect>
+<rect x="1295.479914430" y="1086" width="0.520085569766" height="15" fill="#42877b"><title>31D — Josef Urban, 0.194062%</title></rect>
+<text x="1388.0" y="1100.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">98.46%</text>
+<text x="1014.0" y="1130.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">32D</text>
+<rect x="1028.000000000" y="1116" width="263.9887704" height="15" fill="#b22e22"><title>32D — This project, 98.5033%</title></rect>
+<rect x="1291.988770400" y="1116" width="0.0116140635563" height="15" fill="#4079aa"><title>32D — K. Hashimoto, 0.00433361%</title></rect>
+<rect x="1292.000384463" y="1116" width="3.99961553668" height="15" fill="#d39936"><title>32D — C. Kremer, 1.49239%</title></rect>
+<text x="1388.0" y="1130.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">98.50%</text>
+<text x="1014.0" y="1160.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">33D</text>
+<rect x="1028.000000000" y="1146" width="266.862595974" height="15" fill="#b22e22"><title>33D — This project, 99.5755955127%</title></rect>
+<rect x="1294.862595974" y="1146" width="0.0133090514505" height="15" fill="#4079aa"><title>33D — K. Hashimoto, 0.00496606%</title></rect>
+<rect x="1294.875905025" y="1146" width="1.1240949746" height="15" fill="#d39936"><title>33D — C. Kremer, 0.419438%</title></rect>
+<text x="1388.0" y="1160.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">99.58%</text>
+<text x="1014.0" y="1190.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">34D</text>
+<rect x="1028.000000000" y="1176" width="266.382614877" height="15" fill="#b22e22"><title>34D — This project, 99.3964980885%</title></rect>
+<rect x="1294.382614877" y="1176" width="0.00821441271269" height="15" fill="#4079aa"><title>34D — K. Hashimoto, 0.00306508%</title></rect>
+<rect x="1294.390829290" y="1176" width="1.60917071011" height="15" fill="#d39936"><title>34D — C. Kremer, 0.600437%</title></rect>
+<text x="1388.0" y="1190.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">99.40%</text>
+<text x="1014.0" y="1220.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">35D</text>
+<rect x="1028.000000000" y="1206" width="263.049314458" height="15" fill="#b22e22"><title>35D — This project, 98.1527%</title></rect>
+<rect x="1291.049314458" y="1206" width="0.0415188181444" height="15" fill="#4079aa"><title>35D — K. Hashimoto, 0.0154921%</title></rect>
+<rect x="1291.090833276" y="1206" width="4.90916672355" height="15" fill="#d39936"><title>35D — C. Kremer, 1.83178%</title></rect>
+<text x="1388.0" y="1220.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">98.15%</text>
+<text x="1014.0" y="1250.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">36D</text>
+<rect x="1028.000000000" y="1236" width="264.520121646" height="15" fill="#b22e22"><title>36D — This project, 98.7015%</title></rect>
+<rect x="1292.520121646" y="1236" width="0.0140629623168" height="15" fill="#4079aa"><title>36D — K. Hashimoto, 0.00524737%</title></rect>
+<rect x="1292.534184608" y="1236" width="3.46581539209" height="15" fill="#d39936"><title>36D — C. Kremer, 1.29321%</title></rect>
+<text x="1388.0" y="1250.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">98.70%</text>
+<text x="43.0" y="1347.0" fill="#4d647c" text-anchor="start" font-size="21" font-weight="bold">37–96D</text>
+<text x="145.0" y="1347.0" fill="#4d647c" text-anchor="start" font-size="21">See the table for shares measured from the 1958 and 1979 bounds.</text>
 </g>
 </svg>
