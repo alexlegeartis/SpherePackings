@@ -1,0 +1,374 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=24mm,bottom=25mm,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newpxtext}
+\usepackage[scaled=.96]{sourcesanspro}
+\usepackage{amsmath,amsthm,mathtools}
+\usepackage{newpxmath}
+\usepackage{inconsolata,microtype,booktabs,xcolor,fancyhdr}
+\definecolor{ink}{HTML}{14364C}
+\definecolor{sea}{HTML}{08675F}
+\usepackage[colorlinks=true,linkcolor=sea,urlcolor=sea,pdftitle={Common neighbors and upper bounds for sphere packing}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{ink}SPHERE PACKINGS\quad / \quad RESEARCH NOTE}
+\fancyhead[R]{\sffamily\small\color{ink}30 DECEMBER 2026}
+\fancyfoot[L]{\sffamily\small\color{sea}Common neighbors of a short edge}
+\fancyfoot[R]{\sffamily\small\color{ink}\thepage\quad/\quad 6}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\newcommand{\heading}[2]{{\sffamily\bfseries\color{sea}#1\quad\color{ink}\Large #2\par}\vspace{2pt}}
+\newcommand{\sub}[1]{\par\smallskip{\sffamily\bfseries\large\color{ink}#1\par}\nopagebreak}
+\newcommand{\R}{\mathbb R}
+\newcommand{\T}{^{\mathsf T}}
+\newcommand{\U}{\mathcal U}
+\newcommand{\cost}{\mathcal E}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\filename}[1]{\texttt{\small #1}}
+\newcommand{\strong}[1]{{\bfseries\color{sea}#1}}
+\raggedbottom
+\begin{document}
+{\sffamily\bfseries\color{ink}\fontsize{25}{28}\selectfont
+Common neighbors and upper bounds\\for sphere packing\par}
+{\sffamily\large\color{sea}Weighted spherical inequalities for triangles sharing an edge\par}
+\medskip
+Two centers in a sphere packing can have many common neighbors. A bound on
+their number loses information about their distances from the midpoint.
+We retain one coordinate of a spherical lift and use the separation of two different
+neighbors to obtain a stronger weighted inequality. We apply it to periodic packings
+and to the antipodal line representation of a lattice.
+
+\sub{Computational result}
+Let \(\Delta_n\) denote the supremum of occupied volume fractions for congruent
+balls in \(\R^n\), and \(\Delta_n^{\rm lat}\) the supremum restricted to Bravais lattices.
+The accompanying certificates decrease the preceding project bounds in the following
+dimensions. The comparisons use the same density normalization in both scopes.
+\begin{center}\small
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Scope & Dimensions & Entries & Median decrease & Largest decrease\\
+\midrule
+All packings & \(46\)--\(93\) & 48 & \(0.001714\%\) & \(0.027563\%\) in 72D\\
+Lattices & \(40,41,45\)--\(96\) & 54 & \(0.062369\%\) & \(0.407030\%\) in 95D\\
+\bottomrule
+\end{tabular}
+\end{center}
+Selected strict inequalities are
+\[
+  \Delta_{72}<5.82225610195025110\cdot 10^{-11},\qquad
+  \Delta_{71}^{\rm lat}<7.80637935305926132\cdot 10^{-11}.
+\]
+Of the 102 improvements, 22 unrestricted and 28 lattice winners use the new
+edge inequality. The other winners have a nonpositive cyclic sum on every short
+triangle. The largest lattice decrease belongs to this latter group.
+
+\sub{Isolating the geometric contribution}
+In 24 unrestricted dimensions we keep the angular matrices, the polynomials
+charging each edge, and the length scale fixed. All three comparisons allow radial
+degree 151. A finite dual certificate bounds what a radial refit of the preceding
+formula can achieve. In 73D the successive steps give the following bounds.
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Edge estimate & Achieved upper \(\times 10^{11}\) & Formula floor \(\times 10^{11}\)\\
+\midrule
+Count & \(3.96357446106233559\) & \(3.9635720639961128915\)\\
+Lifted moment & \(3.96352651973788162\) & \(3.963526505867787059\)\\
+Tetrahedral correction & \strong{3.96352624233599040} & \textemdash\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each successive upper is smaller than the preceding floor. This separates the methods
+within the specified family. The floors constrain an upper-bound formula only.
+They give no lower bound on packing density.
+
+\sub{Scope}
+These are exploratory, computer-assisted results against a dated project snapshot.
+The search leaves all other entries in the 1--96D table unchanged. It proves
+neither optimality in any new dimension nor priority over external results.
+The last page describes the evidence, the unseparated case, and the replay.
+\newpage
+
+\heading{01}{The geometry of a common edge}
+Measure distances in units of the minimum separation. Let \(A,B\) be centers
+with \(d=|A-B|^2\) and \(X_i\) distinct other centers. Write
+\[
+ v_i=|A-X_i|^2,\quad w_i=|B-X_i|^2,\quad
+ z_i=X_i-(A+B)/2,\qquad |z_i|^2=(v_i+w_i)/2-d/4.
+\]
+For a selected set of neighbors choose \(h>0\) bounding all \(|z_i|^2\). Lift to unit
+vectors \(U_i=(z_i/\sqrt h,\beta_i)\in\R^{n+1}\) with
+\(\beta_i=\sqrt{1-|z_i|^2/h}\). Put \(t_{ij}=U_i\cdot U_j\),
+\(c=1-1/(2h)\), and \(\delta_{ij}=(\beta_i-\beta_j)^2/2\).
+For \(i\ne j\), separation in the four-point configuration \(A,B,X_i,X_j\) gives
+\begin{equation}
+ t_{ij}=1-\frac{|X_i-X_j|^2}{2h}-\delta_{ij}
+ \ \le\ c-\delta_{ij}.
+ \tag{1}
+\end{equation}
+The correction is present even when \(|X_i-X_j|=1\).
+
+\sub{Spectral data}
+Let \(Z_j\) denote the zonal polynomial of degree \(j\) in dimension \(N=n+1\)
+normalized at 1. Thus \(Z_0=1,\ Z_1=t\) and
+\((j+N-2)Z_{j+1}=(2j+N-2)t Z_j-jZ_{j-1}\).
+We use polynomials
+\[
+ g(t)=(1+t)^\ell\Big(\sum q_j Z_j(t)\Big)^2=\sum u_j Z_j(t),
+ \qquad G(t)=(t-c)g(t)=\sum c_j Z_j(t),\qquad \ell\in\{0,1\}.
+\]
+Append a zero to the coefficients of \(g\). Our exact tests require every \(c_j>0\),
+every \(u_j\ge0\), and the following relations, including \(a\ge1\),
+\[
+ M=\frac{G(1)}{c_0},\quad a=\lfloor c_1/c_0\rfloor,\quad
+ \kappa=\frac{u_1}{c_1}=\max_{j\ge1}\frac{u_j}{c_j}>0,\quad
+ \gamma=\frac{u_0}{c_0}-\kappa>0.
+\]
+These are hypotheses checked for each polynomial used here.
+
+\sub{Lemma 1. A weighted inequality}
+For all nonnegative \(f_i\),
+\begin{equation}
+ M\sum_i f_i^2\ \ge\
+ \Big(\sum_i f_i\Big)^2+a\Big(\sum_i f_i\beta_i\Big)^2+
+ \gamma\sum_{i,j}f_i f_j\frac{\delta_{ij}}{1+\kappa\delta_{ij}}.
+ \tag{2}
+\end{equation}
+\emph{Proof.} Consider \(F_{ij}=(G(t_{ij})+\delta_{ij}g(t_{ij}))/(1+\kappa\delta_{ij})\).
+Its diagonal equals \(G(1)\). Equation (1) makes every other entry nonpositive,
+so \(f\T Ff\le G(1)\sum_i f_i^2\). For \(j\ge1\), writing \(r=u_j/c_j\), the
+coefficient multiplying \(c_j Z_j\) for the pair of heights \(x,y\) equals
+\[
+ \frac r\kappa+\left(1-\frac r\kappa\right)
+ \frac{1}{1+\kappa(x-y)^2/2}.
+\]
+This is a positive semidefinite kernel. Its second term uses the integral of
+\(e^{-s\kappa(x-y)^2/2}\) against \(e^{-s}ds\) on the positive half-line.
+The Gaussian is positive semidefinite by expanding \(e^{s\kappa xy}\) in powers
+after diagonal rescaling. Apply the addition theorem and the Schur product theorem.
+Degree one has multiplier 1, so we may retain just the last coordinate. The
+constant coefficient is \(c_0(1+\gamma\delta/(1+\kappa\delta))\).
+Divide by \(c_0\) to obtain (2). \hfill\(\square\)
+\newpage
+
+\heading{02}{From pair energies to a one-point weight}
+Choose \(b>0\). The lifted moment alone corresponds to \(\theta=0\). For the
+four-point estimate set
+\[
+ \theta=\min\left\{1,\frac{\gamma}{a+b^2}
+                   \min\left(1,\frac{2(1+b)}{2+\kappa}\right)\right\}.
+\]
+\strong{Proposition 2.} In either case one has
+\begin{equation}
+ \sum_i(1+B\beta_i+C\beta_i^2)\ \le\ M\frac{a+b^2}{a+\theta b^2},
+ \quad B=\frac{2ba(1-\theta)}{a+\theta b^2},\qquad
+ C=\frac{a(b^2+\theta a)}{a+\theta b^2}.
+ \tag{3}
+\end{equation}
+\emph{Proof.} Set \(L(x)=(1+bx)/\sqrt{1+b^2/a}\) and
+\(z(x)=(ax-b)/(\sqrt a(1+bx))\). Then
+\[
+ 1+axy=L(x)L(y)(1+z(x)z(y)),\qquad
+ (z(x)-z(y))^2=\frac{a(x-y)^2}{L(x)^2L(y)^2}.
+\]
+For \(x,y\in[0,1]\), put \(t=|x-y|\) and \(\delta=t^2/2\).
+We have \((1+bx)(1+by)\ge1+bt\).
+The ratio \((1+bt)/(1+\kappa t^2/2)\) is bounded below by the smaller
+endpoint value. Subtract that value times the denominator from the numerator
+and use concavity. Thus
+\[
+ \gamma\frac{\delta}{1+\kappa\delta}\ \ge\
+ \frac{\theta}{2}L(x)L(y)(z(x)-z(y))^2.
+\]
+Write \(F_i=f_i L(\beta_i)\), \(z_i'=z(\beta_i)\) and
+\(S=\sum F_i,\ T=\sum F_i z_i',\ V=\sum F_i(z_i')^2\). The right side
+of (2) is at least
+\[
+ S^2+(1-\theta)T^2+\theta SV\ \ge\
+ \left(\sum_i F_i\sqrt{1+\theta(z_i')^2}\right)^2
+\]
+by Cauchy--Schwarz. Choose \(f_i=L(\beta_i)\sqrt{1+\theta(z_i')^2}\).
+Cancel the positive sum of squares for a nonempty set and divide by the
+weight at zero to obtain (3). \hfill\(\square\)
+
+\sub{Covering mean squared lengths}
+Fix \(1<R<2,\ p\ge1\), put \(r(v)=(R-v)/(R-1)\) on \([1,R]\) and define
+\(W(r,s)=(rs)^p(1-(r+s)/2)^e(r-s)^{2k}\) for nonnegative integers \(e,k\).
+We need polynomial bounds \(M_{e,k}(d)\) on \(\sum_i W(r(v_i),r(w_i))\) for
+\(1\le d,v_i,w_i\le R\). Use \(m=400,\ J=m(R-1)\) and edge cells
+\(1+4i/m\le d\le \min(R,1+4(i+1)/m)\). Index the mean layers by
+\(l=0,\ldots,J-1\) according to
+\(1+l/m\le(v+w)/2\le1+(l+1)/m\), assigning ties once.
+
+For the prefix through \(j\) take \(I=3m/4+1+j-i\), \(h=I/m\).
+On layer \(l\le j\), \(\beta\ge\sqrt{(j-l)/I}\). Both coefficients in (3)
+are nonnegative. Substitution of this lower bound gives a valid linear
+inequality for the layer counts, with coefficient one on its last layer.
+The proof uses \(b=\lfloor\sqrt n\rfloor+\one_{e>0}\).
+\newpage
+\heading{03}{Charging the three sides of a triangle}
+For a layer with \(x=1-(r+s)/2\in [u,v]=[l/J,(l+1)/J]\), set
+\(A=(1-u)^2\) and \(t=\min(v^2,Ak/(p+k))\).
+Since \(0\le(r-s)^2/4\le x^2\), maximizing \((A-t)^p(4t)^k\)
+on \([0,\min(A,v^2)]\) gives the upper bound \((A-t)^p(4t)^k v^e\).
+Take the running maximum from the outside inward and call the result \(w_l\).
+
+Starting at \(j=J-1\), multiply the prefix inequality for \(j\) by the
+positive part of the residual \(w_j\) and subtract its contributions from
+the inner residuals. The diagonal is one. Descending to zero therefore gives
+a nonnegative linear combination majorizing every \(w_l\). Let \(T_i\) be
+its cost on edge cell \(i\). For any tabulated integer \(L\ge0\), put
+\[
+ M_{e,k}(d)=C_{e,k}(2-d)^L,\qquad
+ C_{e,k}=\max_i\frac{T_i}{(2-d_i^{\rm right})^L}.
+\]
+This covers all \(d\) in each cell. The earlier count formula instead
+uses each prefix count \(\le\lfloor M\rfloor\) from \(G\) alone.
+
+\sub{Angular kernel and cyclic inequality}
+Now let \(Z_j\) be normalized in dimension \(n\). Denote by \(g(v)\)
+the column \((r(v)^{p_i})_i\), with positive integers \(p_i\) of minimum
+\(p\), extended by zero off \([1,R]\). For symmetric positive semidefinite
+matrices \(A_j\), with \(A_0\) positive definite, use the Gram kernel
+\[
+ K(v,w;d)=\sum_j (vw)^{(j\bmod2)/2}
+ Z_j\!\left(\frac{v+w-d}{2\sqrt{vw}}\right)g(v)\T A_jg(w).
+\]
+Here \(v,w\) are squared displacement lengths and \(d\) the opposite squared
+side. The Gram representation follows from the addition theorem, multiplying
+the odd features by the displacement length. In lattices only even degrees
+are used. Write \(D(v)=K(v,v;0)\).
+
+When \(d\ge R\) require \(K\le0\) for the applicable displacements, using
+the acute or right choice of signs for lattice lines. For \(v,w,d\in[1,R]\)
+require
+\begin{equation}
+ \sum_{\rm cyc}K(v,w;d)\ \le\
+ \sum_{\rm cyc}\sum_{\alpha} W_{\alpha}(r(v),r(w))\,b_{\alpha}(r(d)),
+ \tag{4}
+\end{equation}
+where \(\alpha=(e,k)\) and each \(b_\alpha\) is nonnegative on \([0,1]\)
+and vanishes at zero. In the files these are positive combinations of
+\(r^i(1-r)^j(r-q)^{2s}\), with \(i\ge1\) and \(j,s\ge0\).
+The resulting cost charged to one edge is bounded by
+\[
+  \cost(d)=\sum_\alpha M_\alpha(d)b_\alpha(r(d)).
+\]
+Put \(\cost=0\) off the support. All added terms vanish when any side
+equals the cutoff. The support and the edge weights are fixed in the
+controlled comparison, while the three formulas change \(C_\alpha\).
+\newpage
+
+\heading{04}{The packing bound in the two scopes}
+Let \(s_0>0,\ r_0^2=s_0/(2\pi),\ a=n/2\). Use squared lengths in units of
+\(r_0^2\). Let \(L_j\) be the Laguerre polynomials of parameter \(a-1\)
+normalized at zero and set
+\[
+ P(t)=\sum p_j' L_j(t),\quad H(t)=\sum(-1)^j p_j' L_j(t),\qquad
+ f(v)=e^{-s_0v/2}P(s_0v).
+\]
+\strong{Theorem 3.} Assume (4) and the long-side signs. Take
+\(\lambda>0,\ y\) a column and \(C=y\T A_0^{-1}y/\lambda\). Suppose
+\(H(t)\ge0\) for \(t\ge0,\ H(0)>0\) and
+\begin{equation}
+ f(v)+\tau\{y\T g(v)+\lambda[D(v)+\cost(v)]\}\le0
+ \quad(v\ge1),\qquad
+ \tau=\begin{cases}4&\text{all packings},\\2&\text{lattices}.\end{cases}
+ \tag{5}
+\end{equation}
+In the indicated scope an upper bound on the occupied fraction is
+\begin{equation}
+ \U=\frac{(s_0/8)^a}{\Gamma(1+a)}\frac{P(0)+C}{H(0)}.
+ \tag{6}
+\end{equation}
+\emph{Proof.} With phase \(-2\pi i x\cdot \xi\), the Fourier transform
+of \(f(|x|^2/r_0^2)\) is \(e^{-\pi|\xi|^2}H(2\pi|\xi|^2)\) by the
+Laguerre generating function. For a periodic packing of number density
+\(\rho\), Poisson summation bounds the average pair sum including the root
+below by \(\rho H(0)\). Indeed the nonzero frequencies have nonnegative
+coefficients times squared moduli of the sums of the corresponding phases
+over one period.
+
+At each root add \(\|u+2\sqrt{\lambda}\sum_x F(x)\|^2\) where \(F\) realizes
+\(K\), \(u=\lambda^{-1/2}A_0^{-1/2}y\) on degree zero and zero otherwise.
+The sum uses supported neighbors, one per opposite pair for lattices. It adds
+\(C\), then \(4y\T g(v)+4\lambda D(v)\) per representative and \(8\lambda K\)
+per unordered pair of representatives.
+
+\strong{All packings.} In the periodic average each short triangle occurs once
+at each vertex modulo the period lattice. A finite set has trivial translational
+stabilizer. Equation (4) allocates at most \(8\lambda\cost(d)\) to each unordered
+edge after summing over its apexes. The two orientations each pay half. When
+only two sides are supported, the single contribution is nonpositive.
+
+\strong{Lattices.} Choose signs of two representatives \(x,y'\) with nonnegative
+dot product. At most one of \(x\pm y'\) is supported since the squared lengths
+sum to at least 4 and \(R<2\). A supported difference completes a triple of
+distinct lines. Every pair of that triple has the same unique completion.
+Indeed all angles of a supported triangle are acute, and each line has just
+one supported pair of vectors. For a fixed line represented by \(t\), each
+completion gives precisely two apexes \(X,t-X\) at the edge \([0,t]\).
+Conversely these determine the two remaining lines, uniquely up to exchange
+by the sign rule. Equality \(2X=t\) violates the minimum distance.
+Symmetry of \(W\) thus gives at most \(4\lambda\cost(d)\) per line. Each
+line has two terms \(f\), giving the factor 2 in (5).
+
+Equation (5) now leaves at most \(P(0)+C\). Multiply by the volume of a ball
+of radius \(r_0/2\) to obtain (6). Large cubes repeated with gaps \(r_0\)
+approximate the upper density by periodic packings, since the relative
+boundary loss tends to zero. \hfill\(\square\)
+\newpage
+
+\heading{05}{What the dual comparisons prove}
+Fix the length scale, radius, powers and one or more generators \((A,\cost)\).
+For a nonnegative linear combination let \(B_j=\sum\lambda_i A_{ij}\)
+and \(E=\sum\lambda_i\cost_i\). Permit arbitrary real coefficients of
+\(P\) through degree 151 and all \(C,y\) satisfying
+\(\left(\begin{smallmatrix}C&y\T\\y&B_0\end{smallmatrix}\right)\succeq0\).
+In (5) replace \(\lambda(D+\cost)\) by \(D_B+E\). Retain the Fourier
+constraints. The following lower bound on (6) even allows the angular sign
+constraints to be dropped.
+
+\sub{A finite test}
+For a proposed floor \(F>0\), put \(q=F\Gamma(1+a)/(s_0/8)^a\).
+Choose 152 rational arguments, physical \(t_i\ge s_0\) or Fourier
+\(t_i\ge0\). Solve for positive \(w_i\) satisfying, for \(0\le j\le151\),
+\[
+ \sum_{\rm phys} w_i L_j(t_i)-\sum_{\rm Four}w_i(-1)^j L_j(t_i)
+       =q(-1)^j-1.
+\]
+Set \(v_i=t_i/s_0\). Using only physical nodes let
+\[
+ z=\sum_i w_i e^{t_i/2}g(v_i),\qquad
+ S_A=\sum_i w_i e^{t_i/2}(D_A(v_i)+\cost_A(v_i)).
+\]
+For every generator check \(S_A>(\tau/4)z\T A_0z\). By linearity this gives
+\(S_B\ge(\tau/4)z\T B_0z\). Multiplying the equations by the coefficients
+of \(P\) and using the signs yields
+\[
+ P(0)+C-qH(0)\ \ge\ C+\tau y\T z+\tau S_B
+ \ \ge\ C+\tau y\T z+\tfrac{\tau^2}{4}z\T B_0z\ \ge\ 0.
+\]
+The last step uses the block constraint on \((1,\tau z/2)\). Thus \(\U\ge F\).
+The proof covers every allowed radial refit of the specified generators.
+
+\sub{Evidence and limitations}
+For each of 24 fixed unrestricted kernels the lifted moment beats the
+count floor. The tetrahedral correction beats the lifted-moment floor in
+23 cases. In 80D we have only a comparison of achieved upper bounds.
+The two fitted values differ by about \(2.7\cdot10^{-14}\) in relative terms.
+For the retrained comparisons, 22 unrestricted and 28 lattice trials beat
+the cone generated by the starting and paired control matrices. The paired
+trial need not be the best witness in its dimension. These tests leave other
+angular families, scales and higher degrees open.
+
+\sub{Verification}
+The data directory contains 300 upper witnesses, including radial patches,
+and 97 finite dual certificates. Rational spectral expansions, integer
+Bernstein subdivision and outward-rounded ball arithmetic verify the full
+domains. The dyadic row scaling of the dual systems is positive. The checker
+reconstructs all weights at 1056 bits. The CSV endpoints are rounded outward.
+Run \filename{python replay.py --jobs 8} from the accompanying directory.
+The files \filename{matched.csv}, \filename{pairs.csv} and \filename{limits.csv} separate
+the experiments. The complete comparison is in \filename{bounds-1-96.csv}.
+The accompanying README describes exact rounding, provenance and dependencies.
+\end{document}

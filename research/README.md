@@ -2,6 +2,16 @@
 
 ## Current bounds
 
+The [common-neighbor study on 30 December](common_neighbors_20261230/) lowers 48 unrestricted and 54 lattice upper bounds relative to the shared-edge snapshot. The largest decreases are **0.027563% in unrestricted 72D** and **0.407030% in lattice 95D**. A fixed-kernel comparison separates the first lifted moment from the count formula in 24 cases and the tetrahedral correction from the first moment in 23 cases. [Current 1–96D table](common_neighbors_20261230/appendix.pdf) · [CSV](common_neighbors_20261230/bounds-1-96.csv) · [Research note](common_neighbors_20261230/note.pdf) · [Controlled comparisons](common_neighbors_20261230/matched.csv) · [Replay](common_neighbors_20261230/#replay)
+
+### Earlier passes on 30 December
+
+The [shared-edge study on 30 December](edge_triangles_20261230/) lowers all 48 unrestricted bounds in 46–93D again. The largest total decrease is **0.21180% in 69D**. In 24 dimensions the shared-edge certificates beat every radial refit through degree 151 of the retained control matrices and their nonnegative mixtures at the fixed scale. The largest decrease against the best fitted control is **0.02450% in 76D**. Lattice entries are unchanged. [Shared-edge table](edge_triangles_20261230/bounds-1-96.csv) · [Proof](edge_triangles_20261230/PROOF.md) · [Dual comparison](edge_triangles_20261230/CONTROL.md) · [Replay](edge_triangles_20261230/#replay)
+
+The [second pass on 30 December](weighted_lines_20261230/) lowers 48 unrestricted and 71 lattice bounds relative to the first pass. The largest decrease is **12.6381% in lattice 35D**. [Second-pass table](weighted_lines_20261230/bounds-1-96.csv) · [Proof](weighted_lines_20261230/PROOF.md) · [Verification](weighted_lines_20261230/#replay)
+
+The [first pass on 30 December](natural_upper_20261230/) lowered 51 unrestricted bounds and 82 lattice bounds relative to the frozen registry and the earlier 50D lattice calculation. Counting each scope and dimension once, the two passes improve 54 unrestricted and 82 lattice entries. The registered histories are unchanged.
+
 The [29 December unrestricted table](deep_poles_20261229/BOUNDS.md) covers 42 open dimensions through 48D. The [new certificates](deep_poles_20261229/) improve 29 entries, including **Δ₁₆ < 0.0224267588047227**. [Methods](deep_poles_20261229/METHODS.md) · [Verification](deep_poles_20261229/#replay) · [CSV](deep_poles_20261229/bounds.csv) · [JSON](deep_poles_20261229/results.json)
 
 The [cyclic kernel proofs](cyclic_lattice_20261229/PROOF.md) lower ten lattice density upper bounds in 13–15D and 17–23D. [Exact tests](cyclic_lattice_20261229/verify.sh) · [Bounds](cyclic_lattice_20261229/results.csv) · [Additional hypotheses for equality in 23D](cyclic_lattice_20261229/DESIGN23.md).

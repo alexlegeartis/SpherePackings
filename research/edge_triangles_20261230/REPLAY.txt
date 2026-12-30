@@ -1,0 +1,47 @@
+30 December 2026
+Python 3.13.12
+flint 0.9.0
+numpy 2.5.4
+sympy 1.14.0
+clarabel 0.11.1
+scipy 1.18.1
+highspy 1.15.1
+
+$ python test_edge.py
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.049s
+
+OK
+
+$ python verify.py --tables-only
+PASS tables and digests only
+shared edge 24 46 50 51 52 53 54 55 56 60 61 63 64 65 66 67 68 69 71 72 73 76 80 81 90
+harmonics 24 47 48 49 57 58 59 62 70 74 75 77 78 79 82 83 84 85 86 87 88 89 91 92 93
+
+$ python verify.py 51 76 --jobs 2
+PASS 51 main control harmonics 1.36892580427473519E-7
+PASS 51 main relaxed shared edge 1.36881073799919164E-7
+PASS 51 degree151 harmonics harmonics 1.36892502223692943E-7
+PASS 51 degree151 edge shared edge 1.36881005004077407E-7
+PASS 51 control cone floor 129 1.36892306642312664052E-7
+PASS 51 control cone floor 151 1.36892228438688495614E-7
+PASS 76 main control harmonics 1.34291503022471498E-11
+PASS 76 main relaxed shared edge 1.34258596705369422E-11
+PASS 76 degree151 harmonics harmonics 1.34290835648285865E-11
+PASS 76 degree151 edge shared edge 1.34257933145862283E-11
+PASS 76 control cone floor 117 1.34291341872667871034E-11
+PASS 76 control cone floor 151 1.34290567066614568428E-11
+
+$ python verify.py --jobs 24
+PASS 200 upper certificates
+PASS 62 pairs before degree 151
+PASS 48 dual limits
+shared edge 24 46 50 51 52 53 54 55 56 60 61 63 64 65 66 67 68 69 71 72 73 76 80 81 90
+harmonics 24 47 48 49 57 58 59 62 70 74 75 77 78 79 82 83 84 85 86 87 88 89 91 92 93
+
+Optional numerical reproduction using the SEARCH.md commands
+PASS 51 main control identical JSON bytes
+PASS 51 main relaxed identical JSON bytes
+PASS 76 [1.3425793314586228279e-11 +/- 1.64e-31] (192, 186, 356, 1945, 517, 167)
+matched degree 151

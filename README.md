@@ -10,6 +10,8 @@ Density Δ measures the fraction of space occupied by congruent balls. **Higher*
 
 [How to read the tables](#reading-the-tables) &emsp; [Dated comparisons](HISTORICAL_COMPARISONS.md) &emsp; [History](HISTORY.md) &emsp; [Research](research/README.md) &emsp; [Reproduce](#reproduce) &emsp; [Citation](#citation)
 
+**Research update, 30 December 2026.** The [common-neighbor study](research/common_neighbors_20261230/) lowers 48 unrestricted and 54 lattice upper bounds relative to the [shared-edge snapshot](research/edge_triangles_20261230/). The four studies on 30 December together lower 54 unrestricted and 82 lattice entries. See the current 1–96D comparison in [PDF](research/common_neighbors_20261230/appendix.pdf) or [CSV](research/common_neighbors_20261230/bounds-1-96.csv), the [six-page proof](research/common_neighbors_20261230/note.pdf) and [verification instructions](research/common_neighbors_20261230/#replay). The registered histories below are unchanged.
+
 <!-- density-overview:start -->
 
 <a id="packing-constructions-lower-bounds"></a>

@@ -185,6 +185,15 @@ def charge(r, tri):
     return conv(v, {(p, p, p if tri else 0): 1})
 
 
+def compact_controls(v):
+    """Exact conversion after the last tensor addition, if every control fits."""
+    if v is not None and v.dtype == object and v.max() <= 2**61 and v.min() >= -(2**61):
+        # All subsequent operations are maxima and rounded half-averages.
+        # The largest absolute intermediate value is at most 2**62 + 1.
+        return v.astype(np.int64)
+    return v
+
+
 def box(a, b, base, width, tri, tau, depth=0):
     # a is used outside the support of the class term, b inside.
     x, y, z = base
@@ -205,6 +214,7 @@ def box(a, b, base, width, tri, tau, depth=0):
         return 1
     if depth > 80:
         raise ValueError(f"{'triangle' if tri else 'long'} {tuple(map(float, base))}")
+    a, b = compact_controls(a), compact_controls(b)
     j = depth % 3
     w = list(width)
     w[j] /= 2
@@ -228,8 +238,10 @@ def long_test(r):
     return box(a, b, [Q(1), Q(1), Q(0)], [Q(1)] * 3, False, r.tau)
 
 
-def triangle_test(r):
-    p, grid, m = r.p, 8, 14
+def triangle_test(r, *, radial_degree=14):
+    # A higher truncation order narrows the rigorous Chebyshev remainder.
+    assert type(radial_degree) is int and 14 <= radial_degree <= 22
+    p, grid, m = r.p, 8, radial_degree
     c = charge(r, True)
     e = max(3 * p, 2 * p + r.k, p + m, max((max(t) for t in c), default=0))
     assert Q(1, grid) + r.tau < 1

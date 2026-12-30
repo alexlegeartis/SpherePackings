@@ -1,0 +1,192 @@
+Common neighbors of a short edge
+30 December 2026
+
+Python 3.13.12
+python-flint 0.9.0
+NumPy 2.5.4
+SymPy 1.14.0
+Single-threaded BLAS and OpenMP
+
+Local proof generation
+$ python replay.py --write --jobs 24
+PASS results.csv 300
+PASS limits.csv 97
+PASS caps.csv 72
+PASS matched.csv 24
+PASS pairs.csv 102
+PASS bounds-1-96.csv 96
+general 48 improved, median and max ppm 17.144672425 275.6314177
+general tetrahedron 22 46 49 50 51 52 53 54 56 61 63 64 65 66 67 69 71 72 73 76 80 81 90
+lattice 54 improved, median and max ppm 623.6867898 4070.304171
+lattice tetrahedron 28 48 49 50 52 53 55 56 57 58 59 60 61 63 64 65 68 69 71 72 73 75 76 77 78 83 86 89 91
+
+Proofs from a separate extraction of the data and code
+$ python test_moments.py
+$ python replay.py --hashes
+$ python replay.py --jobs 24
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 1.834s
+
+OK
+PASS hashes only
+PASS results.csv 300
+PASS limits.csv 97
+PASS caps.csv 72
+PASS matched.csv 24
+PASS pairs.csv 102
+PASS bounds-1-96.csv 96
+general 48 improved, median and max ppm 17.144672425 275.6314177
+general tetrahedron 22 46 49 50 51 52 53 54 56 61 63 64 65 66 67 69 71 72 73 76 80 81 90
+lattice 54 improved, median and max ppm 623.6867898 4070.304171
+lattice tetrahedron 28 48 49 50 52 53 55 56 57 58 59 60 61 63 64 65 68 69 71 72 73 75 76 77 78 83 86 89 91
+
+Preceding proofs from the same extraction
+$ python ../edge_triangles_20261230/verify.py --jobs 16
+PASS 200 upper certificates
+PASS 62 pairs before degree 151
+PASS 48 dual limits
+shared edge 24 46 50 51 52 53 54 55 56 60 61 63 64 65 66 67 68 69 71 72 73 76 80 81 90
+harmonics 24 47 48 49 57 58 59 62 70 74 75 77 78 79 82 83 84 85 86 87 88 89 91 92 93
+$ python ../weighted_lines_20261230/verify.py --jobs 16
+PASS 119 certificates
+
+First 30 December study, full project checkout
+$ python tables.py --receipts "$first_pass_receipts" --check-git
+PASS 133 strict improvements across 96 dimensions checked
+This check used the existing first-pass receipts. That study has separate external inputs.
+
+Selected dimensions, full project checkout
+$ python replay.py 71 72 73 80 95 --jobs 8
+PASS general 71 control harmonics 8.57817449181615039E-11
+PASS general 71 trial tetrahedron 8.57763964881581227E-11
+PASS general 71 fixed count 8.57855924249652187E-11
+PASS general 71 fixed moment 8.57855912789674090E-11
+PASS general 71 fixed tetrahedron 8.57855912751667359E-11
+PASS general 72 control harmonics 5.82504773065133058E-11
+PASS general 72 trial tetrahedron 5.82225610195025110E-11
+PASS general 72 fixed count 5.82385908831214776E-11
+PASS general 72 fixed moment 5.82385861759504598E-11
+PASS general 72 fixed tetrahedron 5.82385861696947470E-11
+PASS general 73 control harmonics 3.96384757462421331E-11
+PASS general 73 trial tetrahedron 3.96367612188824863E-11
+PASS general 73 fixed count 3.96357446106233559E-11
+PASS general 73 fixed moment 3.96352651973788162E-11
+PASS general 73 fixed tetrahedron 3.96352624233599040E-11
+PASS general 80 control harmonics 2.97334732885779647E-12
+PASS general 80 trial tetrahedron 2.97316467449888516E-12
+PASS general 80 fixed count 2.97354039292809433E-12
+PASS general 80 fixed moment 2.97354026361333437E-12
+PASS general 80 fixed tetrahedron 2.97354026361325528E-12
+PASS lattice 71 control harmonics 7.80783849269786285E-11
+PASS lattice 71 trial tetrahedron 7.80637935305926132E-11
+PASS lattice 72 control harmonics 5.72238153176577227E-11
+PASS lattice 72 trial tetrahedron 5.72235563753608353E-11
+PASS lattice 73 control harmonics 3.84302983207761466E-11
+PASS lattice 73 trial tetrahedron 3.84284308753397523E-11
+PASS lattice 80 control harmonics 2.59471256674996079E-12
+PASS lattice 80 trial harmonics 2.59470433673821844E-12
+PASS lattice 95 control harmonics 9.01155794101660851E-15
+PASS lattice 95 trial harmonics 9.01164538061933234E-15
+
+Optional solver reproduction
+SciPy 1.18.1, highspy 1.15.1, clarabel 0.11.1
+The 96 fixed refits were regenerated from search-settings.csv and compared with all four radial fields and the rounded endpoints.
+The 71D lattice trial was regenerated from its seed and its complete record compared with the stored file.
+PASS 46 count
+PASS 46 moment
+PASS 46 tetrahedron
+PASS 47 harmonics
+PASS 48 harmonics
+PASS 49 harmonics
+PASS 50 count
+PASS 50 moment
+PASS 50 tetrahedron
+PASS 51 count
+PASS 51 moment
+PASS 51 tetrahedron
+PASS 52 count
+PASS 52 moment
+PASS 52 tetrahedron
+PASS 53 count
+PASS 53 moment
+PASS 53 tetrahedron
+PASS 54 count
+PASS 54 moment
+PASS 54 tetrahedron
+PASS 55 count
+PASS 55 moment
+PASS 55 tetrahedron
+PASS 56 count
+PASS 56 moment
+PASS 56 tetrahedron
+PASS 57 harmonics
+PASS 58 harmonics
+PASS 59 harmonics
+PASS 60 count
+PASS 60 moment
+PASS 60 tetrahedron
+PASS 61 count
+PASS 61 moment
+PASS 61 tetrahedron
+PASS 62 harmonics
+PASS 63 count
+PASS 63 moment
+PASS 63 tetrahedron
+PASS 64 count
+PASS 64 moment
+PASS 64 tetrahedron
+PASS 65 count
+PASS 65 moment
+PASS 65 tetrahedron
+PASS 66 count
+PASS 66 moment
+PASS 66 tetrahedron
+PASS 67 count
+PASS 67 moment
+PASS 67 tetrahedron
+PASS 68 count
+PASS 68 moment
+PASS 68 tetrahedron
+PASS 69 count
+PASS 69 moment
+PASS 69 tetrahedron
+PASS 70 harmonics
+PASS 71 count
+PASS 71 moment
+PASS 71 tetrahedron
+PASS 72 count
+PASS 72 moment
+PASS 72 tetrahedron
+PASS 73 count
+PASS 73 moment
+PASS 73 tetrahedron
+PASS 74 harmonics
+PASS 75 harmonics
+PASS 76 count
+PASS 76 moment
+PASS 76 tetrahedron
+PASS 77 harmonics
+PASS 78 harmonics
+PASS 79 harmonics
+PASS 80 count
+PASS 80 moment
+PASS 80 tetrahedron
+PASS 81 count
+PASS 81 moment
+PASS 81 tetrahedron
+PASS 82 harmonics
+PASS 83 harmonics
+PASS 84 harmonics
+PASS 85 harmonics
+PASS 86 harmonics
+PASS 87 harmonics
+PASS 88 harmonics
+PASS 89 harmonics
+PASS 90 count
+PASS 90 moment
+PASS 90 tetrahedron
+PASS 91 harmonics
+PASS 92 harmonics
+PASS 93 harmonics
+PASS lattice 71 trial 7.80637935305926132E-11 540/194/747/207

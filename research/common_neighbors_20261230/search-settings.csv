@@ -1,0 +1,301 @@
+scope,n,mode,arguments,upper
+general,46,control,--epsilon 1.6e-11 --start-margin 1.4e-08,8.58180454954225475E-7
+general,46,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,8.58180387492473212E-7
+general,46,count,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,8.58183943276013636E-7
+general,46,moment,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,8.58183931648893150E-7
+general,46,tetrahedron,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,8.58183931588535403E-7
+general,47,control,--epsilon 1.6e-11 --start-margin 1.4e-08,5.82414786547858641E-7
+general,47,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,5.82414531847118394E-7
+general,47,harmonics,--epsilon 1.6e-11 --start-margin 1.4e-08,5.82410849318220417E-7
+general,48,control,--epsilon 1.6e-11 --start-margin 1.4e-08,4.00265498713216240E-7
+general,48,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,4.00266429458414487E-7
+general,48,harmonics,--epsilon 1.6e-11 --start-margin 1.4e-08,4.00269566327143092E-7
+general,49,control,--epsilon 1.6e-11 --start-margin 1.4e-08,2.80418995146038334E-7
+general,49,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,2.80417797368076410E-7
+general,49,harmonics,--epsilon 1.6e-11 --start-margin 1.4e-08,2.80421271451362494E-7
+general,50,control,--epsilon 1.6e-11 --start-margin 1.4e-08,1.97865684983760614E-7
+general,50,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,1.97864996191742463E-7
+general,50,count,--fine --scale 10000000.0 --epsilon 1.2e-13 --start-margin 1.8e-08,1.97865866642473202E-7
+general,50,moment,--fine --scale 10000000.0 --epsilon 1.2e-13 --start-margin 1.8e-08,1.97865866176362190E-7
+general,50,tetrahedron,--fine --scale 10000000.0 --epsilon 1.2e-13 --start-margin 1.8e-08,1.97865866174174508E-7
+general,51,control,--epsilon 1.6e-11 --start-margin 1.4e-08,1.36868495534015332E-7
+general,51,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,1.36855398288199218E-7
+general,51,count,--fine --scale 10000000.0 --epsilon 1.5e-12 --start-margin 1.5e-08,1.36880950670135920E-7
+general,51,moment,--epsilon 1.6e-11 --start-margin 1.4e-08,1.36880615855263188E-7
+general,51,tetrahedron,--epsilon 1.6e-11 --start-margin 1.4e-08,1.36880615556030053E-7
+general,52,control,--epsilon 1.6e-11 --start-margin 1.4e-08,9.52580018471645285E-8
+general,52,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,9.52571862817876120E-8
+general,52,count,--fine --scale 10000000.0 --epsilon 1.2e-13 --start-margin 1.8e-08,9.52586094160039448E-8
+general,52,moment,--fine --scale 3000000.0 --epsilon 5.5e-14 --start-margin 1.55e-08,9.52586093754201553E-8
+general,52,tetrahedron,--fine --scale 30000000.0 --epsilon 5.5e-14 --start-margin 1.3e-08,9.52586093751944906E-8
+general,53,control,--epsilon 1.6e-11 --start-margin 1.4e-08,6.75764658591738824E-8
+general,53,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,6.75760056179264732E-8
+general,53,count,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,6.75885292074588557E-8
+general,53,moment,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,6.75885283683237354E-8
+general,53,tetrahedron,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,6.75885283635434470E-8
+general,54,control,--epsilon 1.6e-11 --start-margin 1.4e-08,4.79969937273159131E-8
+general,54,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,4.79963270244335651E-8
+general,54,count,--fine --scale 10000000.0 --epsilon 1.5e-12 --start-margin 1.5e-08,4.79988146469301135E-8
+general,54,moment,--fine --scale 20000000.0 --epsilon 5e-13 --start-margin 1.2e-08,4.79988143081589334E-8
+general,54,tetrahedron,--fine --scale 10000000.0 --epsilon 5.2e-13 --start-margin 1.4e-08,4.79988143070383751E-8
+general,55,control,--epsilon 1.6e-11 --start-margin 1.4e-08,3.30457741496158628E-8
+general,55,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,3.30464934703454734E-8
+general,55,count,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,3.30461819147341370E-8
+general,55,moment,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,3.30461805972972350E-8
+general,55,tetrahedron,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,3.30461805883549824E-8
+general,56,control,--epsilon 1.6e-11 --start-margin 1.4e-08,2.28058689731611067E-8
+general,56,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,2.28056700904861502E-8
+general,56,count,--fine --scale 10000000.0 --epsilon 1.2e-13 --start-margin 1.8e-08,2.28060056961378682E-8
+general,56,moment,--fine --scale 10000000.0 --epsilon 1.2e-13 --start-margin 1.8e-08,2.28060056168888885E-8
+general,56,tetrahedron,--fine --scale 10000000.0 --epsilon 1.2e-13 --start-margin 1.8e-08,2.28060056165476799E-8
+general,57,control,--epsilon 1.6e-11 --start-margin 1.4e-08,1.54241249190899027E-8
+general,57,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,1.54240367611916831E-8
+general,57,harmonics,--epsilon 1.6e-11 --start-margin 1.4e-08,1.54256274831230594E-8
+general,58,control,--epsilon 1.6e-11 --start-margin 1.4e-08,1.05259265964931114E-8
+general,58,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,1.05266207693714820E-8
+general,58,harmonics,--epsilon 1.6e-11 --start-margin 1.4e-08,1.05231566224931990E-8
+general,59,control,--epsilon 1.6e-11 --start-margin 1.4e-08,7.29564678585465503E-9
+general,59,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,7.29571374956881065E-9
+general,59,harmonics,--epsilon 1.6e-11 --start-margin 1.4e-08,7.29645249964142308E-9
+general,60,control,--epsilon 1.6e-11 --start-margin 1.4e-08,5.10001467382367544E-9
+general,60,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,5.10008872985216249E-9
+general,60,count,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,5.10012164385727169E-9
+general,60,moment,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,5.10012145795501280E-9
+general,60,tetrahedron,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,5.10012145754550201E-9
+general,61,control,--epsilon 1.6e-11 --start-margin 1.4e-08,3.49326109095072537E-9
+general,61,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,3.49320090391420388E-9
+general,61,count,--fine --scale 10000000.0 --epsilon 1.5e-12 --start-margin 1.5e-08,3.49328484825100036E-9
+general,61,moment,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,3.49328431227134027E-9
+general,61,tetrahedron,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,3.49328431039067122E-9
+general,62,control,--epsilon 1.6e-11 --start-margin 1.4e-08,2.39402610226128599E-9
+general,62,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,2.39408269703178239E-9
+general,62,harmonics,--epsilon 1.6e-11 --start-margin 1.4e-08,2.39409670611845561E-9
+general,63,control,--epsilon 1.6e-11 --start-margin 1.4e-08,1.66674649186619505E-9
+general,63,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,1.66640852059255535E-9
+general,63,count,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,1.66647136130007320E-9
+general,63,moment,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,1.66647128767035729E-9
+general,63,tetrahedron,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,1.66647128715875072E-9
+general,64,control,--epsilon 1.6e-11 --start-margin 1.4e-08,1.17261717787559759E-9
+general,64,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,1.17233568119702183E-9
+general,64,count,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,1.17236861374926196E-9
+general,64,moment,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,1.17236853111652430E-9
+general,64,tetrahedron,--fine --scale 10000000.0 --epsilon 1.5e-12 --start-margin 1.5e-08,1.17236853044964450E-9
+general,65,control,--epsilon 1.6e-11 --start-margin 1.4e-08,8.20975793159679689E-10
+general,65,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,8.20972398238226825E-10
+general,65,count,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,8.21003145762505821E-10
+general,65,moment,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,8.21003006791241619E-10
+general,65,tetrahedron,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,8.21003005979366324E-10
+general,66,control,--epsilon 1.6e-11 --start-margin 1.4e-08,5.65584816102560426E-10
+general,66,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,5.65523280419228828E-10
+general,66,count,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,5.65567985346463067E-10
+general,66,moment,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,5.65567951434878817E-10
+general,66,tetrahedron,--fine --scale 10000000.0 --epsilon 1.5e-12 --start-margin 1.5e-08,5.65567951341635558E-10
+general,67,control,--epsilon 1.6e-11 --start-margin 1.4e-08,3.90011094174089574E-10
+general,67,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,3.89926084960431165E-10
+general,67,count,--fine --scale 10000000.0 --epsilon 1.5e-12 --start-margin 1.5e-08,3.89984796939316347E-10
+general,67,moment,--fine --scale 10000000.0 --epsilon 1.5e-12 --start-margin 1.5e-08,3.89984789065278853E-10
+general,67,tetrahedron,--fine --scale 10000000.0 --epsilon 1.5e-12 --start-margin 1.5e-08,3.89984789032473656E-10
+general,68,control,--epsilon 1.6e-11 --start-margin 1.4e-08,2.63016787841105196E-10
+general,68,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,2.63019776606574659E-10
+general,68,count,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,2.63038665595962039E-10
+general,68,moment,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,2.63038660691283634E-10
+general,68,tetrahedron,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,2.63038660664537182E-10
+general,69,control,--hints --epsilon 1.6e-11 --start-margin 1.4e-08,1.80274340807431265E-10
+general,69,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,1.80257759546479831E-10
+general,69,count,--fine --scale 10000000.0 --epsilon 1.5e-12 --start-margin 1.5e-08,1.80261602714430840E-10
+general,69,moment,--fine --scale 10000000.0 --epsilon 1.5e-12 --start-margin 1.5e-08,1.80261568594268810E-10
+general,69,tetrahedron,--fine --scale 10000000.0 --epsilon 1.5e-12 --start-margin 1.5e-08,1.80261568439342190E-10
+general,70,control,--epsilon 1.6e-11 --start-margin 1.4e-08,1.25683942108247313E-10
+general,70,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,1.25680948977669225E-10
+general,70,harmonics,--epsilon 1.6e-11 --start-margin 1.4e-08,1.25679228428395350E-10
+general,71,control,--epsilon 1.6e-11 --start-margin 1.4e-08,8.57817449181615039E-11
+general,71,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,8.57763964881581227E-11
+general,71,count,--fine --scale 10000000.0 --epsilon 1.2e-13 --start-margin 1.8e-08,8.57855924249652187E-11
+general,71,moment,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,8.57855912789674090E-11
+general,71,tetrahedron,--fine --scale 10000000.0 --epsilon 1.2e-13 --start-margin 1.8e-08,8.57855912751667359E-11
+general,72,control,--epsilon 1.6e-11 --start-margin 1.4e-08,5.82504773065133058E-11
+general,72,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,5.82225610195025110E-11
+general,72,count,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,5.82385908831214776E-11
+general,72,moment,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,5.82385861759504598E-11
+general,72,tetrahedron,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,5.82385861696947470E-11
+general,73,control,--epsilon 1.6e-11 --start-margin 1.4e-08,3.96384757462421331E-11
+general,73,trial,--epsilon 1.6e-11 --start-margin 1.4e-08,3.96367612188824863E-11
+general,73,count,--epsilon 1.6e-11 --start-margin 1.4e-08,3.96357446106233559E-11
+general,73,moment,--epsilon 1.6e-11 --start-margin 1.4e-08,3.96352651973788162E-11
+general,73,tetrahedron,--epsilon 1.6e-11 --start-margin 1.4e-08,3.96352624233599040E-11
+general,74,control,--epsilon 8e-11 --start-margin 1.4e-08,2.75307225112499663E-11
+general,74,trial,--epsilon 8e-11 --start-margin 1.4e-08,2.75304280676074868E-11
+general,74,harmonics,--epsilon 7e-11 --start-margin 1.4e-08,2.75307868030047445E-11
+general,75,control,--epsilon 8e-11 --start-margin 1.4e-08,1.92856192144930179E-11
+general,75,trial,--epsilon 8e-11 --start-margin 1.4e-08,1.92776157369181189E-11
+general,75,harmonics,--epsilon 7e-11 --start-margin 1.4e-08,1.92780421466402748E-11
+general,76,control,--epsilon 8e-11 --start-margin 1.4e-08,1.34271053218479970E-11
+general,76,trial,--epsilon 8e-11 --start-margin 1.4e-08,1.34255383529905065E-11
+general,76,count,--fine --scale 10000000.0 --tail --epsilon 3e-13 --start-margin 1.4e-08,1.34257883748430518E-11
+general,76,moment,--fine --scale 10000000.0 --tail --epsilon 3e-13 --start-margin 1.4e-08,1.34257223524636570E-11
+general,76,tetrahedron,--fine --scale 10000000.0 --tail --epsilon 3e-13 --start-margin 1.4e-08,1.34257220540123177E-11
+general,77,control,--epsilon 8e-11 --start-margin 1.4e-08,9.24246784055151032E-12
+general,77,trial,--epsilon 8e-11 --start-margin 1.4e-08,9.24249528111452937E-12
+general,77,harmonics,--epsilon 7e-11 --start-margin 1.4e-08,9.24324856000034190E-12
+general,78,control,--epsilon 8e-11 --start-margin 1.4e-08,6.35802635389973647E-12
+general,78,trial,--epsilon 8e-11 --start-margin 1.4e-08,6.35882286705970320E-12
+general,78,harmonics,--epsilon 7e-11 --start-margin 1.4e-08,6.35810019419077055E-12
+general,79,control,--epsilon 8e-11 --start-margin 1.4e-08,4.29982905622771167E-12
+general,79,trial,--epsilon 8e-11 --start-margin 1.4e-08,4.29980061784743817E-12
+general,79,harmonics,--epsilon 7e-11 --start-margin 1.4e-08,4.29956352037432162E-12
+general,80,control,--epsilon 8e-11 --start-margin 1.4e-08,2.97334732885779647E-12
+general,80,trial,--epsilon 8e-11 --start-margin 1.4e-08,2.97316467449888516E-12
+general,80,count,--fine --scale 10000000.0 --epsilon 1.2e-13 --start-margin 1.8e-08,2.97354039292809433E-12
+general,80,moment,--fine --scale 10000000.0 --epsilon 6e-14 --start-margin 1.65e-08,2.97354026361333437E-12
+general,80,tetrahedron,--fine --scale 3000000.0 --epsilon 6e-14 --start-margin 1.55e-08,2.97354026361325528E-12
+general,81,control,--hints --epsilon 8e-11 --start-margin 1.4e-08,2.04054079912003980E-12
+general,81,trial,--epsilon 8e-11 --start-margin 1.4e-08,2.03946034490069354E-12
+general,81,count,--fine --scale 10000000.0 --epsilon 1.5e-12 --start-margin 1.5e-08,2.03962385600559183E-12
+general,81,moment,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,2.03961521724158791E-12
+general,81,tetrahedron,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,2.03961514944044853E-12
+general,82,control,--epsilon 8e-11 --start-margin 1.4e-08,1.37799224831134319E-12
+general,82,trial,--epsilon 8e-11 --start-margin 1.4e-08,1.37797679675797514E-12
+general,82,harmonics,--epsilon 7e-11 --start-margin 1.4e-08,1.37787479315249703E-12
+general,83,control,--epsilon 8e-11 --start-margin 1.4e-08,9.27527720625928204E-13
+general,83,trial,--epsilon 8e-11 --start-margin 1.4e-08,9.27511077476028317E-13
+general,83,harmonics,--epsilon 7e-11 --start-margin 1.4e-08,9.27620569242008626E-13
+general,84,control,--epsilon 8e-11 --start-margin 1.4e-08,6.28944169899905045E-13
+general,84,trial,--epsilon 8e-11 --start-margin 1.4e-08,6.28944962175475439E-13
+general,84,harmonics,--epsilon 7e-11 --start-margin 1.4e-08,6.28913676191168013E-13
+general,85,control,--epsilon 8e-11 --start-margin 1.4e-08,4.35054024910568489E-13
+general,85,trial,--epsilon 8e-11 --start-margin 1.4e-08,4.35709137678339441E-13
+general,85,harmonics,--epsilon 7e-11 --start-margin 1.4e-08,4.35037438596007215E-13
+general,86,control,--epsilon 8e-11 --start-margin 1.4e-08,3.04119035653158921E-13
+general,86,trial,--epsilon 8e-11 --start-margin 1.4e-08,3.04110678675864486E-13
+general,86,harmonics,--epsilon 7e-11 --start-margin 1.4e-08,3.04102158422323105E-13
+general,87,control,--hints --epsilon 8e-11 --start-margin 1.4e-08,2.12656169950644974E-13
+general,87,trial,--hints --epsilon 8e-11 --start-margin 1.4e-08,2.12664944533022000E-13
+general,87,harmonics,--epsilon 7e-11 --start-margin 1.4e-08,2.12471191837768987E-13
+general,88,control,--hints --epsilon 8e-11 --start-margin 1.4e-08,1.45421009957298126E-13
+general,88,trial,--hints --epsilon 8e-11 --start-margin 1.4e-08,1.45393016648593229E-13
+general,88,harmonics,--epsilon 7e-11 --start-margin 1.4e-08,1.45223663239264833E-13
+general,89,control,--hints --epsilon 2e-10 --start-margin 1.5e-08,1.00230753370464395E-13
+general,89,trial,--hints --repair-margin 5e-8 --epsilon 6e-10 --start-margin 2.1e-08,1.00462484108912444E-13
+general,89,harmonics,--epsilon 7e-11 --start-margin 1.4e-08,1.00133437870807634E-13
+general,90,control,--epsilon 8e-11 --start-margin 1.4e-08,6.81521016187007456E-14
+general,90,trial,--epsilon 8e-11 --start-margin 1.4e-08,6.81490889705587138E-14
+general,90,count,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,6.81607363847086655E-14
+general,90,moment,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,6.81606583846610818E-14
+general,90,tetrahedron,--fine --scale 10000000.0 --epsilon 4.5e-13 --start-margin 1.4e-08,6.81606579287019066E-14
+general,91,control,--epsilon 8e-11 --start-margin 1.4e-08,4.71475993659383149E-14
+general,91,trial,--epsilon 8e-11 --start-margin 1.4e-08,4.71437458234638084E-14
+general,91,harmonics,--epsilon 7e-11 --start-margin 1.4e-08,4.71409575127402442E-14
+general,92,control,--hints --epsilon 8e-11 --start-margin 1.4e-08,3.19382996219736219E-14
+general,92,trial,--epsilon 8e-11 --start-margin 1.4e-08,3.18922957365453755E-14
+general,92,harmonics,--epsilon 7e-11 --start-margin 1.4e-08,3.18908643675819896E-14
+general,93,control,--epsilon 8e-11 --start-margin 1.4e-08,2.14163333849258888E-14
+general,93,trial,--epsilon 8e-11 --start-margin 1.4e-08,2.14162223494876523E-14
+general,93,harmonics,--epsilon 7e-11 --start-margin 1.4e-08,2.14132195059276233E-14
+lattice,40,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,0.00000594916719052569156
+lattice,40,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,0.00000594916767982060502
+lattice,41,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,0.00000438280108995509619
+lattice,41,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,0.00000438279843737154467
+lattice,45,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,0.00000116312253118317949
+lattice,45,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,0.00000116312161217312755
+lattice,46,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,7.68377189980215296E-7
+lattice,46,trial,--lattice --epsilon 2e-10 --start-margin 1.5e-08,7.68377180971358719E-7
+lattice,47,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,5.11402184363234301E-7
+lattice,47,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,5.11402303645231708E-7
+lattice,48,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,3.44471851884525865E-7
+lattice,48,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,3.44471645280726277E-7
+lattice,49,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,2.36305696012245873E-7
+lattice,49,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,2.36305695617363809E-7
+lattice,50,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,1.66807361153648614E-7
+lattice,50,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,1.66807042450732642E-7
+lattice,51,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,1.23413049641472036E-7
+lattice,51,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,1.23413137299053086E-7
+lattice,52,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,9.47150654895064770E-8
+lattice,52,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,9.47136694922378647E-8
+lattice,53,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,6.59165903574941775E-8
+lattice,53,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,6.59165632760080555E-8
+lattice,54,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,4.64946277370563798E-8
+lattice,54,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,4.64947222069982425E-8
+lattice,55,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,3.13570156760343827E-8
+lattice,55,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,3.13569815377085045E-8
+lattice,56,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,2.05920018518442716E-8
+lattice,56,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,2.05915988325292198E-8
+lattice,57,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,1.36221186370964067E-8
+lattice,57,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,1.36220309338470678E-8
+lattice,58,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,9.12253496189324172E-9
+lattice,58,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,9.12232278441156323E-9
+lattice,59,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,6.22109623173883472E-9
+lattice,59,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,6.22109123915411375E-9
+lattice,60,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,4.36383676249319701E-9
+lattice,60,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,4.36340866136637793E-9
+lattice,61,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,3.20082343759739820E-9
+lattice,61,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,3.20082035657359921E-9
+lattice,62,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,2.36985393269507410E-9
+lattice,62,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,2.36988157124774396E-9
+lattice,63,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,1.61747784130324516E-9
+lattice,63,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,1.61740646910824556E-9
+lattice,64,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,1.11649031513887099E-9
+lattice,64,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,1.11647125426716759E-9
+lattice,65,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,7.82915619524319684E-10
+lattice,65,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,7.82912225279338377E-10
+lattice,66,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,5.30459958135498810E-10
+lattice,66,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,5.30460490629930820E-10
+lattice,67,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,3.48469174225331572E-10
+lattice,67,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,3.48469741814466926E-10
+lattice,68,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,2.31584176984364162E-10
+lattice,68,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,2.31581738603405119E-10
+lattice,69,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,1.56399703282539882E-10
+lattice,69,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,1.56397617634314517E-10
+lattice,70,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,1.08380879130209556E-10
+lattice,70,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,1.08383319435179927E-10
+lattice,71,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,7.80783849269786285E-11
+lattice,71,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,7.80637935305926132E-11
+lattice,72,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,5.72238153176577227E-11
+lattice,72,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,5.72235563753608353E-11
+lattice,73,control,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,3.84302983207761466E-11
+lattice,73,trial,--lattice --epsilon 1.6e-11 --start-margin 1.4e-08,3.84284308753397523E-11
+lattice,74,control,--lattice --epsilon 8e-11 --start-margin 1.4e-08,2.60067741075355362E-11
+lattice,74,trial,--lattice --epsilon 2e-10 --start-margin 1.5e-08,2.60068297189927614E-11
+lattice,75,control,--lattice --epsilon 8e-11 --start-margin 1.4e-08,1.78200856683012223E-11
+lattice,75,trial,--lattice --epsilon 8e-11 --start-margin 1.4e-08,1.78198852371307156E-11
+lattice,76,control,--lattice --epsilon 8e-11 --start-margin 1.4e-08,1.24333545560060269E-11
+lattice,76,trial,--lattice --epsilon 8e-11 --start-margin 1.4e-08,1.24333442315236874E-11
+lattice,77,control,--lattice --epsilon 8e-11 --start-margin 1.4e-08,8.65837041236684222E-12
+lattice,77,trial,--lattice --epsilon 8e-11 --start-margin 1.4e-08,8.65836651481177755E-12
+lattice,78,control,--lattice --epsilon 8e-11 --start-margin 1.4e-08,5.70271646547953369E-12
+lattice,78,trial,--lattice --epsilon 8e-11 --start-margin 1.4e-08,5.70271074976844700E-12
+lattice,79,control,--lattice --epsilon 8e-11 --start-margin 1.4e-08,3.80633511215836794E-12
+lattice,79,trial,--lattice --epsilon 8e-11 --start-margin 1.4e-08,3.80633109727972143E-12
+lattice,80,control,--lattice --epsilon 8e-11 --start-margin 1.4e-08,2.59471256674996079E-12
+lattice,80,trial,--lattice --epsilon 8e-11 --start-margin 1.4e-08,2.59470433673821844E-12
+lattice,81,control,--lattice --epsilon 8e-11 --start-margin 1.4e-08,1.82507796764255624E-12
+lattice,81,trial,--lattice --epsilon 8e-11 --start-margin 1.4e-08,1.82507953501155769E-12
+lattice,82,control,--lattice --epsilon 8e-11 --start-margin 1.4e-08,1.34996224858378081E-12
+lattice,82,trial,--lattice --epsilon 8e-11 --start-margin 1.4e-08,1.34998123089294379E-12
+lattice,83,control,--lattice --epsilon 8e-11 --start-margin 1.4e-08,8.96654875579860610E-13
+lattice,83,trial,--lattice --epsilon 8e-11 --start-margin 1.4e-08,8.96652907438493750E-13
+lattice,84,control,--lattice,5.97163957897233104E-13
+lattice,84,trial,--lattice,5.97163811781503014E-13
+lattice,85,control,--lattice --epsilon 8e-11 --start-margin 1.4e-08,4.01080891083939215E-13
+lattice,85,trial,--lattice --epsilon 8e-11 --start-margin 1.4e-08,4.01081567503773878E-13
+lattice,86,control,--lattice --epsilon 8e-11 --start-margin 1.4e-08,2.73575831543113999E-13
+lattice,86,trial,--lattice --epsilon 8e-11 --start-margin 1.4e-08,2.73573684578005514E-13
+lattice,87,control,--lattice --epsilon 8e-11 --start-margin 1.4e-08,1.89529019352616051E-13
+lattice,87,trial,--lattice --epsilon 8e-11 --start-margin 1.4e-08,1.89529536880465222E-13
+lattice,88,control,--lattice --epsilon 8e-11 --start-margin 1.4e-08,1.35604571683425894E-13
+lattice,88,trial,--lattice --epsilon 8e-11 --start-margin 1.4e-08,1.35603218827482075E-13
+lattice,89,control,--lattice --epsilon 8e-11 --start-margin 1.4e-08,9.06457548656258062E-14
+lattice,89,trial,--lattice --epsilon 8e-11 --start-margin 1.4e-08,9.06456952494790432E-14
+lattice,90,control,--lattice --epsilon 8e-11 --start-margin 1.4e-08,6.07956440085554894E-14
+lattice,90,trial,--lattice --epsilon 8e-11 --start-margin 1.4e-08,6.07958257720066341E-14
+lattice,91,control,--lattice --epsilon 8e-11 --start-margin 1.4e-08,4.18150730133074373E-14
+lattice,91,trial,--lattice --epsilon 8e-11 --start-margin 1.4e-08,4.18150184933437081E-14
+lattice,92,control,--lattice --epsilon 8e-11 --start-margin 1.4e-08,2.97840001844058313E-14
+lattice,92,trial,--lattice --epsilon 8e-11 --start-margin 1.4e-08,2.97841813540072061E-14
+lattice,93,control,--lattice --epsilon 8e-11 --start-margin 1.4e-08,2.07581349196563837E-14
+lattice,93,trial,--lattice --epsilon 8e-11 --start-margin 1.4e-08,2.07581723366627214E-14
+lattice,94,control,--lattice --epsilon 8e-11 --start-margin 1.4e-08,1.36405645498624794E-14
+lattice,94,trial,--lattice --epsilon 2e-10 --start-margin 1.5e-08,1.36405072095877748E-14
+lattice,95,control,--lattice --epsilon 8e-11 --start-margin 1.4e-08,9.01155794101660851E-15
+lattice,95,trial,--lattice --epsilon 8e-11 --start-margin 1.4e-08,9.01164538061933234E-15
+lattice,96,control,--lattice --epsilon 8e-11 --start-margin 1.4e-08,6.01345716242124218E-15
+lattice,96,trial,--lattice --epsilon 8e-11 --start-margin 1.4e-08,6.01361983458790940E-15
