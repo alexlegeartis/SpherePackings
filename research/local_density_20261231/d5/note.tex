@@ -1,0 +1,253 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=23mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,xcolor,fancyhdr}
+\definecolor{navy}{HTML}{123052}
+\definecolor{sea}{HTML}{006D69}
+\usepackage[colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={Two-edge triples and an unrestricted packing bound in dimension five}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{navy}SPHERE PACKING \quad / \quad DIMENSION FIVE}
+\fancyhead[R]{\small\sffamily\color{sea}RESEARCH NOTE \quad 31 DEC 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{navy}Computer-assisted proof \quad / \quad Draft for independent review}
+\fancyfoot[R]{\small\sffamily\color{navy}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parskip}{5pt}\setlength{\parindent}{0pt}
+\newcommand{\sectiontitle}[2]{{\Large\sffamily\bfseries\color{navy}#1\quad #2\par}\vspace{2pt}}
+\newcommand{\sub}[1]{\par\smallskip{\sffamily\bfseries\color{sea}#1}\quad}
+\newcommand{\code}[1]{\texttt{\small\detokenize{#1}}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\one}{\mathbf1}
+\newcommand{\calE}{\mathcal E}
+\newcommand{\spref}[2]{\href{https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/#1}{#2}}
+\begin{document}
+{\Huge\sffamily\bfseries\color{navy}Two-edge triples and a packing\\[3pt] bound in dimension five\par}
+\vspace{6pt}
+{\large\color{sea}A refinement of the cropped Voronoi cell argument\par}
+\medskip
+For arbitrary packings of unit balls in $\RR^5$, the certificates in this package give
+\[
+  \boxed{\displaystyle \Delta_5 < 0.504048841974098.}
+\]
+This calculation uses the geometric estimates and prior certificates listed on page 7.
+Independent review of the new arguments remains open.
+
+\sub{What changes.}
+The comparison is the bound $0.504110370575186$ in the December 30 manuscript circulated by Maciej Nowicki [N]. Its principal ideas here are the joint triangle count and the variance of marked tangents. The refinement keeps triples that span exactly two edges, averages the four-cap integral over the regular simplex, and checks a radial tangent and its available pair volume on the same box. A split at distance $2.50$ determines whether one more full shell is available.
+
+\sub{Normalization.}
+Write $V=8\pi^2/15$, $R=13/10$ and $\mu=10^6$. For a center at the origin the other centers within distance $2R$ are $d_i v_i$, with $v_i$ unit and $u_{ij}=v_i\cdot v_j$. A cap in $B(0,R)$ satisfies $w\cdot v_i\ge d_i/2$. Let $U$ be the volume of their union, $J$ the third Bonferroni sum minus $U$, and $\eta$ the net receipt at the center in millionths. With Li's cap loss $t_0/2$, the task is to prove
+\[
+  \mu(t_0/2-U)+\eta\ge 7952.4589.
+\]
+We use the exact decomposition of [N, Sections 3--4] in the notation of [L],
+\[
+ t_0/2-U=Q_2-\sum_iD_i+\sum_{j=1}^3 Q_{3j}
+              -\sum_{i<k}P_{ik}-\sum_{i<k<l}T_{ikl}+J .
+\]
+The signed terms $D,P,T$ are nonpositive. Each $Q_{3j}$ is a positive semidefinite kernel sum over the full shell $d_i<s_j$, with $s_j=2.14,2.25,2.50$. The angular test may use a shell matrix only when its directions exhaust that shell. Transfers cancel on every triangle.
+
+\sub{Local to global.}
+Sum over finite sets. The cropped cells partition the union of radius-$R$ balls up to null sets. Their mean volume is at least
+\[
+ C=R^5 V-t_0/2+7952.4589/\mu=10.442924305960359657\ldots .
+\]
+Thus $V/C<0.504053161709694$. The exterior estimate [K] leaves at least $857/10^8$ of space outside these enlarged balls in the periodic argument. Consequently $\Delta_5\le(1-857/10^8)V/C$. One may first periodize a large window with a fixed guard strip, saturate the periodic packing, and then let the window grow. All local radii are bounded and the relative boundary cost tends to zero.
+
+\newpage
+\sectiontitle{1}{Four caps and a simplex average}
+Use a clique of four near neighbors with $2\le d_i\le2.01$ and $u_{ij}\ge.46$.
+Put $e_i=d_i-2$ and $b=\sum e_i+\sum_{i<j}(.5-u_{ij})_+$ on this clique.
+We show that its common cap volume $V_4$ satisfies
+\[
+             \mu V_4\ge 2.421(1-31b).
+\]
+Assume $b\le1/31$. For the Gram matrix $F$ of the four directions put $F_0=(I+\one\one^T)/2$, $h_i=d_i/2$, $\lambda=F^{-1}h$, $\delta=1.69-h^TF^{-1}h$. By [U, \spref{a31/PLUS.md}{PLUS}] on the larger interval $b\le1/28$,
+\begin{align*}
+ F&\succeq(1-2b)F_0, & |\lambda_i-.4|&\le1.56b, &
+ .09-.456b&\le\delta\le.09,\\
+ (\det F)^{-1/2}&\ge(1-.8b)/.5591, &
+ (\textstyle\prod\lambda_i)^{-1}&\ge(1-.92b)/.4^4 .
+\end{align*}
+Let $X$ be uniform on the simplex $X_i\ge0,\ \sum X_i=1$ and $T$ independent with beta distribution $(4,3/2)$. Put $D=\operatorname{diag}(\lambda)$, $q=X^TD^{-1}F^{-1}D^{-1}X$ and $z(c)=2/(1+\sqrt{1+c})$. The integral of [U, \spref{a31/CLIQUES.md}{CLIQUES} and \spref{a44/SHARP.md}{SHARP}] is
+\[
+ V_4=\frac{2\delta^{9/2}}{945\sqrt{\det F}\prod\lambda_i}
+ \E\left[z(\delta q)^4\sqrt{1+(1-z(\delta q))T}\right].
+\]
+Since $\sqrt{1+x}\ge 1+x/2-x^2/8$ on $[0,1]$ and $\E T=8/11$, $\E T^2=80/143$, the mean is at least $\E H(z(.09q))$, where
+\[
+ H(z)=z^4[1+.36(1-z)-.08(1-z)^2].
+\]
+Indeed $0\le H'\le4$ and $-1/4\le z'\le0$. Thus $H\circ z$ is decreasing and $1$-Lipschitz.
+
+\sub{Keeping the distribution.}
+At the regular point $q_0=12.5s-2.5$ for $s=\sum X_i^2$.
+Interpolate $H(z(.09q_0))$ as a function of $s$ by a polynomial of degree at most seven. Match value and derivative at the four points with $z=.975,.953,.919,.879$.
+To prove a lower bound, substitute $s=(4(1-z)/z^2+.225)/1.125$ in the difference between $H$ and this polynomial. Multiply by $z^{14}$, remove the four squared linear factors, and check nonnegativity on $[.8,1]$ by rational Bernstein subdivision. This interval covers $1/4\le s\le1$. For the polynomial average use
+\[
+ \E\prod_i X_i^{a_i}=\frac{6\prod_i a_i!}{(3+\sum_i a_i)!}.
+\]
+The routine \code{four_volume.py} obtains a rational lower bound $A> .8327373856$ for the mean. The corresponding regular volume coefficient exceeds $2.42363985$ in millionths.
+
+\newpage
+\sectiontitle{2}{Perturbation and the common-neighbor bound}
+\sub{Perturbation of the mean.}
+Let $Y=D^{-1}X-2.5X$. The preceding bounds give
+$|Y_i|\le k b X_i$ with $k=11.35$. Write $\|\cdot\|_0$ for the norm given by $F_0^{-1}$ and recall that its largest eigenvalue is $2$. Then $\E\|Y\|_0^2\le 2k^2 b^2\E s$.
+By the Gram comparison and the triangle inequality,
+\[
+ (q-q_0)_+\le
+ \frac{2bq_0+2\sqrt{q_0}\|Y\|_0+\|Y\|_0^2}{1-2b}.
+\]
+Cauchy--Schwarz, $\E s=2/5$ and $\E q_0=5/2$ give
+\[
+ \E(q-q_0)_+\le b\,\frac{5+32.11+2k^2(2/5)/28}{1-2/28}<45b .
+\]
+The code uses the displayed fraction $L<45$. Thus the lower bound on the mean is $A-.09Lb$. The sum of the relative losses is at most
+\[
+ .8+.92+\tfrac92(.456/.09)+.09 L/A<31.
+\]
+All factors are nonnegative in the required range. Multiplying proves the claimed $V_4$ inequality. For $b>1/31$ the right side is nonpositive.
+
+\sub{Counting common neighbors of a triple.}
+On the near directions join a pair when its cosine is at least $.46$. Every cosine is at most $.505$. Suppose a triple has two edges and its third cosine is at least $-.06$. It has at most four common neighbors in the graph.
+
+To see this, the triple Gram matrix has least eigenvalue at least $.22$. In a quadratic form split the coordinates by sign. Within a group of two the diagonal lower bound is $.90$ since all off-diagonal entries are at least $-.10$. The cross-block norm to the singleton is at most $\sqrt{2}\cdot.505$ and $(1-.22)(.90-.22)>2(.505)^2$. If all signs agree the bound follows directly from the two positive edges.
+
+For a common neighbor let $p$ be its projection on the triple span. Projection onto the sum of the three directions gives
+\[
+ \|p\|^2\ge m=\frac{(3\cdot.46)^2}{3+6\cdot.505}.
+\]
+Each inner product with an anchor ranges from $.46$ to $.505$, so $\|p-p'\|^2\le3(.045)^2/.22$. Put $z_* = .505+3(.045)^2/(2\cdot.22)$. Writing $a=\|p\|^2$, $b'=\|p'\|^2$, the two residuals have inner product at most $z_*-(a+b')/2$. If either residual vanishes this is negative, so there is no second common neighbor. Otherwise the normalized bound
+\[
+ \frac{z_*-(a+b')/2}{\sqrt{(1-a)(1-b')}}\le
+ \frac{z_*-m}{1-m}<.309<\cos(2\pi/5)
+\]
+follows by monotonicity in both variables (differentiate using $a-b'\le 1-m$ and $z_*<.52$). Five points on the residual unit circle would contain a pair at angle at most $2\pi/5$.
+
+\newpage
+\sectiontitle{3}{Charging triples with exactly two edges}
+Write $K_j$ for ordered clique counts, $G=\sum_{\rm edges}(.5-u)_+$,
+$E=\sum_{\rm pairs}(u-.5)_+$ and $\calE=\sum_{\rm near}(d_i-2)$.
+The pair sums are unordered. From [U], degrees are at most 17, a pair has at most nine common neighbors, and $E\le17\calE/4$. For an angular test on all 45 near directions use one of the following parameter sets.
+\[
+\begin{array}{c|ccc}
+\text{full shells used}&v&\ell&a\\ \hline
+2&2.399&28&2.383/24\\
+3&2.421&31&2.405/24
+\end{array}
+\]
+The first line is from [U]. For the second line, at multiplicity five the correction costs at most $(7/5)\cdot .011$ per unordered four-clique by [U, PLUS]. Higher multiplicity is impossible since $2\cdot6/7>1.69$. As each edge occurs in at most 36 four-cliques and each vertex in at most 204,
+\[
+       \mu J\ge aK_4-\ell v(36G+204\calE).
+\]
+In the normalized Gegenbauer basis on the two-sphere use
+\[
+ f=\frac{8254697+11686583\,G_1^3+4202553\,G_7^3}{10^7},
+ \qquad y(u)=f((3u-1)/2).
+\]
+Let $c_0=8254697/10^7$, $B=13c_0-f(1)$ and $s=-.06$. For $-.59\le t\le.318$ we have $0\le f'(t)\le3$. Also $f\le0$ on $[-1,-.59]$ and $f\le1$ on $[-.59,.25]$.
+
+Project the common neighbors of each ordered edge onto its orthogonal complement and normalize. Positivity gives $c_0 r^2-r f(1)$ as a lower bound for the ordered off-diagonal sum at $r$ neighbors. Use $r^2\ge13r-42$. Follow the projection comparison in [U, CLIQUES] with threshold $-.59$. The two projection coefficients lie in $[.25,.395]$, the squared residual norms exceed $.648$, and the projected cosine is at most $.318$. On the active interval its four position derivatives lie in $[-1,0]$, with anchor derivative of magnitude at most one. Indeed $.395(1+.59)<.648$, $2(1+.59)(.395)^2<.648$, and $.25>.318\cdot.395/.648$. Clipping below $-.59$ handles smaller arguments.
+
+For nonedges the ideal allowance is $(y(u)-y(s))\one_{u\ge s}$. For edges it is one. The gap terms have total cost at most $5\cdot144\cdot3G$ and excess terms at most $144(3+1.5\cdot3)E\le1152E$. These use the two orders and at most $9\cdot8$ choices left after fixing a pair. For each nonedge and one common anchor, page 3 leaves at most four second anchors. Therefore, with $\mathcal W$ the unordered triples spanning exactly two edges and having missing cosine $x\ge s$,
+\[
+ K_4\ge B K_3-42c_0K_2-8\sum_{\mathcal W}(y(x)-y(s))-2160G-1152E .
+\]
+The factor eight counts both orders of the nonedge and at most four completions per first anchor. The first anchor already occurs in the triple.
+
+\newpage
+\sectiontitle{4}{The angular test and the shell split}
+Write $q$ and $W$ for the original pair prices in [N, Section 8] and [U, \spref{a44/d5/charges.py}{charges.py}]. The available near-pair amount after transfers is at least $q+W$, where $W=3000(.5-u)_+$ on edges. In both parameter sets
+\[
+ 2160a+36\ell v<3000,\qquad
+ 1152a\cdot17/4+204\ell v<20000 .
+\]
+Thus $\mu J+20000\calE+\sum(q+W)$ dominates the sum of the following pair and triple allowances. For sorted cosines $x\le y'\le z$ let
+\begin{align*}
+ q_*(u)&=\begin{cases}
+ q(u)+W(u)&u<.46,\\ q(u)-84ac_0&u\ge.46,
+ \end{cases}\\
+ b_*(x,y',z)&=6aB\one_{x\ge.46}
+ -8a(y(x)-y(s))\one_{s\le x<.46\le y'} .
+\end{align*}
+There is no further graph constant. In particular, a triple with two edges is charged only when it actually occurs.
+
+\sub{What the certificate proves.}
+Use the symmetrized polynomial $\mathcal W_F$ of [N, Section 4] with Chebyshev columns through degree $14-\ell$ in block $\ell$. Each corrected block $F_\ell$ plus the borrowed shell matrices in matching coordinates and units is positive definite. The scalar harmonic coefficients $g_j$ are nonnegative. Put
+\[
+ A(u)=\mathcal W_F(1,u,u)+r+\sum_{j=1}^{16}g_jG_j^5(u),\qquad
+ c_F=\mathcal W_F(1,1,1)/6+\tfrac12\sum_jg_j.
+\]
+Let $\sigma$ be the lower bound on $-\mu T$ from [N, Section 9], equal to minus the scaled Li polynomial if $x\le.224$ or $x+y'+z\le1.16$, equal to $.177$ if $x\ge.49$, and zero otherwise. For $k=45$ the verified inequality is
+\[
+ \mathcal W_F(x,y',z)+
+ \sum_{u=x,y',z}\frac{A(u)-q_*(u)}{k-2}
+ \ \le\ \sigma+b_*(x,y',z)+\epsilon .
+\]
+Use $\epsilon=1/250$ for two shells and $71/20000$ for three. The checker splits at $s$ and $.46$ before adding the missing-edge cost on the first coordinate in Bernstein form. At $.46$ the edge branch applies, including ties. Each pair occurs in $k-2$ triples. Adding the borrowed positive kernel sums and using the repeated-index calculation of [N, Section 10] gives
+\[
+ \binom{k}{2}r-kc_F-\binom{k}{3}\epsilon .
+\]
+The two-shell gain is $6792.775021929225$ and the three-shell gain is $7762.612767674025$ in millionths.
+
+\sub{Which test applies.}
+Suppose there are 45 near and no middle neighbors. If no other center lies below $2.50$, all three shells coincide with the near set. The unmarked radial gain $190.085970634\ldots$ brings the total to $7952.698738308\ldots$. Otherwise select one site in $(2.28,2.50)$ for the marked radial argument, keeping the first two shells for the angular test. The four subintervals give totals above $10020,9744,8688,7980$, respectively.
+
+\newpage
+\sectiontitle{5}{Transfers and a joint radial test}
+A near length $N$ lies in $[2,2.01]$. Middle lengths $M$ lie in $(2.01,2.28]$ with bands $0,\ldots,7$ starting at $2.01,2.02,2.03,2.06,2.14,2.18,2.22,2.25$. Internal cuts belong to the band on their right. Far lengths lie in $(2.28,2.60)$.
+
+\sub{Transfers.}
+Use [N, Sections 5--6] with two changes, fixed before choosing any local test. In an $NNM_4$ triangle, send $283$ from the $NN$ corner to each $NM_4$ corner if the middle length is below $2.16$, and $251$ otherwise. This replaces $190$. In an $NM_0M_4$ triangle send an additional $95$ from $NM_0$ to $NM_4$, keeping the original $120$ sent from $NM_0$ to $M_0M_4$. The new receipts balance separately. The routine \code{transfers.py} verifies that both donors can still pay every old tariff. The angle at the second donor has cosine strictly between $.38$ and $.46$, so the old light test and its angular cost require at most $89+110$. The direct tariff of [N] is compared separately.
+
+\sub{Applying the same pair only once.}
+Mark the $p=\min(m,4)$ largest of the $m$ middle lengths, except for the special far test on page 5 where $p=1$. Use $U_j(i)$ and $y_j$ from [N, Section 12]. Explicitly, with $\phi$ the radial basis, $U_j(i)=\sum_\ell(c_{j\ell}\cdot\phi_i)G_\ell^5(u_{ji})-D_i$ and $y_{j\ell}=c_{j\ell}\otimes Y_\ell(v_j)-\one_{\ell=0}z$, where $Y_\ell$ realizes the harmonic kernel. The norm uses the inverse of Li's positive blocks.
+Writing $L_{ji}=-\mu P_{ji}$ plus the transfer at the corner, verify simultaneously
+\[
+ \mu U_j(i)+pB_{ji}\ \ge\
+ \begin{cases}
+ \mu r_j+20000(d_i-2)&i\text{ near},\\
+ \mu t_j&i\text{ another middle site},\\
+ 0&i\text{ far}.
+ \end{cases}
+\]
+The self term is $U_j(j)\ge s_j$. For near or far neighbors $B$ uses the available pair amount, reserving $q$ on near pairs used in a wide test. A far amount may be dropped. For middle neighbors use $B=L_{ji}/2+h_j\one_{u\ge.30}$ with $h_j=0$ or $60$. The old proof guarantees $L_{ji}\ge120$ in the latter angular range. Between marks subtract the excess $h_j+h_i$ conservatively. All unmarked pairs retain nonnegative amounts.
+
+Average over the marks, add $\mu(t_0-\|y_j\|_*^2)/2$ inside that average, and apply [N, equation (2)]. In 13 new cases the extra variance
+$\mu\sum_{j<l}\|y_j-y_l\|_*^2/(2p^2)$ is used with $h_j=0$ for every mark. Elsewhere it can be dropped. This keeps the same $20000\calE$ for the graph. The direct tests bound the combined polynomial and pair overlap over both radii and their cosine, with the opposite side restricted to its transfer interval.
+
+\newpage
+\sectiontitle{6}{Exhaustion and numerical evidence}
+The radial contribution for $m$ middle and $n$ near neighbors averages
+$\mu[(t_0-\|y_j\|_*^2)/2+s_j+nr_j+(m-1)t_j]$ over the marks, with the corrections on page 6. The special far test has no middle term. For $p<4$ use all multisets of $p$ bands and $n=42,\ldots,46$. Nonpositive near slopes at 42 and nonnegative ones at 46 extend the estimates to both tails. At 46 or above the angular test uses any 46 near sites and no shell matrix. The same free coefficient file passes with tolerance $1/14$.
+
+For $p=4$, every unmarked middle band is at most the smallest marked band. Both slopes are nonnegative and it suffices to set $m=4$, $n=0$, dropping the angular gain. Band 3 uses a separate tangent above $2.10$ when all marked indices are at most 3. If an extra charge is possible on a subinterval, the entire mark loses $3\cdot60$ in the calculation. The checker covers the full range of every subinterval without a floating-point decision.
+
+\begin{center}
+\begin{tabular}{@{}cclr@{}}
+\toprule
+Marks & Near count & Middle bands at the minimum & Gain, rounded down\\
+\midrule
+0 &45 & empty &7952.698738\\
+1 &45 &4 &7952.458929\\
+2 &43 &0, 2 &7974.696741\\
+3 &43 &0, 1, 1 &7970.347729\\
+4 &all &3, 3, 3, 6 &8137.831115\\
+\bottomrule
+\end{tabular}
+\end{center}
+For $n=44,45$ and one to three middle neighbors all in band 7, both shells $d_i<2.14$ and $d_i<2.25$ equal the near set, even at the endpoint $2.25$. Use the corresponding two-shell gain in these six cases. In each four-mark case retain the larger of the two verified estimates. The transfers preserve the earlier prices. The 1,155 comparisons use rational gains and Arb for the density conversion.
+
+\sub{Scope.}
+The argument concerns the unrestricted limiting density. It makes no claim about the disjoint local parcels in [N], other dimensions or the optimality of $D_5$. Previous geometric lemmas remain external inputs.
+
+\small
+\sub{[L]} \href{https://github.com/Felpix-Studios/sphere-packing/blob/7c17998e895690854512d486e44a824a00c4ee59/preprints/D5-D7/paper.pdf}{Li, Truncated Voronoi Cell Bounds for Sphere Packing in Dimensions Five, Six and Seven}. Theorem 6.3, Proposition 10.1 and the rational D5 data.
+
+\sub{[U]} Josef Urban, \spref{a44/d5/METHOD.md}{five-dimensional angular estimates}, \spref{a44/LI.md}{sign checks}, \spref{a31/CLIQUES.md}{cliques}, \spref{a31/PLUS.md}{intersections} and \spref{a44/SHARP.md}{four-cap integral}. The pinned commit is \code{fcd7f65}.
+
+\sub{[K]} Alexey Kravatskiy, \href{https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/PROOF.md}{exterior estimate of December 30}, together with its \href{https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/variable_poles_20261228/EXTERIOR.md}{geometric derivation}.
+
+\sub{[N]} \href{https://zenodo.org/records/25804237}{Hae\={u}rin II, five-dimensional packing}, December 30, 2026. Manuscript and certificates circulated by Maciej Nowicki, DOI 10.5281/zenodo.25804237.
+\end{document}

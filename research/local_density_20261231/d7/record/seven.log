@@ -1,0 +1,159 @@
+Hesse data passed
+central.json
+q 0 623
+q 1 295
+q 2 49
+q 3 19
+q 4 111
+q 5 59
+checking shell 0 denominator 112
+pointwise 69
+triple 0 1/1000 6943
+checking shell 0 denominator 130
+pointwise 75
+triple 0 1/1000 7087
+checking shell 1 denominator 1
+pointwise 69
+triple 1 1/1000 21006
+checking shell 2 denominator 1
+pointwise 1
+triple 2 1/1000 1762
+Explicitly enumerated 836 ordered count triples
+H [[125, 132], [125, 142], [132, 142]] minimizer (132, 135, 135) gain >= 1953.819831431
+core.json
+q 0 623
+q 1 295
+q 2 49
+q 3 19
+q 4 111
+q 5 59
+checking shell 0 denominator 120
+pointwise 75
+triple 0 1/1000 7509
+checking shell 0 denominator 134
+pointwise 79
+triple 0 1/1000 7651
+checking shell 1 denominator 1
+pointwise 71
+triple 1 1/1000 20280
+checking shell 2 denominator 1
+pointwise 1
+triple 2 1/1000 2106
+Explicitly enumerated 164 ordered count triples
+I [[133, 136], [133, 142], [133, 142]] minimizer (133, 135, 135) gain >= 1958.269882908
+inner.json
+q 0 623
+q 1 295
+q 2 49
+q 3 19
+q 4 111
+q 5 59
+checking shell 0 denominator 1
+pointwise 31
+triple 0 1/1000 5545
+checking shell 1 denominator 1
+pointwise 63
+triple 1 1/1000 19148
+checking shell 2 denominator 1
+pointwise 1
+triple 2 1/1000 6312
+Explicitly enumerated 184240 ordered count triples
+E [[0, 97], [0, 151], [132, 151]] minimizer (97, 139, 139) gain >= 1926.382823539
+middle.json
+q 0 623
+q 1 295
+q 2 49
+q 3 19
+q 4 111
+q 5 59
+checking shell 0 denominator 96
+pointwise 65
+triple 0 1/1000 6219
+checking shell 0 denominator 122
+pointwise 67
+triple 0 1/1000 6305
+checking shell 1 denominator 1
+pointwise 39
+triple 1 1/1000 17250
+checking shell 2 denominator 1
+pointwise 1
+triple 2 1/1000 2394
+Explicitly enumerated 8019 ordered count triples
+G [[98, 124], [98, 142], [132, 142]] minimizer (124, 132, 138) gain >= 1950.894647340
+outer.json
+q 0 623
+q 1 295
+q 2 49
+q 3 19
+q 4 111
+q 5 59
+checking shell 0 denominator 1
+pointwise 27
+triple 0 1/1000 5823
+checking shell 1 denominator 1
+pointwise 67
+triple 1 1/1000 19958
+checking shell 2 denominator 1
+pointwise 1
+triple 2 1/1000 6390
+Explicitly enumerated 692955 ordered count triples
+D [[0, 144], [0, 152], [152, 210]] minimizer (134, 134, 152) gain >= 1956.506743138
+rim.json
+q 0 623
+q 1 295
+q 2 49
+q 3 19
+q 4 111
+q 5 59
+checking shell 0 denominator 119
+pointwise 65
+triple 0 1/1000 6953
+checking shell 0 denominator 142
+pointwise 67
+triple 0 1/1000 7151
+checking shell 1 denominator 1
+pointwise 73
+triple 1 1/1000 22924
+checking shell 2 denominator 1
+pointwise 1
+triple 2 1/1000 2490
+Explicitly enumerated 56 ordered count triples
+J [[137, 142], [137, 142], [137, 142]] minimizer (137, 137, 137) gain >= 2637.217873549
+transition.json
+q 0 623
+q 1 295
+q 2 49
+q 3 19
+q 4 111
+q 5 59
+checking shell 0 denominator 76
+pointwise 25
+triple 0 1/1000 5553
+checking shell 0 denominator 142
+pointwise 25
+triple 0 1/1000 5711
+checking shell 1 denominator 1
+pointwise 59
+triple 1 1/1000 17838
+checking shell 2 denominator 1
+pointwise 1
+triple 2 1/1000 6550
+Explicitly enumerated 11421 ordered count triples
+F [[98, 144], [98, 151], [143, 151]] minimizer (98, 98, 143) gain >= 1929.086911852
+uniform.json
+pointwise 51
+triple 0 27/25000 4973
+pointwise 39
+triple 1 133/100000 8950
+triple 2 133/100000 1312
+Explicitly enumerated 392084 ordered count triples
+A [[0, 144], [0, 220], [0, 131]] minimizer (131, 131, 131) gain >= 2840.490964545
+Explicitly enumerated 4400895 ordered count triples
+B [[0, 144], [0, 220], [211, 414]] minimizer (144, 144, 211) gain >= 2152.604070976
+Explicitly enumerated 248095 ordered count triples
+C [[0, 144], [153, 220], [132, 210]] minimizer (0, 153, 153) gain >= 2659.145121979
+All ordered triples of counts covered: 5938765
+Smallest certified gain in case E
+D7 without exterior [0.316421770541383393393041752735333398914778777474303649296484266642339207169 +/- 4.45e-76]
+D7 with exterior [0.316129774346960197875914437130642508779234015609498980734756088974278385925 +/- 1.98e-76]
+PASS 7D. Unrestricted density < 0.316129774346961.

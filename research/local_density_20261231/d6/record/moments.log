@@ -1,0 +1,10 @@
+plain shell 0 cubic identities 1
+plain shell 1 cubic identities 1
+plain shell 2 cubic identities 1
+nested shell 0 cubic identities 2
+nested shell 1 cubic identities 2
+nested shell 2 cubic identities 2
+local shell 0 cubic identities 4
+local shell 1 cubic identities 2
+local shell 2 cubic identities 2
+PASS 17 exact anchor identities

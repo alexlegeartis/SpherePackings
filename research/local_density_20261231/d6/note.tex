@@ -1,0 +1,276 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=21mm,top=21mm,bottom=22mm,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,xcolor,fancyhdr}
+\definecolor{navy}{HTML}{15334E}
+\definecolor{sea}{HTML}{006858}
+\usepackage[colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={Upper bounds for unrestricted sphere packing in dimensions six and seven}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{navy}SPHERE PACKING \quad / \quad DIMENSIONS 6 AND 7}
+\fancyhead[R]{\small\sffamily\color{sea}RESEARCH NOTE \quad 31 DEC 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{navy}Unrestricted density \quad / \quad Draft for independent review}
+\fancyfoot[R]{\small\sffamily\color{navy}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.13}
+\newcommand{\head}[1]{\par\medskip{\large\sffamily\bfseries\color{navy}#1}\par}
+\newcommand{\subh}[1]{\par\smallskip{\sffamily\bfseries\color{sea}#1}\par}
+\newcommand{\git}[2]{\href{https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/#1}{#2}}
+\newcommand{\ext}[1]{\href{https://github.com/alexlegeartis/SpherePackings/blob/a02c3e5b5449c50e5ff5dd5c103c4a52074eea28/research/natural_upper_20261230/#1}{exterior calculation}}
+\newcommand{\hess}[2]{\href{https://github.com/janahesse580-star/sphere-packing-7d/blob/cdcbd96729f96af0f2a95ff294624ad380a4825d/paper/#1.tex}{#2}}
+\newcommand{\tr}{^{\mathsf T}}
+\newcommand{\co}[1]{\texttt{#1}}
+\newcommand{\M}{10^6}
+\newcommand{\bin}[2]{\tbinom{#1}{#2}}
+\begin{document}
+{\fontsize{21}{24}\selectfont\sffamily\bfseries\color{navy}
+Upper bounds for unrestricted sphere packing\\[2pt]in dimensions six and seven\par}
+\smallskip
+Write $\Delta_d$ for the supremum of packing densities of congruent balls in $\mathbb R^d$.
+The six-dimensional bound and the first seven-dimensional estimate use the exterior fractions in the
+\ext{inputs.py} of 30 December. The companion note \emph{Three nested angular kernels} improves the 7D endpoint to $0.316129774346961$.
+\begin{center}
+\begin{tabular}{crrr}
+\toprule
+$d$ & \href{https://github.com/alexlegeartis/SpherePackings/blob/a02c3e5b5449c50e5ff5dd5c103c4a52074eea28/research/natural_upper_20261230/results.csv}{30 December table} & Without exterior & \textbf{With exterior}\\
+\midrule
+6 & 0.400172802308226001 & 0.400159281330783 & \textbf{0.400126728373247}\\
+7 & 0.316141764022889815 & 0.316432886393304 & \textbf{0.316140880000797}\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each entry in the final column is a strict upper bound. The proofs use different information from one center and its neighbors. In six dimensions, we keep the dependence of a radial test on the numbers of two types of neighbors. In seven, we identify moments shared by two sums over the same neighbors. The certificates improve local volume gains with the exterior argument held fixed.
+
+\head{1 \quad Six dimensions. How many times can a missing edge occur?}
+We use \href{https://github.com/Felpix-Studios/sphere-packing/blob/7c17998e895690854512d486e44a824a00c4ee59/preprints/D5-D7/paper.pdf}{Li's certificate} and Urban's
+\git{a45/README.md}{finite-set identity} and \git{a44/d6/refined/README.md}{refined comparison}.
+Use $M=10^6$ to express local gains in millionths of volume. At a center, let $n$ count near neighbors at distances $[2,2.02]$ and $m$ middle neighbors at $(2.02,2.25]$. The cap calculation includes all distances below $2R$, where $R^2=1.67$. For near directions the cosine $u$ is at most $.51$. Join a pair if $u\ge .48$.
+
+\subh{Lemma. A triple with two edges and third cosine at least .146 has at most seven common neighbors.}
+Write $q=.48$, $r=.51$. In the missing-edge case a lower eigenvalue bound for the Gram matrix $F$ of the anchors is $\lambda=.27$. Indeed, group coordinates of a test vector by sign. The within-group cross terms are nonnegative and the cross-block norm is at most $\sqrt{2}\,r<.73$. The squared norm of the sum of the anchors is at most $D=3+2(2r+.48)=6$. In the triangle case use $\lambda=.46$, since the Gram matrix differs from the equicorrelated matrix with off-diagonal $.5$ by at most $.04$ in absolute row sum. Take $D=3+6r$.
+
+For two common neighbors let $p,p'$ be their projections onto the anchor span. Projecting on the sum and applying $F^{-1}$ to the difference of the two cosine columns gives
+\[
+ a=\|p\|^2,\ b=\|p'\|^2\ \ge s=(3q)^2/D,\qquad
+ \|p-p'\|^2\le 3(r-q)^2/\lambda .
+\]
+Put $z=r+3(r-q)^2/(2\lambda)$. Since $2z<1+s$, a zero residual rules out a second candidate. Otherwise the cosine of the normalized residuals is at most
+\[
+ \frac{z-(a+b)/2}{\sqrt{(1-a)(1-b)}}\le \frac{z-s}{1-s}<.26 .
+\]
+The derivative in $a$ has sign $2z-2+a-b<0$, and similarly for $b$. The middle bound is $847/3272$ or $158667/611248$, respectively. Eight points on the residual two-sphere have a pair of cosine at least $(2\sqrt{2}-1)/7>.26$ by \href{https://doi.org/10.1007/BF02054944}{Sch\"utte and van der Waerden (1951)}.
+
+Thus a charged missing pair has at most $14$ choices of first anchor by the \git{a45/CLIQUES.md}{two-anchor bound} and then at most $7$ choices of a second adjacent anchor. Including the two orders of the pair gives $196$ occurrences in $H_2$. We retain $364$ in all derivative estimates.
+
+\newpage
+\head{2 \quad Six dimensions. Pair and radial inequalities}
+Write $e_i=d_i-2$ at a near neighbor and $J$ for the excess in the third-order Bonferroni bound on the removed volume. Use the polynomials $f_j$, $y_j$ and constants $c_j,h_j,b_1,b_2,B$ of the \git{a44/d6/LIFT.md}{lifted comparison} with \git{a44/d6/INTEGER.md}{integer counts}. In detail, $c_j$ is the constant Gegenbauer coefficient, $h_j=f_j(1)$,
+\[
+ y_j(u)=f_j\left(\frac{2(j+1)u-j}{j+2}\right),\quad
+ b_1=45c_1-h_1,\quad b_2=21c_2-h_2,\quad B=b_1b_2-110c_2 .
+\]
+Take $a=.16736/24$, $b=.0232/6$, $s=.146$. The revised clique payment is zero below $s$, equals $700(.5-u)_+$ on graph edges and otherwise equals
+\[
+ W_c(u)=\sum_{j=0}^2 d'_j(y_j(u)-y_j(s)),\qquad
+ (d'_0,d'_1,d'_2)=(2(aB+bb_1),\,28(ab_2+b),\,196a).
+\]
+Here $y_j(s)\le0$ and each $y_j$ is increasing on $[s,.48]$. By the lemma, the same ordered-clique recurrences hold with this smaller nonedge payment. In the radial and gap errors use the original coefficients, which cost less than $5894$ and $697$, respectively. For any chosen $k$ near directions, the sum of the clique payments, $6000\sum e_i$, $MJ$, and $.0232$ per three-clique bounds from below
+\[
+ D_k=k\big\{a[B(kc_0-h_0)-506 b_2 c_1]+b[b_1(kc_0-h_0)-506c_1]\big\}.
+\]
+The two integer inequalities applied to common neighborhoods use $(N-22)(N-23)\ge0$ and $(N-10)(N-11)\ge0$. The dependence on $k$ is explicit. Restricting to a subset is allowed since the pointwise Bonferroni remainder is nondecreasing in the number of covering caps.
+
+\subh{Pair prices and transfers}
+The new angular price $q$ is the piecewise affine function in \co{payment6.py}. For example it is $231$ on $[-1,-.95)$ and $190-15700(u-.48)$ on $[.48,.49)$. Choose the formula on the right at interior cuts. The near-pair comparison pays $q+W_c+.009$. When the opposite length is middle it must pay an additional $180$. We check both requirements directly by the \git{a44/d6/paircheck.py}{pair verifier} on changed intervals. On unchanged intervals the previous nonedge payment dominates the new one. The edge payment is unchanged.
+
+This is sufficient for the \git{a45/PAIRS.md}{triangle transfers}. Two near sides and a middle side need two further payments of $90$. With one near side and two middle sides the two near--middle corners each supply $135$, and three middle sides give $90$ at each corner. Thus near--middle and middle--middle pairs get $90$ for $u\ge.31$. A near--middle pair with middle length at most $2.11$ gets $2$ for $u<.31$ by the separate \git{a44/d6/refined/proof.py}{direct test}. These last pairs have an opposite side longer than $2.25$.
+
+\subh{Averaging radial tests at several marked neighbors}
+For $m>0$ choose $p=\min(m,4)$ middle neighbors. For each chosen direction $v$ apply the radial square completion from \git{a45/README.md}{Section 2 of the finite-set proof}. With the original $A_l,z,t,\phi,D,G_l^6$, the lower bound for $M(Q_2-\sum D)$ is $M(C+\sum_i F(d_i,v_i\cdot v))$, where
+\[
+ C=\tfrac12\left(t-\sum_l (c_l-[l=0]z)\tr A_l^{-1}(c_l-[l=0]z)\right),\qquad
+ F(d,u)=\sum_l G_l^6(u)c_l\tr\phi(d)-D(d).
+\]
+The $c_l$ here are columns in \co{mark6.py}. For each mark pay $p$ times the near--middle price and $p/2$ times the middle--middle price at every incident pair. Averaging over the $p$ marks uses each near--middle pair at most once and each middle--middle pair at most twice at half price.
+
+\newpage
+\head{3 \quad Six dimensions. Angular tests and the minimum}
+The marked witnesses split the middle interval at $2.11,2.14,2.22$. Internal Li boundaries $2.14,2.22$ go to the right, and $2.11$ can go to the right as well. After the incident payments, the tests give $MF\ge M s'$ at the mark, $MF+\text{payment}\ge Mr'+6000e_i$ at each near direction, $\ge Mt'$ at each other middle direction and $\ge0$ farther out. Thus the marked contribution, excluding the reserved radial excess, is
+\[
+ M(C+s'+nr'+(m-1)t').
+\]
+Here $s',r',t'$ are the last three entries of each scaled coefficient file. The middle test is omitted for $p=1$. The files for $p=4$ have $r',t'\ge0$ and cover every $m\ge4$. For $p=2,3$ the near slopes are nonnegative. For $p=1$ the rows at $77,78,79$ have, respectively, nonpositive slope, an exact count restriction, and nonnegative slope.
+
+\subh{Signed angular kernels}
+Use the symmetrized projected kernel $W$, polynomial $P(u)=W(1,u,u)+r+\sum_{l=1}^{14}g_lG_l^6(u)$ and $h=W(1,1,1)/6+\sum g_l/2$ of the \git{a44/d6/refined/README.md}{signed comparison}. The new witnesses give full symmetric matrices in the degree-$12-l$ Chebyshev basis. We check positive definiteness after adding the transformed Li blocks times $M$ from the indicated initial shells, and $g_l\ge0$. Every shell used must coincide with the entire set of $k$ directions tested.
+
+For sorted triple cosines $x\le y\le z$, $\sigma$ is the available Li triple slack on the zero-overlap domain $x\le.22$ or $x+y+z\le1.19$, is $.31$ for $x\ge.49$, and is zero otherwise. The \git{a44/d6/INTEGER.md}{clique estimate} leaves $.0232$ on every three-clique after this deduction. On the full feasible domain the Bernstein test checks
+\[
+ W(x,y,z)+\frac{1}{k-2}\sum_{u=x,y,z}(P(u)-q(u))\ \le\ \sigma(x,y,z)+\epsilon .
+\]
+Each pair occurs in $k-2$ triples. Harmonic positivity on the whole set, with repetitions included as in the signed comparison, gives $\bin{k}{2}r-kh-\bin{k}{3}\epsilon$ from the angular prices, $\sigma$ and the selected shell energies. The following gains are rounded down.
+\begin{center}\small
+\begin{tabular}{crrrr@{\qquad}crrrr}
+\toprule
+File & $k$ & Shells & $M\epsilon$ & Gain & File & $k$ & Shells & $M\epsilon$ & Gain\\
+\midrule
+so75&75&1&2500&2752&sz77&77&2&56000&5503\\
+so76&76&1&2300&2670&nb78&78&2&2900&4030\\
+ro78&78&1&1700&2876&nb79&79&2&3000&4973\\
+ro79&79&1&2300&3407&sz80&80&2&22200&6420\\
+ro80&80&1&6900&4366&&&&&\\
+\bottomrule
+\end{tabular}
+\end{center}
+For $m=0$ use two shells at $77$--$80$. For $m=1$ use one at $78$--$80$ if the middle distance is at least $2.14$. For $m=2$ use one at $75,76$ if both distances are at least $2.14$. All other rows use zero shells. The previous angular witnesses always use their own original prices. Each angular row can add $.009\bin{k}{2}$ and, where used, $D_k$.
+
+\subh{The limiting row}
+For $m=2,\ n\ge77$ use the two marked inequalities at reference count $75$, evaluated at $77$, and the old \co{free77} on any $77$ near directions. The minimum uses both middle lengths in $[2.14,2.22)$. The four terms are approximately
+\[
+ 3253.82195430+2104.76653263+462.42979869+26.334=5847.35228562 .
+\]
+The following page gives all cases. These are minima of lower estimates. Geometric realization of the minimizing counts is unnecessary.
+
+\newpage
+\head{4 \quad Six-dimensional cases and passage to density}
+Write $U(n,m)$ for Urban's unmarked tangent at $78$ evaluated at $n$ and reduced by $1200m$, and $U_{79},U_{80}$ for his other two unmarked tangents. Use $R_{p,j}$ for the average marked bound at reference count $j$ evaluated at the indicated $n$. In the table $B_k$ means the \git{a45/README.md}{basic angular bound} plus $.009\bin{k}{2}$, and $F_k$ uses \co{free77}, \co{free78} or \co{joint11} with this pair term and $D_k$. The $S_k$ use the new signed tests including both additions. An asterisk on $S_k$ means use it only if all middle lengths are at least $2.14$. Otherwise use the alternative after the slash.
+\begin{center}\small
+\begin{tabular}{ccllr}
+\toprule
+$m$ & $n$ & Radial part & Angular and clique part & Lower bound\\
+\midrule
+$\ge4$ & all & $R_{4,0}$ & $0$ &6078\\
+3 & $\le71$ & $U(71,3)$ & $0$ &7151\\
+3 & $\ge72$ & $R_{3,72}$ & $B_{72}$ &6240\\
+2 & $\le72$ & $U(72,2)$ & $0$ &7026\\
+2 & 73,74 & $U(n,2)$ & $B_n$ &6036\\
+2 & 75,76 & $R_{2,75}$ & $S_n^*$ / $B_n+D_n$ &6053\\
+2 & $\ge77$ & $R_{2,75}$ at 77 & $F_{77}$ &\textbf{5847.352}\\
+\midrule
+$\le1$ & $\le73$ & $U(73,1)$ & $0$ &6901\\
+$\le1$ & 74,75 & $U(n,1)$ & $B_n$ &6012\\
+1 & 76,77 & $R_{1,77}$ & $B_n+D_n$ &6101\\
+1 & 78 & $R_{1,78}$ & $S_n^*$ / $F_{78}$ &5848\\
+1 & 79,80 & $R_{1,79}$ & $S_n^*$ / $F_{79}$ &5901\\
+1 & $\ge81$ & $R_{1,79}$ at 81 & $F_{79}$ with 81 for clique and pair term &5902\\
+\midrule
+0 & 76 & $U(76,0)$ & $B_{76}$ &5989\\
+0 & 77,78 & $U(n,0)$ & $S_n$ &6092\\
+0 & 79,80 & $U_n(n)$ & $S_n$ &6025\\
+0 & $\ge81$ & $U_{80}(81)$ & $F_{79}$ &6616\\
+\bottomrule
+\end{tabular}
+\end{center}
+For ranges extending upward we use the displayed fixed subsets, and the certified slopes for the radial estimates. In particular $U_{80}$ has positive slope and $U$ is decreasing in $n$. In the row using $81$ for the clique bound, only $79$ directions are used for the angular inequality. The other angular and triple contributions are nonnegative. At $m=2$, \co{six.py} minimizes over all ten unordered pairs of distance bands using the applicable angular choice in each case.
+
+Let $V_6=\pi^3/6$, and let $t$ be Li's last diagonal entry in $M_0$. Summing the star comparison gives a mean cropped volume strictly greater than
+\[
+ C_6=1.67^3 V_6-t/2+5847.352/M .
+\]
+Thus $\Delta_6\le V_6/C_6$ before the exterior correction. The \ext{inputs.py} allows the multiplier $1-81.35/M$, giving
+\[
+ \Delta_6\ \le\ (1-81.35/M)V_6/C_6\ <\ \mathbf{0.400126728373247}.
+\]
+The two center counts in the tightest rows differ. In the $m=1,n=78$ row the minimum also uses the band $[2.14,2.22)$. Raising one of these two local bounds alone would leave the other within one millionth of volume of the current minimum.
+
+\newpage
+\head{5 \quad Seven dimensions. Retaining the shared moments}
+Use \hess{energies}{Hesse's local energies} and Urban's \git{a45/d7/LOCALIZED.md}{localized comparison}. Let $I_0\subseteq I_1\subseteq I_2$ be the cumulative inner shells cut at $2.005,2.14,2.355$ with the original boundary conventions. Their counts satisfy $n_0\le144,\ n_1\le220,\ n_2\le414$. In the intermediate count ranges the \git{a45/d7/NESTED.md}{nested proof} gives functions $F_i(n_i)$ from signed three-point tests. We keep its pointwise tests, repetitions, and all positive-degree matrix checks. We now bound the remaining degree-zero terms jointly.
+
+\subh{One coordinate vector for two quadratic forms}
+At an anchor $x$ in $I_i$ write $r=\sum_{y\in I_i}L(u_{xy})$, using the Legendre column of length $11,11,7$ for $i=0,1,2$ respectively. This sum includes $x$, so $r_0=n_i$. In $I_0$ append four sums of the last four localized features, excluding $x$. Equivalently set those four features to zero for the diagonal argument $1$. Write $T$ for the selection of the original Legendre coordinates and $U$ for the selection of coordinates $0,1,2,11,12,13,14$ in zero-based indexing. Then the localized column sum is exactly
+\[
+ Ur-d,\qquad d=(1,1,1,0,0,0,0)\tr .
+\]
+This follows because the shared functions are $1,u,L_2(u)$ and the localized sum omits the anchor. It is the same identity for every anchor and all admissible counts.
+
+Write six times the scaled degree-zero energy at that anchor as $r\tr B r+2h\tr r+k$. Before combining, the nested matrix is $M B_{i0}$ plus the degree-zero correction expressed in Legendre coordinates when active, with $h,k$ from the scaled Hesse augmentation. For $i=0$ substitute $Tr$ into that form and add the localized form
+\[
+ (Ur-d)\tr A(Ur-d)+2v\tr(Ur-d)+k_* .
+\]
+Here $A,v,k_*$ come from the scaled first localized matrix, with the localized correction added only in the many-neighbor case. The corrections in this paragraph use the same coefficient scales as \git{a45/d7/localized_verify.py}{Urban's verifier}. In particular the positive degree-zero parts of the signed corrections now enter the joint matrix. The old per-anchor constants are replaced.
+
+\subh{Constrained minimum and a harmonic lower bound}
+After substitution the verifier checks $B\succ0$. Set $V=B^{-1}$, $\mu=-Vh$, $b=(k+h\tr\mu)/6$.
+For any column $w$, subtract $w\tr r/3$ from the energy at this anchor. Completing the square and then fixing $r_0=n$ gives the following lower bound summed over $n$ anchors,
+\[
+ A(n,w)=n\left(b-\frac{2w\tr\mu+w\tr Vw}{6}
+              +\frac{(n-\mu_0-(Vw)_0)^2}{6V_{00}}\right).
+\]
+Indeed the unconstrained minimizer moves to $\mu+Vw$. The squared distance to the affine constraint in the $B$ metric is the last squared discrepancy divided by $V_{00}$.
+
+To use $A(n,w)$ directly, take $w$ with zero appended coordinates whose Legendre polynomial is $\sum_{l\ge1}y_l G_l^7$ with $y_l\ge0$. The sum of the subtracted terms is nonnegative by harmonic positivity over all ordered pairs, including the diagonal. The $y_l$ are rational numbers in \co{seven.json}. We can also choose $w=0$, as in the low and high cases. No assumption of equal local angle distributions is made.
+
+\newpage
+\head{6 \quad Seven dimensions. Unspent pair terms and final cases}
+In the many-neighbor case use a second option for $i=0$ when $n=n_0\le N$, for $N=127$ or $128$. Write $\psi(u)$ for the fifteen features on page 5 and $q$ for Urban's \git{a45/d7/PAIRS.md}{first-shell pair price} supported on $[-1,.05]$. The remaining pair contribution dominates
+\[
+ R_N(u)=\frac{144-N}{142}q(u)+(144-N)M\gamma_0(u-\tfrac12)_+ .
+\]
+Indeed the available slack after all price payments dominates $\max(0,q)$. The nested test spends $(n-2)q/142$. For $q\ge0$ the difference is at least $(144-N)q/142$, and for $q<0$ it is nonnegative. Separately, the $I_0$ ramp is paid $142$ times and spent $n-2$ times. The additional ramps in the nested test use only $\gamma_1,\gamma_2$.
+
+For each cap $N$ we check on $[-1,.5025]$, including both formulas at every piece boundary,
+\[
+ \tfrac23 w\tr\psi(u)+R_N(u)\ \ge\ g_0+\sum_{l=1}^{26}g_l G_l^7(u),\qquad g_l\ge0\quad(l\ge1).
+\]
+The right endpoint exceeds $1-2/2.005^2$. The rational Bernstein tests in \co{seven.py} use the breakpoints of the localized features and price. Sum over unordered distinct pairs and restore the diagonal. The alternative lower bound is
+\[
+ A(n,w)+n\big(w\tr\psi(1)/3-\tfrac12\sum_{l=1}^{26}g_l\big)+\bin{n}{2}g_0 .
+\]
+Here $\psi(1)$ has eleven ones followed by four zeros. At a given count use the \emph{maximum} over applicable alternatives, including the harmonic bound. Denote the selected contributions by $E_i(n_i)$. For $n_0=0,1$ in the nested case omit the first signed correction and take $E_0=0$.
+
+\subh{Four exhaustive count ranges}
+Let $T(k,n)=.00133\bin{n}{3}-.00025\bin{k}{3}$. For the low case, with $E_i=A(n_i,0)$ from unmodified forms, use Urban's slope-$250$ intercept and floors $w_i^{\rm old}=(.116,.118,.014)_i$. Minimize
+\[
+ C_{250}-250n_2+T(n_0,n_2)+\sum_i(E_i(n_i)-w_i^{\rm old}n_i)
+\]
+over ordered counts. The high case keeps $T(n_0,n_2)+E_2(n_2)$ alone. In the two intermediate cases verify $M(c\tr\phi(d)-D_j(d))+\sum_{i\ge j}s_i\ge0$ on each radial segment $j$, using the empty sum on the last. With $C=M(\theta-(z-c)\tr A_0^{-1}(z-c)/2)$ the gain is at least
+$C+\sum_i\min_n [F_i(n)+E_i(n)-s_i n]$.
+Separate minima relax the count ordering and remain valid.
+\begin{center}\small
+\begin{tabular}{lllr}
+\toprule
+Case & $n_0$ & $n_2$ & Gain exceeds\\
+\midrule
+Low & any & $\le131$ &1401.634\\
+High & $\le70$ or $\ge71$ & $\ge186$ or $\ge191$, respectively &1436.930\\
+Nested & $\le70$ & $132$--$185$ &1540.474\\
+Localized & $\ge71$ & $132$--$190$ &\textbf{1400.314}\\
+\bottomrule
+\end{tabular}
+\end{center}
+The last case has separate minimizers $(128,135,135)$. In \hess{assembly}{Hesse's periodic assembly} add $1400.314/M$ to the linear coefficient, retaining the Fourier and omitted-triple terms. With the \ext{inputs.py} the right side is $1-925.5/M$. Evaluating the positive root by ball arithmetic gives $\Delta_7<\mathbf{0.316140880000797}$.
+
+\newpage
+\head{7 \quad Density calculation and reproducibility}
+For clarity, let $\rho$ be the number of centers per unit volume in the seven-dimensional periodic comparison, $V=16\pi^3/105$, $R^2=1.62$ and $g$ Hesse's Fourier test function. In the notation of \git{a45/d7/README.md}{the assembly calculation}, set
+\begin{align*}
+ L_{\rm tail}&=\tfrac12\bin{2000}{3}
+       \left(R^2-1-\frac{4}{12-2.355^2}\right)^5,\\
+ A&=VR^7-\theta-L_{\rm tail}-g(0)+1400.314/M,\\
+ B&=\widehat g(0)=(4\pi/7)^{7/2}\,\frac{16803837047543}{200000000000000}.
+\end{align*}
+With $e=1-925.5/M$, the inequality is $\rho A+\rho^2 B\le e$. Both coefficients are positive. Periodization and saturation give the unrestricted bound
+\[
+ \Delta_7\ \le\ \frac{2Ve}{A+\sqrt{A^2+4Be}} .
+\]
+Substituting $e=1$ gives the comparison without the exterior estimate. In dimension six the corresponding change is simply to omit the factor $1-81.35/M$. All endpoint inequalities are tested against the stated rational decimals at 256-bit ball precision.
+
+\subh{What the certificate checks}
+The companion \co{replay.py} reads exact Git revisions into a temporary directory. It runs the full refined D6 verifier, the localized D7 verifier, the two exterior checks, and both new comparisons. Search, sampling and floating-point optimization play no role in the acceptance tests. The rounded decimal diagnostics in the logs are never inputs to an inequality.
+
+The additional \co{check\_moments.py} evaluates the degree-zero forms directly from the source matrices. It fixes the count first, extracts the remaining quadratic by finite differences and solves its linear stationarity equations. In the main calculation the inverse of the full block is formed first. The two formulas for the sum over anchors are cubic polynomials in the count, including the pair terms. Four exact rational evaluations therefore suffice to compare each polynomial identically. The check covers 17 identities, including both caps on page 6.
+
+\subh{Scope and sources}
+The results rely on the cited geometric and analytic arguments. The calculations extend these proofs and test finite inequalities. They do not constitute a formal verification of the full background theory or independent confirmation of the resulting bounds.
+
+\begin{itemize}
+\setlength{\itemsep}{3pt}
+\item Six-dimensional inputs include
+\href{https://github.com/Felpix-Studios/sphere-packing/blob/7c17998e895690854512d486e44a824a00c4ee59/preprints/D5-D7/data/D6/D6_BONF_R8_5_2BLK.json}{Li's D6 data}, the \git{a44/d6/refined/proof.py}{refined D6 checks}, and K. Sch\"utte and B. L. van der Waerden, \emph{Math. Ann.} 123 (1951), 96--124.
+\item Seven-dimensional inputs include \href{https://github.com/janahesse580-star/sphere-packing-7d/tree/cdcbd96729f96af0f2a95ff294624ad380a4825d}{janahesse580, \emph{A computer-assisted upper bound for sphere packing in seven dimensions}, v2.0.0}. The unchanged coefficient data in the external repository are used under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. The pair signs, geometry, tail and Fourier inputs are retained from that proof.
+\item The local comparisons use \href{https://github.com/JUrban/sp2/tree/fcd7f658e7b1b15bf1811608e59fe8775300dc1a}{J. Urban's sp2, revision \co{fcd7f65}}. The exterior checks use \href{https://github.com/alexlegeartis/SpherePackings/tree/a02c3e5b5449c50e5ff5dd5c103c4a52074eea28}{A. Kravatskiy's SpherePackings, revision \co{a02c3e5}}.
+\end{itemize}
+The companion README lists the precise input paths, commands and logs. The reference table on page 1 is a dated comparison. No claim of global priority is made.
+\end{document}

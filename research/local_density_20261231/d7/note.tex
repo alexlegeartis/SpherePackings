@@ -1,0 +1,194 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=21mm,top=21mm,bottom=22mm,headheight=16pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,xcolor,fancyhdr}
+\definecolor{navy}{HTML}{15334E}
+\definecolor{sea}{HTML}{006858}
+\usepackage[colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={Three nested angular kernels in seven-dimensional sphere packing}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{navy}SPHERE PACKING \quad / \quad DIMENSION 7}
+\fancyhead[R]{\small\sffamily\color{sea}RESEARCH NOTE \quad 31 DEC 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{navy}Unrestricted density \quad / \quad Draft for independent review}
+\fancyfoot[R]{\small\sffamily\color{navy}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.13}
+\newcommand{\head}[1]{\par\medskip{\large\sffamily\bfseries\color{navy}#1}\par}
+\newcommand{\subh}[1]{\par\smallskip{\sffamily\bfseries\color{sea}#1}\par}
+\newcommand{\git}[2]{\href{https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/#1}{#2}}
+\newcommand{\ext}[1]{\href{https://github.com/alexlegeartis/SpherePackings/blob/a02c3e5b5449c50e5ff5dd5c103c4a52074eea28/research/natural_upper_20261230/#1}{exterior calculation}}
+\newcommand{\hess}[2]{\href{https://github.com/janahesse580-star/sphere-packing-7d/blob/cdcbd96729f96af0f2a95ff294624ad380a4825d/paper/#1.tex}{#2}}
+\newcommand{\tr}{^{\mathsf T}}
+\newcommand{\co}[1]{\texttt{#1}}
+\newcommand{\M}{10^6}
+\newcommand{\bin}[2]{\tbinom{#1}{#2}}
+\begin{document}
+{\fontsize{21}{24}\selectfont\sffamily\bfseries\color{navy}
+Three nested angular kernels for\\[2pt]sphere packing in seven dimensions\par}
+\smallskip
+Write $\Delta_7$ for the supremum of the densities of packings of congruent balls in $\mathbb R^7$. This includes nonperiodic packings. With the geometric, Fourier and numerical inputs specified below, the calculation gives
+\[
+  \boxed{\quad\Delta_7< \mathbf{0.316129774346961}\quad}.
+\]
+The two earlier comparison values are $0.316141764022889815$ in the
+\href{https://github.com/alexlegeartis/SpherePackings/blob/a02c3e5b5449c50e5ff5dd5c103c4a52074eea28/research/natural_upper_20261230/results.csv}{30 December snapshot}
+and $0.316140880000797$ in the 31 December note on dimensions six and seven.
+All three comparisons use the same exterior fraction.
+
+\head{Where the gain comes from}
+Use unit balls and let $M=10^6$. At each center split the neighbors into four half-open distance shells with endpoints
+\[
+ 2,\quad 2.005,\quad 2.14,\quad 2.355,\quad 2.546.
+\]
+Let $I_b$ be the union of shells $0$ through $b$ and set $n_b=|I_b|$ for $0\le b\le2$. Thus $n_0\le n_1\le n_2$ with respective upper bounds $N_b=144,220,414$ from the underlying proof. The counts can be close, but the three sets can differ. A pair in $I_b$ occurs in $n_b-2$ triples there.
+
+Urban's \git{a45/d7/NESTED.md}{nested construction} adds signed kernels on $I_0$ and $I_2$. Each nonuniform certificate here has a kernel on each of $I_0,I_1,I_2$. We distribute each available pair payment over the triples of its own set, and test the three changes together in each radial matrix. At an angular anchor we fix the count and match the three moments shared by the original and localized features. Finally we minimize over ordered integer counts. These steps allow a uniform local gain of $1926.382/M$ in the linear coefficient of the density inequality.
+
+\head{Inputs and conventions}
+We use the \href{https://github.com/janahesse580-star/sphere-packing-7d/tree/cdcbd96729f96af0f2a95ff294624ad380a4825d}{seven-dimensional proof by janahesse580, v2.0.0}, in particular its \hess{energies}{local energies}, cap geometry, pair and redistribution inequalities, count bounds, outer tail and Fourier test. The coefficient file is used unchanged under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. We follow \git{a45/d7/README.md}{Urban's expansion}, \git{a45/d7/ENVELOPE.md}{overlap bounds}, \git{a45/d7/PAIRS.md}{pair correction} and \git{a45/d7/LOCALIZED.md}{localized argument}. The \ext{inputs.py} supplies the exterior fraction. The companion verifier checks the new comparisons and replays the exterior calculation. The mathematical argument and its input assumptions remain subject to independent review.
+\newpage
+\head{1\quad From pairs to triples}
+Let $u_{ij}$ be the cosine between two neighbor directions. For a triple write $(x,y,z)=(u_{ij},u_{ik},u_{jk})$, and let $s$ be its largest shell index. In the notation of the \git{a45/d7/README.md}{local expansion}, the available gain in millionths contains
+\[
+ M\left(Q_2+Q_3-\sum_i D_{s_i}(d_i)\right)+
+ \sum_{\{i,j,k\}\subset I_2}\tau_s(x,y,z).
+\]
+Here $Q_2,Q_3$ are the radial and angular energies, $D$ includes the diagonal, single cap and Fourier potential, and $\tau_s$ is $M$ times the triple prices less the angular term and the triple overlap. The following additions retain unused parts of the pair inequality.
+
+Fix a box $L_b\le n_b\le H_b$ from a certificate, with $H_b>2$. Let $\gamma_b$ be the original coefficient of $(u-1/2)_+$ on $I_b$. The payment $(N_b-2)\gamma_b$ per pair leaves $(N_b-n_b)\gamma_b$ after the original triples. Use
+\[
+ \tau'_s=\tau_s+
+ M\sum_{b=s}^2\frac{N_b-H_b}{H_b-2}\gamma_b
+     \sum_{u=x,y,z}(u-1/2)_+
+ +\frac{[s=0]}{H_0-2}\sum_{u=x,y,z}q(u).
+\]
+Indeed, $(n_b-2)(N_b-H_b)/(H_b-2)\le N_b-n_b$ whenever the pair exists. The last term uses the separate residual $q$ from \git{a45/d7/PAIRS.md}{the first-shell pair comparison}. For $u\le0.05$, the squared separation is at least $8(1-0.05)>2.546^2$, making the transfer zero. The checked piecewise polynomial lower bound is taken after the full price payment. It is zero above $0.05$. If $q<0$ the allocated amount is nonpositive and is covered by the original pair inequality. Use a single choice of piece for a pair at a breakpoint.
+
+\subh{The new test}
+For each $b$ let $W_b$ be a symmetric three-variable kernel as on the next page, $\mu_b$ a scalar, and $a_b=\sum_{\ell=1}^{12}a_{b\ell}P_\ell^{(7)}$, where the Gegenbauer polynomials are normalized to one at one. We check
+\[
+ \sum_{b=s}^2\left(W_b(x,y,z)+\mu_b+\sum_{u=x,y,z}a_b(u)\right)
+       +[s=0]\,\mathcal L(x,y,z;n_0)\ \le\ \tau'_s .
+\]
+The term $\mathcal L$ is zero or the localization on page 4. Checking both endpoints of $1/(n_0-2)$ suffices when it is present. The verifier uses the degree-12 tensor test, including the Gram determinant restriction and the overlap majorants. Its dummy subtraction of $0.001$ cancels on the two sides. The rational coefficients already include every margin used in converting the numerical solutions.
+\newpage
+\head{2\quad Summation of a signed kernel}
+Suppress $b$ and write $n=n_b$. For a witness with $d$ blocks, put $Y_j=(T_0,\ldots,T_{d-j-1})\tr$, the first-kind Chebyshev column, and
+\[
+  w_j(x,y,z)=\big((1-x^2)(1-y^2)\big)^{j/2}
+      P_j^{(6)}\!\left(\frac{z-xy}{\sqrt{(1-x^2)(1-y^2)}}\right)
+\]
+by polynomial continuation. Take $W$ to be the cyclic average of
+$\sum_{j=0}^{d-1} w_j(x,y,z)\,Y_j(x)\tr C_j Y_j(y)$.
+The matrices are symmetric. Each axis has degree at most $d-1\le12$, while coincident indices can double the degree. Define
+\[
+ f(u)=W(1,u,u)=\sum_{\ell=0}^{2d-2}f_\ell P_\ell^{(7)}(u),
+ \qquad h_\ell(n)=(n-2)a_\ell-f_\ell\quad(\ell\ge1)
+\]
+with missing coefficients zero. Put
+\begin{align*}
+ Z_3&=\tfrac16\sum_{i,j,k\in I_b} W(u_{ij},u_{ik},u_{jk}),\\
+ Z_2&=\tfrac12\sum_{i,j\in I_b}\sum_{\ell\ge1}h_\ell(n)P_\ell^{(7)}(u_{ij}).
+\end{align*}
+Both sums include repetitions, with $u_{ii}=1$. In $Z_3$, there are six orders per distinct triple, six orders per unordered pair with either index repeated, and one all-equal term per index. Thus the sum of $W$ over distinct unordered triples is $Z_3-nf(1)/6-\sum_{i<j}f(u_{ij})$. The pair polynomial supplies $(n-2)a$ per pair. Combining and restoring the diagonal of $Z_2$ gives the contribution $Z_3+Z_2+G_b(n)$, where
+\[
+ G_b(n)=\bin{n}{3}\mu_b-\bin{n}{2}f_0
+       -n\left(\frac{f(1)}6+\frac12\sum_{\ell\ge1}h_\ell(n)\right).
+\]
+The identity includes $n=0,1,2$ since every empty sum vanishes.
+
+\subh{One matrix test for each radial degree}
+Let $v_b$ indicate the constant radial coordinates for shells $0,\ldots,b$, among positions $0,4,8$ in the zero-based radial basis. Then $v_b\tr\phi(d_i)=[i\in I_b]$. For $1\le\ell\le12$ check
+\[
+ MA_\ell+\sum_{b=0}^2\min\{h_{b\ell}(L_b),h_{b\ell}(H_b)\}\,v_bv_b\tr\succ0 .
+\]
+Affinity in the count suffices. For $\ell>12$ require $f_{b\ell}\le0$, so $h_{b\ell}\ge0$. Positivity of spherical harmonic sums now absorbs all three $Z_2$ terms into $M Q_2$ while leaving the radial degree-zero term available.
+\newpage
+\head{3\quad Angular energies at fixed count}
+For each $b$ express the new Chebyshev column in the Legendre basis. If the change of basis is $T$, add $T\tr C_{bj}T$ to $MB_{bj}$, extending either matrix by zeros as needed. For $j>0$ the sum is checked positive definite whenever a block was added. This absorbs $Z_3$ at positive transverse degrees by the projected spherical positivity argument. Use the full new degree-zero block below.
+
+\subh{Localized terms}
+In the cases marked local, take the four matrices $D_j^*$ of \git{a45/d7/localized.json}{Urban's localized certificate}, scaled by $10^{-12}$. Write $V_*$ for Hesse's seven features. For $A_*(x,y,z)=\sum_{j=0}^3w_j(x,y,z)V_*(x)\tr D_j^* V_*(y)$ let $L_*$ be its cyclic average. Set
+\[
+ P_*(u)=\tfrac13\sum_{j=0}^3(1-u^2)^jV_*(u)\tr D_j^* V_*(u),
+ \qquad
+ \mathcal L=L_*+\frac{\sum_{u=x,y,z}P_*(u)}{n_0-2}.
+\]
+The sum over distinct triples is exactly the additional localized form divided by six and summed over anchors. The anchor is excluded from the two projected indices. Repetition of those indices gives two choices of anchor per pair, yielding $P_*$ after division by six. The verifier checks $D_0^*\succ0$ and $MM_j+D_j^*\succ0$ for $j=1,2,3$ with the original localized matrices $M_j$. In other cases take the added matrices and $\mathcal L$ to be zero.
+
+\subh{Elimination at one anchor}
+Let $r$ be the Legendre sums on $I_b$, including the anchor and extended through the largest required degree. Its first entry equals $n_b$. Use the original degree-zero quadratic on $(r,1)$, multiplied by $M$, with its original linear and constant terms. Add the transformed degree-zero correction on $r$. At $b=0$ add the localized quadratic on
+\[
+  (r_0-1,\ r_1-1,\ r_2-1,\ t_1,t_2,t_3,t_4,\ 1),
+\]
+where $t_i$ are the remaining localized feature sums. The three subtractions use $P_j^{(3)}(1)=1$. This form includes $D_0^*$ on the first seven coordinates.
+
+Keep the count and the final constant fixed. The matrix of the remaining variables is positive definite. Taking its Schur complement leaves a $2\times2$ matrix $S_b$ and yields the bound
+\[
+ E_b(n)=\tfrac n6(n,1)S_b(n,1)\tr,\qquad
+ F_b(n)=E_b(n)+G_b(n)
+\]
+after summing over the $n$ anchors. No assumption on which moment vectors are geometrically realizable is required.
+\newpage
+\head{4\quad Radial comparison and count partition}
+For a rational 14-vector $c$ and three slopes $s_b$, complete the square in the radial degree-zero term. Write
+\[
+  C=M\left(\theta-\tfrac12(z-c)\tr A_0^{-1}(z-c)\right).
+\]
+On each distance shell $j=0,1,2,3$ the verifier checks
+$M(c\tr\phi(d)-D_j(d))+\sum_{b\ge j}s_b\ge0$
+with an empty sum for $j=3$. The single-cap and exponential bounds are those in \git{a45/d7/radial.py}{the radial verifier}. The total local gain in millionths is at least
+\[
+ C+\min_{\text{case},\ n_0\le n_1\le n_2}
+          \sum_{b=0}^2\big(F_b(n_b)-s_bn_b\big).
+\]
+In A--C use the \git{a45/d7/LOCALIZED.md}{uniform triple test} with lower bounds $(108,133,133)/10^5$ by largest shell. Take $E_b$ from the unmodified forms and
+$G_b(n)=k_b\bin{n}{3}/10^5$ with $k=(-25,0,133)$ by telescoping.
+
+\subh{All count ranges are inclusive}
+A dash permits the full range subject to ordering and the global bounds. The table gives lower bounds rounded down. The listed triples minimize the comparison and need not be realized by a packing.
+
+\begin{center}\small
+\begin{tabular}{@{}clllrr@{}}
+\toprule
+Case & $n_0$ & $n_1$ & $n_2$ & Minimizing triple & Gain $\ge$\\
+\midrule
+A & --- & --- & $0$--$131$ & $(131,131,131)$ & 2840.490964\\
+B & --- & --- & $211$--$414$ & $(144,144,211)$ & 2152.604070\\
+C & --- & $153$--$220$ & $132$--$210$ & $(0,153,153)$ & 2659.145121\\
+D & --- & $0$--$152$ & $152$--$210$ & $(133,133,152)$ & 1956.506743\\
+E & $0$--$97$ & --- & $132$--$151$ & $(97,139,139)$ & \textbf{1926.382823}\\
+F & $98$--$144$ & --- & $143$--$151$ & $(98,98,143)$ & 1929.086911\\
+G & $98$--$124$ & --- & $132$--$142$ & $(124,132,138)$ & 1950.894647\\
+H & $125$--$132$ & --- & $132$--$142$ & $(132,135,135)$ & 1953.819831\\
+I & $133$--$136$ & --- & $133$--$142$ & $(133,135,135)$ & 1958.269882\\
+J & $137$--$142$ & --- & $137$--$142$ & $(137,137,137)$ & 2637.217873\\
+\bottomrule
+\end{tabular}
+\end{center}
+For D and E use $d=7$ without localization. Use $d=9$ in F and $d=13$ in G--J, all five with localization. Each file specifies its own angular validity box. The verifier checks the containment of the smaller count box on which the tangent is used. It checks every matrix at the appropriate angular limits.
+\newpage
+\head{5\quad The density bound}
+The minimum exceeds $1926.382$ millionths. The previous comparison used $1400.314$ millionths. We retain the external tail and exterior estimates. Write $\rho$ for the number of centers per unit volume in the periodic comparison, $V=16\pi^3/105$, $R^2=1.62$ and $g$ for Hesse's Fourier test function. In the notation of \git{a45/d7/README.md}{the assembly argument}, set
+\begin{align*}
+ L_{\rm tail}&=\tfrac12\bin{2000}{3}
+       \left(R^2-1-\frac{4}{12-2.355^2}\right)^5,\\
+ A&=VR^7-\theta-L_{\rm tail}-g(0)+1926.382/M,\\
+ B&=\widehat g(0)=(4\pi/7)^{7/2}\,\frac{16803837047543}{200000000000000}.
+\end{align*}
+With $e=1-925.5/M$, the inequality is $\rho A+\rho^2 B\le e$. Both coefficients are positive. Periodization and saturation give the unrestricted comparison
+\[
+ \Delta_7\ \le\ \frac{2Ve}{A+\sqrt{A^2+4Be}} < \mathbf{0.316129774346961}.
+\]
+Taking $e=1$ gives $\Delta_7<0.316421770541384$ without the exterior estimate. Both strict upper comparisons use rational decimals and 256-bit ball arithmetic.
+
+\head{6\quad Verification record}
+The package contains seven signed witnesses, three further radial tangents for the uniform cases, the checker, the replay script and the logs. Each signed file stores three lists of symmetric matrices in Chebyshev coordinates, three polynomial coefficient vectors and three constants. Divide all entries of \co{C}, \co{a} and \co{mu} by $10^{12}$. The tangent columns and slopes are rational numbers. The search solver is unnecessary for verification.
+
+\subh{Two checks of the count minimum}
+The exact calculation retains, for every possible current count, the least cost through the preceding layer at a count no larger than the current one. A second calculation enumerates all $5\,938\,765$ ordered triples. It rounds the intercept and the three costs down separately at scale $10^6$ and checks the lower bound again. At each fixed $(n_0,n_1)$ the verifier checks that the intervals for $n_2$ partition $[n_1,414]$ without gaps or overlaps.
+
+\subh{Scope}
+See \co{README.md} for the dependency revisions, the commands and the file map. The exterior log evaluates the older density expression. The new comparison uses only its exterior fraction. The old and new numbers refer to the dated calculations specified on page 1. No claim of priority is made.
+\end{document}

@@ -1,0 +1,4 @@
+lower mean 0.8327373856105447 regular factor 2.4236398505174415
+COVERED two 244410 floor 6790 unrounded 6792.775021929225 time 33.83
+COVERED three 374630 floor 7740 unrounded 7762.612767674025 time 48.8
+PASS two wedge tests
