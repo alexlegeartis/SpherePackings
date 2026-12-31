@@ -9,9 +9,9 @@ authors:
       MIRIAI (Moscow Independent Research Institute of Artificial
       Intelligence), Moscow, Russia
 repository-code: "https://github.com/alexlegeartis/SpherePackings"
-url: "https://github.com/alexlegeartis/SpherePackings/tree/9171f5e2d845f57d02ffa37f2d452552e9e8a926"
-version: "2026.12.31"
-commit: "9171f5e2d845f57d02ffa37f2d452552e9e8a926"
+url: "https://github.com/alexlegeartis/SpherePackings/tree/d0dfb395a2f56ac5c989c1ee12abd8c195008850"
+version: "2026.12.31.2"
+commit: "d0dfb395a2f56ac5c989c1ee12abd8c195008850"
 date-released: "2026-12-31"
 preferred-citation:
   type: generic
@@ -20,9 +20,9 @@ preferred-citation:
     - family-names: Kravatskiy
       given-names: Alexey
   year: 2026
-  version: "2026.12.31"
-  commit: "9171f5e2d845f57d02ffa37f2d452552e9e8a926"
-  url: "https://github.com/alexlegeartis/SpherePackings/tree/9171f5e2d845f57d02ffa37f2d452552e9e8a926"
+  version: "2026.12.31.2"
+  commit: "d0dfb395a2f56ac5c989c1ee12abd8c195008850"
+  url: "https://github.com/alexlegeartis/SpherePackings/tree/d0dfb395a2f56ac5c989c1ee12abd8c195008850"
 keywords:
   - sphere packing
   - packing density

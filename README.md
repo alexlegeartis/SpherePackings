@@ -832,7 +832,7 @@ The [lattice replay](verifications/lattice/replay.py), individual packing constr
 
 ## Citation
 
-> A. Kravatskiy. *Low-Hanging Spheres II: New Lower and Upper Bounds on Sphere Packing Density Obtained by Frontier AI Models*. Version 2026.12.31, 31 December 2026. [GitHub, commit `9171f5e`](https://github.com/alexlegeartis/SpherePackings/tree/9171f5e2d845f57d02ffa37f2d452552e9e8a926).
+> A. Kravatskiy. *Low-Hanging Spheres II: New Lower and Upper Bounds on Sphere Packing Density Obtained by Frontier AI Models*. Version 2026.12.31.2, 31 December 2026. [GitHub, commit `d0dfb39`](https://github.com/alexlegeartis/SpherePackings/tree/d0dfb395a2f56ac5c989c1ee12abd8c195008850).
 
 [CITATION.cff](CITATION.cff) &emsp; [BibTeX](CITATION.bib). Include the commit for the result you use.
 
