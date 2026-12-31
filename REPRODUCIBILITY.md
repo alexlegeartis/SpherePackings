@@ -4,11 +4,12 @@
 
 1. Select the dimension and class in the bounds table. Follow a value to the history and its evidence. Density means occupied fraction. A general upper bound also applies to lattices.
 2. Check the [counting rules](records/METHODS.md) and the date of the comparison. The four studies of 30 December use distinct checkpoints.
-3. Follow the source to its verifier. The [proof instructions](README.md#reproduce) list the dependencies for each series. The [December 30 replay](README.md#certificates-of-30-december) separates the first study’s external inputs from the three local replays.
+3. Follow the source to its verifier. The [proof instructions](README.md#reproduce) list the dependencies for each series. The [December 31 replay](research/local_density_20261231/README.md#verification) covers the latest unrestricted 5–7D endpoints. The [December 30 replay](README.md#certificates-of-30-december) separates the first study’s external inputs from the three local replays.
 
 ## Check the records offline
 
 ```sh
+python -B research/local_density_20261231/verify.py
 python -B records/build.py
 python -B -m unittest discover -s records
 python -B comparison.py

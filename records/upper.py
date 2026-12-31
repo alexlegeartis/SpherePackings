@@ -100,7 +100,11 @@ def reports():
 
 def chronological(e):
     # The 26 December comparison already uses the 00:07 weighted-stars release.
-    return e.when + ("Z" if e.when == "2026-12-26" else "")
+    # Nowicki's manuscript explicitly compares with the December 30 exterior bound.
+    after_release = e.when == "2026-12-26" or (
+        e.when == "2026-12-30" and e.source == "https://zenodo.org/records/25804237"
+    )
+    return e.when + ("Z" if after_release else "")
 
 
 def replay():
@@ -142,7 +146,7 @@ def verify_december_tables(general, restricted):
                     selected.append((scope, q, name))
                     displayed = q
             actual = [(e.scope, e.q, december_study(e)) for e in steps
-                      if e.when.startswith("2026-12-30")]
+                      if e.when.startswith("2026-12-30") and e.kind == "project"]
             assert actual == selected, (scope, d, actual, selected)
     for r in data("deep_poles_20261229/results.json"):
         assert Q(base[r["n"]-1]["general_exact_upper"]) == Q(r["upper"]), r["n"]

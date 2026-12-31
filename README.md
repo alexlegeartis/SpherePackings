@@ -14,9 +14,17 @@ Density Δ measures the fraction of space occupied by congruent balls. **Higher*
 
 [How to read the tables](#reading-the-tables) &emsp; [Dated comparisons](HISTORICAL_COMPARISONS.md) &emsp; [History](HISTORY.md) &emsp; [Research](research/README.md) &emsp; [Reproduce](#reproduce) &emsp; [Citation](#citation)
 
-**30 December 2026.** The [four studies](HISTORY.md#december-2026) lowered **54 general** and **82 lattice** upper bounds. The tables and histories below include all four studies. Among the sources reviewed, the project holds the lowest upper bounds in all 90 open general dimensions and all 82 open lattice dimensions through 96D. The lower bounds are unchanged.
+**31 December 2026.** The new [unrestricted density bounds](research/local_density_20261231/) are strict upper bounds for arbitrary packings. The three calculations retain the exterior estimates of 30 December.
 
-[1–96D appendix](research/common_neighbors_20261230/appendix.pdf) &emsp; [Bounds and witnesses (CSV)](research/common_neighbors_20261230/bounds-1-96.csv) &emsp; [Common-neighbor proof](research/common_neighbors_20261230/note.pdf) &emsp; [Verification](#reproduce)
+| Dimension | Upper bound | Main change | Verification |
+|---:|---:|---|---|
+| 5 | **0.504048841974098** | [Triples with two edges](research/local_density_20261231/d5/note.pdf) | [1,155 cases](research/local_density_20261231/d5/coverage.csv) |
+| 6 | **0.400126728373247** | [Common neighbors and marked radial tests](research/local_density_20261231/d6/note.pdf) | [Log](research/local_density_20261231/d6/record/six.log) |
+| 7 | **0.316129774346961** | [Three nested angular kernels](research/local_density_20261231/d7/note.pdf) | [5,938,765 count triples](research/local_density_20261231/d7/record/seven.log) |
+
+The [5D history](records/UPPER.md#5d) includes [Maciej Nowicki’s intervening result](https://zenodo.org/records/25804237). The lower bounds and lattice optima are unchanged. Independent review of the new arguments remains open.
+
+[Reproduce the three results](#certificates-of-31-december) &emsp; [Current bounds in 1–96D](BOUNDS.md) &emsp; [30 December appendix](research/common_neighbors_20261230/appendix.pdf)
 
 <!-- density-overview:start -->
 
@@ -111,7 +119,7 @@ These dimensions have at least two contributors. Shares count strict changes fro
 
 ## General upper bounds
 
-**650 project improvements in 91 dimensions** (90 still leading)
+**653 project improvements in 91 dimensions** (90 still leading)
 
 [Contributors](records/UPPER.md#contributors) &emsp; [Full history](records/UPPER.md#by-dimension) &emsp; [CSV](records/upper.csv) &emsp; [Shares by dimension](#general-upper-shares) &emsp; [Shares CSV](records/general-upper-shares.csv)
 
@@ -122,9 +130,9 @@ These dimensions have at least two contributors. Shares count strict changes fro
 | n / lower | Starting record | This project | Best external | Gain | Project share | Gap closed |
 |--:|:--|:--|:--|--:|--:|--:|
 | [4](records/UPPER.md#4d)<br>[0.61685](records/1-24.md#4d) | 0.63610277<br>[Tutunov et al. v2](https://arxiv.org/abs/2512.04829v2)<br>8 Dec 2025 | 0.627821923471<br>[Coupled flags](https://github.com/alexlegeartis/SpherePackings/blob/115f8226d432f3e69a2060631d74b771a08309f0/research/d4-d5-coupled-flag-exterior-20261214/README.md)<br>14 Dec 2026 | **0.616850275069**<br>[Kevin Li / M. Jaswal](records/METHODS.md#exact-values)<br>25 Dec 2026 | 1.30181% | 14.129638% | 43.01181% |
-| [5](records/UPPER.md#5d)<br>[0.46525](records/1-24.md#5d) | 0.5122645<br>[Tutunov et al. v2](https://arxiv.org/abs/2512.04829v2)<br>8 Dec 2025 | **0.504159345943**<br>[Exterior volume](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv)<br>30 Dec 2026 | 0.504159633316<br>[Josef Urban](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv)<br>26 Dec 2026 | 1.582221% | 28.516292% | 17.242482% |
-| [6](records/UPPER.md#6d)<br>[0.37294](records/1-24.md#6d) | 0.4102905<br>[Tutunov et al. v2](https://arxiv.org/abs/2512.04829v2)<br>8 Dec 2025 | **0.400172802309**<br>[Exterior volume](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv)<br>30 Dec 2026 | 0.400173342586<br>[Josef Urban](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv)<br>26 Dec 2026 | 2.465984% | 11.492034% | 27.093994% |
-| [7](records/UPPER.md#7d)<br>[0.29529](records/1-24.md#7d) | 0.32111475<br>[Tutunov et al. v2](https://arxiv.org/abs/2512.04829v2)<br>8 Dec 2025 | **0.316141764023**<br>[Exterior volume](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv)<br>30 Dec 2026 | 0.316145076918<br>[Josef Urban](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv)<br>26 Dec 2026 | 1.548663% | 13.0798% | 19.262539% |
+| [5](records/UPPER.md#5d)<br>[0.46525](records/1-24.md#5d) | 0.5122645<br>[Tutunov et al. v2](https://arxiv.org/abs/2512.04829v2)<br>8 Dec 2025 | **0.504048841975**<br>[Two-edge triples](https://github.com/alexlegeartis/SpherePackings/blob/45fdf678bd55214c44ca093100475ad21f128747/research/local_density_20261231/results.csv)<br>31 Dec 2026 | 0.504110370576<br>[Maciej Nowicki](https://zenodo.org/records/25804237)<br>30 Dec 2026 | 1.603792% | 28.881655% | 17.477563% |
+| [6](records/UPPER.md#6d)<br>[0.37294](records/1-24.md#6d) | 0.4102905<br>[Tutunov et al. v2](https://arxiv.org/abs/2512.04829v2)<br>8 Dec 2025 | **0.400126728374**<br>[Marked neighbors](https://github.com/alexlegeartis/SpherePackings/blob/45fdf678bd55214c44ca093100475ad21f128747/research/local_density_20261231/results.csv)<br>31 Dec 2026 | 0.400173342586<br>[Josef Urban](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv)<br>26 Dec 2026 | 2.477213% | 11.893254% | 27.217374% |
+| [7](records/UPPER.md#7d)<br>[0.29529](records/1-24.md#7d) | 0.32111475<br>[Tutunov et al. v2](https://arxiv.org/abs/2512.04829v2)<br>8 Dec 2025 | **0.316129774347**<br>[Three nested kernels](https://github.com/alexlegeartis/SpherePackings/blob/45fdf678bd55214c44ca093100475ad21f128747/research/local_density_20261231/results.csv)<br>31 Dec 2026 | 0.316145076918<br>[Josef Urban](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv)<br>26 Dec 2026 | 1.552397% | 13.288857% | 19.30898% |
 | [9](records/UPPER.md#9d)<br>[0.14577](records/1-24.md#9d) | 0.19099063<br>[Tutunov et al. v2](https://arxiv.org/abs/2512.04829v2)<br>8 Dec 2025 | **0.187448375611**<br>[Deep poles](https://github.com/alexlegeartis/SpherePackings/blob/556d89dffee2a1f686795932f75504204311aa33/research/deep_poles_20261229/results.json)<br>29 Dec 2026 | 0.187619748987<br>[Josef Urban](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv)<br>26 Dec 2026 | 1.854674% | 7.218908% | 7.834115% |
 | [10](records/UPPER.md#10d)<br>[0.099615](records/1-24.md#10d) | 0.14340271<br>[Tutunov et al. v2](https://arxiv.org/abs/2512.04829v2)<br>8 Dec 2025 | **0.138707997825**<br>[Deep poles](https://github.com/alexlegeartis/SpherePackings/blob/556d89dffee2a1f686795932f75504204311aa33/research/deep_poles_20261229/results.json)<br>29 Dec 2026 | 0.138708885532<br>[Josef Urban](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv)<br>26 Dec 2026 | 3.273796% | 6.51432% | 10.721721% |
 | [11](records/UPPER.md#11d)<br>[0.066353](records/1-24.md#11d) | 0.10672201<br>[Tutunov et al. v2](https://arxiv.org/abs/2512.04829v2)<br>8 Dec 2025 | **0.103502346165**<br>[Deep poles](https://github.com/alexlegeartis/SpherePackings/blob/556d89dffee2a1f686795932f75504204311aa33/research/deep_poles_20261229/results.json)<br>29 Dec 2026 | 0.103552719981<br>[Josef Urban](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv)<br>26 Dec 2026 | 3.01687% | 33.825697% | 7.975588% |
@@ -226,19 +234,20 @@ These dimensions have at least two contributors. Shares count strict changes fro
 |  | Kevin Li | 0.005557907 | 28.868505% |
 |  | This project | 0.002720308 | 14.129638% |
 |  | K. Hashimoto | 0.000002631334 | 0.013667% |
-| **[5D](records/UPPER.md#5d)** | Kevin Li | 0.005516199 | 68.057916% |
-|  | This project | 0.002311289 | 28.516292% |
-|  | Josef Urban | 0.0002776655 | 3.425789% |
-|  | K. Hashimoto | 1.638406e-10 | 2.0214e-6% |
-| **[6D](records/UPPER.md#6d)** | Kevin Li | 0.008787983 | 86.857534% |
-|  | This project | 0.001162729 | 11.492034% |
-|  | Josef Urban | 0.0001666192 | 1.646809% |
-|  | K. Hashimoto | 3.665012e-7 | 0.003622% |
-| **[7D](records/UPPER.md#7d)** | janahesse580 | 0.002227827 | 44.798577% |
-|  | Kevin Li | 0.001843380 | 37.067871% |
-|  | This project | 0.0006504566 | 13.0798% |
-|  | Josef Urban | 0.0002288385 | 4.601632% |
-|  | K. Hashimoto | 0.00002248380 | 0.452119% |
+| **[5D](records/UPPER.md#5d)** | Kevin Li | 0.005516199 | 67.14251% |
+|  | This project | 0.002372818 | 28.881655% |
+|  | Josef Urban | 0.0002776655 | 3.379711% |
+|  | Maciej Nowicki | 0.00004897537 | 0.596122% |
+|  | K. Hashimoto | 1.638406e-10 | 1.9942e-6% |
+| **[6D](records/UPPER.md#6d)** | Kevin Li | 0.008787983 | 86.463796% |
+|  | This project | 0.001208803 | 11.893254% |
+|  | Josef Urban | 0.0001666192 | 1.639344% |
+|  | K. Hashimoto | 3.665012e-7 | 0.003606% |
+| **[7D](records/UPPER.md#7d)** | janahesse580 | 0.002227827 | 44.690829% |
+|  | Kevin Li | 0.001843380 | 36.978717% |
+|  | This project | 0.0006624463 | 13.288857% |
+|  | Josef Urban | 0.0002288385 | 4.590565% |
+|  | K. Hashimoto | 0.00002248380 | 0.451031% |
 | **[9D](records/UPPER.md#9d)** | Josef Urban | 0.003248954 | 91.719954% |
 |  | This project | 0.0002557121 | 7.218908% |
 |  | K. Hashimoto | 0.00003758821 | 1.061138% |
@@ -756,6 +765,10 @@ python research/lower_bounds_1_96_20261122/verify_table.py
 python research/lattice_lower_bounds_1_48_20261122/verify_table.py
 python research/lattice_lower_49_96_20261122/verify_catalog.py
 ```
+
+### Certificates of 31 December
+
+Run `python -B research/local_density_20261231/verify.py` to check all three sets of hashes and the six decimal endpoints against the saved arithmetic intervals. The [full replay instructions](research/local_density_20261231/README.md#verification) list the external inputs and the commands for the separate proofs. The note covering 6D and 7D contains an earlier 7D estimate. Use the [three-kernel proof](research/local_density_20261231/d7/) for the current 7D bound.
 
 ### Certificates of 30 December
 

@@ -2,7 +2,7 @@
 
 [General lower](README.md) &emsp; [Lattice lower](LATTICE-LOWER.md) &emsp; [Lattice upper](LATTICE-UPPER.md) &emsp; [General upper](UPPER.md) &emsp; [Methods](METHODS.md)
 
-From 10 November 2026 through 30 December 2026, the archive records **149 strict increases in 49 dimensions**. Each step must beat the best earlier lattice. Periodic packings with several translates require separate evidence that the full set of centers is a lattice.
+From 10 November 2026 through 31 December 2026, the archive records **149 strict increases in 49 dimensions**. Each step must beat the best earlier lattice. Periodic packings with several translates require separate evidence that the full set of centers is a lattice.
 
 [By dimension](#by-dimension) &emsp; [Full history (CSV)](lattice-lower.csv) &emsp; [Historical inputs](REFERENCES.md) &emsp; [Race evidence](lattice-reports.csv)
 

@@ -2,7 +2,7 @@
 
 [General lower](README.md) &emsp; [Lattice lower](LATTICE-LOWER.md) &emsp; [Lattice upper](LATTICE-UPPER.md) &emsp; [General upper](UPPER.md) &emsp; [Methods](METHODS.md)
 
-From 10 November 2026 through 30 December 2026, **395 direct decreases in 86 dimensions**. The comparison uses the previous occupied fraction in the same dimension and class. External dates can be dates of observation. Recent proposals await independent review.
+From 10 November 2026 through 31 December 2026, **395 direct decreases in 86 dimensions**. The comparison uses the previous occupied fraction in the same dimension and class. External dates can be dates of observation. Recent proposals await independent review.
 
 **184 additional decreases** follow from unrestricted bounds. **1** follows from Mordell’s inequality. Neither adds to the contributor totals.
 

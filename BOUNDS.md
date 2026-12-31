@@ -2,7 +2,7 @@
 
 [Project comparisons](README.md) &emsp; [Evidence and dates](records/METHODS.md)
 
-Latest archived values through 30 December 2026. Select any value for its history. **Bold pairs** show an optimum as a truncated decimal. Elsewhere lower bounds round down and upper bounds round up.
+Latest archived values through 31 December 2026. Select any value for its history. **Bold pairs** show an optimum as a truncated decimal. Elsewhere lower bounds round down and upper bounds round up.
 
 | n | General lower | General upper | Lattice lower | Lattice upper |
 |--:|--:|--:|--:|--:|
@@ -10,9 +10,9 @@ Latest archived values through 30 December 2026. Select any value for its histor
 | 2 | [**0.906899682**](records/1-24.md#2d) | [**0.906899682**](records/UPPER.md#2d) | [**0.906899682**](records/LATTICE-LOWER.md#2d) | [**0.906899682**](records/LATTICE-UPPER.md#2d) |
 | 3 | [**0.740480489**](records/1-24.md#3d) | [**0.740480489**](records/UPPER.md#3d) | [**0.740480489**](records/LATTICE-LOWER.md#3d) | [**0.740480489**](records/LATTICE-UPPER.md#3d) |
 | 4 | [**0.616850275**](records/1-24.md#4d) | [**0.616850275**](records/UPPER.md#4d) | [**0.616850275**](records/LATTICE-LOWER.md#4d) | [**0.616850275**](records/LATTICE-UPPER.md#4d) |
-| 5 | [0.465257613](records/1-24.md#5d) | [0.504159346](records/UPPER.md#5d) | [**0.465257613**](records/LATTICE-LOWER.md#5d) | [**0.465257613**](records/LATTICE-UPPER.md#5d) |
-| 6 | [0.372947545](records/1-24.md#6d) | [0.400172803](records/UPPER.md#6d) | [**0.372947545**](records/LATTICE-LOWER.md#6d) | [**0.372947545**](records/LATTICE-UPPER.md#6d) |
-| 7 | [0.295297873](records/1-24.md#7d) | [0.316141765](records/UPPER.md#7d) | [**0.295297873**](records/LATTICE-LOWER.md#7d) | [**0.295297873**](records/LATTICE-UPPER.md#7d) |
+| 5 | [0.465257613](records/1-24.md#5d) | [0.504048842](records/UPPER.md#5d) | [**0.465257613**](records/LATTICE-LOWER.md#5d) | [**0.465257613**](records/LATTICE-UPPER.md#5d) |
+| 6 | [0.372947545](records/1-24.md#6d) | [0.400126729](records/UPPER.md#6d) | [**0.372947545**](records/LATTICE-LOWER.md#6d) | [**0.372947545**](records/LATTICE-UPPER.md#6d) |
+| 7 | [0.295297873](records/1-24.md#7d) | [0.316129775](records/UPPER.md#7d) | [**0.295297873**](records/LATTICE-LOWER.md#7d) | [**0.295297873**](records/LATTICE-UPPER.md#7d) |
 | 8 | [**0.253669507**](records/1-24.md#8d) | [**0.253669507**](records/UPPER.md#8d) | [**0.253669507**](records/LATTICE-LOWER.md#8d) | [**0.253669507**](records/LATTICE-UPPER.md#8d) |
 | 9 | [0.145774875](records/1-24.md#9d) | [0.187448376](records/UPPER.md#9d) | [**0.145774875**](records/LATTICE-LOWER.md#9d) | [**0.145774875**](records/LATTICE-UPPER.md#9d) |
 | 10 | [0.0996157828](records/1-24.md#10d) | [0.138707998](records/UPPER.md#10d) | [**0.0920211184**](records/LATTICE-LOWER.md#10d) | [**0.0920211184**](records/LATTICE-UPPER.md#10d) |

@@ -2,7 +2,7 @@
 
 [General lower](README.md) &emsp; [Lattice lower](LATTICE-LOWER.md) &emsp; [Lattice upper](LATTICE-UPPER.md) &emsp; [General upper](UPPER.md) &emsp; [Methods](METHODS.md)
 
-From 10 November 2026 through 30 December 2026, **876 direct decreases in 91 dimensions**. The comparison uses the previous occupied fraction in the same dimension and class. External dates can be dates of observation. Recent proposals await independent review.
+From 10 November 2026 through 31 December 2026, **880 direct decreases in 91 dimensions**. The comparison uses the previous occupied fraction in the same dimension and class. External dates can be dates of observation. Recent proposals await independent review.
 
 The [four studies of 30 December](../HISTORY.md#december-2026) are numbered in comparison order. Each study contributes at most one decrease per dimension here.
 
@@ -14,12 +14,13 @@ The [four studies of 30 December](../HISTORY.md#december-2026) are numbered in c
 
 | Contributor | Direct decreases | Dimensions | Still leading directly |
 |:--|--:|--:|--:|
-| This project | 650 | 91 | 90 |
+| This project | 653 | 91 | 90 |
 | Josef Urban | 136 | 79 | 0 |
 | K. Hashimoto | 45 | 43 | 0 |
 | C. Kremer | 37 | 37 | 0 |
 | Kevin Li | 6 | 4 | 0 |
 | Kevin Li / M. Jaswal | 1 | 1 | 1 |
+| Maciej Nowicki | 1 | 1 | 0 |
 | janahesse580 | 1 | 1 | 0 |
 
 ## Largest reductions by dimension
@@ -49,9 +50,9 @@ Select a dimension for the full chain and its sources.
 | [2D](#2d) | 0.906899682117108926 | 1910 | Axel Thue | 1 |
 | [3D](#3d) | 0.740480489693061042 | 1998 | Hales & Ferguson | 8 |
 | [4D](#4d) | 0.616850275068084914 | 2026-12-25 | Kevin Li / M. Jaswal | 22 |
-| [5D](#5d) | 0.504159345942135974 | 2026-12-30 | This project | 24 |
-| [6D](#6d) | 0.400172802308226001 | 2026-12-30 | This project | 22 |
-| [7D](#7d) | 0.316141764022889815 | 2026-12-30 | This project | 19 |
+| [5D](#5d) | 0.504048841974098 | 2026-12-31 | This project | 26 |
+| [6D](#6d) | 0.400126728373247 | 2026-12-31 | This project | 23 |
+| [7D](#7d) | 0.316129774346961 | 2026-12-31 | This project | 20 |
 | [8D](#8d) | 0.253669507901048014 | 2016 | Maryna Viazovska | 4 |
 | [9D](#9d) | 0.18744837561093391 | 2026-12-29 | This project | 16 |
 | [10D](#10d) | 0.13870799782499693 | 2026-12-29 | This project | 15 |
@@ -236,6 +237,8 @@ Select a dimension for the full chain and its sources.
 | Documented 2026-12-26 | 0.504159633315426 | 0.0550444% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | 2026-12-28 | 0.5041593560254094 | 0.0000550004% | Alexey Kravatskiy | [Variable poles](https://github.com/alexlegeartis/SpherePackings/blob/b76d4054ba2272d660c0a43422dbd170b28962b5/research/variable_poles_20261228/results.json) |
 | 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.504159345942135974 | 0.00000200002% | Alexey Kravatskiy | [Exterior volume](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| Documented 2026-12-30 | 0.504110370575186 | 0.00971426% | Maciej Nowicki | [Coupled triangle counts](https://zenodo.org/records/25804237) |
+| 2026-12-31 | 0.504048841974098 | 0.0122054% | Alexey Kravatskiy | [Two-edge triples](https://github.com/alexlegeartis/SpherePackings/blob/45fdf678bd55214c44ca093100475ad21f128747/research/local_density_20261231/results.csv) |
 
 ## 6D
 
@@ -266,6 +269,7 @@ Select a dimension for the full chain and its sources.
 | Documented 2026-12-26 | 0.400173342585461 | 0.0415714% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | 2026-12-28 | 0.400172822318494 | 0.000130010% | Alexey Kravatskiy | [Variable poles](https://github.com/alexlegeartis/SpherePackings/blob/b76d4054ba2272d660c0a43422dbd170b28962b5/research/variable_poles_20261228/results.json) |
 | 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.400172802308226001 | 0.00000500041% | Alexey Kravatskiy | [Exterior volume](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-31 | 0.400126728373247 | 0.0115135% | Alexey Kravatskiy | [Marked neighbors](https://github.com/alexlegeartis/SpherePackings/blob/45fdf678bd55214c44ca093100475ad21f128747/research/local_density_20261231/results.csv) |
 
 ## 7D
 
@@ -293,6 +297,7 @@ Select a dimension for the full chain and its sources.
 | Documented 2026-12-26 | 0.316145076917318 | 0.0691333% | Josef Urban | [Second sprint](https://github.com/JUrban/sp2/blob/fcd7f658e7b1b15bf1811608e59fe8775300dc1a/sprint/results.csv) |
 | 2026-12-28 | 0.316141921779772 | 0.000998003% | Alexey Kravatskiy | [Variable poles](https://github.com/alexlegeartis/SpherePackings/blob/b76d4054ba2272d660c0a43422dbd170b28962b5/research/variable_poles_20261228/results.json) |
 | 2026-12-30 [study 1](../research/natural_upper_20261230/) | 0.316141764022889815 | 0.0000499007% | Alexey Kravatskiy | [Exterior volume](https://github.com/alexlegeartis/SpherePackings/blob/53032767436ebe08463fe9c00934dd2efecf522e/research/natural_upper_20261230/results.csv) |
+| 2026-12-31 | 0.316129774346961 | 0.00379250% | Alexey Kravatskiy | [Three nested kernels](https://github.com/alexlegeartis/SpherePackings/blob/45fdf678bd55214c44ca093100475ad21f128747/research/local_density_20261231/results.csv) |
 
 ## 8D
 

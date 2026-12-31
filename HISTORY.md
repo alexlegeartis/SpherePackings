@@ -10,6 +10,18 @@ Each entry describes the results and comparisons available at the time. See the 
 
 ## December 2026
 
+### 31 December · unrestricted upper bounds in 5D, 6D and 7D
+
+The [local volume study](research/local_density_20261231/) lowers three unrestricted upper bounds. The table compares each endpoint with its immediate predecessor in the [record history](records/UPPER.md). Lower bounds and lattice optima stay fixed.
+
+| Dimension | Previous upper bound | New upper bound | Decrease in density |
+|---:|---:|---:|---:|
+| 5 | [0.504110370575186](https://zenodo.org/records/25804237) | [0.504048841974098](research/local_density_20261231/d5/note.pdf) | 0.000061528601088 |
+| 6 | 0.400172802308226001 | [0.400126728373247](research/local_density_20261231/d6/note.pdf) | 0.000046073934979001 |
+| 7 | 0.316141764022889815 | [0.316129774346961](research/local_density_20261231/d7/note.pdf) | 0.000011989675928815 |
+
+In 5D the new calculation retains the joint counts and variance recovery of the manuscript circulated by Maciej Nowicki. It also accounts for triples spanning exactly two edges. In 6D a sharper common-neighbor bound reduces the cost of a missing edge. In 7D joint matrix inequalities on three nested neighbor sets raise the guaranteed volume gain from 1400.314 to 1926.382 millionths relative to the intermediate 7D calculation. Only the strongest endpoint per dimension enters the study’s record chain.
+
 ### 30 December · upper bounds for general and lattice packings
 
 Four studies lowered the general upper bound in **54 dimensions** (5–7 and 46–96) and the lattice upper bound in **82 dimensions** (13–15, 17–23 and 25–96). All lower bounds and known optima stayed fixed. The [numerical appendix](research/common_neighbors_20261230/appendix.pdf) and [CSV with witnesses](research/common_neighbors_20261230/bounds-1-96.csv) give the final comparison.

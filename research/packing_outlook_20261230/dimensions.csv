@@ -3,9 +3,9 @@ n,project_credit,reference,occupied_lower,occupied_upper,center_squared_referenc
 2,0,Triangular layers and close packing,9.06899682117108925e-1,0.906899682117108926,1/12,10201/120000,Catalog optimum,The lower and upper bounds coincide
 3,0,Triangular layers and close packing,7.40480489693061041e-1,0.740480489693061042,1/32,10201/320000,Catalog optimum,The lower and upper bounds coincide
 4,0,D₄ root lattice,6.16850275068084913e-1,0.616850275068084914,1/64,10201/640000,Catalog optimum,The lower and upper bounds coincide
-5,0,"D₅, exceptional roots and Λ₉",4.65257613309258635e-1,0.504159345942135974,1/128,10201/1280000,Long term,This survey found no verified route to a 1% gain
-6,0,"D₅, exceptional roots and Λ₉",3.72947545582064939e-1,0.400172802308226001,1/192,10201/1920000,Long term,This survey found no verified route to a 1% gain
-7,0,"D₅, exceptional roots and Λ₉",2.95297873145712573e-1,0.316141764022889815,1/256,10201/2560000,Long term,This survey found no verified route to a 1% gain
+5,0,"D₅, exceptional roots and Λ₉",4.65257613309258635e-1,0.504048841974098,1/128,10201/1280000,Long term,This survey found no verified route to a 1% gain
+6,0,"D₅, exceptional roots and Λ₉",3.72947545582064939e-1,0.400126728373247,1/192,10201/1920000,Long term,This survey found no verified route to a 1% gain
+7,0,"D₅, exceptional roots and Λ₉",2.95297873145712573e-1,0.316129774346961,1/256,10201/2560000,Long term,This survey found no verified route to a 1% gain
 8,0,"D₅, exceptional roots and Λ₉",2.53669507901048013e-1,0.253669507901048014,1/256,10201/2560000,Catalog optimum,The lower and upper bounds coincide
 9,0,"D₅, exceptional roots and Λ₉",1.45774875808171110e-1,0.18744837561093391,1/512,10201/5120000,Long term,This survey found no verified route to a 1% gain
 10,0,P₁₀c,9.96157828077088064e-2,0.13870799782499693,25/16384,10201/6553600,Long term,This survey found no verified route to a 1% gain

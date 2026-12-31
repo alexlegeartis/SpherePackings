@@ -68,7 +68,8 @@ class SeriesTests(unittest.TestCase):
         for scope, archive, counts, changed in [
                 (upper.ALL, self.all, [51, 48, 48, 48], {5, 6, 7, *range(46, 97)}),
                 (upper.LAT, self.lat, [82, 71, 0, 54], {*range(13, 16), *range(17, 24), *range(25, 97)})]:
-            updates = [e for steps in archive.values() for e in steps if e.when.startswith("2026-12-30")]
+            updates = [e for steps in archive.values() for e in steps
+                       if e.when.startswith("2026-12-30") and e.kind == "project"]
             self.assertEqual({e.d for e in updates}, changed)
             self.assertTrue(all(e.scope == scope and e.credit == history.PROJECT for e in updates))
             for name, count in zip(upper.DEC30, counts, strict=True):
@@ -81,6 +82,29 @@ class SeriesTests(unittest.TestCase):
                 steps = [e for e in updates if e.source.endswith("/"+source)]
                 self.assertEqual(len(steps), count)
                 self.assertEqual({e.d: e.q for e in steps}, candidates)
+
+    def test_local_density_5_to_7(self):
+        source = "research/local_density_20261231/results.csv"
+        results = history.rows("../" + source)
+        self.assertEqual([int(r["n"]) for r in results], [5, 6, 7])
+        changes = [e for steps in self.all.values() for e in steps
+                   if e.source.endswith("/" + source)]
+        self.assertEqual([e.d for e in changes], [5, 6, 7])
+        for r in results:
+            d = int(r["n"])
+            entry = self.all[d][-1]
+            self.assertTrue(entry.source.endswith("/" + source))
+            self.assertEqual(entry.q, Q(r["upper"]))
+            self.assertLess(entry.q, Q(r["without_exterior"]))
+            self.assertEqual(self.lat[d][-1].kind, "optimum")
+            chain = self.all[d][-3 if d == 5 else -2:]
+            self.assertEqual(chain[0].q, Q(r["dec30_project"]))
+            self.assertLess(entry.q, chain[-2].q)
+        nowicki = self.all[5][-2]
+        self.assertEqual(nowicki.q, Q("0.504110370575186"))
+        self.assertEqual(nowicki.credit, "Maciej Nowicki")
+        self.assertEqual(nowicki.kind, "reported")
+        self.assertLess(upper.chronological(self.all[5][-3]), upper.chronological(nowicki))
 
     def test_csv_and_rounding(self):
         for archive, scope, name in [(self.all, upper.ALL, "upper"),

@@ -205,6 +205,7 @@ leterrier54_dual_normal_20261126,54,Codes and cosets,Negative result,The scaled 
 leterrier54_four_cusps_20261127,54,Codes and cosets,Negative result,Four cusps constrain 54D Mordell–Weil glue beyond integral lattices,README.md
 leterrier55_quarter_slip_20261127,55,Codes and cosets,Negative result,55D — a noncollinear shear gate and exact blockers on four root orbits,README.md
 literature57_58_20261117,57-58,Tables and source checks,Reference,57D/58D numerical literature comparator extraction,README.md
+local_density_20261231,5-7,Linear and semidefinite bounds,Exploratory,Local volume bounds from triangle counts and nested kernels,README.md
 log_count16_discovery,16,Linear and semidefinite bounds,Superseded,Portable 16D discovery and exact-export companion,README.md
 log_count16_release,16,Linear and semidefinite bounds,Superseded,Dimension 16 log-hinge and positive-width count release,README.md
 log_hinge10_reconstruction_20261112,10,Linear and semidefinite bounds,Superseded,10D reconstruction discovery and exact export,README.md

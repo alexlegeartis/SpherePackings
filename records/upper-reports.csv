@@ -1367,3 +1367,7 @@ date,scope,dimension,upper,kind,credit,method,source
 2026-12-30 16:42:18,general,91,4.71409575127402442E-14,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
 2026-12-30 16:42:18,general,92,3.18908643675819896E-14,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
 2026-12-30 16:42:18,general,93,2.14132195059276233E-14,project,Alexey Kravatskiy,Matrix harmonics,53032767436ebe08463fe9c00934dd2efecf522e:research/common_neighbors_20261230/results.csv
+2026-12-30,general,5,0.504110370575186,reported,Maciej Nowicki,Coupled triangle counts,https://zenodo.org/records/25804237
+2026-12-31 13:14:28,general,5,0.504048841974098,project,Alexey Kravatskiy,Two-edge triples,45fdf678bd55214c44ca093100475ad21f128747:research/local_density_20261231/results.csv
+2026-12-31 13:14:28,general,6,0.400126728373247,project,Alexey Kravatskiy,Marked neighbors,45fdf678bd55214c44ca093100475ad21f128747:research/local_density_20261231/results.csv
+2026-12-31 13:14:28,general,7,0.316129774346961,project,Alexey Kravatskiy,Three nested kernels,45fdf678bd55214c44ca093100475ad21f128747:research/local_density_20261231/results.csv

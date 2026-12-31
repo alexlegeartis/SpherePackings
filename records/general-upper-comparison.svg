@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1387" viewBox="0 0 1440 1387" role="img" aria-labelledby="title description">
 <title id="title">General upper bounds in dimensions 1–96</title>
-<desc id="description">Latest occupied fractions as of 2026-12-30. The largest project reduction through 36D is in 35D. See the table for sources.</desc>
+<desc id="description">Latest occupied fractions as of 2026-12-31. The largest project reduction through 36D is in 35D. See the table for sources.</desc>
 <rect width="1440" height="1387" fill="white"/>
 <g font-family="'Times New Roman','Liberation Serif',serif">
 <text x="43.0" y="52.0" fill="#122335" text-anchor="start" font-size="38" font-weight="bold">General upper bounds in dimensions 1–96</text>
-<text x="1395.0" y="50.0" fill="#4d647c" text-anchor="end" font-size="24">30 December 2026</text>
+<text x="1395.0" y="50.0" fill="#4d647c" text-anchor="end" font-size="24">31 December 2026</text>
 <path d="M43.0 73.0L1395.0 73.0" stroke="#122335" stroke-width="1.6"/>
 <text x="43.0" y="111.0" fill="#122335" text-anchor="start" font-size="24" font-weight="bold">Occupied fraction Δ (log scale)</text>
 <circle cx="450.0" cy="103.0" r="5.1" fill="#b22e22" stroke="#b22e22" stroke-width="2.3"/>
@@ -418,13 +418,16 @@
 <rect x="507" y="908" width="17.00" height="17" fill="#8764a7"/>
 <text x="533.0" y="923.0" fill="#122335" text-anchor="start" font-size="21">Kevin Li</text>
 <text x="929.0" y="923.0" fill="#4d647c" text-anchor="end" font-size="19">4–7</text>
+<rect x="507" y="937" width="17.00" height="17" fill="#5d942e"/>
+<text x="533.0" y="952.0" fill="#122335" text-anchor="start" font-size="21">Kevin Li / M. Jaswal</text>
+<text x="929.0" y="952.0" fill="#4d647c" text-anchor="end" font-size="19">4</text>
 <text x="971.0" y="858.0" fill="#4d647c" text-anchor="start" font-size="19">Contributor or team</text>
 <text x="1393.0" y="858.0" fill="#4d647c" text-anchor="end" font-size="19">Dimensions</text>
 <path d="M971.0 867.0L1393.0 867.0" stroke="#94a9be" stroke-width="1"/>
-<rect x="971" y="879" width="17.00" height="17" fill="#5d942e"/>
-<text x="997.0" y="894.0" fill="#122335" text-anchor="start" font-size="21">Kevin Li / M. Jaswal</text>
-<text x="1393.0" y="894.0" fill="#4d647c" text-anchor="end" font-size="19">4</text>
-<rect x="971" y="908" width="17.00" height="17" fill="#c74c78"/>
+<rect x="971" y="879" width="17.00" height="17" fill="#c74c78"/>
+<text x="997.0" y="894.0" fill="#122335" text-anchor="start" font-size="21">Maciej Nowicki</text>
+<text x="1393.0" y="894.0" fill="#4d647c" text-anchor="end" font-size="19">5</text>
+<rect x="971" y="908" width="17.00" height="17" fill="#304995"/>
 <text x="997.0" y="923.0" fill="#122335" text-anchor="start" font-size="21">janahesse580</text>
 <text x="1393.0" y="923.0" fill="#4d647c" text-anchor="end" font-size="19">7</text>
 <path d="M43.0 975.0L1395.0 975.0" stroke="#94a9be" stroke-width="1"/>
@@ -435,24 +438,25 @@
 <rect x="215.271650642" y="996" width="152.728349358" height="15" fill="#5d942e"><title>4D — Kevin Li / M. Jaswal, 56.9882%</title></rect>
 <text x="460.0" y="1010.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">14.13%</text>
 <text x="86.0" y="1040.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">5D</text>
-<rect x="100.000000000" y="1026" width="76.4236637415" height="15" fill="#b22e22"><title>5D — This project, 28.5163%</title></rect>
-<rect x="176.423663742" y="1026" width="5.41745172103e-06" height="15" fill="#4079aa"><title>5D — K. Hashimoto, 0.00000202144%</title></rect>
-<rect x="176.423669159" y="1026" width="9.1811147567" height="15" fill="#42877b"><title>5D — Josef Urban, 3.42579%</title></rect>
-<rect x="185.604783916" y="1026" width="182.395216084" height="15" fill="#8764a7"><title>5D — Kevin Li, 68.0579%</title></rect>
-<text x="460.0" y="1040.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">28.52%</text>
+<rect x="100.000000000" y="1026" width="77.4028363131" height="15" fill="#b22e22"><title>5D — This project, 28.8817%</title></rect>
+<rect x="177.402836313" y="1026" width="5.34458477478e-06" height="15" fill="#4079aa"><title>5D — K. Hashimoto, 0.00000199425%</title></rect>
+<rect x="177.402841658" y="1026" width="9.0576249999" height="15" fill="#42877b"><title>5D — Josef Urban, 3.37971%</title></rect>
+<rect x="186.460466658" y="1026" width="179.941925664" height="15" fill="#8764a7"><title>5D — Kevin Li, 67.1425%</title></rect>
+<rect x="366.402392322" y="1026" width="1.59760767807" height="15" fill="#c74c78"><title>5D — Maciej Nowicki, 0.596122%</title></rect>
+<text x="460.0" y="1040.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">28.88%</text>
 <text x="86.0" y="1070.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">6D</text>
-<rect x="100.000000000" y="1056" width="30.7986515941" height="15" fill="#b22e22"><title>6D — This project, 11.4920%</title></rect>
-<rect x="130.798651594" y="1056" width="0.00970797123898" height="15" fill="#4079aa"><title>6D — K. Hashimoto, 0.00362238%</title></rect>
-<rect x="130.808359565" y="1056" width="4.41344834166" height="15" fill="#42877b"><title>6D — Josef Urban, 1.64681%</title></rect>
-<rect x="135.221807907" y="1056" width="232.778192093" height="15" fill="#8764a7"><title>6D — Kevin Li, 86.8575%</title></rect>
-<text x="460.0" y="1070.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">11.49%</text>
+<rect x="100.000000000" y="1056" width="31.8739216715" height="15" fill="#b22e22"><title>6D — This project, 11.8933%</title></rect>
+<rect x="131.873921671" y="1056" width="0.00966396351703" height="15" fill="#4079aa"><title>6D — K. Hashimoto, 0.00360596%</title></rect>
+<rect x="131.883585635" y="1056" width="4.3934415037" height="15" fill="#42877b"><title>6D — Josef Urban, 1.63934%</title></rect>
+<rect x="136.277027139" y="1056" width="231.722972861" height="15" fill="#8764a7"><title>6D — Kevin Li, 86.4638%</title></rect>
+<text x="460.0" y="1070.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">11.89%</text>
 <text x="86.0" y="1100.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">7D</text>
-<rect x="100.000000000" y="1086" width="35.0538646015" height="15" fill="#b22e22"><title>7D — This project, 13.0798%</title></rect>
-<rect x="135.053864601" y="1086" width="1.21167822713" height="15" fill="#4079aa"><title>7D — K. Hashimoto, 0.452119%</title></rect>
-<rect x="136.265542829" y="1086" width="12.332374938" height="15" fill="#42877b"><title>7D — Josef Urban, 4.60163%</title></rect>
-<rect x="148.597917767" y="1086" width="99.3418950733" height="15" fill="#8764a7"><title>7D — Kevin Li, 37.0679%</title></rect>
-<rect x="247.939812840" y="1086" width="120.06018716" height="15" fill="#c74c78"><title>7D — janahesse580, 44.7986%</title></rect>
-<text x="460.0" y="1100.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">13.08%</text>
+<rect x="100.000000000" y="1086" width="35.614137884" height="15" fill="#b22e22"><title>7D — This project, 13.2889%</title></rect>
+<rect x="135.614137884" y="1086" width="1.20876394424" height="15" fill="#4079aa"><title>7D — K. Hashimoto, 0.451031%</title></rect>
+<rect x="136.822901828" y="1086" width="12.3027135737" height="15" fill="#42877b"><title>7D — Josef Urban, 4.59056%</title></rect>
+<rect x="149.125615402" y="1086" width="99.1029616841" height="15" fill="#8764a7"><title>7D — Kevin Li, 36.9787%</title></rect>
+<rect x="248.228577086" y="1086" width="119.771422914" height="15" fill="#304995"><title>7D — janahesse580, 44.6908%</title></rect>
+<text x="460.0" y="1100.0" fill="#b22e22" text-anchor="end" font-size="20" font-weight="bold">13.29%</text>
 <text x="86.0" y="1130.0" fill="#122335" text-anchor="end" font-size="20" font-weight="bold">9D</text>
 <rect x="100.000000000" y="1116" width="19.3466746476" height="15" fill="#b22e22"><title>9D — This project, 7.21891%</title></rect>
 <rect x="119.346674648" y="1116" width="2.84384996733" height="15" fill="#4079aa"><title>9D — K. Hashimoto, 1.06114%</title></rect>

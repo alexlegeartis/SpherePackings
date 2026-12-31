@@ -6,6 +6,8 @@ This page highlights selected studies. Each dated comparison uses the evidence a
 
 ## Current bounds
 
+The [31 December local volume study](local_density_20261231/) lowers the unrestricted upper bounds in [5D](local_density_20261231/d5/), [6D](local_density_20261231/d6/) and [7D](local_density_20261231/d7/). The [comparison table](local_density_20261231/results.csv) separates the local calculation from the effect of the exterior estimate in each dimension.
+
 The [common-neighbor study on 30 December](common_neighbors_20261230/) lowers 48 unrestricted and 54 lattice upper bounds relative to the shared-edge snapshot. The largest decreases are **0.027563% in unrestricted 72D** and **0.407030% in lattice 95D**. A fixed-kernel comparison separates the first lifted moment from the count formula in 24 cases and the tetrahedral correction from the first moment in 23 cases. [Current 1–96D table](common_neighbors_20261230/appendix.pdf) · [CSV](common_neighbors_20261230/bounds-1-96.csv) · [Research note](common_neighbors_20261230/note.pdf) · [Controlled comparisons](common_neighbors_20261230/matched.csv) · [Replay](common_neighbors_20261230/#replay)
 
 ### Earlier passes on 30 December
